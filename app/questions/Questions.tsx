@@ -132,7 +132,6 @@ function Subjects() {
                     <IndexLink
                       key={name}
                       url={href(name)}
-
                       title={name}
                       description={
                         n ? count(n) : files + (files === 1 ? " PDF" : " PDFs")
@@ -203,6 +202,16 @@ function Papers({ subject }: { subject: Subject }) {
   );
 }
 
+function paperLabel(q: Question) {
+  const path = `exampapers/${q.year}/${q.paper}`;
+  const details = archive[q.subject as Subject].find(
+    ([file]) => file === path,
+  )?.[1];
+  const label = details?.split(" / ")[0];
+  if (!label || label.includes("Level")) return "paper";
+  return label.replace("Paper One", "Paper 1").replace("Paper Two", "Paper 2");
+}
+
 function Practice({ rows }: { rows: Question[] }) {
   const [year, setYear] = useState("");
   const [level, setLevel] = useState("");
@@ -211,7 +220,7 @@ function Practice({ rows }: { rows: Question[] }) {
     (q) =>
       (!year || String(q.year) === year) &&
       (!level || q.level === level) &&
-      fold(q.ref + " " + q.question).includes(query),
+      fold(paperLabel(q) + " " + q.ref + " " + q.question).includes(query),
   );
   return (
     <>
@@ -240,7 +249,7 @@ function Practice({ rows }: { rows: Question[] }) {
               rel="noopener noreferrer"
               href={pdf(`exampapers/${q.year}/${q.paper}`) + "#page=" + q.page}
             >
-              paper p. {q.page} ↗
+              {paperLabel(q)} · p. {q.page} ↗
             </a>
           </div>
           <h2 dir="auto">{q.question}</h2>
@@ -328,7 +337,6 @@ export default function Questions({ route }: { route: string }) {
               <IndexLink
                 key={t}
                 url={href(subject, t)}
-
                 title={t}
                 description={count(topics.get(t)!.length)}
               />
