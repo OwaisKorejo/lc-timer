@@ -35,3 +35,14 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 # lc-timer
+
+## Study by question
+
+Open the **questions** tab or link directly to `/#questions/Mathematics/Algebra`.
+The timer stays mounted while you practise. The archive and worked examples load only when this tab opens.
+
+- `python3 scripts/refresh_archive.py` refreshes the public [Exam Finder](https://examfinder.ie/) Leaving Cert PDF index. It does not rehost SEC files or create new worked questions.
+- `app/questions/questions.json` contains selected, adapted practice questions, not an exhaustive transcription. Before adding an entry, check the subject, level, year, paper variant, question part and answer against the paper and marking scheme. Use one-based PDF pages (including covers), not printed page numbers. Use original explanations and identify sample responses for open-ended questions.
+- `node --test scripts/questions.test.mjs` checks catalogue integrity, source references and required fields. It does not verify the content of external PDFs or the accuracy of solutions.
+
+Source documents: State Examinations Commission, including copies in the [Irish State Exam Papers dataset](https://huggingface.co/datasets/ash12321/exam-papers) and the [2008 Technical Drawing paper](https://exam-papers.stikleaf.com/exampapers/2008/lc/28/LC028ALP100EV.pdf) and [marking scheme](https://exam-papers.stikleaf.com/markingschemes/2008/lc/28/LC028ALP000EV.pdf). The archive links to the SEC originals.

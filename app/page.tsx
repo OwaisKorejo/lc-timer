@@ -1,12 +1,16 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 
 // English Paper 1, Wednesday 9 June 2027, 9:30am Irish time
 const TARGET = Date.parse("2027-06-09T09:30:00+01:00");
 const DAY = 86_400_000;
 const UNITS = ["h", "m", "s", "ms"];
-const TABS = ["countdown", "study"] as const;
+const TABS = ["countdown", "study", "questions"] as const;
+const Questions = dynamic(() => import("./questions/Questions"), {
+  loading: () => <p role="status">Loading questions…</p>,
+});
 // [focus, break] in minutes
 const PRESETS = [
   [25, 5],
@@ -127,7 +131,9 @@ function Countdown() {
             </span>
           )}
         </h1>
-        <p className={`flex gap-3 text-lg sm:gap-4 sm:text-2xl ${done ? "invisible" : ""}`}>
+        <p
+          className={`flex gap-3 text-lg sm:gap-4 sm:text-2xl ${done ? "invisible" : ""}`}
+        >
           {UNITS.map((unit, i) => (
             <span key={unit}>
               <span
@@ -208,7 +214,10 @@ function Study({ active }: { active: boolean }) {
       </h1>
 
       <p className="flex gap-5 text-sm tracking-wide">
-        <button onClick={toggle} className="cursor-pointer underline underline-offset-4">
+        <button
+          onClick={toggle}
+          className="cursor-pointer underline underline-offset-4"
+        >
           {running ? "pause" : "start"}
         </button>
         <button
@@ -223,33 +232,53 @@ function Study({ active }: { active: boolean }) {
 }
 
 export default function Home() {
-  const [tab, setTab] = useState<(typeof TABS)[number]>("countdown");
+  const [route, setRoute] = useState("");
+  const tab = TABS.find((t) => t === route.split("/")[0]) ?? "countdown";
+
+  useEffect(() => {
+    const sync = () => {
+      setRoute(window.location.hash.slice(1));
+      window.scrollTo(0, 0);
+    };
+    sync();
+    window.addEventListener("hashchange", sync);
+    return () => window.removeEventListener("hashchange", sync);
+  }, []);
 
   return (
-    <main className="relative flex flex-1 flex-col items-center justify-center gap-10 px-6 select-none">
+    <main
+      className={`relative flex flex-1 flex-col items-center gap-10 ${tab === "questions" ? "px-4 pt-20 pb-10" : "justify-center px-6 select-none"}`}
+    >
       <button
         onClick={toggleTheme}
         aria-label="toggle dark mode"
         className="absolute top-5 right-5 cursor-pointer p-1 text-muted transition-colors duration-300 hover:text-foreground"
       >
         <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden>
-          <circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" strokeWidth="1.25" />
+          <circle
+            cx="8"
+            cy="8"
+            r="6.5"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.25"
+          />
           <path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor" />
         </svg>
       </button>
 
-      <nav className="absolute top-5 flex gap-5 text-sm tracking-wide">
+      <nav className="absolute top-5 flex gap-3 text-xs tracking-wide sm:gap-5 sm:text-sm">
         {TABS.map((t) => (
-          <button
+          <a
             key={t}
-            onClick={() => setTab(t)}
+            href={`#${t}`}
             aria-current={tab === t ? "page" : undefined}
             className={`cursor-pointer transition-colors duration-300 hover:text-foreground ${
               tab === t ? "text-foreground" : "text-muted"
             }`}
           >
             {t}
-          </button>
+          </a>
         ))}
       </nav>
 
@@ -257,14 +286,17 @@ export default function Home() {
       {/* stays mounted so a running timer survives switching tabs */}
       <Study active={tab === "study"} />
 
+      {tab === "questions" && <Questions key={route} route={route} />}
+
       <a
         href="https://owaiskorejo.com"
         target="_blank"
         rel="noopener noreferrer"
-        className="group absolute bottom-6 flex items-center gap-1.5 text-base tracking-wide text-foreground"
+        className={`group flex items-center gap-1.5 text-base tracking-wide text-foreground ${tab === "questions" ? "" : "absolute bottom-6"}`}
       >
         <span>
-          made for fun by <span className="underline underline-offset-4">owais</span>
+          made for fun by{" "}
+          <span className="underline underline-offset-4">owais</span>
         </span>
         <svg
           width="10"
