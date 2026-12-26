@@ -69,3 +69,30 @@ test("every subject with a paper has practice and every question has cited sourc
     );
   }
 });
+
+import { examOrder } from "../app/questions/order.mjs";
+
+test("changing year order keeps level, paper, question and subpart order", () => {
+  const row = (year, ref, paper = "P1", level = "Higher") => ({
+    year,
+    ref,
+    paper,
+    level,
+    page: 2,
+  });
+  const oldest = row(2001, "Q10");
+  const recent = [
+    row(2026, "Q2 (a)(iv)"),
+    row(2026, "Q2 (a)(v)"),
+    row(2026, "Q2 (a)(ix)"),
+    row(2026, "Q4 (h)"),
+    row(2026, "Q4 (i)"),
+    row(2026, "Q4 (j)"),
+    row(2026, "Q10"),
+    row(2026, "Q1", "P2"),
+    row(2026, "Q1", "P1", "Ordinary"),
+  ];
+  const mixed = [oldest, ...recent].reverse();
+  assert.deepEqual(mixed.slice().sort(examOrder()), [...recent, oldest]);
+  assert.deepEqual(mixed.slice().sort(examOrder(true)), [oldest, ...recent]);
+});

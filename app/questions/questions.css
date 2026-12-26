@@ -215,3 +215,14 @@
 [data-theme="light"] .question-browser {
   color-scheme: light;
 }
+.question-browser .more {
+  display: block;
+  margin: 2rem auto;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 0.875rem;
+}
+.question-browser .topic-link {
+  font-size: 0.875rem;
+  color: var(--secondary);
+}

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import archive from "./archive.json";
 import bank from "./questions.json";
+import { examOrder } from "./order.mjs";
 import "./questions.css";
 
 type Subject = keyof typeof archive;
@@ -212,22 +213,37 @@ function paperLabel(q: Question) {
   return label.replace("Paper One", "Paper 1").replace("Paper Two", "Paper 2");
 }
 
-function Practice({ rows }: { rows: Question[] }) {
+function Practice({
+  rows,
+  allTopics,
+}: {
+  rows: Question[];
+  allTopics: boolean;
+}) {
+  const [oldest, setOldest] = useState(false);
+  const [limit, setLimit] = useState(40);
   const [year, setYear] = useState("");
   const [level, setLevel] = useState("");
   const [query, search] = useState("");
-  const matches = rows.filter(
-    (q) =>
-      (!year || String(q.year) === year) &&
-      (!level || q.level === level) &&
-      fold(paperLabel(q) + " " + q.ref + " " + q.question).includes(query),
-  );
+  const matches = rows
+    .filter(
+      (q) =>
+        (!year || String(q.year) === year) &&
+        (!level || q.level === level) &&
+        fold([q.topic, paperLabel(q), q.ref, q.question].join(" ")).includes(
+          query,
+        ),
+    )
+    .sort(examOrder(oldest));
   return (
     <>
       <div className="tools">
         <Filter
           label="All years"
-          items={rows.map((q) => String(q.year))}
+          items={rows
+            .map((q) => String(q.year))
+            .sort()
+            .reverse()}
           onChange={setYear}
         />
         <Filter
@@ -236,9 +252,16 @@ function Practice({ rows }: { rows: Question[] }) {
           onChange={setLevel}
         />
         <Search label="Search questions" onChange={search} />
+        <select
+          aria-label="Sort by year"
+          onChange={(event) => setOldest(event.target.value === "oldest")}
+        >
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+        </select>
       </div>
       {!matches.length && empty}
-      {matches.map((q) => (
+      {matches.slice(0, limit).map((q) => (
         <article key={[q.year, q.paper, q.ref, q.question].join(":")}>
           <div className="row">
             <span>
@@ -252,6 +275,11 @@ function Practice({ rows }: { rows: Question[] }) {
               {paperLabel(q)} · p. {q.page} ↗
             </a>
           </div>
+          {allTopics && (
+            <a className="topic-link" href={href(q.subject, q.topic)}>
+              {q.topic}
+            </a>
+          )}
           <h2 dir="auto">{q.question}</h2>
           <details>
             <summary>
@@ -277,6 +305,15 @@ function Practice({ rows }: { rows: Question[] }) {
           </details>
         </article>
       ))}
+      {matches.length > limit && (
+        <button
+          type="button"
+          className="more"
+          onClick={() => setLimit(limit + 40)}
+        >
+          show more ({limit} of {matches.length})
+        </button>
+      )}
     </>
   );
 }
@@ -286,7 +323,8 @@ export default function Questions({ route }: { route: string }) {
   const subject = subjects.find((s) => s === name);
   const rows = subject ? (bySubject.get(subject) ?? []) : [];
   const topics = Map.groupBy(rows, (q) => q.topic);
-  const selected = topics.get(topic);
+  const allTopics = topic === "all" && rows.length > 0;
+  const selected = allTopics ? rows : topics.get(topic);
   const [query, search] = useState("");
   const visibleTopics = Array.from(topics.keys())
     .filter((t) => fold(t).includes(query))
@@ -297,7 +335,9 @@ export default function Questions({ route }: { route: string }) {
     : papers
       ? "Papers & marking schemes"
       : selected
-        ? topic
+        ? allTopics
+          ? "All questions"
+          : topic
         : subject;
   useEffect(() => {
     document.title = title + " · LC Timer";
@@ -324,11 +364,12 @@ export default function Questions({ route }: { route: string }) {
           <Papers subject={subject} />
         </>
       ) : selected ? (
-        <Practice rows={selected} />
+        <Practice rows={selected} allTopics={allTopics} />
       ) : (
         <>
           <div className="tools">
             <Search label="Search topics" onChange={search} />
+            <a href={href(subject, "all")}>all questions</a>
             <a href={href(subject, "papers")}>papers &amp; marking schemes</a>
           </div>
           {!visibleTopics.length && empty}
