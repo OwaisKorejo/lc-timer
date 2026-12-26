@@ -57,34 +57,41 @@ function Search({
   onChange: (s: string) => void;
 }) {
   return (
-    <input
-      type="search"
-      placeholder={label}
-      aria-label={label}
-      onChange={(e) => onChange(fold(e.target.value))}
-    />
+    <label className="search">
+      <svg
+        width="16"
+        height="16"
+        viewBox="0 0 16 16"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.3"
+        aria-hidden
+      >
+        <circle cx="6.6" cy="6.6" r="5" />
+        <path d="m10.3 10.3 4 4" />
+      </svg>
+      <input
+        type="search"
+        placeholder={label}
+        aria-label={label}
+        onChange={(e) => onChange(fold(e.target.value))}
+      />
+    </label>
   );
 }
-function Tile({
+function IndexLink({
   url,
-  badge,
   title,
   description,
 }: {
   url: string;
-  badge: string;
   title: string;
   description: string;
 }) {
   return (
-    <a className="tile" href={url}>
-      <span className="badge" aria-hidden>
-        {badge}
-      </span>
-      <div>
-        <strong>{title}</strong>
-        <small>{description}</small>
-      </div>
+    <a className="index-link" href={url}>
+      <span>{title}</span>
+      <small>{description}</small>
     </a>
   );
 }
@@ -116,23 +123,19 @@ function Subjects() {
         return (
           group.length > 0 && (
             <section key={String(ready)}>
-              <h2>
-                {ready ? "Practice by topic" : "Paper archive"} · {group.length}
-              </h2>
-              <div className="grid">
+              {!ready && <h2>archive only</h2>}
+              <div className="index-list">
                 {group.map((name) => {
                   const n = bySubject.get(name)?.length;
                   const files = archive[name].length;
                   return (
-                    <Tile
+                    <IndexLink
                       key={name}
                       url={href(name)}
-                      badge={name.slice(0, 2)}
+
                       title={name}
                       description={
-                        (n ? count(n) + " · " : "") +
-                        files +
-                        (files === 1 ? " PDF" : " PDFs")
+                        n ? count(n) : files + (files === 1 ? " PDF" : " PDFs")
                       }
                     />
                   );
@@ -189,7 +192,7 @@ function Papers({ subject }: { subject: Subject }) {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <strong>{d.year}</strong>
+          <span>{d.year}</span>
           <div>
             {d.type}
             <small>{d.label}</small>
@@ -237,19 +240,19 @@ function Practice({ rows }: { rows: Question[] }) {
               rel="noopener noreferrer"
               href={pdf(`exampapers/${q.year}/${q.paper}`) + "#page=" + q.page}
             >
-              Paper · p. {q.page} ↗
+              paper p. {q.page} ↗
             </a>
           </div>
           <h2 dir="auto">{q.question}</h2>
           <details>
             <summary>
-              <span className="show">Show answer</span>
-              <span className="hide">Hide answer</span>
+              <span className="show">show answer</span>
+              <span className="hide">hide answer</span>
             </summary>
             <div dir="auto" className="answer">
               {q.answer}
             </div>
-            <strong>Why this works</strong>
+            <strong>why this works</strong>
             <p dir="auto">{q.why}</p>
             <a
               target="_blank"
@@ -260,7 +263,7 @@ function Practice({ rows }: { rows: Question[] }) {
                 q.schemePage
               }
             >
-              Marking scheme · p. {q.schemePage} ↗
+              marking scheme p. {q.schemePage} ↗
             </a>
           </details>
         </article>
@@ -294,49 +297,38 @@ export default function Questions({ route }: { route: string }) {
     <div className="question-browser">
       {subject && (
         <div className="crumbs">
-          <a href="#questions">All subjects</a> /{" "}
-          {rows.length && (papers || selected) ? (
-            <a href={href(subject)}>{subject}</a>
-          ) : (
-            subject
+          <a href="#questions">all subjects</a>
+          {(papers || selected) && (
+            <>
+              {" "}
+              / {rows.length ? <a href={href(subject)}>{subject}</a> : subject}
+            </>
           )}
         </div>
       )}
       <h1>{title}</h1>
       {!subject ? (
-        <>
-          <p>Pick a subject to practise a topic or open a past paper.</p>
-          <Subjects />
-        </>
+        <Subjects />
       ) : papers ? (
         <>
-          <p>
-            {!rows.length && "No worked questions yet. "}Open an original PDF
-            from the State Examinations Commission.
-          </p>
+          {!rows.length && <p>No worked questions yet.</p>}
           <Papers subject={subject} />
         </>
       ) : selected ? (
-        <>
-          <p>Try each question before revealing the answer and explanation.</p>
-          <Practice rows={selected} />
-        </>
+        <Practice rows={selected} />
       ) : (
         <>
-          <p>Choose a topic to practise selected past questions.</p>
           <div className="tools">
             <Search label="Search topics" onChange={search} />
-            <a href={href(subject, "papers")}>
-              Browse all {archive[subject].length} PDFs →
-            </a>
+            <a href={href(subject, "papers")}>papers &amp; marking schemes</a>
           </div>
           {!visibleTopics.length && empty}
-          <div className="grid">
-            {visibleTopics.map((t, i) => (
-              <Tile
+          <div className="index-list">
+            {visibleTopics.map((t) => (
+              <IndexLink
                 key={t}
                 url={href(subject, t)}
-                badge={String(i + 1).padStart(2, "0")}
+
                 title={t}
                 description={count(topics.get(t)!.length)}
               />
