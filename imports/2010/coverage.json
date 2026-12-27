@@ -1,19 +1,24 @@
 {
   "year": 2010,
-  "entries": 1006,
-  "images": 472,
+  "entries": 2041,
+  "images": 709,
   "notes": [
     "English-version papers only in this checkpoint; an uncited file is not a claim that no questions exist. No PDFs are included.",
     "Mathematics: all numbered parts for the nine EV papers, including Project Maths options. Ordinary Paper 2 Q11(b)(i) cites the inequalities on scheme page 89; its graph continues on page 90.",
     "Applied Mathematics and Physics: all EV questions and options. Chemistry: entries by labelled part; some multi-instruction prompts share one response.",
-    "French: written papers only. The Higher email instructions are answered in one response."
+    "French: written papers only. The Higher email instructions are answered in one response.",
+    "Biology: Higher Q8(b)(iii)–(iv) and Ordinary Q7(b) practical sections omitted, including on shared page images. Ordinary Q11(c)(vii) has no matching answer in the supplied marking scheme.",
+    "German and Spanish: written papers only. Spanish Higher B has a separate reading insert; C Q2 note labelled (c) in print but (b) in scheme.",
+    "Combined Physics & Chemistry: discrepancies on Higher Q9(a) and Ordinary Q12(b)(i) discussed in entries.",
+    "Accounting: scheme discrepancies at Higher Q1(b) and Ordinary Q5(a)(iii), (v); latter answer found under (c)(i) on same page.",
+    "Agricultural Economics: both levels and Part II optional questions. Higher Part II Q3(b)(i) distinguishes the printed ceiling from the supported price used in the scheme."
   ],
   "files": {
     "exampapers/2010/LC032ALP000EV.pdf": {
       "subject": "Accounting",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 42,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC032ALP000IV.pdf": {
@@ -26,8 +31,8 @@
     "exampapers/2010/LC032GLP000EV.pdf": {
       "subject": "Accounting",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 46,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC032GLP000IV.pdf": {
@@ -40,8 +45,8 @@
     "markingschemes/2010/LC032ALP000EV.pdf": {
       "subject": "Accounting",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 42,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC032ALP000IV.pdf": {
@@ -54,8 +59,8 @@
     "markingschemes/2010/LC032GLP000EV.pdf": {
       "subject": "Accounting",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 46,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC032GLP000IV.pdf": {
@@ -68,9 +73,9 @@
     "exampapers/2010/LC026ALP000EV.pdf": {
       "subject": "Agricultural Economics",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 55,
+      "status": "cited",
+      "cached": true
     },
     "exampapers/2010/LC026ALP000IV.pdf": {
       "subject": "Agricultural Economics",
@@ -82,9 +87,9 @@
     "exampapers/2010/LC026GLP000EV.pdf": {
       "subject": "Agricultural Economics",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 46,
+      "status": "cited",
+      "cached": true
     },
     "exampapers/2010/LC026GLP000IV.pdf": {
       "subject": "Agricultural Economics",
@@ -96,9 +101,9 @@
     "markingschemes/2010/LC026ALP000EV.pdf": {
       "subject": "Agricultural Economics",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 55,
+      "status": "cited",
+      "cached": true
     },
     "markingschemes/2010/LC026ALP000IV.pdf": {
       "subject": "Agricultural Economics",
@@ -110,9 +115,9 @@
     "markingschemes/2010/LC026GLP000EV.pdf": {
       "subject": "Agricultural Economics",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 46,
+      "status": "cited",
+      "cached": true
     },
     "markingschemes/2010/LC026GLP000IV.pdf": {
       "subject": "Agricultural Economics",
@@ -301,7 +306,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC014ALP000IV.pdf": {
       "subject": "Art",
@@ -315,7 +320,7 @@
       "label": "History and Appreciation / Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC014ALP013IV.pdf": {
       "subject": "Art",
@@ -329,7 +334,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC014GLP000IV.pdf": {
       "subject": "Art",
@@ -343,7 +348,7 @@
       "label": "History and Appreciation / Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC014GLP013IV.pdf": {
       "subject": "Art",
@@ -357,7 +362,7 @@
       "label": "/ Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC014AL011IV.pdf": {
       "subject": "Art",
@@ -371,7 +376,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC014ALP000IV.pdf": {
       "subject": "Art",
@@ -385,7 +390,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC014GLP000IV.pdf": {
       "subject": "Art",
@@ -397,8 +402,8 @@
     "exampapers/2010/LC025ALP000EV.pdf": {
       "subject": "Biology",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 140,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC025ALP000IV.pdf": {
@@ -411,8 +416,8 @@
     "exampapers/2010/LC025GLP000EV.pdf": {
       "subject": "Biology",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 142,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC025GLP000IV.pdf": {
@@ -425,8 +430,8 @@
     "markingschemes/2010/LC025ALP000EV.pdf": {
       "subject": "Biology",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 140,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC025ALP000IV.pdf": {
@@ -439,8 +444,8 @@
     "markingschemes/2010/LC025GLP000EV.pdf": {
       "subject": "Biology",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 142,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC025GLP000IV.pdf": {
@@ -581,7 +586,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC008ALP000IV.pdf": {
       "subject": "Classical Studies",
@@ -595,7 +600,7 @@
       "label": "Picture/Illustration / Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC008ALP004IV.pdf": {
       "subject": "Classical Studies",
@@ -609,7 +614,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC008GLP000IV.pdf": {
       "subject": "Classical Studies",
@@ -623,7 +628,7 @@
       "label": "Picture/Illustration / Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC008GLP004IV.pdf": {
       "subject": "Classical Studies",
@@ -637,14 +642,14 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC008ALP000EV.pdf": {
       "subject": "Classical Studies",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC008ALP000IV.pdf": {
       "subject": "Classical Studies",
@@ -665,7 +670,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC029ALP000IV.pdf": {
       "subject": "Construction Studies",
@@ -679,14 +684,14 @@
       "label": "Project / Common Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC029GLP000EV.pdf": {
       "subject": "Construction Studies",
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC029GLP000IV.pdf": {
       "subject": "Construction Studies",
@@ -700,7 +705,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC029ALP000Iv.pdf": {
       "subject": "Construction Studies",
@@ -714,7 +719,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC029GLP000IV.pdf": {
       "subject": "Construction Studies",
@@ -749,7 +754,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC562ALP000IV.pdf": {
       "subject": "Design & Communication Graphics",
@@ -763,7 +768,7 @@
       "label": "Section A / Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC562ALP014IV.pdf": {
       "subject": "Design & Communication Graphics",
@@ -777,7 +782,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC562GLP000IV.pdf": {
       "subject": "Design & Communication Graphics",
@@ -791,7 +796,7 @@
       "label": "Section A / Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC562GLP014IV.pdf": {
       "subject": "Design & Communication Graphics",
@@ -805,7 +810,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC562ALP000IV.pdf": {
       "subject": "Design & Communication Graphics",
@@ -819,7 +824,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC562GLP000IV.pdf": {
       "subject": "Design & Communication Graphics",
@@ -903,7 +908,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC027ALP000IV.pdf": {
       "subject": "Engineering",
@@ -917,7 +922,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC027GLP000IV.pdf": {
       "subject": "Engineering",
@@ -931,7 +936,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC027ALP000IV.pdf": {
       "subject": "Engineering",
@@ -945,7 +950,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC027GLP000IV.pdf": {
       "subject": "Engineering",
@@ -1167,8 +1172,8 @@
     "exampapers/2010/LC011ALP000EV.pdf": {
       "subject": "German",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 65,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC011ALP000IV.pdf": {
@@ -1195,8 +1200,8 @@
     "exampapers/2010/LC011GLP000EV.pdf": {
       "subject": "German",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 80,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC011GLP000IV.pdf": {
@@ -1223,8 +1228,8 @@
     "markingschemes/2010/LC011ALP000EV.pdf": {
       "subject": "German",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 65,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC011ALP000IV.pdf": {
@@ -1237,8 +1242,8 @@
     "markingschemes/2010/LC011GLP000EV.pdf": {
       "subject": "German",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 80,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC011GLP000IV.pdf": {
@@ -1274,7 +1279,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC004ALP000IV.pdf": {
       "subject": "History",
@@ -1288,7 +1293,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC004GLP000IV.pdf": {
       "subject": "History",
@@ -1302,7 +1307,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC004ALP000IV.pdf": {
       "subject": "History",
@@ -1316,7 +1321,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC004GLP000IV.pdf": {
       "subject": "History",
@@ -1330,7 +1335,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC096ALP000IV.pdf": {
       "subject": "History (Early Modern)",
@@ -1344,7 +1349,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC096GLP000IV.pdf": {
       "subject": "History (Early Modern)",
@@ -1358,7 +1363,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC098ALP000IV.pdf": {
       "subject": "Home Economics S & S",
@@ -1372,7 +1377,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC098GLP000IV.pdf": {
       "subject": "Home Economics S & S",
@@ -1386,7 +1391,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC098ALP000IV.pdf": {
       "subject": "Home Economics S & S",
@@ -1400,7 +1405,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC098GLP000IV.pdf": {
       "subject": "Home Economics S & S",
@@ -1743,7 +1748,7 @@
       "label": "Common Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC462CLP000IV.pdf": {
       "subject": "Link Modules",
@@ -1757,7 +1762,7 @@
       "label": "/ (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC462CLP000IV.pdf": {
       "subject": "Link Modules",
@@ -2168,8 +2173,8 @@
     "exampapers/2010/LC023ALP000EV.pdf": {
       "subject": "Physics & Chemistry",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 167,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC023ALP000IV.pdf": {
@@ -2182,8 +2187,8 @@
     "exampapers/2010/LC023GLP000EV.pdf": {
       "subject": "Physics & Chemistry",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 133,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC023GLP000IV.pdf": {
@@ -2196,8 +2201,8 @@
     "markingschemes/2010/LC023ALP000EV.pdf": {
       "subject": "Physics & Chemistry",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 167,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC023ALP000IV.pdf": {
@@ -2210,8 +2215,8 @@
     "markingschemes/2010/LC023GLP000EV.pdf": {
       "subject": "Physics & Chemistry",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 133,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC023GLP000IV.pdf": {
@@ -2392,8 +2397,8 @@
     "exampapers/2010/LC012ALP000EV.pdf": {
       "subject": "Spanish",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 70,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC012ALP000IV.pdf": {
@@ -2434,8 +2439,8 @@
     "exampapers/2010/LC012GLP000EV.pdf": {
       "subject": "Spanish",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 49,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC012GLP000IV.pdf": {
@@ -2462,8 +2467,8 @@
     "markingschemes/2010/LC012ALP000EV.pdf": {
       "subject": "Spanish",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 70,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC012ALP000IV.pdf": {
@@ -2476,8 +2481,8 @@
     "markingschemes/2010/LC012GLP000EV.pdf": {
       "subject": "Spanish",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 49,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC012GLP000IV.pdf": {
@@ -2506,7 +2511,7 @@
       "label": "Section A / Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC065ALP014IV.pdf": {
       "subject": "Technology",
@@ -2520,7 +2525,7 @@
       "label": "Section B / Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC065ALP015IV.pdf": {
       "subject": "Technology",
@@ -2534,7 +2539,7 @@
       "label": "Section A / Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC065GLP014IV.pdf": {
       "subject": "Technology",
@@ -2548,7 +2553,7 @@
       "label": "Section B / Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC065GLP015IV.pdf": {
       "subject": "Technology",
@@ -2562,7 +2567,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC065ALP000IV.pdf": {
       "subject": "Technology",
@@ -2576,7 +2581,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC065GLP000IV.pdf": {
       "subject": "Technology",
