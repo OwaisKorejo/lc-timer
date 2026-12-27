@@ -18,6 +18,8 @@ def render(item):
     directory = OUTPUT / path.with_suffix("")
     directory.mkdir(parents=True, exist_ok=True)
     with pymupdf.open(CACHE / path) as doc:
+        if not numbers or min(numbers) < 1 or max(numbers) > len(doc):
+            raise ValueError(f"Invalid page range: {path}")
         for number in numbers:
             file = directory / f"{number}.webp"
             if file.exists():
@@ -41,14 +43,15 @@ def render(item):
                 if direction and direction[0][0] in [(0, -1), (0, 1)]:
                     page.set_rotation(90 if direction[0][0] == (0, -1) else 270)
                     clip = page.rect
-            zoom = 1200 / clip.width
+            # Grid references and contour lines need more detail when enlarged.
+            is_map = path.parts[0] == "deferredexams" and path.name.startswith("LC005CLP")
+            zoom = (3000 if is_map else 1200) / clip.width
             pix = page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), clip=clip, alpha=False)
             image = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
             image.save(file, "WEBP", quality=78, method=2)
 
 
-if __name__ == "__main__":
-    pages = defaultdict(set)
+def main_pages(pages):
     for row in json.loads((ROOT / "app/questions/questions.json").read_text()):
         for folder, field, number in [("exampapers", "paper", "page"),
                                       ("markingschemes", "scheme", "schemePage")]:
@@ -70,6 +73,23 @@ if __name__ == "__main__":
     for key, numbers in context.items():
         year, paper, _ = key.split("/", 2)
         pages[Path("exampapers", year, paper)].update(numbers)
+
+
+if __name__ == "__main__":
+    pages = defaultdict(set)
+    if "--deferred-only" not in sys.argv:
+        main_pages(pages)
+    for batch in sorted((ROOT / "imports/deferred").glob("*/questions.json")):
+        year = batch.parent.name
+        for row in json.loads(batch.read_text()):
+            for folder, name, numbers in [
+                ("deferredexams", row["paper"], row["pages"]),
+                ("deferredmarkingschemes", row["scheme"], row["schemePages"]),
+                *(("deferredexams", i["paper"], i["pages"]) for i in row.get("inserts", [])),
+            ]:
+                if Path(name).name != name or not name.endswith(".pdf"):
+                    raise ValueError(name)
+                pages[Path(folder, year, name)].update(numbers)
     with ProcessPoolExecutor(max_workers=3) as pool:
         list(pool.map(render, pages.items()))
     print(sum(map(len, pages.values())), "source pages")

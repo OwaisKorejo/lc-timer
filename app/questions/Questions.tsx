@@ -1,9 +1,14 @@
 "use client";
 
 import { useEffect, useState, useRef } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { slug } from "../paths";
+import Loading from "../Loading";
 import archive from "./archive.json";
 import catalogue from "./catalogue.json";
 import { examOrder } from "./order.mjs";
+import { matchesSitting, practiceKey, sourceFolder } from "./sitting.mjs";
 import "./questions.css";
 
 type Subject = keyof typeof archive;
@@ -15,6 +20,9 @@ type Question = Pick<
   section: string;
   pages: number[];
   schemePages: number[];
+  sitting: "Main" | "Deferred";
+  inserts?: { paper: string; pages: number[]; label: string }[];
+  video?: string;
   insert?: string;
   extraScheme?: { file: string; page: number };
   parts: Pick<Part, "ref" | "topic" | "question" | "answer" | "why">[];
@@ -26,12 +34,11 @@ const types = {
   deferredmarkingschemes: "Deferred scheme",
 };
 const subjects = Object.keys(archive) as Subject[];
-const bySubject = new Map<
-  string,
-  (typeof catalogue)[keyof typeof catalogue] & { notes: string[] }
->(Object.entries(catalogue));
-const href = (...parts: string[]) =>
-  "#questions/" + parts.map(encodeURIComponent).join("/");
+const bySubject = new Map<string, (typeof catalogue)[keyof typeof catalogue]>(
+  Object.entries(catalogue),
+);
+const href = (...parts: string[]) => "/questions/" + parts.map(slug).join("/");
+const notesHref = (...parts: string[]) => "/notes/" + parts.map(slug).join("/");
 const pdf = (path: string) =>
   "https://www.examinations.ie/archive/" +
   path.split("/").map(encodeURIComponent).join("/");
@@ -104,10 +111,10 @@ function IndexLink({
   description: string;
 }) {
   return (
-    <a className="index-link" href={url}>
+    <Link prefetch={false} className="index-link" href={url}>
       <span>{title}</span>
       <small>{description}</small>
-    </a>
+    </Link>
   );
 }
 const empty = (
@@ -146,7 +153,7 @@ function Subjects() {
                   return (
                     <IndexLink
                       key={name}
-                      url={href(name)}
+                      url={n ? href(name) : "/papers/" + slug(name)}
                       title={name}
                       description={
                         n ? count(n) : files + (files === 1 ? " PDF" : " PDFs")
@@ -164,9 +171,7 @@ function Subjects() {
 }
 
 function PaperFinder({ subject }: { subject?: Subject }) {
-  useEffect(() => {
-    document.title = "Past paper finder · studyfree";
-  }, []);
+  const router = useRouter();
   return (
     <div className="question-browser">
       <h1>past paper finder</h1>
@@ -175,8 +180,11 @@ function PaperFinder({ subject }: { subject?: Subject }) {
           aria-label="Subject"
           value={subject ?? ""}
           onChange={(event) => {
-            window.location.hash =
-              "papers/" + encodeURIComponent(event.target.value);
+            router.push(
+              event.target.value
+                ? "/papers/" + slug(event.target.value)
+                : "/papers",
+            );
           }}
         >
           <option value="">choose a subject</option>
@@ -210,7 +218,7 @@ function PaperSubjects() {
           <IndexLink
             key={name}
             title={name}
-            url={"#papers/" + encodeURIComponent(name)}
+            url={"/papers/" + slug(name)}
             description={
               archive[name].length === 1
                 ? "1 PDF"
@@ -305,7 +313,7 @@ function Papers({ subject }: { subject: Subject }) {
 }
 
 function paperLabel(q: Question) {
-  const path = `exampapers/${q.year}/${q.paper}`;
+  const path = `${sourceFolder(q)}/${q.year}/${q.paper}`;
   const details = archive[q.subject as Subject].find(
     ([file]) => file === path,
   )?.[1];
@@ -333,11 +341,13 @@ async function pagePNG(image: HTMLImageElement) {
 function SourceImage({
   q,
   scheme = false,
+  caption,
   page,
   filename,
 }: {
   q: Question;
   scheme?: boolean;
+  caption?: string;
   page: number;
   filename: string;
 }) {
@@ -352,9 +362,9 @@ function SourceImage({
   }, [status]);
   const [failed, setFailed] = useState(false);
   const file = filename.replace(/\.pdf$/i, "");
-  const folder = scheme ? "markingschemes" : "exampapers";
+  const folder = sourceFolder(q, scheme);
   const src = `/papers/${folder}/${q.year}/${encodeURIComponent(file)}/${page}.webp`;
-  const label = scheme ? "marking scheme" : "question";
+  const label = scheme ? "marking scheme" : (caption ?? "question");
   async function copy() {
     if (!image.current) return;
     setStatus("copying");
@@ -380,7 +390,7 @@ function SourceImage({
             ? label
             : filename === q.insert
               ? "reading passage"
-              : paperLabel(q)}
+              : (caption ?? paperLabel(q))}
         </span>
         <a
           target="_blank"
@@ -406,7 +416,7 @@ function SourceImage({
               loading="lazy"
               decoding="async"
               src={src}
-              alt={`${q.year} ${q.subject} ${q.level} ${q.ref} — ${label} page ${page}`}
+              alt={`${q.year} ${q.sitting} ${q.subject} ${q.level} ${q.ref} — ${label} page ${page}`}
               onError={() => setFailed(true)}
             />
           </a>
@@ -455,6 +465,48 @@ function SourceImage({
   );
 }
 
+function SolutionLink({ q }: { q: Question }) {
+  const paper = paperLabel(q);
+  const query = [
+    q.year,
+    q.sitting === "Deferred" && "Deferred",
+    q.level,
+    q.subject === "Mathematics" ? "Maths" : q.subject,
+    paper !== "paper" && paper,
+    q.ref,
+  ]
+    .filter(Boolean)
+    .join(" ");
+  const url = q.video
+    ? `https://www.youtube.com/watch?v=${q.video}`
+    : `https://www.youtube.com/@studyclixireland/search?query=${encodeURIComponent(query)}`;
+  return (
+    <a
+      className="solution-link"
+      href={url}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <svg viewBox="0 0 20 16" width="18" height="15" aria-hidden="true">
+        <rect
+          x="1"
+          y="1"
+          width="18"
+          height="14"
+          rx="4"
+          fill="none"
+          stroke="currentColor"
+        />
+        <path d="M8 5v6l5-3z" fill="currentColor" />
+      </svg>
+      {q.video
+        ? "Watch Studyclix solution on YouTube"
+        : "Search Studyclix on YouTube"}{" "}
+      ↗
+    </a>
+  );
+}
+
 function Answer({ q }: { q: Question }) {
   const [open, setOpen] = useState(false);
   return (
@@ -465,6 +517,7 @@ function Answer({ q }: { q: Question }) {
       </summary>
       {open && (
         <>
+          <SolutionLink q={q} />
           {q.schemePages.map((page) => (
             <SourceImage
               key={page}
@@ -499,6 +552,20 @@ function Answer({ q }: { q: Question }) {
 }
 
 function Supplements({ q }: { q: Question }) {
+  if (q.sitting === "Deferred")
+    return (
+      q.inserts?.flatMap((insert) =>
+        insert.pages.map((page) => (
+          <SourceImage
+            key={insert.paper + ":" + page}
+            q={q}
+            page={page}
+            filename={insert.paper}
+            caption={insert.label}
+          />
+        )),
+      ) ?? null
+    );
   if (!["Geography", "Classical Studies", "Art"].includes(q.subject))
     return null;
   const supplements = archive[q.subject as Subject].filter(
@@ -533,6 +600,7 @@ function Practice({
   rows: Question[];
   allTopics: boolean;
 }) {
+  const [sitting, setSitting] = useState("");
   const [oldest, setOldest] = useState(false);
   const [limit, setLimit] = useState(12);
   const [year, setYear] = useState("");
@@ -541,6 +609,7 @@ function Practice({
   const matches = rows
     .filter(
       (q) =>
+        matchesSitting(q, sitting) &&
         (!year || String(q.year) === year) &&
         (!level || q.level === level) &&
         (!query ||
@@ -574,6 +643,13 @@ function Practice({
           items={rows.map((q) => q.level)}
           onChange={setLevel}
         />
+        {rows.some((q) => q.sitting === "Deferred") && (
+          <Filter
+            label="All sittings"
+            items={["Main", "Deferred"]}
+            onChange={setSitting}
+          />
+        )}
         <Search label="Search questions" onChange={search} />
         <select
           aria-label="Sort by year"
@@ -585,14 +661,19 @@ function Practice({
       </div>
       {!matches.length && empty}
       {matches.slice(0, limit).map((q) => (
-        <article key={[q.year, q.paper, q.section, q.ref].join(":")}>
+        <article key={practiceKey(q)}>
           <h2 className="row">
-            {q.year} · {q.level} · {q.ref}
+            {q.year}
+            {q.sitting === "Deferred" && " Deferred"} · {q.level} · {q.ref}
           </h2>
           {allTopics && (
-            <a className="topic-link" href={href(q.subject, q.section)}>
+            <Link
+              prefetch={false}
+              className="topic-link"
+              href={href(q.subject, q.section)}
+            >
               {q.section}
-            </a>
+            </Link>
           )}
           {q.parts.length > 1 && q.subject !== "Accounting" && (
             <p className="part-list">
@@ -627,157 +708,10 @@ function Practice({
 
 export default function Questions({ route }: { route: string }) {
   const [section, name, topic] = route.split("/").map(decode);
+  if (section === "notes") return <Notes name={name} topic={topic} />;
   if (section === "papers")
     return <PaperFinder subject={subjects.find((s) => s === name)} />;
-  if (section === "notes") return <Notes name={name} topic={topic} />;
   return <Topics name={name} topic={topic} />;
-}
-
-type Note = { heading: string; points: string[] };
-const notesHref = (...parts: string[]) =>
-  "#notes/" + parts.map(encodeURIComponent).join("/");
-const noted = [...bySubject].filter(([, data]) => data.notes.length);
-const topicCount = (n: number) => (n === 1 ? "1 topic" : n + " topics");
-
-// Notes mark key terms as **term**.
-function Point({ text }: { text: string }) {
-  return (
-    <li dir="auto">
-      {text
-        .split(/\*\*(.+?)\*\*/)
-        .map((piece, i) =>
-          i % 2 ? <strong key={i}>{piece}</strong> : piece,
-        )}
-    </li>
-  );
-}
-
-function NoteSheet({ file, topic }: { file: string; topic: string }) {
-  const [notes, setNotes] = useState<Record<string, Note[]>>();
-  const [failed, setFailed] = useState(false);
-  useEffect(() => {
-    const controller = new AbortController();
-    fetch(`/notes/${file}.json`, { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) throw Error("Missing notes");
-        return response.json();
-      })
-      .then(setNotes)
-      .catch(() => {
-        if (!controller.signal.aborted) setFailed(true);
-      });
-    return () => controller.abort();
-  }, [file]);
-  if (failed)
-    return (
-      <p role="alert">
-        Couldn’t load the notes.{" "}
-        <button onClick={() => location.reload()}>Try again</button>
-      </p>
-    );
-  if (!notes) return <p role="status">Loading notes…</p>;
-  return (
-    <div className="notes">
-      {notes[topic]?.map((note) => (
-        <section key={note.heading}>
-          <h2>{note.heading}</h2>
-          <ul>
-            {note.points.map((point) => (
-              <Point key={point} text={point} />
-            ))}
-          </ul>
-        </section>
-      ))}
-    </div>
-  );
-}
-
-function Notes({ name, topic }: { name: string; topic: string }) {
-  const subject = noted.find(([s]) => s === name);
-  const [, data] = subject ?? [];
-  const topics = data
-    ? [...data.notes].sort((a, b) =>
-        name === "English"
-          ? englishOrder.indexOf(a) - englishOrder.indexOf(b)
-          : a.localeCompare(b, "en-IE", { numeric: true }),
-      )
-    : [];
-  const selected = topics.find((t) => t === topic);
-  const next = selected && topics[topics.indexOf(selected) + 1];
-  const [query, search] = useState("");
-  const title = selected ?? (subject ? name : "notes");
-  useEffect(() => {
-    document.title = (selected ? `${title} notes` : title) + " · studyfree";
-  }, [selected, title]);
-  return (
-    <div className="question-browser">
-      {subject && (
-        <div className="crumbs">
-          <a href="#notes">all notes</a>
-          {selected && (
-            <>
-              {" "}
-              / <a href={notesHref(name)}>{name}</a>
-            </>
-          )}
-        </div>
-      )}
-      <h1>{title}</h1>
-      {!subject ? (
-        <>
-          <div className="tools">
-            <Search label="Search subjects" onChange={search} />
-          </div>
-          <div className="index-list">
-            {noted
-              .filter(([s]) =>
-                fold(s + (s === "Mathematics" ? " maths" : "")).includes(query),
-              )
-              .map(([s, d]) => (
-                <IndexLink
-                  key={s}
-                  url={notesHref(s)}
-                  title={s}
-                  description={topicCount(d.notes.length)}
-                />
-              ))}
-          </div>
-        </>
-      ) : selected && data ? (
-        <>
-          <NoteSheet file={data.file} topic={selected} />
-          <div className="tools note-links">
-            <a href={href(name, selected)}>practise questions</a>
-            {next && <a href={notesHref(name, next)}>next: {next}</a>}
-          </div>
-        </>
-      ) : (
-        <>
-          <div className="tools">
-            <Search label="Search topics" onChange={search} />
-            <a href={href(name)}>questions</a>
-          </div>
-          {!topics.some((t) => fold(t).includes(query)) && empty}
-          <div className="index-list">
-            {topics
-              .filter((t) => fold(t).includes(query))
-              .map((t) => (
-                <IndexLink
-                  key={t}
-                  url={notesHref(name, t)}
-                  title={t}
-                  description="notes"
-                />
-              ))}
-          </div>
-        </>
-      )}
-      <footer>
-        Simplified revision notes condensed from past exam questions and
-        marking schemes. Unofficial: check details against your textbook.
-      </footer>
-    </div>
-  );
 }
 
 const englishOrder = [
@@ -789,6 +723,35 @@ const englishOrder = [
   "Prescribed Poetry",
 ];
 
+function useBundle<T>(file?: string) {
+  const [data, setData] = useState<T>();
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    if (!file) return;
+    const controller = new AbortController();
+    fetch(`/practice/${file}.json`, { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) throw Error("Missing subject");
+        return response.json();
+      })
+      .then(setData)
+      .catch(() => {
+        if (!controller.signal.aborted) setFailed(true);
+      });
+    return () => controller.abort();
+  }, [file]);
+  return { data, failed };
+}
+
+function Retry({ label }: { label: string }) {
+  return (
+    <p role="alert">
+      Couldn’t load the {label}.{" "}
+      <button onClick={() => location.reload()}>Try again</button>
+    </p>
+  );
+}
+
 function SectionQuestions({
   file,
   section,
@@ -796,36 +759,160 @@ function SectionQuestions({
   file: string;
   section: string;
 }) {
-  const [rows, setRows] = useState<Question[]>();
-  const [failed, setFailed] = useState(false);
-  useEffect(() => {
-    const controller = new AbortController();
-    fetch(`/practice/${file}.json`, { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) throw Error("Missing subject");
-        return response.json();
-      })
-      .then((questions: Question[]) =>
-        setRows(
-          section === "all"
-            ? questions
-            : questions.filter((q) => q.section === section),
-        ),
-      )
-      .catch(() => {
-        if (!controller.signal.aborted) setFailed(true);
-      });
-    return () => controller.abort();
-  }, [file, section]);
-  if (failed)
-    return (
-      <p role="alert">
-        Couldn’t load the questions.{" "}
-        <button onClick={() => location.reload()}>Try again</button>
-      </p>
-    );
-  if (!rows) return <p role="status">Loading questions…</p>;
-  return <Practice rows={rows} allTopics={section === "all"} />;
+  const { data, failed } = useBundle<Question[]>(file);
+  if (failed) return <Retry label="questions" />;
+  if (!data) return <Loading>Loading questions…</Loading>;
+  const allTopics = section === "all";
+  return (
+    <Practice
+      rows={allTopics ? data : data.filter((q) => q.section === section)}
+      allTopics={allTopics}
+    />
+  );
+}
+
+function topicOrder(subject: string, a: string, b: string) {
+  return subject === "English"
+    ? englishOrder.indexOf(a) - englishOrder.indexOf(b)
+    : a.localeCompare(b, "en-IE", { numeric: true });
+}
+
+type Note = { heading: string; points: string[] };
+
+// Notes mark key terms as **term**.
+function Point({ text }: { text: string }) {
+  return (
+    <li dir="auto">
+      {text
+        .split(/\*\*(.+?)\*\*/)
+        .map((piece, i) => (i % 2 ? <strong key={i}>{piece}</strong> : piece))}
+    </li>
+  );
+}
+
+function Notes({ name, topic }: { name: string; topic: string }) {
+  const subject = bySubject.get(name);
+  const { data, failed } = useBundle<Record<string, Note[]>>(
+    subject && subject.file + ".notes",
+  );
+  const [query, search] = useState("");
+  const sections = [...(subject?.sections ?? [])].sort((a, b) =>
+    topicOrder(name, a.name, b.name),
+  );
+  const index = sections.findIndex((t) => t.name === topic);
+  const current = sections[index];
+  const title = current?.name ?? (subject ? name : "Revision notes");
+
+  const items = subject
+    ? sections
+        .filter((t) =>
+          [
+            t.name,
+            ...t.tags,
+            ...(data?.[t.name] ?? []).flatMap((n) => [n.heading, ...n.points]),
+          ].some((text) => fold(text).includes(query)),
+        )
+        .map((t) => ({
+          title: t.name,
+          url: notesHref(name, t.name),
+          description: "→",
+        }))
+    : subjects
+        .filter(
+          (s) =>
+            bySubject.has(s) &&
+            fold(s === "Mathematics" ? "Mathematics maths" : s).includes(query),
+        )
+        .map((s) => {
+          const n = bySubject.get(s)!.sections.length;
+          return {
+            title: s,
+            url: notesHref(s),
+            description: n === 1 ? "1 topic" : n + " topics",
+          };
+        });
+  return (
+    <div className="question-browser">
+      {subject && (
+        <nav className="crumbs">
+          <Link prefetch={false} href="/notes">
+            all notes
+          </Link>
+          {current && (
+            <>
+              {" "}
+              /{" "}
+              <Link prefetch={false} href={notesHref(name)}>
+                {name}
+              </Link>
+            </>
+          )}
+        </nav>
+      )}
+      <h1>{title}</h1>
+      {failed ? (
+        <Retry label="notes" />
+      ) : subject && !data ? (
+        <Loading>Loading notes…</Loading>
+      ) : current && data ? (
+        <div className="revision">
+          {data[current.name].map((note) => (
+            <section key={note.heading}>
+              {note.heading && <h2>{note.heading}</h2>}
+              <ul>
+                {note.points.map((point) => (
+                  <Point key={point} text={point} />
+                ))}
+              </ul>
+            </section>
+          ))}
+          <Link
+            prefetch={false}
+            className="practice-topic"
+            href={href(name, current.name)}
+          >
+            practise this topic ↗
+          </Link>
+          <nav className="row" aria-label="More notes">
+            {index > 0 && (
+              <Link
+                prefetch={false}
+                href={notesHref(name, sections[index - 1].name)}
+              >
+                ← {sections[index - 1].name}
+              </Link>
+            )}
+            {index + 1 < sections.length && (
+              <Link
+                prefetch={false}
+                href={notesHref(name, sections[index + 1].name)}
+              >
+                {sections[index + 1].name} →
+              </Link>
+            )}
+          </nav>
+        </div>
+      ) : (
+        <>
+          <div className="tools">
+            <Search
+              label={subject ? "Search notes" : "Search subjects"}
+              onChange={search}
+            />
+            <Link prefetch={false} href={subject ? href(name) : "/questions"}>
+              questions by topic
+            </Link>
+          </div>
+          {!items.length && empty}
+          <div className="index-list">
+            {items.map((item) => (
+              <IndexLink key={item.url} {...item} />
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
 }
 
 function Topics({ name, topic }: { name: string; topic: string }) {
@@ -845,11 +932,7 @@ function Topics({ name, topic }: { name: string; topic: string }) {
         fold(t.name).includes(query) ||
         t.tags.some((tag) => fold(tag).includes(query)),
     )
-    .sort((a, b) =>
-      subject === "English"
-        ? englishOrder.indexOf(a.name) - englishOrder.indexOf(b.name)
-        : a.name.localeCompare(b.name, "en-IE", { numeric: true }),
-    );
+    .sort((a, b) => topicOrder(name, a.name, b.name));
   const papers = subject && (topic === "papers" || !data);
   const title = !subject
     ? "Study by question"
@@ -860,16 +943,35 @@ function Topics({ name, topic }: { name: string; topic: string }) {
           ? "All questions"
           : selected
         : subject;
-  useEffect(() => {
-    document.title = title + " · studyfree";
-  }, [title]);
+
   return (
     <div className="question-browser">
       {subject && (
         <div className="crumbs">
-          <a href="#questions">all subjects</a>
+          <Link prefetch={false} href="/questions">
+            all subjects
+          </Link>
           {(papers || selected) && (
-            <> / {data ? <a href={href(subject)}>{subject}</a> : subject}</>
+            <>
+              {" "}
+              /{" "}
+              {data ? (
+                <Link prefetch={false} href={href(subject)}>
+                  {subject}
+                </Link>
+              ) : (
+                subject
+              )}
+            </>
+          )}
+          {selected && !allTopics && (
+            <>
+              {" "}
+              /{" "}
+              <Link prefetch={false} href={notesHref(subject, selected)}>
+                topic notes
+              </Link>
+            </>
           )}
         </div>
       )}
@@ -882,25 +984,20 @@ function Topics({ name, topic }: { name: string; topic: string }) {
           <Papers subject={subject} />
         </>
       ) : selected && data ? (
-        <>
-          {data.notes.includes(selected) && (
-            <a className="topic-link" href={notesHref(subject, selected)}>
-              read the notes
-            </a>
-          )}
-          <SectionQuestions file={data.file} section={selected} />
-        </>
+        <SectionQuestions file={data.file} section={selected} />
       ) : (
         <>
           <div className="tools">
             <Search label="Search topics" onChange={search} />
-            <a href={href(subject, "all")}>all questions</a>
-            {data?.notes.length ? (
-              <a href={notesHref(subject)}>notes</a>
-            ) : null}
-            <a href={"#papers/" + encodeURIComponent(subject)}>
+            <Link prefetch={false} href={href(subject, "all")}>
+              all questions
+            </Link>
+            <Link prefetch={false} href={notesHref(subject)}>
+              notes
+            </Link>
+            <Link prefetch={false} href={"/papers/" + slug(subject)}>
               papers &amp; marking schemes
-            </a>
+            </Link>
           </div>
           {!visibleTopics.length && empty}
           <div className="index-list">

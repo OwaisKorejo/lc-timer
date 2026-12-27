@@ -69,7 +69,7 @@ body {
     stroke-linecap: round;
     stroke-linejoin: round;
   }
-  @media (max-width: 31rem) {
+  @media (max-width: 38rem) {
     div {
       flex-direction: column;
       align-items: center;
@@ -174,9 +174,6 @@ main:has(.question-browser) .backdrop {
   .icon-link {
     justify-content: center;
     width: 44px;
-  }
-  .home-link {
-    letter-spacing: -0.035em;
   }
   .corner-clock {
     font:
@@ -290,5 +287,70 @@ main:has(.question-browser) .backdrop {
   }
   .presets {
     font-family: var(--font-geist-mono), monospace;
+  }
+}
+
+.corners {
+  pointer-events: none;
+  > div {
+    pointer-events: auto;
+    border-radius: 1rem;
+    background: color-mix(in srgb, var(--background) 82%, transparent);
+    backdrop-filter: blur(12px);
+  }
+  .credit {
+    padding-right: 0.85rem;
+    font-size: clamp(1rem, 1.35vw, 1.125rem);
+    letter-spacing: -0.025em;
+    white-space: nowrap;
+    gap: 0.25em;
+    text-decoration: none;
+    span {
+      font-weight: 600;
+      border-bottom: 1px solid currentColor;
+      line-height: 1.35;
+    }
+    &:hover span {
+      border-bottom-width: 2px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  .corners .credit span {
+    background: linear-gradient(
+        110deg,
+        var(--foreground) 40%,
+        #909090 50%,
+        var(--foreground) 60%
+      )
+      100% 0 / 300% 100%;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: name-shine 5s ease-in-out infinite;
+  }
+}
+@keyframes name-shine {
+  0%,
+  65% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+@media (max-width: 23rem) {
+  .corners {
+    .credit {
+      padding-right: 0.4rem;
+    }
+    .icon-link {
+      width: 34px;
+    }
+    .corner-clock {
+      min-width: 0;
+      text-align: right;
+    }
   }
 }

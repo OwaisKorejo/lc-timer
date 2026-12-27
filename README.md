@@ -40,7 +40,7 @@ Use the top-left appearance control to select a theme or a local background. Bac
 
 ## Study by question
 
-The home screen links to topic practice and the [past paper finder](http://localhost:3000/#papers). The finder filters the Leaving Cert archive by subject, year, level, language and document type. The copy icon writes the selected paper or marking-scheme page to the clipboard as PNG. Clipboard access requires HTTPS or localhost and a browser that permits image writes.
+The home screen links to topic practice and the [past paper finder](http://localhost:3000/papers). The finder filters the Leaving Cert archive by subject, year, level, language and document type. The copy icon writes the selected paper or marking-scheme page to the clipboard as PNG. Clipboard access requires HTTPS or localhost and a browser that permits image writes.
 
 Open the **questions** tab or link directly to `/#questions/Mathematics/Algebra`.
 The timer stays mounted while you practise. Selecting an exam section loads just that subject’s questions and page references. Search also matches the original, more detailed topic tags.
@@ -66,3 +66,11 @@ node --test scripts/questions.test.mjs
 ```
 
 The renderer skips existing images. Remove an affected WebP before rebuilding if a source changes. Check the question and scheme pages visually, especially scans, tables and multi-page tasks. Commit the generated images and region index alongside the entries. No Python runtime or source PDFs are needed for deployment.
+
+### Studyclix solutions
+
+Expanded answers link directly to public [Studyclix Ireland](https://www.youtube.com/@studyclixireland) uploads when the title or official solution playlist identifies the Leaving Cert level, year, paper and question. `scripts/studyclix.json` maps main-sitting year, SEC filename and whole question number to YouTube video ID. Check the topic against the paper before adding a match; exclude mocks, ambiguous titles and general revision videos. Related parts share the numbered solution. Deferred papers never inherit main-sitting matches. Other answers offer a labelled search of the channel, not a promise that a video exists. Videos aren't embedded or downloaded.
+
+### Revision notes
+
+Open `/notes` to browse the indexed subjects or use **topic notes** in a practice topic. The short, unofficial revision points in `scripts/notes/` use the exact subject and section names from the practice catalogue. Each section has three points. The build writes one small notes file per subject, separate from the worked answers. Fuller headed notes in `notes/<subject>.json` (key terms in `**bold**`) replace the three points for any section they cover. When adding or renaming a section, update the corresponding notes and run `node --test scripts/*.test.mjs`.

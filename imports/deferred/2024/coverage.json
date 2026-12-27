@@ -1,0 +1,151 @@
+{
+  "year": 2024,
+  "sitting": "deferred",
+  "entries": 281,
+  "parts": 561,
+  "papers": [
+    {
+      "subject": "Irish",
+      "level": "Higher",
+      "paper": "LC001ALP100IV.pdf",
+      "scheme": "LC001ALP000IV.pdf",
+      "questions": 9,
+      "parts": 9
+    },
+    {
+      "subject": "Irish",
+      "level": "Higher",
+      "paper": "LC001ALP200IV.pdf",
+      "scheme": "LC001ALP000IV.pdf",
+      "questions": 11,
+      "parts": 49
+    },
+    {
+      "subject": "Irish",
+      "level": "Ordinary",
+      "paper": "LC001GLP100IV.pdf",
+      "scheme": "LC001GLP000IV.pdf",
+      "questions": 9,
+      "parts": 9
+    },
+    {
+      "subject": "Irish",
+      "level": "Ordinary",
+      "paper": "LC001GLP200IV.pdf",
+      "scheme": "LC001GLP000IV.pdf",
+      "questions": 8,
+      "parts": 38
+    },
+    {
+      "subject": "English",
+      "level": "Higher",
+      "paper": "LC002ALP100EV.pdf",
+      "scheme": "LC002ALP000EV.pdf",
+      "questions": 11,
+      "parts": 17
+    },
+    {
+      "subject": "English",
+      "level": "Higher",
+      "paper": "LC002ALP200EV.pdf",
+      "scheme": "LC002ALP000EV.pdf",
+      "questions": 16,
+      "parts": 17
+    },
+    {
+      "subject": "English",
+      "level": "Ordinary",
+      "paper": "LC002GLP100EV.pdf",
+      "scheme": "LC002GLP000EV.pdf",
+      "questions": 9,
+      "parts": 18
+    },
+    {
+      "subject": "English",
+      "level": "Ordinary",
+      "paper": "LC002GLP200EV.pdf",
+      "scheme": "LC002GLP000EV.pdf",
+      "questions": 19,
+      "parts": 42
+    },
+    {
+      "subject": "Mathematics",
+      "level": "Higher",
+      "paper": "LC003ALP100EV.pdf",
+      "scheme": "LC003ALP000EV.pdf",
+      "questions": 25,
+      "parts": 44
+    },
+    {
+      "subject": "Mathematics",
+      "level": "Higher",
+      "paper": "LC003ALP200EV.pdf",
+      "scheme": "LC003ALP000EV.pdf",
+      "questions": 30,
+      "parts": 48
+    },
+    {
+      "subject": "Mathematics",
+      "level": "Ordinary",
+      "paper": "LC003GLP100EV.pdf",
+      "scheme": "LC003GLP000EV.pdf",
+      "questions": 25,
+      "parts": 53
+    },
+    {
+      "subject": "Mathematics",
+      "level": "Ordinary",
+      "paper": "LC003GLP200EV.pdf",
+      "scheme": "LC003GLP000EV.pdf",
+      "questions": 22,
+      "parts": 56
+    },
+    {
+      "subject": "Geography",
+      "level": "Higher",
+      "paper": "LC005ALP042EV.pdf",
+      "scheme": "LC005ALP000EV.pdf",
+      "questions": 10,
+      "parts": 29
+    },
+    {
+      "subject": "Geography",
+      "level": "Higher",
+      "paper": "LC005ALP043EV.pdf",
+      "scheme": "LC005ALP000EV.pdf",
+      "questions": 47,
+      "parts": 77
+    },
+    {
+      "subject": "Biology",
+      "level": "Higher",
+      "paper": "LC025ALP038EV.pdf",
+      "scheme": "LC025ALP000EV.pdf",
+      "questions": 7,
+      "parts": 15
+    },
+    {
+      "subject": "Biology",
+      "level": "Higher",
+      "paper": "LC025ALP040EV.pdf",
+      "scheme": "LC025ALP000EV.pdf",
+      "questions": 23,
+      "parts": 40
+    }
+  ],
+  "notes": [
+    "One-based PDF pages for 2024 deferred papers and marking schemes. English versions except Irish. Duplicate translations excluded.",
+    "Answers to open tasks are illustrative outlines. Diagrams are described; see the cited pages for figures and tables.",
+    "Mathematics Higher: the worked answers follow the paper where the model solutions appear inconsistent (Paper 1 Q1(c) coordinate pairing and Q7(a) positive €925; Paper 2 Q3(c) angle AOE). Ordinary Paper 2 Q5(b)(ii) distinguishes the scheme’s rounded result from the result using full precision."
+  ],
+  "omissions": [
+    "Biology: Section B practical questions 8–10 excluded in full (LC025ALP038EV.pdf pages 10–12; LC025ALP000EV.pdf pages 11–13).",
+    "Irish: listening sections omitted at both levels because audio is not provided.",
+    "Mathematics Ordinary Paper 1 Q8(c): hazardous mixture context excluded (paper page 23, scheme page 16).",
+    "English Higher: no matching deferred scheme entries for Paper 1 compositions 2 and 3; Paper 2 Single Text A(i), D(i), D(ii), E(ii) and Comparative A1, B1, C1.",
+    "Irish Ordinary Paper 2: no matching scheme entries for optional prose 2B and poetry 3B.",
+    "English Ordinary: no question-specific scheme for Paper 1 compositions 1, 3, 4, 6; Paper 2 Single Text A, B, D, F, H, I; Comparative B2 and C2; Prescribed Poetry B, C, E, F. General section guidance alone was not treated as a match.",
+    "Irish Higher Paper 2: no option-specific marking entries for 2B, 3B, 4C or 4E.",
+    "Geography: oblique aerial photograph unavailable. Omitted Part One Q8–9 and Part Two Q7A and Q10A. The supplied common-level inserts are a map and its legend, not the photograph."
+  ]
+}

@@ -329,13 +329,21 @@
   }
 }
 
-.question-browser {
-  .notes {
-    max-width: 40rem;
-    margin-inline: auto;
-    line-height: 1.65;
-  }
-  .notes h2 {
+.question-browser details .solution-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: fit-content;
+  padding: 0.35rem 0 1rem;
+  text-transform: none;
+  color: var(--foreground);
+}
+
+.question-browser .revision {
+  max-width: 38rem;
+  margin: 3rem auto;
+  line-height: 1.65;
+  h2 {
     margin-block: 2.25rem 0.5rem;
     font:
       500 0.75rem/1.6 var(--font-geist-mono),
@@ -344,26 +352,32 @@
     text-transform: lowercase;
     color: var(--secondary);
   }
-  .notes ul {
+  section:first-child h2 {
+    margin-top: 0;
+  }
+  ul {
     display: grid;
     gap: 0.5rem;
     padding-left: 1.1rem;
     list-style: disc;
+    text-wrap: pretty;
   }
-  .notes li::marker {
+  li::marker {
     color: var(--secondary);
   }
-  .notes strong {
+  strong {
     font-weight: 600;
   }
-  .note-links {
-    max-width: 40rem;
-    margin-top: 3rem;
-  }
-  .crumbs + h1 + .topic-link {
-    justify-content: center;
-    padding-right: 0;
+  .practice-topic {
+    display: inline-block;
+    margin: 2.5rem 0 2.75rem;
     text-decoration: underline;
-    margin-top: -1.25rem;
+  }
+  nav a {
+    max-width: 46%;
+    padding-block: 0.75rem;
+  }
+  nav a:last-child:not(:first-child) {
+    text-align: right;
   }
 }

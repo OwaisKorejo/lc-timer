@@ -29,6 +29,7 @@ function reference(ref) {
 export function examOrder(oldestFirst = false) {
   return (a, b) =>
     (oldestFirst ? a.year - b.year : b.year - a.year) ||
+    Number(a.sitting === "Deferred") - Number(b.sitting === "Deferred") ||
     levels.indexOf(a.level) - levels.indexOf(b.level) ||
     natural.compare(a.paper, b.paper) ||
     a.page - b.page ||

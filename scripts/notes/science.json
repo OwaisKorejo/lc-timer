@@ -1,0 +1,435 @@
+{
+  "Biology": {
+    "Bacteria": [
+      "Bacteria are single-celled prokaryotes. Their DNA lies in the cytoplasm rather than inside a nucleus.",
+      "A bacterial cell has a membrane and ribosomes. Most also have a supporting cell wall and a circular chromosome.",
+      "Decomposer bacteria recycle nutrients from dead matter. Only some bacteria cause disease."
+    ],
+    "Characteristics of Life": [
+      "Living things show organisation, nutrition, excretion, response and reproduction. Metabolism means all the chemical reactions in a living organism.",
+      "Anabolism builds larger molecules from smaller ones, while catabolism breaks larger molecules down and can release energy.",
+      "A seed may look inactive during dormancy, but its cells still carry out respiration slowly."
+    ],
+    "Photosynthesis": [
+      "Photosynthesis uses light energy to make carbohydrate from carbon dioxide and water. Chlorophyll absorbs light in chloroplasts.",
+      "The overall equation is 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. The light-dependent stage supplies energy for carbon fixation.",
+      "The oxygen released comes from splitting water, not from the carbon dioxide absorbed by the leaf."
+    ],
+    "Respiration": [
+      "Respiration releases energy from food in cells. Some of this energy is transferred to ATP, which powers cellular work.",
+      "Glycolysis begins in the cytoplasm. In aerobic respiration, the later stages in mitochondria produce most of the ATP in human cells.",
+      "Working muscles can make ATP without oxygen, but yield only two ATP per glucose and form lactate."
+    ],
+    "Excretion & Thermoregulation": [
+      "Excretion removes metabolic wastes such as urea. Thermoregulation keeps internal body temperature within a narrow range despite changes outside.",
+      "The kidneys filter blood and reabsorb useful substances. More ADH makes collecting ducts reabsorb more water into the blood.",
+      "Sweat cools skin as it evaporates. Losing water through sweating can leave a smaller volume of more concentrated urine."
+    ],
+    "Experiment Questions": [
+      "A fair experiment changes one independent variable, measures a dependent variable and keeps other relevant conditions constant.",
+      "A control provides a comparison. Repeated readings reveal variation, and their mean reduces the influence of random errors.",
+      "In a graph of photosynthesis against light intensity, put light intensity on the horizontal axis and oxygen production rate on the vertical."
+    ],
+    "Food & Food Tests": [
+      "Carbohydrates and fats supply energy, while proteins provide amino acids for growth and repair. Food tests identify particular nutrients.",
+      "A blue-black iodine result indicates starch. A violet Biuret result indicates peptide bonds in proteins. A milky emulsion suggests lipids.",
+      "Benedict’s test detects reducing sugars such as glucose. A negative result does not rule out sucrose, a non-reducing sugar."
+    ],
+    "Cell Structure": [
+      "Cells are the basic units of life. In plant and animal cells, the nucleus contains most of the genetic material.",
+      "Ribosomes make proteins, mitochondria carry out stages of aerobic respiration and the cell membrane controls what enters and leaves.",
+      "An onion bulb cell has a cellulose wall but usually lacks chloroplasts. Not every plant cell carries out photosynthesis."
+    ],
+    "Cell Division": [
+      "Mitosis produces two genetically identical nuclei for growth and repair. Meiosis halves the chromosome number and generates genetic variation.",
+      "DNA is copied once before either process. Meiosis then has two divisions, separating homologous chromosomes first and sister chromatids second.",
+      "A human body cell normally has 46 chromosomes. A sperm or egg has 23, so fertilisation restores 46."
+    ],
+    "Viruses": [
+      "A virus consists of genetic material, either DNA or RNA, enclosed in a protein coat. Some also have a lipid envelope.",
+      "Viruses lack ribosomes and independent metabolism. They depend on living host cells to make new virus particles.",
+      "Antibiotics aimed at bacterial cell walls cannot treat influenza because the influenza virus has no such wall."
+    ],
+    "Movement Through Cell Membranes": [
+      "Diffusion is the net movement of particles from higher to lower concentration. Osmosis describes water moving across a selectively permeable membrane.",
+      "Water moves from higher water potential to lower water potential. Active transport, by contrast, uses energy to move substances against a gradient.",
+      "A plant cell in pure water becomes turgid as its wall resists further expansion."
+    ],
+    "Fungi": [
+      "Fungi are organisms with nuclei and cell walls made of chitin. They absorb nutrients rather than making food by photosynthesis.",
+      "Many fungi consist of fine threads called hyphae. Together these form a mycelium with a large surface area for absorption.",
+      "A mushroom is a reproductive structure. Most of the fungus may be hidden in the soil beneath it."
+    ],
+    "Ecology": [
+      "An ecosystem includes a community of organisms and the non-living surroundings with which they interact. A habitat is where an organism lives.",
+      "Food chain arrows show the direction of energy transfer. Respiration and waste leave less energy available at each successive feeding level.",
+      "In grass → rabbit → fox, the rabbit is both a primary consumer and prey."
+    ],
+    "Eye & Ear": [
+      "The eye and ear contain receptors that convert physical stimuli into nerve impulses. The retina detects light and the cochlea detects sound.",
+      "For near vision the ciliary muscle contracts, suspensory ligaments slacken and the lens becomes rounder, bending light more strongly.",
+      "The semicircular canals detect head rotation for balance. They do not detect sound vibrations."
+    ],
+    "Blood & Circulatory System": [
+      "Humans have a double circulation. Blood passes through the heart twice on a complete journey around the lung and body circuits.",
+      "The right ventricle pumps blood to the lungs. The thicker left ventricle generates higher pressure to supply the rest of the body.",
+      "Arteries carry blood away from the heart. The pulmonary artery carries oxygen-poor blood."
+    ],
+    "Digestive System": [
+      "Digestion breaks large food molecules into smaller soluble molecules that can cross the intestinal lining and enter the body.",
+      "Amylase breaks starch into smaller sugars. Proteases digest proteins, while lipase breaks fats into fatty acids and glycerol.",
+      "Bile emulsifies fat into small droplets, increasing the surface area for lipase. Bile is not itself an enzyme."
+    ],
+    "Hormonal / Endocrine System": [
+      "Endocrine glands release chemical messengers called hormones directly into the blood. Only target cells with suitable receptors respond.",
+      "After a meal, insulin promotes glucose uptake by muscle cells and glycogen formation in the liver. Glucagon raises falling blood glucose.",
+      "This is negative feedback because the response reverses the original change rather than making it larger."
+    ],
+    "Nervous System": [
+      "The nervous system carries rapid signals between receptors, the central nervous system and effectors such as muscles or glands.",
+      "In a withdrawal reflex, a sensory neurone carries impulses to the spinal cord. An interneurone passes the signal to a motor neurone.",
+      "Your hand can pull away from a hot surface before you consciously feel pain."
+    ],
+    "Musculoskeletal System": [
+      "Bones support the body and act as levers. Skeletal muscles pull on bones across joints to create movement.",
+      "Muscles work in opposing pairs because they generate tension by contracting. To bend the elbow, the biceps contracts while the triceps relaxes.",
+      "Tendons connect muscle to bone. Ligaments connect bone to bone and help stabilise joints."
+    ],
+    "Immune System": [
+      "The immune system protects the body against harmful organisms. Skin and mucus form barriers, while phagocytes engulf foreign particles.",
+      "Specific immunity involves lymphocytes. Plasma cells produce antibodies that bind particular antigens, and memory cells support a faster response on later exposure.",
+      "Vaccination develops active immunity. Antibodies passed from mother to baby provide temporary passive protection."
+    ],
+    "Plant Transport": [
+      "Xylem carries water and dissolved minerals from roots towards leaves. Phloem transports sugars from sources to places where they are used or stored.",
+      "Evaporation from leaf cells creates tension in the xylem. Cohesion between water molecules helps maintain a continuous column of water.",
+      "A developing potato tuber is a sugar sink, while a mature photosynthesising leaf is a source."
+    ],
+    "Plant Reproduction": [
+      "Pollination transfers pollen from an anther to a stigma. Fertilisation occurs later when a male nucleus fuses with an egg nucleus.",
+      "A pollen tube grows down the style towards an ovule. After fertilisation, the ovule develops into a seed and the ovary usually forms the fruit.",
+      "In a pea pod, the peas are seeds and the pod is the fruit."
+    ],
+    "Genetics, DNA & Evolution": [
+      "A gene is a stretch of DNA with a particular function. Different versions of a gene are called alleles.",
+      "Natural selection occurs when individuals with certain inherited traits leave more offspring. The associated alleles can become more common over generations.",
+      "A well-camouflaged moth may escape predators more often. The population evolves, not the individual moth."
+    ],
+    "The Study of an Ecosystem": [
+      "An ecological survey measures organisms and environmental factors within a habitat. Distribution describes where a species occurs; abundance describes how much is present.",
+      "Random quadrats reduce sampling bias for plants. Percentage frequency equals occupied quadrats divided by total quadrats, multiplied by 100.",
+      "Daisies in 8 of 20 quadrats give 40% frequency, not necessarily 40% ground cover."
+    ],
+    "Human Reproduction": [
+      "Human reproduction involves the fusion of a sperm and an egg to form a zygote. Fertilisation usually occurs in an oviduct.",
+      "FSH stimulates follicle development. A surge of LH triggers ovulation, and progesterone from the corpus luteum helps maintain the uterine lining.",
+      "Implantation is a separate event: the early embryo embeds in the lining of the uterus."
+    ],
+    "Plant Responses": [
+      "A tropism is a directional growth response to a stimulus. Positive means growth towards the stimulus and negative means growth away.",
+      "In a shoot lit from one side, more auxin accumulates on the shaded side. Cells there elongate faster, bending the shoot towards light.",
+      "Roots growing downwards show positive gravitropism, even in darkness."
+    ],
+    "Breathing System": [
+      "Breathing moves air into and out of the lungs. Gas exchange transfers oxygen and carbon dioxide between the alveoli and the blood.",
+      "During inhalation the diaphragm contracts and flattens. Chest volume increases, pressure falls below atmospheric pressure and air flows in.",
+      "Thin, moist alveolar walls shorten the diffusion distance. The many alveoli provide a large surface area."
+    ],
+    "The Scientific Method": [
+      "The scientific method uses evidence to test explanations. A hypothesis is a proposed explanation that observations could potentially disprove.",
+      "A prediction states the result expected if the hypothesis is correct. Compare the observed results with that prediction and consider alternative explanations.",
+      "Two species may both favour damp soil. Finding them together does not prove that one helps the other."
+    ],
+    "Cell Metabolism & Enzymes": [
+      "Metabolism covers all chemical reactions in cells. Enzymes are biological catalysts that speed up reactions by lowering the activation energy.",
+      "A substrate binds at a specific active site. Excessive heat can change the enzyme’s shape so the substrate no longer fits.",
+      "Low temperature usually slows reactions without denaturing the enzyme. The rate can rise again as the temperature returns to its optimum."
+    ],
+    "Plant Structure": [
+      "Flowering plants have roots for anchorage and absorption, stems for support and transport, and leaves specialised for photosynthesis.",
+      "Palisade cells near the upper leaf surface contain many chloroplasts. Air spaces in the spongy layer allow gases to diffuse through the leaf.",
+      "A root hair is an extension of one epidermal cell, increasing the area available for absorption."
+    ],
+    "Protista": [
+      "Protists have cells with a nucleus. Amoeba is a single-celled example that carries out all its life processes within one cell.",
+      "Temporary extensions of cytoplasm called pseudopodia allow movement and surround food particles. Digestion then takes place inside a food vacuole.",
+      "In freshwater, water continually enters by osmosis. The contractile vacuole removes excess water rather than digesting food."
+    ]
+  },
+  "Agricultural Science": {
+    "Crop Production": [
+      "Crop production aims to produce a marketable yield while maintaining soil fertility. Crop rotation means growing different crops in sequence on the same land.",
+      "A break crop interrupts the life cycles of pests and diseases associated with repeated cereal crops. Legumes can also add nitrogen through root bacteria.",
+      "Field beans between wheat crops provide both a cereal break and a protein crop."
+    ],
+    "Pigs": [
+      "Pigs are non-ruminants with a single stomach. They need an easily digested diet with enough energy and essential amino acids for growth.",
+      "Feed conversion ratio equals feed eaten divided by liveweight gained. A lower figure means less feed was needed for each kilogram gained.",
+      "A pig gaining 30 kg on 75 kg of feed has a ratio of 2.5 to 1."
+    ],
+    "Genetics": [
+      "An animal’s phenotype reflects both its genes and its environment. Heritability describes how much variation in a population is linked to additive genetic differences.",
+      "Selection favours parents with desirable breeding values. Crossbreeding may give hybrid vigour, where offspring outperform the average of their parent breeds.",
+      "A cow’s high milk yield may reflect excellent feeding as well as inherited potential."
+    ],
+    "Animal Production": [
+      "Animal production converts feed into products such as milk, meat and wool. Breed, nutrition, health and housing all influence output and welfare.",
+      "Maintenance needs come first. Energy and nutrients beyond maintenance can support growth, pregnancy or milk production, depending on the animal’s stage of life.",
+      "A lactating cow needs more energy than a similar dry cow at maintenance."
+    ],
+    "Dairy Cattle": [
+      "Irish spring-calving dairy systems aim to match peak milk production with abundant, relatively cheap grazed grass.",
+      "Milk solids for payment commonly mean the combined mass of fat and protein. Multiply the milk mass by the sum of their percentages divided by 100.",
+      "A cow producing 20 kg of milk at 4% fat and 3.5% protein yields 1.5 kg of milk solids."
+    ],
+    "Animal Diseases": [
+      "Animal diseases may be infectious, caused by organisms such as parasites, or non-infectious, arising from problems such as mineral imbalance.",
+      "Prevalence measures the proportion affected at a given time. Incidence concerns new cases arising over a period among animals at risk.",
+      "Liver fluke is a parasite linked to wet ground and a snail host. Milk fever reflects low blood calcium."
+    ],
+    "Sheep": [
+      "Sheep output depends on the number of lambs reared per ewe and their growth to a suitable sale weight.",
+      "A prolific breed tends to produce larger litters. Maternal breeds are valued for rearing ability, while terminal sires contribute growth and carcase traits.",
+      "If 100 ewes joined with a ram rear 145 lambs, the rearing rate is 145%."
+    ],
+    "Beef Cattle": [
+      "A suckler cow rears a calf for beef. Finishing is the final growth stage when cattle reach the target carcase weight and fat cover.",
+      "Kill-out percentage equals carcase weight divided by liveweight before slaughter, multiplied by 100. Breed, gut fill and finish affect the result.",
+      "A 600 kg steer with a 330 kg carcase kills out at 55%."
+    ],
+    "Grassland": [
+      "Productive grassland supplies leafy, digestible forage. Rotational grazing gives each paddock a rest period so plants can replace reserves and regrow.",
+      "Grass supply is often expressed in kilograms of dry matter per hectare. Dry matter excludes water, allowing comparison between fresh grass and conserved fodder.",
+      "Ten kilograms of grass at 20% dry matter supplies 2 kg of dry matter."
+    ],
+    "Soil Science": [
+      "Soil texture describes the proportions of sand, silt and clay. Soil structure describes how particles group together into aggregates.",
+      "Large pores allow drainage and air movement. Small pores retain water, although some water in clay is held too tightly for roots to absorb.",
+      "A sandy soil can drain rapidly yet leave crops short of water during a dry spell."
+    ],
+    "Animal Physiology: Digestive System": [
+      "Ruminants have four stomach compartments: rumen, reticulum, omasum and abomasum. This allows cattle and sheep to obtain energy from fibrous grass.",
+      "Rumen microbes break down cellulose and produce volatile fatty acids, which the animal absorbs as an energy source. The abomasum carries out acidic digestion.",
+      "A calf depends heavily on milk before its rumen is fully developed."
+    ],
+    "Innovation and Biotechnology in Agriculture": [
+      "Agricultural innovation uses new information or technology to improve farm decisions. Genomic selection uses DNA information to predict inherited merit.",
+      "Predictions draw on links between genetic markers and performance records in a reference population. Young animals can therefore be assessed before producing offspring.",
+      "A young dairy bull can receive a breeding estimate before his daughters produce milk. The estimate still carries uncertainty."
+    ],
+    "Fertilisers, Pollution, Environment & Cycles": [
+      "Fertilisers replace nutrients removed by crops. Nitrogen supports leafy growth, phosphorus supports root development and potassium helps regulate water balance.",
+      "Soluble nitrate can leach down through soil. Phosphorus can reach rivers in surface run-off, especially when attached to eroded soil particles.",
+      "Nutrient enrichment can cause algal blooms. Decomposition of dead algae uses dissolved oxygen, threatening fish."
+    ],
+    "Animal Physiology: Reproductive Systems": [
+      "The oestrous cycle prepares a female animal for mating and pregnancy. In cattle it typically lasts about 21 days.",
+      "A developing follicle produces oestrogen, associated with signs of heat. After ovulation, the corpus luteum produces progesterone to support pregnancy.",
+      "Heat is the period of sexual receptivity, not the entire cycle. Standing to be mounted is a typical sign in cattle."
+    ],
+    "Plant Physiology": [
+      "Plant growth depends on photosynthesis making sugars and respiration releasing energy for cell activities. Roots also absorb essential mineral ions.",
+      "Stomata allow carbon dioxide into the leaf but let water vapour escape. Closing them conserves water at the cost of reducing carbon dioxide uptake.",
+      "During drought, photosynthesis may fall even on a bright day because the stomata close."
+    ],
+    "Scientific Practices, Experiments & Investigations": [
+      "An agricultural investigation compares treatments while accounting for natural variation between animals or plots. A fair comparison isolates the factor being studied.",
+      "Random allocation reduces selection bias. Replication across independent plots helps distinguish a genuine treatment effect from differences in soil or drainage.",
+      "Measuring ten plants in one field plot gives ten observations, not ten independent treatment plots."
+    ],
+    "Energy & Catch Crops": [
+      "Energy crops supply biomass for fuel. Catch crops grow between main crops to capture nutrients that might otherwise be lost from bare ground.",
+      "A growing cover absorbs nitrate and stores nitrogen in plant tissue. Decomposition can return some of that nitrogen to a later crop.",
+      "Miscanthus is a perennial energy crop. A winter cover of mustard after barley can act as a catch crop."
+    ],
+    "Classification of Organisms": [
+      "Classification groups organisms according to shared features and evolutionary relationships. A scientific name identifies the genus first and the species within that genus second.",
+      "Many grasses have parallel leaf veins and one seed leaf. Legumes such as clover have two seed leaves and commonly form nitrogen-fixing root nodules.",
+      "Perennial ryegrass and white clover grow together in pasture, but only the clover is a legume."
+    ],
+    "Animal Physiology": [
+      "Animal physiology explains how organs work together to maintain stable internal conditions. This regulation is called homeostasis.",
+      "During heat stress, blood vessels near the skin widen, increasing heat loss. Faster breathing can also increase cooling through evaporation from moist surfaces.",
+      "A cow in hot weather may eat less, reducing the energy available for milk production even when grass is plentiful."
+    ],
+    "Health & Safety": [
+      "A hazard is something that can cause harm. Risk combines the likelihood of harm with the severity of its possible consequences.",
+      "Removing a hazard is generally more reliable than relying on personal protective equipment. Physical barriers can separate people from hazards that cannot be removed.",
+      "A separate pedestrian route keeps people away from reversing tractors. A high-visibility jacket alone does not remove the collision risk."
+    ]
+  },
+  "Chemistry": {
+    "Experiment Q1: Titration": [
+      "Titration determines an unknown concentration from the volume of a solution of known concentration needed for a complete reaction.",
+      "Calculate moles as concentration in mol/L multiplied by volume in litres. Use the balanced equation to find the corresponding moles of the unknown.",
+      "One mole of sulfuric acid neutralises two moles of sodium hydroxide. Equal volumes need not mean equal concentrations."
+    ],
+    "Short Questions": [
+      "Molecular shape depends on the arrangement of bonding and lone pairs of electrons around the central atom.",
+      "Electron regions repel each other and spread out. A lone pair repels more strongly than a bonding pair, reducing the angle between nearby bonds.",
+      "Methane is tetrahedral with angles of 109.5°. Ammonia has one lone pair and a pyramidal shape with angles of about 107°."
+    ],
+    "Organic Chemistry": [
+      "A homologous series is a family of organic compounds with the same functional group and similar chemical reactions. Successive members differ by CH₂.",
+      "Structural isomers have the same molecular formula but different arrangements of bonds. The position of a functional group can change the compound’s properties.",
+      "Propan-1-ol and propan-2-ol both have formula C₃H₈O, but only the second is a secondary alcohol."
+    ],
+    "Oxidation & Reduction": [
+      "Oxidation is loss of electrons and reduction is gain of electrons. They occur together because electrons lost by one species are gained by another.",
+      "An increase in oxidation number indicates oxidation. The oxidising agent accepts electrons, so it is itself reduced during the reaction.",
+      "In Cu²⁺ + 2e⁻ → Cu, copper changes from +2 to zero and is reduced."
+    ],
+    "Acids, Bases & pH": [
+      "A Brønsted–Lowry acid donates a proton and a base accepts one. A conjugate acid and base differ by one proton.",
+      "For dilute solutions, pH = −log₁₀[H⁺], with hydrogen ion concentration in mol/L. A drop of one pH unit means ten times more hydrogen ions per litre.",
+      "Strong describes the extent of ionisation, while concentrated describes the amount dissolved per unit volume."
+    ],
+    "Option: Atmospheric Chemistry": [
+      "Dry air contains roughly 78% nitrogen and 21% oxygen by volume. Trace gases can still have major effects on climate and health.",
+      "Greenhouse gases such as carbon dioxide absorb outgoing infrared radiation. Stratospheric ozone absorbs much of the Sun’s harmful ultraviolet radiation.",
+      "Ozone high in the atmosphere protects us, but ozone near ground level is an air pollutant that irritates the lungs."
+    ],
+    "Water & Water Analysis": [
+      "Hard water contains dissolved calcium or magnesium ions that react with soap to form scum. Hardness is often reported as mg/L of calcium carbonate equivalent.",
+      "Hydrogencarbonates cause temporary hardness. Calcium and magnesium sulfates or chlorides can contribute permanent hardness, which boiling does not remove.",
+      "Limescale in a kettle is mainly calcium carbonate deposited as temporary hardness is removed."
+    ],
+    "Experiment Questions": [
+      "A standard solution has an accurately known concentration. Dilution changes concentration and volume without changing the amount of dissolved solute.",
+      "For a simple dilution, C₁V₁ = C₂V₂. Both volumes must use the same units, and the second volume is the total final volume.",
+      "Diluting 25 cm³ of 0.40 mol/L solution to 100 cm³ gives 0.10 mol/L, not 0.08 mol/L."
+    ],
+    "Periodic Table": [
+      "The periodic table arranges elements by increasing atomic number. Main-group elements in the same group have similar outer electron arrangements.",
+      "Across a period, increasing nuclear charge usually pulls electrons closer because shielding changes little. Down a group, extra occupied shells increase atomic radius.",
+      "Sodium has a larger atomic radius than chlorine, although chlorine has more electrons."
+    ],
+    "Rates of Reaction": [
+      "Reaction rate measures how quickly a reactant disappears or a product forms. The slope of a product quantity against time graph gives the rate.",
+      "Particles must collide with suitable orientation and enough energy. A catalyst provides an alternative pathway with a lower activation energy.",
+      "A horizontal graph shows no further net change in the quantity measured. It does not show a constant positive rate."
+    ],
+    "Option: Industrial Chemistry": [
+      "Industrial chemistry balances reaction rate, yield, energy costs and environmental impact. The Haber process illustrates these competing demands in ammonia production.",
+      "Ammonia formation is exothermic and reduces the number of gas molecules. Lower temperature favours equilibrium yield but slows the reaction.",
+      "A catalyst helps equilibrium to be reached sooner. It does not increase the proportion of ammonia present at equilibrium."
+    ],
+    "Fuels & Thermochemistry": [
+      "Enthalpy change measures heat transferred at constant pressure. Combustion is exothermic, so its enthalpy change is negative.",
+      "Using average bond enthalpies, estimate ΔH by subtracting energy released in forming bonds from energy absorbed in breaking bonds.",
+      "If breaking bonds requires 800 kJ and forming new bonds releases 950 kJ, the overall change is −150 kJ."
+    ],
+    "Ionic & Covalent Bonding": [
+      "An ionic bond is the attraction between oppositely charged ions. A covalent bond involves a shared pair of electrons attracted to both nuclei.",
+      "Ionic solids have fixed ions in a lattice. When molten, the ions can move and carry electric charge through the liquid.",
+      "Solid sodium chloride does not conduct electricity. Graphite does, despite being covalent, because it has mobile delocalised electrons."
+    ],
+    "Instrumentation & Chromatography": [
+      "Chromatography separates substances because they have different attractions to a stationary phase and a moving phase. Mass spectrometry distinguishes ions by mass-to-charge ratio.",
+      "In paper chromatography, Rf equals the distance travelled by the spot divided by the distance travelled by the solvent front, both from baseline.",
+      "A spot moving 3 cm while the solvent moves 5 cm has an Rf of 0.60, with no units."
+    ],
+    "Atomic Structure": [
+      "Atomic number is the number of protons in a nucleus. Mass number counts protons and neutrons together. Isotopes share an atomic number but differ in neutron number.",
+      "Subtract atomic number from mass number to find neutrons. A positive ion has lost electrons, not gained protons.",
+      "A sodium-23 ion with charge +1 has 11 protons, 12 neutrons and 10 electrons."
+    ],
+    "Electron Arrangement": [
+      "An atomic orbital is a region where an electron is likely to be found. Each orbital holds at most two electrons with opposite spins.",
+      "Electrons occupy lower-energy orbitals first. Within a set of equal-energy orbitals, they occupy separate orbitals singly before pairing.",
+      "Oxygen has configuration 1s² 2s² 2p⁴. Its three 2p orbitals contain one pair and two unpaired electrons."
+    ],
+    "Option: Metals": [
+      "Metallic bonding is the attraction between positive metal ions and delocalised electrons. These mobile electrons account for electrical conductivity.",
+      "Corrosion involves oxidation of a metal. In sacrificial protection, a more reactive metal loses electrons in preference to the metal being protected.",
+      "Zinc on galvanised steel acts as a physical barrier and can still protect exposed iron at a small scratch."
+    ],
+    "Gas Laws, Moles & Gas Properties": [
+      "A mole contains approximately 6.02 × 10²³ particles. Equal volumes of ideal gases at the same temperature and pressure contain equal numbers of molecules.",
+      "The ideal gas equation is pV = nRT. With R = 8.31 J mol⁻¹ K⁻¹, use pascals, cubic metres and kelvin.",
+      "At constant pressure, heating a fixed amount of gas from 300 K to 600 K doubles its volume."
+    ],
+    "Chemical Equilibrium": [
+      "Dynamic equilibrium occurs in a closed system when forward and reverse reaction rates are equal. Concentrations stay constant but need not be equal.",
+      "For a reversible reaction A + 2B ⇌ C in solution, Kc = [C]/([A][B]²). The powers come from the balanced equation.",
+      "Adding more A can shift equilibrium towards C. At constant temperature, the value of Kc stays the same."
+    ],
+    "Stoichiometry, Formulae & Equations": [
+      "Stoichiometry uses balanced equation coefficients to relate amounts of reactants and products. These coefficients give mole ratios, not mass ratios.",
+      "Convert grams to moles by dividing by molar mass. Divide each reactant’s moles by its coefficient; the smallest result identifies the limiting reactant.",
+      "For 2H₂ + O₂ → 2H₂O, three moles of hydrogen and one of oxygen leave one mole of hydrogen unused."
+    ],
+    "Experiment Q2: Organic": [
+      "Percentage yield compares the amount of organic product obtained with the maximum amount predicted from the limiting reactant.",
+      "Divide the dry product mass by the theoretical mass and multiply by 100. Incomplete reaction and losses during purification can lower the yield.",
+      "A measured mass of 4.2 g against a theoretical 4.0 g gives 105%. Residual solvent or impurities could explain the excess."
+    ],
+    "Experiment Q3: Other": [
+      "Qualitative analysis identifies substances from characteristic observations. Quantitative analysis measures how much of a substance is present.",
+      "A precipitate forms when dissolved ions combine to give an insoluble solid. A net ionic equation omits spectator ions that remain unchanged.",
+      "A white precipitate of silver chloride corresponds to Ag⁺ + Cl⁻ → AgCl. The observation is the white solid; identifying chloride is the inference."
+    ],
+    "Radioactivity": [
+      "Radioactivity is the spontaneous decay of unstable nuclei. Half-life is the time taken for half the undecayed nuclei in a large sample to decay.",
+      "Each half-life leaves half the previous amount. After n half-lives, the fraction remaining is (½)ⁿ. The same fraction applies to activity.",
+      "After three half-lives, an initial activity of 800 Bq falls to 100 Bq, not zero."
+    ],
+    "Option: Materials & Polymers": [
+      "Polymers are large molecules made of repeating units derived from smaller molecules called monomers. Their chain structures influence their physical properties.",
+      "In addition polymerisation, carbon double bonds open to link monomers without releasing a small molecule. Condensation polymerisation commonly releases water or another small molecule.",
+      "Ethene forms poly(ethene). The repeating unit is –CH₂–CH₂–, so the original carbon double bond is no longer present."
+    ]
+  },
+  "Physical Education": {
+    "1. Learning and Improving Skill & Technique": [
+      "Skill is the ability to achieve a goal consistently. Technique is the movement pattern used to achieve it. Beginners need more conscious attention than experienced performers.",
+      "In the cognitive stage, simple cues help learners understand the action. Associative learners refine errors, while autonomous performers can focus on tactics.",
+      "A basketball coach describing elbow position gives knowledge of performance. Reporting shots scored gives knowledge of results."
+    ],
+    "Business & Enterprise in Physical Activity & Sport": [
+      "Commercialisation means using sport to generate income. Sponsorship is an exchange in which a business provides support in return for benefits such as publicity.",
+      "A club breaks even when income covers costs. Divide fixed costs by the contribution from each ticket after variable costs to find break-even sales.",
+      "A €600 venue hire with €6 contribution per spectator requires 100 paying spectators to break even."
+    ],
+    "2. Physical & Psychological Demands of Performance": [
+      "Performance depends on both physical fitness and psychological readiness. Useful fitness measures reflect the movements and effort required by the activity.",
+      "Arousal is a performer’s level of alertness and activation. Too little may reduce focus, while too much can interfere with fine motor control.",
+      "A sprinter may benefit from high activation before a start, while a golfer may prefer a calmer state before putting."
+    ],
+    "9. Gender & Physical Activity": [
+      "Gender stereotypes can influence who feels welcome in an activity, which sports receive attention and whose achievements become visible.",
+      "Compare participation rates within each group rather than raw totals. Then examine possible barriers such as training times, cost, facilities and access to coaching.",
+      "Equal numbers of teams may hide unequal opportunities if one group consistently gets the least accessible training slots."
+    ],
+    "4. Planning for Optimum Performance": [
+      "A performance plan starts with a baseline, identifies a weakness and sets a measurable goal. Training should match the demands of that goal.",
+      "Use frequency, intensity, time and type to describe training. Progressive overload increases the challenge gradually, while recovery allows the body to adapt.",
+      "Improving successful free throws from 5 to 7 out of 10 in six weeks can be retested under matching conditions."
+    ],
+    "5. Promoting Physical Activity": [
+      "Physical activity includes everyday movement such as walking to school and organised sport. Promotion works best when it addresses a specific barrier.",
+      "For school-aged young people, the guideline is an average of at least 60 minutes of moderate to vigorous physical activity per day across the week.",
+      "If transport prevents after-school attendance, a lunchtime walking group may reach pupils who could not stay late."
+    ],
+    "3. Structures, Strategies, Roles & Conventions": [
+      "A structure describes how players are organised. A strategy is the overall plan, while tactics are specific decisions used to carry it out.",
+      "Roles give each player responsibilities in attack, defence and transitions. Conventions are accepted behaviours that may go beyond the written rules.",
+      "In football, a 4–3–3 is a structure. Switching play quickly to an unmarked winger is a tactic for creating space."
+    ],
+    "6. Ethics & Fair Play": [
+      "Fair play involves honesty, respect and concern for opponents as well as obeying written rules. Gamesmanship exploits the rules to gain an advantage.",
+      "Under strict liability in anti-doping, athletes are responsible for prohibited substances found in their samples, even when they did not intend to cheat.",
+      "A contaminated supplement can lead to a violation. Lack of intent may affect the sanction without erasing the violation."
+    ],
+    "7. Physical Activity & Inclusion": [
+      "Inclusion means participants can participate meaningfully, not just attend. Barriers may be physical, financial or social.",
+      "The STEP approach adapts space, task, equipment or people while keeping the main learning goal in view. Ask participants what works.",
+      "A ball with an audible signal can help a player with a visual impairment locate it and join a passing game."
+    ],
+    "8. Technology, Media & Sport": [
+      "Technology can improve performance analysis, officiating and access to sport. Media coverage can attract sponsors but also increase pressure on athletes.",
+      "Match the tool to its purpose. GPS tracks distance and speed, while video can show positioning and decisions that movement totals cannot explain.",
+      "A midfielder covering fewer kilometres may have read play more effectively. Distance alone does not establish the quality of a performance."
+    ]
+  }
+}

@@ -273,6 +273,10 @@ const context = JSON.parse(
 );
 test("practice keeps all parts and original pages together within their own papers", () => {
   const unclaimed = new Set(Object.keys(context));
+  const videos = JSON.parse(
+    readFileSync(new URL("./studyclix.json", import.meta.url)),
+  );
+  const unmatched = new Set(Object.keys(videos));
   const files = new Set();
   for (const [subject, rows] of Map.groupBy(questions, (q) => q.subject)) {
     const cards = practiceQuestions(rows, context, inserts);
@@ -281,6 +285,13 @@ test("practice keeps all parts and original pages together within their own pape
       rows.map((q) => [[q.year, q.paper, q.ref].join("/"), q]),
     );
     for (const card of cards) {
+      const number = card.ref.match(/^Q\d+\b/)?.[0];
+      const source = `${card.year}/${card.paper}/${number}`;
+      assert.equal(card.video, videos[source], source);
+      if (card.video) {
+        assert.match(card.video, /^[a-zA-Z0-9_-]{11}$/);
+        unmatched.delete(source);
+      }
       const key = [card.year, card.paper, card.section, card.ref].join("/");
       assert.ok(!seen.has(key), key);
       seen.add(key);
@@ -322,6 +333,7 @@ test("practice keeps all parts and original pages together within their own pape
     assert.equal(byRef.size, 0, subject);
   }
   assert.equal(unclaimed.size, 0);
+  assert.deepEqual([...unmatched], []);
   for (const path of files)
     assert.ok(existsSync(new URL(path, import.meta.url)), path);
 });
@@ -369,4 +381,35 @@ test("independent maths parts remain separate, nested parts share context", () =
   assert.ok(
     biology.some((q) => q.ref === "Q11 (b), Q11 (c)" && q.parts.length === 10),
   );
+});
+
+import { readNotes } from "./notes.mjs";
+import { deferredQuestions } from "./deferred.mjs";
+
+test("each practice topic has three distinct revision points and no orphan notes", () => {
+  const notes = readNotes();
+  const deferred = Map.groupBy(deferredQuestions(), (q) => q.subject);
+  for (const [subject, rows] of Map.groupBy(questions, (q) => q.subject)) {
+    const cards = practiceQuestions(rows, context, inserts);
+    cards.push(...(deferred.get(subject) ?? []));
+    const topics = notes.get(subject);
+    assert.ok(topics, subject);
+    assert.deepEqual(
+      new Set(Object.keys(topics)),
+      new Set(cards.map((q) => q.section)),
+      subject,
+    );
+    for (const [section, points] of Object.entries(topics)) {
+      const label = subject + ": " + section;
+      assert.ok(Array.isArray(points), label);
+      assert.equal(points.length, 3, label);
+      assert.equal(new Set(points).size, 3, label);
+      assert.ok(
+        points.every((p) => typeof p === "string" && p.trim()),
+        label,
+      );
+    }
+    notes.delete(subject);
+  }
+  assert.equal(notes.size, 0);
 });
