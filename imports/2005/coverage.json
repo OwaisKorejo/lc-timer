@@ -1,13 +1,22 @@
 {
   "year": 2005,
   "complete": false,
-  "rows": 1179,
+  "rows": 2428,
   "scope": "Only the individual references in questions.json are indexed. No other parts or language variants are included.",
   "notes": {
     "Mathematics": "All six English-version papers, including Section B options. The Higher Paper 2 Q2(b)(i) vector components are split to cite both scheme pages.",
     "Applied Mathematics": "Q1–10 Higher and Q1–9 Ordinary. Higher Q10(b)(iii) distinguishes the net work in the scheme from work by the rope.",
     "Chemistry": "Both English versions Q1–11 including options. Higher Q7(d) solution is mislabelled (c) in the scheme.",
-    "Physics": "Both English versions Q1–12 including options."
+    "Physics": "Both English versions Q1–12 including options.",
+    "Biology": "Ordinary Q1–15; Higher Q1–15 except Q9(b)(i–vi) and Q11(c)(i–vi).",
+    "French": "Higher and Ordinary written and aural, including writing options. Aural answers follow the official scheme, not audio.",
+    "Agricultural Economics": "Both levels Parts I and II, including all reform options. Ordinary Part I prints Q16 twice; the super-levy question is Q17 in the marking scheme.",
+    "Business": "Both levels, including applied question and alternatives. Higher Section 1 Q10 cites the chart criteria rather than a worked chart.",
+    "Spanish": "Higher and Ordinary written and listening except Higher Section A Q1(a) 5 (requires evidence beyond extract and lacks model answer). The separate reading insert is supporting material, not a separate exercise.",
+    "German": "Higher and Ordinary written and aural including alternatives.",
+    "Physics & Chemistry": "Both levels Q1–12, all four Higher Q12 options. Ordinary Q1(h) cites the spectrum wording on scheme p.5; the answer starts on p.4.",
+    "Economics": "Both levels and policy options. Ordinary Section B Q8(c)(iii) appears as (ii) in the scheme. Higher Section B Q2(b)(i) cites the diagram on p.9; explanation continues on p.10.",
+    "English": "Both levels and papers including options. Open answers illustrate the official criteria."
   },
   "files": [
     {
@@ -56,8 +65,8 @@
       "subject": "Agricultural Economics",
       "path": "exampapers/2005/LC026ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 54
     },
     {
       "subject": "Agricultural Economics",
@@ -70,8 +79,8 @@
       "subject": "Agricultural Economics",
       "path": "exampapers/2005/LC026GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 45
     },
     {
       "subject": "Agricultural Economics",
@@ -84,15 +93,15 @@
       "subject": "Agricultural Economics",
       "path": "markingschemes/2005/LC026ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 54
     },
     {
       "subject": "Agricultural Economics",
       "path": "markingschemes/2005/LC026GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 45
     },
     {
       "subject": "Agricultural Science",
@@ -210,29 +219,29 @@
       "subject": "Arabic",
       "path": "exampapers/2005/LC059ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 28
     },
     {
       "subject": "Arabic",
       "path": "exampapers/2005/LC059GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 28
     },
     {
       "subject": "Arabic",
       "path": "markingschemes/2005/LC059ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 28
     },
     {
       "subject": "Arabic",
       "path": "markingschemes/2005/LC059GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 28
     },
     {
       "subject": "Art",
@@ -336,8 +345,8 @@
       "subject": "Business",
       "path": "exampapers/2005/LC033ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 58
     },
     {
       "subject": "Business",
@@ -350,8 +359,8 @@
       "subject": "Business",
       "path": "exampapers/2005/LC033GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 99
     },
     {
       "subject": "Business",
@@ -364,15 +373,15 @@
       "subject": "Business",
       "path": "markingschemes/2005/LC033ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 58
     },
     {
       "subject": "Business",
       "path": "markingschemes/2005/LC033GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 99
     },
     {
       "subject": "Chemistry",
@@ -560,8 +569,8 @@
       "subject": "Economics",
       "path": "exampapers/2005/LC034ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 55
     },
     {
       "subject": "Economics",
@@ -574,22 +583,22 @@
       "subject": "Economics",
       "path": "exampapers/2005/LC034GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 73
     },
     {
       "subject": "Economics",
       "path": "markingschemes/2005/LC034ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 55
     },
     {
       "subject": "Economics",
       "path": "markingschemes/2005/LC034GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 73
     },
     {
       "subject": "Engineering",
@@ -637,57 +646,57 @@
       "subject": "English",
       "path": "exampapers/2005/LC002ALP100EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 20
     },
     {
       "subject": "English",
       "path": "exampapers/2005/LC002ALP200EV.pdf",
       "level": "Paper Two / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 23
     },
     {
       "subject": "English",
       "path": "exampapers/2005/LC002GLP100EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 19
     },
     {
       "subject": "English",
       "path": "exampapers/2005/LC002GLP200EV.pdf",
       "level": "Paper Two / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 88
     },
     {
       "subject": "English",
       "path": "markingschemes/2005/LC002ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 20
     },
     {
       "subject": "English",
       "path": "markingschemes/2005/LC002ALP2EV.pdf",
       "level": "Paper Two / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 23
     },
     {
       "subject": "English",
       "path": "markingschemes/2005/LC002GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 19
     },
     {
       "subject": "English",
       "path": "markingschemes/2005/LC002GLP2EV.pdf",
       "level": "Paper Two / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 88
     },
     {
       "subject": "Finnish",
@@ -812,8 +821,8 @@
       "subject": "German",
       "path": "exampapers/2005/LC011ALPA00EV.pdf",
       "level": "Aural Paper / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 29
     },
     {
       "subject": "German",
@@ -826,8 +835,8 @@
       "subject": "German",
       "path": "exampapers/2005/LC011ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 61
     },
     {
       "subject": "German",
@@ -840,29 +849,29 @@
       "subject": "German",
       "path": "exampapers/2005/LC011GLPA08EV.pdf",
       "level": "Aural Paper: Listening / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 33
     },
     {
       "subject": "German",
       "path": "exampapers/2005/LC011GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 84
     },
     {
       "subject": "German",
       "path": "markingschemes/2005/LC011ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 90
     },
     {
       "subject": "German",
       "path": "markingschemes/2005/LC011GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 117
     },
     {
       "subject": "Hebrew Studies",
@@ -1456,8 +1465,8 @@
       "subject": "Physics & Chemistry",
       "path": "exampapers/2005/LC023ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 147
     },
     {
       "subject": "Physics & Chemistry",
@@ -1470,8 +1479,8 @@
       "subject": "Physics & Chemistry",
       "path": "exampapers/2005/LC023GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 147
     },
     {
       "subject": "Physics & Chemistry",
@@ -1484,15 +1493,15 @@
       "subject": "Physics & Chemistry",
       "path": "markingschemes/2005/LC023ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 147
     },
     {
       "subject": "Physics & Chemistry",
       "path": "markingschemes/2005/LC023GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 147
     },
     {
       "subject": "Polish",
@@ -1596,8 +1605,8 @@
       "subject": "Spanish",
       "path": "exampapers/2005/LC012ALPA08EV.pdf",
       "level": "Aural Paper: Listening / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 28
     },
     {
       "subject": "Spanish",
@@ -1624,8 +1633,8 @@
       "subject": "Spanish",
       "path": "exampapers/2005/LC012ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 62
     },
     {
       "subject": "Spanish",
@@ -1638,15 +1647,15 @@
       "subject": "Spanish",
       "path": "exampapers/2005/LC012GLPA08EV.pdf",
       "level": "Aural Paper: Listening / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 23
     },
     {
       "subject": "Spanish",
       "path": "exampapers/2005/LC012GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 45
     },
     {
       "subject": "Spanish",
@@ -1659,15 +1668,15 @@
       "subject": "Spanish",
       "path": "markingschemes/2005/LC012ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 90
     },
     {
       "subject": "Spanish",
       "path": "markingschemes/2005/LC012GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 68
     },
     {
       "subject": "Swedish",
