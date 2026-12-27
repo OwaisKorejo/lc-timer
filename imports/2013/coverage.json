@@ -1,13 +1,14 @@
 {
   "year": 2013,
   "complete": false,
-  "rows": 5214,
-  "images": 2005,
+  "rows": 5228,
+  "images": 2013,
   "notes": [
     "Exam Finder catalogue at 460de94. The ash12321/exam-papers LC dataset begins in 2016; 2013 PDFs sourced from https://exam-papers.stikleaf.com/{folder}/2013/lc/{numeric subject code}/{filename}.",
     "Spanish Higher A1(a) 5: additional context for the novel from https://es.literaturasm.com/sites/default/files/migracion/docs/la_aventura_de_said.pdf and https://studylib.es/doc/6404900/la-aventura-de-sa%C3%ADd--joseph-lorman.",
     "Counts are practice references, not proof of exhaustive subpart coverage. Physical PDF page numbers include covers. One source page per side; passages, attachments, continuations and audio may require the original materials.",
-    "Open responses, essays and drawing tasks use illustrative examples or outlines. Translations are not separate practice sets."
+    "Open responses, essays and drawing tasks use illustrative examples or outlines. Translations are not separate practice sets.",
+    "Common practical rubrics are appended to Higher schemes: Engineering LC027ALP000EV.pdf p.22 (rotated upright; part 1 drawing specifies R14 rather than the rubric’s 10 mm), Construction Studies LC029ALP000EV.pdf pp.38–40. Entries break the single artefact in each paper into assessed features."
   ],
   "files": [
     {
@@ -728,8 +729,7 @@
       "subject": "Construction Studies",
       "path": "exampapers/2013/LC029CLP018EV.pdf",
       "label": "Practical Paper / Common Level (EV)",
-      "rows": 0,
-      "gap": "Common practical woodwork task: physical artefact assessed in appended higher/ordinary schemes; no Common scheme in archive."
+      "rows": 7
     },
     {
       "subject": "Construction Studies",
@@ -755,7 +755,7 @@
       "subject": "Construction Studies",
       "path": "markingschemes/2013/LC029ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "rows": 29
+      "rows": 36
     },
     {
       "subject": "Construction Studies",
@@ -949,8 +949,7 @@
       "subject": "Engineering",
       "path": "exampapers/2013/LC027CLP018EV.pdf",
       "label": "Practical Paper / Common Level (EV)",
-      "rows": 0,
-      "gap": "Common practical engineering task: physical workshop assessment; no Common scheme in archive."
+      "rows": 7
     },
     {
       "subject": "Engineering",
@@ -977,7 +976,7 @@
       "subject": "Engineering",
       "path": "markingschemes/2013/LC027ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "rows": 86
+      "rows": 93
     },
     {
       "subject": "Engineering",
