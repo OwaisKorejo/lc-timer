@@ -40,6 +40,8 @@ const sharedSchemes = new Map([
   ["2012/LC029CLP018EV.pdf", ["Common", "LC029ALP000EV.pdf", 36, 38]],
   ["2013/LC027CLP018EV.pdf", ["Common", "LC027ALP000EV.pdf", 22, 22]],
   ["2013/LC029CLP018EV.pdf", ["Common", "LC029ALP000EV.pdf", 38, 40]],
+  ["2014/LC027CLP018EV.pdf", ["Common", "LC027ALP000EV.pdf", 22, 22]],
+  ["2014/LC029CLP018EV.pdf", ["Common", "LC029ALP000EV.pdf", 44, 46]],
 ]);
 
 test("every subject with a paper has practice and every question has cited sources", () => {
