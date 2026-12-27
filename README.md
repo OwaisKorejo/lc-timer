@@ -70,3 +70,7 @@ The renderer skips existing images. Remove an affected WebP before rebuilding if
 ### Studyclix solutions
 
 Expanded answers link directly to public [Studyclix Ireland](https://www.youtube.com/@studyclixireland) uploads when the title or official solution playlist identifies the Leaving Cert level, year, paper and question. `scripts/studyclix.json` maps main-sitting year, SEC filename and whole question number to YouTube video ID. Check the topic against the paper before adding a match; exclude mocks, ambiguous titles and general revision videos. Related parts share the numbered solution. Deferred papers never inherit main-sitting matches. Other answers offer a labelled search of the channel, not a promise that a video exists. Videos aren't embedded or downloaded.
+
+### Revision notes
+
+Open `#notes` to browse the indexed subjects or use **topic notes** in a practice topic. The short, unofficial revision points in `scripts/notes/` use the exact subject and section names from the practice catalogue. Each section has three points. The build writes one small notes file per subject, separate from the worked answers. When adding or renaming a section, update the corresponding notes and run `node --test scripts/*.test.mjs`.

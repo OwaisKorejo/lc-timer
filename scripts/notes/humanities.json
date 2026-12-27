@@ -1,0 +1,402 @@
+{
+  "Geography": {
+    "Economic: Energy": [
+      "Renewable energy comes from sources that replenish naturally, while burning coal, oil or gas uses finite reserves.",
+      "Compare electricity generated over a year, not just the maximum power a station can deliver.",
+      "A 3 MW wind turbine running at full power for two hours produces 6 MWh of electricity."
+    ],
+    "Elective: Economic": [
+      "Economic activity links primary production, manufacturing and services, often across several locations.",
+      "Trace a product from raw material to customer and identify what makes each location attractive.",
+      "Dairy farming suits Munster’s mild, wet climate. Nearby creameries process perishable milk, while refrigerated transport connects them to distant markets."
+    ],
+    "Project: Investigation": [
+      "A geographical investigation tests a question against evidence gathered in the field.",
+      "To compare beach material, sample the same number of stones at regular intervals and record each stone’s longest axis.",
+      "One large boulder can distort the mean. Compare median sizes as well before concluding that stones get smaller along the beach."
+    ],
+    "Regions: European": [
+      "A core region concentrates investment, population and services. Good transport links can reinforce these advantages.",
+      "In the Paris Basin, fertile soils and broad plains support mechanised cereal farming, while Paris provides a large market.",
+      "Railways radiating from Paris bring more customers within reach of firms there, encouraging further concentration."
+    ],
+    "The Sea": [
+      "Longshore drift moves sediment along a coast when waves approach the shore at an angle.",
+      "Swash carries material diagonally up the beach. Gravity pulls backwash straight down the slope, producing a zigzag path.",
+      "Where the coastline changes direction, sand may build out into open water as a spit, such as Rossbeigh in Kerry."
+    ],
+    "Rocks, Weathering & Mass Movement": [
+      "Weathering breaks rock down in place. Mass movement carries loosened material downslope under gravity.",
+      "Water freezing in cracks expands, and repeated freezing and thawing can prise angular fragments from a rock face.",
+      "A scree slope records both processes: frost shattering produces fragments, then rockfall moves them to the foot of the cliff."
+    ],
+    "Rivers": [
+      "A meander is a river bend that changes shape through erosion and deposition.",
+      "Faster flow near the outside bank undercuts a river cliff. Slower water deposits sediment on the inside, forming a slip-off slope.",
+      "During a flood the river may cut across a narrow meander neck, eventually leaving an oxbow lake."
+    ],
+    "Glaciation": [
+      "Moving glacier ice reshapes valleys by plucking blocks of rock and grinding the bed with embedded debris.",
+      "Ice fills much of a river valley, eroding its sides and floor into a broad U-shaped trough.",
+      "A smaller tributary glacier cuts less deeply. Its hanging valley may carry a waterfall after the ice melts."
+    ],
+    "Earthquakes & Volcanoes": [
+      "Earthquakes release energy when rocks suddenly slip along a fault. Volcanic eruptions bring magma or other material to the surface.",
+      "The focus is where rupture begins underground. The epicentre lies directly above it on the surface.",
+      "Two earthquakes of equal magnitude can cause very different damage depending on depth, building quality and population density."
+    ],
+    "Plate Tectonics": [
+      "Earth’s rigid outer layer is broken into moving plates. Their boundaries explain many belts of earthquakes and volcanoes.",
+      "At a spreading ridge, rising magma cools to form new oceanic crust. At a subduction zone, one plate sinks beneath another.",
+      "Iceland straddles the Mid-Atlantic Ridge, where the North American and Eurasian plates move apart."
+    ],
+    "Weather & Climate": [
+      "Weather describes current atmospheric conditions. Climate summarises the usual conditions and variation over decades, commonly 30 years.",
+      "Isobars join places of equal air pressure. Closely spaced lines indicate a steep pressure gradient and usually stronger winds.",
+      "A low approaching Ireland from the Atlantic often brings cloud and rain as warm, moist air rises and cools."
+    ],
+    "Regions: Ireland": [
+      "Irish regions differ in access to markets, employment opportunities and physical conditions for farming.",
+      "Dublin’s port, airport and motorway connections attract firms that need access to suppliers, workers and overseas customers.",
+      "In parts of western Ireland, steep slopes and thin soils restrict tillage but favour extensive sheep farming. Not all western land is mountainous."
+    ],
+    "Option: Geoecology": [
+      "A biome is a large ecological region shaped by climate, vegetation, soils and living organisms.",
+      "In tropical rainforests, heat and moisture speed decomposition. Roots quickly absorb released nutrients, while heavy rain washes soluble minerals downwards.",
+      "Lush vegetation need not mean fertile soil. Clearing trees removes a major nutrient store and exposes soil to erosion."
+    ],
+    "Tables & Graphs": [
+      "A table gives precise values, while a graph makes patterns such as growth, decline and turning points easier to spot.",
+      "To find percentage change, subtract the original value from the new value, divide by the original and multiply by 100.",
+      "A rise from 40% to 50% is 10 percentage points but a 25% relative increase."
+    ],
+    "Karst Regions": [
+      "Karst develops where slightly acidic water dissolves soluble rock, especially limestone, along joints and bedding planes.",
+      "Rain absorbs carbon dioxide to form weak carbonic acid. Solution widens cracks into deep grooves called grikes.",
+      "On a limestone pavement in the Burren, the solid blocks are clints. Remember that grikes are the gaps between them."
+    ],
+    "Mapwork": [
+      "An Ordnance Survey grid reference locates a feature using eastings first and northings second.",
+      "For six figures, read the grid line to the left and estimate tenths across, then repeat from the line below, counting upwards.",
+      "On a 1:50,000 map, 1 cm represents 500 m, so a 6 cm route measures 3 km on the ground."
+    ],
+    "Aerial Photos": [
+      "A vertical aerial photograph looks straight down, while an oblique photograph shows the landscape at an angle.",
+      "Locate features on an oblique image using left, centre or right and foreground, middle distance or background.",
+      "Long sheds beside a main road with extensive loading yards suggest industry. The roof colour alone cannot establish a building’s use."
+    ],
+    "Regions: Continental": [
+      "Population distribution within a continent reflects both physical conditions and economic opportunities.",
+      "In Brazil, early coastal settlement encouraged port development. Later industrial growth around São Paulo attracted workers and supported expanding services.",
+      "The Amazon basin is more sparsely populated overall, yet Manaus is a major city. Regional averages can hide important exceptions."
+    ],
+    "Human: Population": [
+      "Population changes through births, deaths and migration. Natural increase counts births minus deaths, excluding migration.",
+      "Add net migration, the number arriving minus the number leaving, to natural increase to find total population change.",
+      "With 900 births, 600 deaths and net outward migration of 400, the population falls by 100 despite natural increase."
+    ],
+    "Economic: European Union": [
+      "The European Union influences regional development through its single market, farm policy and investment in infrastructure.",
+      "The Common Agricultural Policy supports farm incomes, while cohesion funding aims to narrow economic and social gaps between regions.",
+      "An improved road may help rural firms reach customers, but it can also draw shoppers towards a larger town."
+    ],
+    "Economic: Developing Economies": [
+      "Development includes health, education and living standards, not just the value of goods and services produced.",
+      "The Human Development Index combines life expectancy, expected and average years of schooling, and national income per person adjusted for purchasing power.",
+      "Two countries with similar incomes can have different scores if children in one spend longer in education."
+    ],
+    "Regional Geography": [
+      "A region is an area with a shared characteristic or a network of connections that distinguishes it from surrounding areas.",
+      "A formal region shares a feature such as climate. A functional region centres on flows such as travel to work.",
+      "Dublin’s commuter region crosses county boundaries because it follows people’s daily journeys rather than administrative borders."
+    ],
+    "Economic: Multinationals & Globalisation": [
+      "A multinational operates in more than one country. Globalisation links these locations through flows of goods, money, people and information.",
+      "Firms weigh labour skills, transport, taxes and market access when choosing where to locate each activity.",
+      "A software company may choose Dublin for skilled multilingual staff even if office rents are lower elsewhere."
+    ],
+    "Option: Global Interdependence": [
+      "Global interdependence means decisions or shocks in one country affect livelihoods and choices in others.",
+      "Follow a supply chain to see who supplies raw materials, who adds value through processing and who controls access to consumers.",
+      "A fall in world cocoa prices can cut farmers’ earnings without causing an equivalent fall in the price of chocolate."
+    ],
+    "Option: Culture & Identity": [
+      "Cultural identity can draw on language, religion, ancestry and shared traditions. Cultural boundaries need not follow political borders.",
+      "Migration can spread a language or custom beyond its original region, while schools and media can sustain it across generations.",
+      "The Basque cultural region extends across parts of Spain and France, cutting across an international boundary."
+    ],
+    "Elective: Human": [
+      "A settlement’s site is the ground it occupies. Its situation describes its position relative to routes, resources and other settlements.",
+      "Compare maps from different dates to see whether housing spread along roads, around stations or into gaps between older buildings.",
+      "A river crossing can encourage a market town to grow by bringing travellers and traders together."
+    ],
+    "Option: Atmosphere & Ocean": [
+      "The oceans store and redistribute heat, while winds transfer heat and moisture between the sea and the land.",
+      "The North Atlantic Drift carries warm water towards north-western Europe. Prevailing south-westerly winds bring mild maritime air to Ireland.",
+      "Coastal locations often have cooler summers and milder winters than inland places because water heats and cools more slowly than land."
+    ],
+    "Urban Land Uses": [
+      "Urban land uses compete for sites, with accessibility and the cost of land influencing which activities locate where.",
+      "Central shops can benefit from heavy footfall, while warehouses need large plots and convenient access for delivery vehicles.",
+      "A retail park beside a ring road trades city-centre pedestrian traffic for cheaper space, parking and easier car access."
+    ],
+    "Physical Geography": [
+      "Landforms reflect a balance between processes that raise or lower the crust and processes that wear down or build up the surface.",
+      "When an ice sheet melts, removal of its weight allows the depressed crust to rise slowly through isostatic rebound.",
+      "A raised beach marks a former shoreline now above sea level. Land uplift can explain it without a global sea-level fall."
+    ],
+    "Economic: Environmental Impact": [
+      "Economic activity can impose environmental costs on people who neither produce nor buy the goods involved.",
+      "Excess nutrients entering a lake can trigger rapid algal growth. As dead algae decompose, microorganisms use up dissolved oxygen.",
+      "Fish may die from oxygen shortage after a bloom. This sequence is called eutrophication, not simply poisoning by fertiliser."
+    ],
+    "Human: Urban Geography": [
+      "A town supplies goods and services to a surrounding area called its hinterland.",
+      "Threshold is the minimum number of customers needed to support a service. Range is the distance customers are willing to travel for it.",
+      "A specialist hospital generally draws patients from farther away than a local pharmacy draws customers, so it has a wider range."
+    ]
+  },
+  "History": {
+    "Retreat from Empire and the Aftermath": [
+      "Decolonisation transferred political authority from imperial powers to independent states, sometimes through negotiation and sometimes through prolonged war.",
+      "In Algeria, the FLN began an uprising in 1954. A large European settler population strongly opposed independence, complicating negotiations with France.",
+      "The Évian Accords brought a ceasefire in 1962. Independence followed, but migration continued to link Algeria and France."
+    ],
+    "Course II: Libya (Old Syllabus)": [
+      "Modern Libya united three regions with distinct histories: Tripolitania, Cyrenaica and Fezzan.",
+      "After Italy lost control during the Second World War, Britain administered Tripolitania and Cyrenaica while France administered Fezzan. The United Nations backed independence in 1949.",
+      "Idris became king of an independent federal Libya in 1951. The discovery of oil in 1959 came later."
+    ],
+    "Sovereignty and the Impact of Partition": [
+      "The 1921 Anglo-Irish Treaty offered dominion status rather than the independent republic sought by many nationalists.",
+      "Supporters saw scope for greater freedom. Opponents objected to the oath and the continuing constitutional link with the Crown. The split led to civil war.",
+      "Partition predated the Treaty: the Government of Ireland Act 1920 had already provided for separate northern and southern parliaments."
+    ],
+    "Course II: Modern History (Old Syllabus)": [
+      "Cultural nationalism promoted a distinct Irish identity through language, sport and literature, alongside campaigns for political change.",
+      "The GAA, founded in 1884, organised Irish games. The Gaelic League, founded in 1893, promoted the Irish language through classes and local branches.",
+      "These organisations built networks used by some revolutionaries, but cultural participation did not automatically imply support for armed rebellion."
+    ],
+    "Nation States and International Tensions": [
+      "After German unification in 1871, Bismarck sought to protect the new state by keeping France diplomatically isolated.",
+      "Germany’s later naval expansion threatened British maritime supremacy. Competition intensified after Britain launched HMS Dreadnought in 1906, making older battleships less competitive.",
+      "The naval race helps explain British distrust of Germany, but the immediate crisis of 1914 began in the Balkans."
+    ],
+    "Politics and Society in Northern Ireland": [
+      "The Northern Ireland civil rights movement challenged discrimination in housing, jobs and political representation during the 1960s.",
+      "Local election voting rights depended on property qualifications. Campaigners demanded one person, one vote and fairer allocation of council housing.",
+      "Television footage of police confronting marchers in Derry on 5 October 1968 brought the campaign to a much wider audience."
+    ],
+    "Ireland and the Union": [
+      "The Union moved Irish parliamentary representation to Westminster in 1801, but Catholics remained barred from taking seats there.",
+      "Daniel O’Connell’s Catholic Association used small subscriptions known as the Catholic rent to organise mass support for emancipation.",
+      "O’Connell won the 1828 Clare by-election before he could sit. Catholic Emancipation followed in 1829, but the Union remained."
+    ],
+    "Division and Realignment": [
+      "The Cold War divided post-war Europe into rival blocs despite the wartime alliance against Nazi Germany.",
+      "In June 1948 the Soviet Union blocked Western land and water access to West Berlin. The Western Allies supplied the city by air instead of forcing a land route.",
+      "The blockade ended in May 1949. The Berlin Wall was a separate crisis in 1961."
+    ],
+    "The United States and the World": [
+      "The American civil rights movement combined grassroots organisation, economic pressure and court challenges to confront racial segregation.",
+      "Rosa Parks’ arrest in December 1955 prompted Montgomery’s Black community to boycott city buses. Carpools helped sustain the protest for over a year.",
+      "The boycott put financial pressure on the bus system, while the Browder v. Gayle case secured the legal ruling against segregation."
+    ],
+    "Dictatorship and Democracy": [
+      "Interwar dictatorships weakened political opposition by combining legal changes with propaganda, intimidation and violence.",
+      "Hitler became chancellor by appointment in January 1933. The Reichstag Fire Decree suspended civil liberties, and the Enabling Act let his government legislate without parliamentary approval.",
+      "The Nazis never won an outright majority in a free national election. Appointment and dictatorship were separate stages."
+    ],
+    "Course I: Early Modern History (Old Syllabus)": [
+      "The Catholic Reformation addressed abuses within the Church while defending Catholic teachings challenged by Protestant reformers.",
+      "The Council of Trent met intermittently from 1545 to 1563. It upheld seven sacraments and called for seminaries to improve the education of priests.",
+      "Jesuit schools helped spread Catholic teaching. Reform of clerical training did not mean acceptance of Protestant doctrine."
+    ],
+    "Movements for Political and Social Reform": [
+      "Home Rule sought an Irish parliament for domestic affairs while Ireland remained within the United Kingdom.",
+      "Charles Stewart Parnell used disciplined parliamentary voting to make Irish support valuable when neither major British party held a secure majority.",
+      "Gladstone’s first Home Rule Bill failed in the Commons in 1886. The second passed the Commons in 1893 but failed in the Lords."
+    ],
+    "Nationalism and State Formation": [
+      "Nineteenth-century nationalists argued that people sharing a national identity should govern themselves. They disagreed over how to achieve this.",
+      "Mazzini promoted a united Italian republic, while Cavour used diplomacy and war to expand the influence of the Piedmontese monarchy.",
+      "Italy became a kingdom in 1861, but Venetia joined in 1866 and Rome in 1870. Unification happened in stages."
+    ],
+    "The Irish Diaspora": [
+      "The Irish diaspora includes emigrants and their descendants who maintained links with Ireland while building lives abroad.",
+      "Chain migration occurred when earlier emigrants sent money, information or accommodation offers that helped relatives follow them to the same destination.",
+      "Grosse Île was a quarantine station on the route to Quebec. Many Irish famine emigrants died there during the typhus crisis of 1847."
+    ],
+    "The Republic: Government, Society and Economy": [
+      "From the late 1950s, Irish governments shifted from protecting domestic industry behind tariffs towards attracting investment and increasing exports.",
+      "T. K. Whitaker’s Economic Development informed the 1958 Programme for Economic Expansion. Tax incentives encouraged firms to produce for overseas markets.",
+      "Joining the EEC in 1973 widened market access, but the move towards an open economy had begun well before membership."
+    ]
+  },
+  "History (Early Modern)": {
+    "Europe from Renaissance to Reformation": [
+      "Renaissance humanists studied classical languages and returned to early texts. This approach also encouraged closer examination of Christian scripture.",
+      "Erasmus published a Greek New Testament in 1516. Printing made it easier for scholars across Europe to compare texts and circulate arguments.",
+      "Erasmus criticised abuses but remained Catholic. Humanism and Protestantism overlapped without being the same movement."
+    ],
+    "Rebellion and Conquest in Elizabethan Ireland": [
+      "Elizabethan conquest aimed to extend English crown authority over territories where Gaelic lords exercised considerable independence.",
+      "During the Nine Years’ War, Hugh O’Neill and Hugh Roe O’Donnell sought Spanish support against English forces. A Spanish army landed at Kinsale in 1601.",
+      "Defeat at Kinsale weakened the alliance. O’Neill submitted at Mellifont in 1603, four years before the Flight of the Earls."
+    ],
+    "Reform and Reformation in Tudor Ireland": [
+      "Henry VIII sought to extend royal control in Ireland as well as replace papal authority over the Church.",
+      "Under surrender and regrant, Irish lords surrendered lands to the king and received them back under English law, often with English titles.",
+      "Murrough O’Brien became Earl of Thomond in 1543. Accepting a royal title did not necessarily mean embracing Protestant beliefs."
+    ],
+    "Kingdom v. Colony: The Struggle for Mastery in Ireland": [
+      "Seventeenth-century struggles over Irish land ownership became entangled with religious divisions and rival claims to political authority.",
+      "After the 1641 rebellion, Catholic leaders formed the Kilkenny Confederation. They organised armies and government while professing loyalty to Charles I.",
+      "Supporting the king did not mean accepting English parliamentary rule. Cromwell’s campaign from 1649 was followed by widespread confiscation of Catholic land."
+    ],
+    "Establishing a Colonial Ascendancy": [
+      "The Protestant Ascendancy rested on control of land, political office and institutions by a predominantly Church of Ireland elite.",
+      "William’s victory at the Boyne in 1690 weakened James II, but fighting continued until the Treaty of Limerick in 1691.",
+      "Later penal laws restricted Catholic landholding and education. The military settlement and the subsequent legal restrictions were distinct developments."
+    ],
+    "Colony versus Kingdom: Tensions in Mid-18th Century Ireland": [
+      "Ireland had its own parliament in the eighteenth century, but British authorities retained extensive control over legislation and government.",
+      "In the Money Bill dispute of 1753, Irish MPs challenged the claim that royal consent was needed before they could allocate surplus Irish revenue.",
+      "Defending the Irish Commons against British interference did not mean supporting democracy. Catholics remained excluded from parliamentary representation."
+    ],
+    "The End of the Irish Kingdom and the Establishment of the Union": [
+      "Legislative independence in 1782 gave the Irish Parliament greater freedom to make laws but left political power concentrated among Protestants.",
+      "The United Irishmen sought to unite Catholics, Protestants and Dissenters behind reform. Repression and hopes of French assistance encouraged a turn towards rebellion.",
+      "After the failure of the 1798 rising, the Acts of Union took effect in 1801, ending the separate Irish Parliament."
+    ],
+    "Religion and Power: Politics in the Later 16th Century": [
+      "Religious conflict in sixteenth-century France involved rivalry between noble families as well as divisions between Catholics and Protestant Huguenots.",
+      "Henry of Navarre became Henry IV in 1589. His conversion to Catholicism in 1593 helped him win acceptance in a largely Catholic kingdom.",
+      "The Edict of Nantes in 1598 granted Huguenots limited rights of worship, not complete religious equality."
+    ],
+    "The Eclipse of Old Europe": [
+      "The Thirty Years’ War began with conflict over religion and authority in Bohemia but grew into a wider struggle for European power.",
+      "Catholic France entered the war openly against the Catholic Habsburgs in 1635 because it feared their dominance in Europe.",
+      "The Peace of Westphalia ended the Thirty Years’ War in 1648, but France and Spain continued fighting until 1659."
+    ],
+    "Europe in the Age of Louis XIV": [
+      "Louis XIV promoted absolutism, the idea that supreme political authority rested with the monarch rather than representative assemblies.",
+      "At Versailles, access to royal favour encouraged nobles to compete for the king’s attention. In the provinces, royal officials called intendants supervised administration.",
+      "Absolute authority did not mean unlimited resources. War costs and tax privileges placed lasting strains on royal finances."
+    ],
+    "Establishing Empires": [
+      "European overseas empires linked trade, military power and colonial rule. Mercantilist governments tried to direct colonial wealth towards the home country.",
+      "Atlantic plantations relied on the forced labour of enslaved Africans to produce commodities such as sugar for European markets.",
+      "The Middle Passage was the forced Atlantic crossing from Africa to the Americas, not the name for the whole trading system."
+    ],
+    "Empires in Revolution": [
+      "The French Revolution challenged inherited privilege and the claim that royal authority came from God.",
+      "In 1789 the Third Estate declared itself the National Assembly, asserting that political authority came from the nation. The August decrees attacked feudal privileges.",
+      "France did not become a republic in 1789. A constitutional monarchy came first, followed by the abolition of monarchy in 1792."
+    ]
+  },
+  "Politics and Society": {
+    "1 – Power and Decision-Making at National and European Level": [
+      "Ireland’s Oireachtas consists of the President, Dáil Éireann and Seanad Éireann. The Government needs the support of the Dáil to remain in office.",
+      "Under the EU’s ordinary legislative procedure, the European Commission proposes laws and the European Parliament and Council of the EU jointly adopt them.",
+      "The European Council sets broad political priorities. It is not the Council of ministers that votes on legislation."
+    ],
+    "2 – Effectively Contributing to Communities": [
+      "Community participation means influencing decisions or taking action on a shared concern, not simply attending meetings.",
+      "Identify who has the power to act, gather evidence from affected people and agree on a measurable change before choosing a campaign tactic.",
+      "For a safer school crossing, presenting pedestrian counts to the local council targets the decision-maker. Petition signatures measure support, not improved safety."
+    ],
+    "3 – Human Rights and Responsibilities in Ireland": [
+      "Discrimination can be direct, through less favourable treatment, or indirect, when an apparently neutral rule puts a protected group at a particular disadvantage.",
+      "Irish employment equality law covers recruitment and working conditions. The Equal Status Acts cover areas including access to goods and services.",
+      "An unnecessary minimum height for an office job could indirectly discriminate against women even if all applicants face the same rule."
+    ],
+    "4 – Sustainable Development": [
+      "Sustainable development meets present needs without undermining future generations’ ability to meet theirs. It connects environmental protection, economic security and social fairness.",
+      "A just transition considers who bears the costs of moving away from fossil fuels and how affected communities can share the benefits.",
+      "Closing a peat-fired station reduces emissions, but retraining and alternative local jobs also matter to workers."
+    ],
+    "3 – Human Rights and Responsibilities in Europe and the Wider World": [
+      "Human rights belong to everyone. Countries that ratify human rights treaties accept legal duties towards people under their jurisdiction.",
+      "The European Court of Human Rights in Strasbourg hears complaints under the European Convention after applicants have generally exhausted effective domestic remedies.",
+      "The court belongs to the Council of Europe system, not the EU. The EU’s Court of Justice sits in Luxembourg."
+    ],
+    "Key Thinkers": [
+      "Political thinkers disagree about what makes a society fair. Equal resources, individual freedom and real opportunities can lead to different judgements.",
+      "Martha Nussbaum’s capabilities approach asks what people are actually able to do and be. Robert Nozick stresses whether property was acquired and transferred justly.",
+      "Identical travel vouchers offer unequal practical freedom if one recipient cannot board an inaccessible bus."
+    ],
+    "2 – Rights and Responsibilities in Communication with Others": [
+      "Media framing influences how audiences interpret an issue through the facts, voices and images a report highlights.",
+      "Compare headlines about the same event, identify whose perspective leads each account and check factual claims against the original evidence.",
+      "A protest described through traffic delays looks different from one described through residents’ concerns. Both accounts may be accurate but incomplete."
+    ],
+    "4 – Globalisation and Identity": [
+      "Globalisation increases contact across borders through migration, trade and communication. Identity can combine local, national and international attachments.",
+      "Cultural homogenisation means practices become more alike. Hybridisation occurs when people combine influences to create new forms of expression.",
+      "An Irish-language rap performance uses a globally shared musical form to express a distinct local identity rather than simply replacing it."
+    ],
+    "1 – Power and Decision-Making in the School": [
+      "Power in school includes deciding what happens, which issues reach the agenda and whose views are taken seriously.",
+      "Distinguish consultation, where students give opinions, from shared decision-making, where they have a defined role in choosing the outcome.",
+      "A student council may vote on uniform colours but have no power to question the uniform rule itself. Control of the agenda matters."
+    ],
+    "Data-Based Questions": [
+      "A sample is the group studied, while the population is the wider group researchers want to understand.",
+      "Check who was invited, who responded and how questions were phrased before treating survey results as representative. A large sample can still be biased.",
+      "An online poll about poor internet access may miss households without a connection, understating the very problem it measures."
+    ]
+  },
+  "Religious Education": {
+    "A – The Search for Meaning & Values": [
+      "Questions about meaning ask what makes life worthwhile. Religious and non-religious traditions offer different grounds for values and purpose.",
+      "Socrates tested beliefs through questioning. He asked for a definition, examined its implications and used counterexamples to expose contradictions.",
+      "If courage means never feeling fear, what about someone who feels afraid but still rescues another person? The example challenges the definition."
+    ],
+    "B – Christianity": [
+      "In Jesus’ teaching, the Kingdom of God means God’s reign, already visible in acts of healing and reconciliation yet still awaiting fulfilment.",
+      "Parables use familiar situations and unexpected turns to challenge assumptions about how people should live towards one another.",
+      "In the Good Samaritan, the outsider helps the wounded traveller. Being a neighbour is shown through mercy rather than group membership."
+    ],
+    "C – World Religions": [
+      "Religious traditions express beliefs through shared practices as well as sacred texts. A community meal can make an ethical teaching visible.",
+      "In Sikhism, langar is a free communal meal offered at the gurdwara. Volunteers prepare and serve food as an expression of selfless service, or seva.",
+      "Eating together regardless of wealth or social background puts the principle of equality into practice."
+    ],
+    "D – Moral Decision Making": [
+      "Conscience is a person’s considered judgement about what is morally right or wrong, rather than simply an emotional reaction.",
+      "A duty-based approach asks what obligation applies. A consequentialist approach compares the likely effects of the available choices on everyone involved.",
+      "Keeping a promise of secrecy may conflict with preventing serious harm. Identifying both duties explains why the decision is difficult."
+    ],
+    "E – Religion & Gender": [
+      "Gender can shape access to religious leadership, the interpretation of sacred texts and the language communities use about God.",
+      "Distinguish formal authority, such as holding an ordained office, from influence through teaching, scholarship, community organisation or spiritual example.",
+      "Catherine of Siena advised popes and was later named a Doctor of the Church, although she was never ordained a priest."
+    ],
+    "F – Issues of Justice & Peace": [
+      "Negative peace means the absence of direct violence. Positive peace also requires fair relationships and institutions that address underlying injustice.",
+      "Religious nonviolence can involve active resistance. Martin Luther King Jr drew on Christian love of neighbour to oppose segregation through organised protest.",
+      "A ceasefire can stop fighting without resolving discrimination over housing or employment. It establishes negative peace but may leave deeper conflict intact."
+    ],
+    "G – Worship, Prayer & Ritual": [
+      "A ritual is a patterned action that expresses shared meaning. Prayer can involve words, song, silence or contemplation.",
+      "In a rite of passage, participants may leave an old status, pass through a transitional stage and enter a community in a new role.",
+      "In Christian baptism, water symbolises cleansing and new life. Welcoming the newly baptised expresses membership of the Christian community."
+    ],
+    "I – Religion: The Irish Experience": [
+      "Christianity developed in Ireland through several missionary contacts and the growth of monasteries that became centres of learning, worship and craftsmanship.",
+      "Monastic communities copied manuscripts and maintained links across the sea. Irish missionaries also founded communities outside Ireland.",
+      "Columba founded Iona in 563. Its location off Scotland’s west coast illustrates how early Irish Christianity spread through maritime connections."
+    ],
+    "H – The Bible": [
+      "The Bible is a collection of writings in different genres, including poetry, law, parable and narrative. Genre shapes how a passage communicates meaning.",
+      "Redaction criticism compares parallel accounts to explore how a Gospel writer selected, arranged or adapted material for a particular audience.",
+      "Matthew places the Beatitudes on a mountain, while Luke describes a level place. The different settings invite questions about each writer’s emphasis."
+    ],
+    "J – Religion & Science": [
+      "Science tests explanations of natural processes against evidence. Theology explores questions about God, meaning and the interpretation of religious traditions.",
+      "Evolution explains changes in populations over generations. A theological reading of Genesis may focus on dependence on God and human responsibility for creation.",
+      "Conflict arises if a creation narrative is treated as a competing scientific timetable. Many religious believers accept evolutionary science."
+    ]
+  }
+}

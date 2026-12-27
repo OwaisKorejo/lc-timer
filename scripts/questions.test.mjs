@@ -382,3 +382,34 @@ test("independent maths parts remain separate, nested parts share context", () =
     biology.some((q) => q.ref === "Q11 (b), Q11 (c)" && q.parts.length === 10),
   );
 });
+
+import { readNotes } from "./notes.mjs";
+import { deferredQuestions } from "./deferred.mjs";
+
+test("each practice topic has three distinct revision points and no orphan notes", () => {
+  const notes = readNotes();
+  const deferred = Map.groupBy(deferredQuestions(), (q) => q.subject);
+  for (const [subject, rows] of Map.groupBy(questions, (q) => q.subject)) {
+    const cards = practiceQuestions(rows, context, inserts);
+    cards.push(...(deferred.get(subject) ?? []));
+    const topics = notes.get(subject);
+    assert.ok(topics, subject);
+    assert.deepEqual(
+      new Set(Object.keys(topics)),
+      new Set(cards.map((q) => q.section)),
+      subject,
+    );
+    for (const [section, points] of Object.entries(topics)) {
+      const label = subject + ": " + section;
+      assert.ok(Array.isArray(points), label);
+      assert.equal(points.length, 3, label);
+      assert.equal(new Set(points).size, 3, label);
+      assert.ok(
+        points.every((p) => typeof p === "string" && p.trim()),
+        label,
+      );
+    }
+    notes.delete(subject);
+  }
+  assert.equal(notes.size, 0);
+});
