@@ -134,3 +134,13 @@ test("every question and answer has a source image with valid crop bounds", () =
   }
   assert.equal(Object.keys(regions).length, questions.length);
 });
+
+test("both 2009 Link Modules schemes appear under Common level", () => {
+  const files = new Map(archive["Link Modules"]);
+  for (const language of ["EV", "IV"]) {
+    assert.equal(
+      files.get(`markingschemes/2009/LC462ALP000${language}.pdf`),
+      `Common Level (${language})`,
+    );
+  }
+});
