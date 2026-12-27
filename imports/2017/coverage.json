@@ -1,0 +1,2203 @@
+{
+  "year": 2017,
+  "entries": 5640,
+  "images": 1967,
+  "subjects": 49,
+  "papers": 115,
+  "notes": [
+    "New entries only. Existing 15 Agricultural Economics Higher Level Part 1 entries retained separately; completeness takes these into account. Images count excludes existing pages.",
+    "Exam Finder archive; SEC documents from https://exam-papers.stikleaf.com/{folder}/2017/lc/{numeric subject code}/{filename} or ash12321/exam-papers. Page numbers count PDF pages from the cover.",
+    "English versions used where available; Irish subject uses Irish originals. Some linked prompts are grouped, and extended responses are model examples or outlines. Aural references use printed questions and marking guidance, not recordings.",
+    "Mathematics Higher Paper 1 Q4(a): the inequality and daily readings give day 13 rather than the inconsistent final line in the scheme.",
+    "Landscape drawings and tabular rubrics displayed upright where necessary; PDF page numbering preserved.",
+    "Bulgarian essay option 2 uses the question paper prompt with the general rubric because the scheme leaves the prompt blank.",
+    "Danish LC038AP000EV.pdf is Higher per cover despite the missing level in the archive. Common Engineering and Construction practicals cite the shared sections in the Higher schemes (p25 and pp39–41 respectively).",
+    "Agricultural Economics Higher Part 2 Q3(c)(ii): debt exceeds equity, not total assets. The worked answer identifies the inconsistency in the scheme."
+  ],
+  "files": {
+    "exampapers/2017/LC032ALP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (EV)",
+      "entries": 51,
+      "status": "complete"
+    },
+    "exampapers/2017/LC032ALP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC032GLP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (EV)",
+      "entries": 46,
+      "status": "complete"
+    },
+    "exampapers/2017/LC032GLP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC032ALP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (EV)",
+      "entries": 51,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC032ALP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC032GLP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (EV)",
+      "entries": 46,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC032GLP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC026ALP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (EV)",
+      "entries": 36,
+      "status": "complete"
+    },
+    "exampapers/2017/LC026ALP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC026GLP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 59,
+      "status": "complete"
+    },
+    "exampapers/2017/LC026GLP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC026ALP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (EV)",
+      "entries": 36,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC026ALP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC026GLP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 59,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC026GLP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC024ALP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (EV)",
+      "entries": 77,
+      "status": "complete"
+    },
+    "exampapers/2017/LC024ALP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC024GLP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (EV)",
+      "entries": 102,
+      "status": "complete"
+    },
+    "exampapers/2017/LC024GLP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC024ALP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (EV)",
+      "entries": 77,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC024ALP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC024GLP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (EV)",
+      "entries": 102,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC024GLP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC007ALP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "status": "complete"
+    },
+    "exampapers/2017/LC007ALP000IV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC007GLP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Ordinary Level (EV)",
+      "entries": 0,
+      "status": "Q1 A–D, Q2 (i) and (ii)(a–f), Q3 A and B all options omitted: no Ordinary Level scheme listed; the 2017 Ancient Greek Higher scheme only covers the Higher paper."
+    },
+    "exampapers/2017/LC007GLP000IV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC007ALP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "status": "cited"
+    },
+    "exampapers/2017/LC020ALP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 38,
+      "status": "complete"
+    },
+    "exampapers/2017/LC020ALP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC020GLP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 44,
+      "status": "complete"
+    },
+    "exampapers/2017/LC020GLP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC020ALP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 38,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC020ALP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC020GLP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 44,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC020GLP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC059ALP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Higher Level (EV)",
+      "entries": 39,
+      "status": "complete"
+    },
+    "exampapers/2017/LC059GLP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Ordinary Level (EV)",
+      "entries": 39,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC059ALP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Higher Level (EV)",
+      "entries": 39,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC059GLP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Ordinary Level (EV)",
+      "entries": 39,
+      "status": "cited"
+    },
+    "exampapers/2017/LC014ALP009EV.pdf": {
+      "subject": "Art",
+      "label": "Imaginative Composition / Higher Level (EV)",
+      "entries": 15,
+      "status": "complete"
+    },
+    "exampapers/2017/LC014ALP009IV.pdf": {
+      "subject": "Art",
+      "label": "Imaginative Composition / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC014ALP010EV.pdf": {
+      "subject": "Art",
+      "label": "Design / Higher Level (EV)",
+      "entries": 33,
+      "status": "complete"
+    },
+    "exampapers/2017/LC014ALP010IV.pdf": {
+      "subject": "Art",
+      "label": "Design / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC014ALP011EV.pdf": {
+      "subject": "Art",
+      "label": "Craftwork / Higher Level (EV)",
+      "entries": 41,
+      "status": "complete"
+    },
+    "exampapers/2017/LC014ALP011IV.pdf": {
+      "subject": "Art",
+      "label": "Craftwork / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC014ALP012EV.pdf": {
+      "subject": "Art",
+      "label": "Life Sketching / Higher Level (EV)",
+      "entries": 2,
+      "status": "complete"
+    },
+    "exampapers/2017/LC014ALP012IV.pdf": {
+      "subject": "Art",
+      "label": "Life Sketching / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC014ALP013EV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Higher Level (EV)",
+      "entries": 41,
+      "status": "complete"
+    },
+    "exampapers/2017/LC014ALP013IV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC014ALPC00EV.pdf": {
+      "subject": "Art",
+      "label": "Source Paper / Higher Level (EV)",
+      "entries": 0,
+      "status": "Illustration sheet only, no standalone questions. Used for History and Appreciation."
+    },
+    "exampapers/2017/LC014ALPC00IV.pdf": {
+      "subject": "Art",
+      "label": "Source Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC014GLP009EV.pdf": {
+      "subject": "Art",
+      "label": "Imaginative Composition / Ordinary Level (EV)",
+      "entries": 15,
+      "status": "complete"
+    },
+    "exampapers/2017/LC014GLP009IV.pdf": {
+      "subject": "Art",
+      "label": "Imaginative Composition / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC014GLP010EV.pdf": {
+      "subject": "Art",
+      "label": "Design / Ordinary Level (EV)",
+      "entries": 33,
+      "status": "complete"
+    },
+    "exampapers/2017/LC014GLP010IV.pdf": {
+      "subject": "Art",
+      "label": "Design / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC014GLP011EV.pdf": {
+      "subject": "Art",
+      "label": "Craftwork / Ordinary Level (EV)",
+      "entries": 41,
+      "status": "complete"
+    },
+    "exampapers/2017/LC014GLP011IV.pdf": {
+      "subject": "Art",
+      "label": "Craftwork / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC014GLP012EV.pdf": {
+      "subject": "Art",
+      "label": "Life Sketching / Ordinary Level (EV)",
+      "entries": 2,
+      "status": "complete"
+    },
+    "exampapers/2017/LC014GLP012IV.pdf": {
+      "subject": "Art",
+      "label": "Life Sketching / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC014GLP013EV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Ordinary Level (EV)",
+      "entries": 49,
+      "status": "complete"
+    },
+    "exampapers/2017/LC014GLP013IV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC014GLPC00EV.pdf": {
+      "subject": "Art",
+      "label": "Source Paper / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "Illustration sheet only, no standalone questions. Used for History and Appreciation."
+    },
+    "exampapers/2017/LC014GLPC00IV.pdf": {
+      "subject": "Art",
+      "label": "Source Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC014ALP000EV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (EV)",
+      "entries": 132,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC014ALP000IV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC014GLP000EV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (EV)",
+      "entries": 140,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC014GLP000IV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC025ALP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (EV)",
+      "entries": 138,
+      "status": "complete"
+    },
+    "exampapers/2017/LC025ALP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC025GLP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (EV)",
+      "entries": 155,
+      "status": "complete"
+    },
+    "exampapers/2017/LC025GLP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC025ALP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (EV)",
+      "entries": 138,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC025ALP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC025GLP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (EV)",
+      "entries": 155,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC025GLP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC559ALP000EV.pdf": {
+      "subject": "Bulgarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC559ALP000EV.pdf": {
+      "subject": "Bulgarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC033ALP000EV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (EV)",
+      "entries": 55,
+      "status": "complete"
+    },
+    "exampapers/2017/LC033ALP000IV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC033GLP000EV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (EV)",
+      "entries": 80,
+      "status": "complete"
+    },
+    "exampapers/2017/LC033GLP000IV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC033ALP000EV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (EV)",
+      "entries": 55,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC033ALP000IV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC033GLP000EV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (EV)",
+      "entries": 80,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC033GLP000IV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC022ALP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 85,
+      "status": "Q2–3 excluded: shared pages with hazardous ethyne preparation and sulfur dioxide evolution experiments (paper pp3–4; scheme pp7–10)."
+    },
+    "exampapers/2017/LC022ALP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC022GLP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 86,
+      "status": "Q1 omitted (ethyne ignition test on shared paper p2 and scheme p5); Q7 omitted (unsafe flame-test alternative on scheme p11)."
+    },
+    "exampapers/2017/LC022GLP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC022ALP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 85,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC022ALP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC022GLP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 86,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC022GLP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC008ALP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (EV)",
+      "entries": 89,
+      "status": "complete"
+    },
+    "exampapers/2017/LC008ALP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC008ALP004EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Higher Level (EV)",
+      "entries": 0,
+      "status": "Paper X illustration supplement only; no independent questions. Linked by photograph letters in Topics 8 and 10 of the corresponding main paper."
+    },
+    "exampapers/2017/LC008ALP004IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC008GLP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 104,
+      "status": "complete"
+    },
+    "exampapers/2017/LC008GLP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC008GLP004EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "Paper X illustration supplement only; no independent questions. Linked by photograph letters in Topics 8 and 10 of the corresponding main paper."
+    },
+    "exampapers/2017/LC008GLP004IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC008ALP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (EV)",
+      "entries": 89,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC008ALP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC008GLP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 104,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC008GLP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC029ALP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (EV)",
+      "entries": 40,
+      "status": "complete"
+    },
+    "exampapers/2017/LC029ALP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC029CLP018EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Practical Paper / Common Level (EV)",
+      "entries": 12,
+      "status": "complete"
+    },
+    "exampapers/2017/LC029CLP018IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Practical Paper / Common Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC029GLP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 31,
+      "status": "complete"
+    },
+    "exampapers/2017/LC029GLP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC029ALP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (EV)",
+      "entries": 52,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC029ALP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC029GLP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 31,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC029GLP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC567ALP000EV.pdf": {
+      "subject": "Croatian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC567ALP000EV.pdf": {
+      "subject": "Croatian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC547ALP000EV.pdf": {
+      "subject": "Czech",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC547ALP000EV.pdf": {
+      "subject": "Czech",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC038AP000EV.pdf": {
+      "subject": "Danish",
+      "label": "/ (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC038ALP000EV.pdf": {
+      "subject": "Danish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC562ALP014EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Higher Level (EV)",
+      "entries": 9,
+      "status": "complete"
+    },
+    "exampapers/2017/LC562ALP014IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC562ALP015EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B / Higher Level (EV)",
+      "entries": 27,
+      "status": "complete"
+    },
+    "exampapers/2017/LC562ALP015IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC562GLP014EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Ordinary Level (EV)",
+      "entries": 6,
+      "status": "complete"
+    },
+    "exampapers/2017/LC562GLP014IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC562GLP015EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B / Ordinary Level (EV)",
+      "entries": 23,
+      "status": "complete"
+    },
+    "exampapers/2017/LC562GLP015IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC562ALP000EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Higher Level (EV)",
+      "entries": 36,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC562ALP000IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC562GLP000EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Ordinary Level (EV)",
+      "entries": 29,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC562GLP000IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC017ALP000EV.pdf": {
+      "subject": "Dutch",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC017ALP000EV.pdf": {
+      "subject": "Dutch",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC034ALP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (EV)",
+      "entries": 71,
+      "status": "complete"
+    },
+    "exampapers/2017/LC034ALP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC034GLP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 75,
+      "status": "complete"
+    },
+    "exampapers/2017/LC034GLP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC034ALP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (EV)",
+      "entries": 71,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC034ALP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC034GLP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 75,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC034GLP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC027ALP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (EV)",
+      "entries": 94,
+      "status": "complete"
+    },
+    "exampapers/2017/LC027ALP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC027CLP018EV.pdf": {
+      "subject": "Engineering",
+      "label": "Practical Paper / Common Level (EV)",
+      "entries": 10,
+      "status": "complete"
+    },
+    "exampapers/2017/LC027CLP018IV.pdf": {
+      "subject": "Engineering",
+      "label": "Practical Paper / Common Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC027GLP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (EV)",
+      "entries": 89,
+      "status": "complete"
+    },
+    "exampapers/2017/LC027GLP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC027ALP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (EV)",
+      "entries": 104,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC027ALP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC027GLP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (EV)",
+      "entries": 89,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC027GLP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC002ALP100EV.pdf": {
+      "subject": "English",
+      "label": "Paper One / Higher Level (EV)",
+      "entries": 19,
+      "status": "complete"
+    },
+    "exampapers/2017/LC002ALP200EV.pdf": {
+      "subject": "English",
+      "label": "Paper Two / Higher Level (EV)",
+      "entries": 23,
+      "status": "complete"
+    },
+    "exampapers/2017/LC002GLP100EV.pdf": {
+      "subject": "English",
+      "label": "Paper One / Ordinary Level (EV)",
+      "entries": 22,
+      "status": "complete"
+    },
+    "exampapers/2017/LC002GLP200EV.pdf": {
+      "subject": "English",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "entries": 92,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC002ALP000EV.pdf": {
+      "subject": "English",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC002GLP000EV.pdf": {
+      "subject": "English",
+      "label": "Ordinary Level (EV)",
+      "entries": 114,
+      "status": "cited"
+    },
+    "exampapers/2017/LC552ALP000EV.pdf": {
+      "subject": "Estonian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC552ALP000EV.pdf": {
+      "subject": "Estonian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC049ALP000EV.pdf": {
+      "subject": "Finnish",
+      "label": "Higher Level (EV)",
+      "entries": 0,
+      "status": "No matching import."
+    },
+    "exampapers/2017/LC010ALP000EV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (EV)",
+      "entries": 32,
+      "status": "complete"
+    },
+    "exampapers/2017/LC010ALP000IV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC010ALPA00EV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 28,
+      "status": "complete"
+    },
+    "exampapers/2017/LC010ALPA00IV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC010GLP000EV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (EV)",
+      "entries": 73,
+      "status": "complete"
+    },
+    "exampapers/2017/LC010GLP000IV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC010GLPA00EV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 20,
+      "status": "complete"
+    },
+    "exampapers/2017/LC010GLPA00IV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC010ALP000EV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (EV)",
+      "entries": 60,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC010ALP000IV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC010GLP000EV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (EV)",
+      "entries": 93,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC010GLP000IV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC005ALP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (EV)",
+      "entries": 131,
+      "status": "complete"
+    },
+    "exampapers/2017/LC005ALP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC005CLP003EV.pdf": {
+      "subject": "Geography",
+      "label": "Map / Common Level (EV)",
+      "entries": 0,
+      "status": "OS map only; supporting insert, no separate questions or marking scheme."
+    },
+    "exampapers/2017/LC005CLP004EV.pdf": {
+      "subject": "Geography",
+      "label": "Picture/Illustration / Common Level (EV)",
+      "entries": 0,
+      "status": "aerial photograph only; supporting insert, no separate questions or marking scheme."
+    },
+    "exampapers/2017/LC005CLPC00EV.pdf": {
+      "subject": "Geography",
+      "label": "Source Paper / Common Level (EV)",
+      "entries": 0,
+      "status": "OS legend only; supporting insert, no separate questions or marking scheme."
+    },
+    "exampapers/2017/LC005GLP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (EV)",
+      "entries": 133,
+      "status": "complete"
+    },
+    "exampapers/2017/LC005GLP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC005ALP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (EV)",
+      "entries": 131,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC005ALP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC005GLP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (EV)",
+      "entries": 133,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC005GLP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC011ALP000EV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (EV)",
+      "entries": 57,
+      "status": "complete"
+    },
+    "exampapers/2017/LC011ALPA00EV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 25,
+      "status": "complete"
+    },
+    "exampapers/2017/LC011GLP000EV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (EV)",
+      "entries": 82,
+      "status": "complete"
+    },
+    "exampapers/2017/LC011GLPA00EV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 25,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC011ALP000EV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (EV)",
+      "entries": 82,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC011ALP000IV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC011GLP000EV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (EV)",
+      "entries": 107,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC011GLP000IV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC009ALP000EV.pdf": {
+      "subject": "Hebrew Studies",
+      "label": "Higher Level (EV)",
+      "entries": 0,
+      "status": "No matching import."
+    },
+    "exampapers/2017/LC004ALP000EV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (EV)",
+      "entries": 76,
+      "status": "complete"
+    },
+    "exampapers/2017/LC004ALP000IV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC004GLP000EV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (EV)",
+      "entries": 167,
+      "status": "complete"
+    },
+    "exampapers/2017/LC004GLP000IV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC004ALP000EV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (EV)",
+      "entries": 156,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC004ALP000IV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC004GLP000EV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (EV)",
+      "entries": 325,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC004GLP000IV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC096ALP000EV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Higher Level (EV)",
+      "entries": 80,
+      "status": "complete"
+    },
+    "exampapers/2017/LC096ALP000IV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC096GLP000EV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Ordinary Level (EV)",
+      "entries": 158,
+      "status": "complete"
+    },
+    "exampapers/2017/LC096GLP000IV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC098ALP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (EV)",
+      "entries": 48,
+      "status": "complete"
+    },
+    "exampapers/2017/LC098ALP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC098GLP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (EV)",
+      "entries": 52,
+      "status": "complete"
+    },
+    "exampapers/2017/LC098GLP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC098ALP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (EV)",
+      "entries": 48,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC098ALP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC098GLP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (EV)",
+      "entries": 52,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC098GLP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC551ALP000EV.pdf": {
+      "subject": "Hungarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC551ALP000EV.pdf": {
+      "subject": "Hungarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC001ALP100IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper One / Higher Level (IV)",
+      "entries": 37,
+      "status": "complete"
+    },
+    "exampapers/2017/LC001ALP200IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper Two / Higher Level (IV)",
+      "entries": 49,
+      "status": "Q4E Cosaint Sonraí: scheme gives no episode details; unable to verify the Hilliard and Leanóra incidents."
+    },
+    "exampapers/2017/LC001BLP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Foundation Level (IV)",
+      "entries": 58,
+      "status": "complete"
+    },
+    "exampapers/2017/LC001GLP100IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper One / Ordinary Level (IV)",
+      "entries": 29,
+      "status": "complete"
+    },
+    "exampapers/2017/LC001GLP200IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "entries": 49,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC001ALP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Higher Level (IV)",
+      "entries": 86,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC001BLP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Foundation Level (IV)",
+      "entries": 58,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC001GLP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Ordinary Level (IV)",
+      "entries": 78,
+      "status": "cited"
+    },
+    "exampapers/2017/LC013ALP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (EV)",
+      "entries": 65,
+      "status": "B2 B 1(a) omitted: paper p. 8 includes a detailed hazardous bird-trapping passage. Do not render this page. Other B2 B questions cite p. 9."
+    },
+    "exampapers/2017/LC013ALP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC013ALPA00EV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 36,
+      "status": "complete"
+    },
+    "exampapers/2017/LC013GLP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (EV)",
+      "entries": 97,
+      "status": "complete"
+    },
+    "exampapers/2017/LC013GLP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC013GLPA00EV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 26,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC013ALP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (EV)",
+      "entries": 101,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC013ALP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC013GLP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (EV)",
+      "entries": 123,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC013GLP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC058ALP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (EV)",
+      "entries": 86,
+      "status": "complete"
+    },
+    "exampapers/2017/LC058ALP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC058ALPA00EV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 33,
+      "status": "complete"
+    },
+    "exampapers/2017/LC058GLP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (EV)",
+      "entries": 73,
+      "status": "complete"
+    },
+    "exampapers/2017/LC058GLP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC058GLPA00EV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 27,
+      "status": "complete"
+    },
+    "exampapers/2017/LC058GLPA00IV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC058ALP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (EV)",
+      "entries": 119,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC058ALP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC058GLP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (EV)",
+      "entries": 100,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC058GLP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC006ALP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (EV)",
+      "entries": 54,
+      "status": "complete"
+    },
+    "exampapers/2017/LC006ALP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC006GLP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (EV)",
+      "entries": 53,
+      "status": "complete"
+    },
+    "exampapers/2017/LC006GLP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC006ALP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (EV)",
+      "entries": 54,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC006ALP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC006GLP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (EV)",
+      "entries": 53,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC006GLP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC549ALP000EV.pdf": {
+      "subject": "Latvian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC549ALP000EV.pdf": {
+      "subject": "Latvian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC462CLPO00EV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (EV)",
+      "entries": 38,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC462CLP000EV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (EV)",
+      "entries": 38,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC462CLP000IV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC550ALP000EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC550ALP000EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC003ALP100EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Higher Level (EV)",
+      "entries": 33,
+      "status": "complete"
+    },
+    "exampapers/2017/LC003ALP100IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC003ALP200EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Higher Level (EV)",
+      "entries": 37,
+      "status": "complete"
+    },
+    "exampapers/2017/LC003ALP200IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC003BLP100EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Foundation Level (EV)",
+      "entries": 44,
+      "status": "complete"
+    },
+    "exampapers/2017/LC003BLP100IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Foundation Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC003GLP100EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Ordinary Level (EV)",
+      "entries": 35,
+      "status": "complete"
+    },
+    "exampapers/2017/LC003GLP100IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC003GLP200EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "entries": 44,
+      "status": "complete"
+    },
+    "exampapers/2017/LC003GLP200IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC003ALP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 70,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC003ALP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC003BLP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Foundation Level (EV)",
+      "entries": 44,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC003BLP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Foundation Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC003GLP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 79,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC003GLP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC019ALP000EV.pdf": {
+      "subject": "Modern Greek",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC019ALP000EV.pdf": {
+      "subject": "Modern Greek",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC067ALP006EV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Higher Level (EV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "exampapers/2017/LC067ALP006IV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Higher Level (IV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "exampapers/2017/LC067ALP007EV.pdf": {
+      "subject": "Music",
+      "label": "Elective / Higher Level (EV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "exampapers/2017/LC067ALP007IV.pdf": {
+      "subject": "Music",
+      "label": "Elective / Higher Level (IV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "exampapers/2017/LC067ALP008EV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Higher Level (EV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "exampapers/2017/LC067ALP008IV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Higher Level (IV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "exampapers/2017/LC067GLP006EV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "exampapers/2017/LC067GLP006IV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "exampapers/2017/LC067GLP008EV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "exampapers/2017/LC067GLP008IV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "markingschemes/2017/LC067ALP000EV.pdf": {
+      "subject": "Music",
+      "label": "Higher Level (EV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "markingschemes/2017/LC067ALP000IV.pdf": {
+      "subject": "Music",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "markingschemes/2017/LC067GLP000EV.pdf": {
+      "subject": "Music",
+      "label": "Ordinary Level (EV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "markingschemes/2017/LC067GLP000IV.pdf": {
+      "subject": "Music",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Excluded: scores and listening material; no music reconstructed or score pages imported."
+    },
+    "exampapers/2017/LC021ALP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (EV)",
+      "entries": 112,
+      "status": "complete"
+    },
+    "exampapers/2017/LC021ALP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC021GLP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (EV)",
+      "entries": 99,
+      "status": "complete"
+    },
+    "exampapers/2017/LC021GLP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC021ALP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (EV)",
+      "entries": 112,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC021ALP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC021GLP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (EV)",
+      "entries": 99,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC021GLP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC023ALP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 112,
+      "status": "Q10–11 omitted: shared paper p10 includes hazardous molten chloride electrolysis setup; schemes pp26–29 excluded."
+    },
+    "exampapers/2017/LC023ALP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC023GLP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 96,
+      "status": "complete"
+    },
+    "exampapers/2017/LC023GLP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC023ALP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 112,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC023ALP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC023GLP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 96,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC023GLP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC548ALP000EV.pdf": {
+      "subject": "Polish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC548ALP000EV.pdf": {
+      "subject": "Polish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC018ALP000EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC018ALP000EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC223ALP000EV.pdf": {
+      "subject": "Religious Education",
+      "label": "Higher Level (EV)",
+      "entries": 21,
+      "status": "complete"
+    },
+    "exampapers/2017/LC223ALP000IV.pdf": {
+      "subject": "Religious Education",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC223GLP000EV.pdf": {
+      "subject": "Religious Education",
+      "label": "Ordinary Level (EV)",
+      "entries": 26,
+      "status": "complete"
+    },
+    "exampapers/2017/LC223GLP000IV.pdf": {
+      "subject": "Religious Education",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC223ALP000EV.pdf": {
+      "subject": "Religious Education",
+      "label": "Higher Level (EV)",
+      "entries": 21,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC223ALP000IV.pdf": {
+      "subject": "Religious Education",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC223GLP000EV.pdf": {
+      "subject": "Religious Education",
+      "label": "Ordinary Level (EV)",
+      "entries": 26,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC223GLP000IV.pdf": {
+      "subject": "Religious Education",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC553ALP000EV.pdf": {
+      "subject": "Romanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC553ALP000EV.pdf": {
+      "subject": "Romanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC099ALP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (EV)",
+      "entries": 58,
+      "status": "complete"
+    },
+    "exampapers/2017/LC099ALP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC099ALPA00EV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 19,
+      "status": "complete"
+    },
+    "exampapers/2017/LC099ALPA00IV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC099GLP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (EV)",
+      "entries": 64,
+      "status": "complete"
+    },
+    "exampapers/2017/LC099GLP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC099GLPA00EV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 18,
+      "status": "complete"
+    },
+    "exampapers/2017/LC099GLPA00IV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC099ALP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (EV)",
+      "entries": 77,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC099GLP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (EV)",
+      "entries": 82,
+      "status": "cited"
+    },
+    "exampapers/2017/LC554ALP000EV.pdf": {
+      "subject": "Slovakian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC554ALP000EV.pdf": {
+      "subject": "Slovakian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC012ALP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (EV)",
+      "entries": 70,
+      "status": "complete"
+    },
+    "exampapers/2017/LC012ALP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC012ALP015EV.pdf": {
+      "subject": "Spanish",
+      "label": "Section B / Higher Level (EV)",
+      "entries": 0,
+      "status": "Section B reading insert only; all associated questions are on LC012ALP000EV.pdf pages 8–9."
+    },
+    "exampapers/2017/LC012ALP015IV.pdf": {
+      "subject": "Spanish",
+      "label": "Section B / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC012ALPA00EV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 31,
+      "status": "complete"
+    },
+    "exampapers/2017/LC012ALPA00IV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC012GLP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (EV)",
+      "entries": 44,
+      "status": "complete"
+    },
+    "exampapers/2017/LC012GLP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC012GLPA00EV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 24,
+      "status": "complete"
+    },
+    "exampapers/2017/LC012GLPA00IV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC012ALP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (EV)",
+      "entries": 101,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC012ALP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC012GLP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (EV)",
+      "entries": 68,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC012GLP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC039ALP000EV.pdf": {
+      "subject": "Swedish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "complete"
+    },
+    "markingschemes/2017/LC039ALP000EV.pdf": {
+      "subject": "Swedish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited"
+    },
+    "exampapers/2017/LC065ALP014EV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Higher Level (EV)",
+      "entries": 30,
+      "status": "complete"
+    },
+    "exampapers/2017/LC065ALP014IV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC065ALP015EV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Higher Level (EV)",
+      "entries": 67,
+      "status": "complete"
+    },
+    "exampapers/2017/LC065ALP015IV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC065GLP014EV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Ordinary Level (EV)",
+      "entries": 21,
+      "status": "complete"
+    },
+    "exampapers/2017/LC065GLP014IV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "exampapers/2017/LC065GLP015EV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Ordinary Level (EV)",
+      "entries": 63,
+      "status": "complete"
+    },
+    "exampapers/2017/LC065GLP015IV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC065ALP000EV.pdf": {
+      "subject": "Technology",
+      "label": "Higher Level (EV)",
+      "entries": 97,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC065ALP000IV.pdf": {
+      "subject": "Technology",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    },
+    "markingschemes/2017/LC065GLP000EV.pdf": {
+      "subject": "Technology",
+      "label": "Ordinary Level (EV)",
+      "entries": 84,
+      "status": "cited"
+    },
+    "markingschemes/2017/LC065GLP000IV.pdf": {
+      "subject": "Technology",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "Irish translation not duplicated."
+    }
+  }
+}
