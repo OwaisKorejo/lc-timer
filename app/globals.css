@@ -108,18 +108,17 @@ body {
     opacity: 0.55;
   }
   canvas {
-    image-rendering: pixelated;
-    opacity: 0.085;
+    opacity: 0.04;
   }
   canvas[data-photo="yes"] {
-    opacity: 0.14;
+    opacity: 0.055;
   }
 }
 main:has(.question-browser) .backdrop {
   opacity: 0.48;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .drift {
+  .drift:has(img) {
     animation: backdrop-drift 26s ease-in-out infinite alternate;
   }
 }

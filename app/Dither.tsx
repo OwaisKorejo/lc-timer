@@ -1,17 +1,16 @@
 import { useEffect, useRef } from "react";
 
-// Stable per-pixel thresholds avoid both a repeating grid and frame-to-frame noise.
-function thresholdsFor(size: number) {
-  const values = new Float32Array(size);
-  let seed = 0x47a91e;
-  for (let i = 0; i < size; i++) {
-    seed ^= seed << 13;
-    seed ^= seed >>> 17;
-    seed ^= seed << 5;
-    values[i] = (seed >>> 0) / 4294967296;
-  }
-  return values;
-}
+// Ordered thresholds keep nearby dots apart as the tone changes.
+const bayer = [
+   0, 32,  8, 40,  2, 34, 10, 42,
+  48, 16, 56, 24, 50, 18, 58, 26,
+  12, 44,  4, 36, 14, 46,  6, 38,
+  60, 28, 52, 20, 62, 30, 54, 22,
+   3, 35, 11, 43,  1, 33,  9, 41,
+  51, 19, 59, 27, 49, 17, 57, 25,
+  15, 47,  7, 39, 13, 45,  5, 37,
+  63, 31, 55, 23, 61, 29, 53, 21,
+].map((value) => (value + 0.5) / 64);
 
 export default function Dither({
   photo,
@@ -32,12 +31,15 @@ export default function Dither({
 
     function render() {
       window.clearInterval(timer);
-      const pixel = Math.max(1, canvas.clientWidth / 1440);
+      const pixel = Math.max(
+        1 / window.devicePixelRatio,
+        canvas.clientWidth / 2400,
+        canvas.clientHeight / 1800,
+      );
       const w = (canvas.width = Math.ceil(canvas.clientWidth / pixel));
       const h = (canvas.height = Math.ceil(canvas.clientHeight / pixel));
       if (!w || !h) return;
       const density = new Float32Array(w * h);
-      const thresholds = thresholdsFor(density.length);
       if (image.naturalWidth) {
         const scale = Math.max(w / image.width, h / image.height);
         const width = image.width * scale;
@@ -51,18 +53,7 @@ export default function Dither({
               0.7152 * pixels[j + 1] +
               0.0722 * pixels[j + 2]) /
             255;
-          density[i] = 0.06 + 0.46 * (1 - light);
-        }
-      } else {
-        for (let x = 0; x < w; x++) {
-          const ridge =
-            0.21 +
-            0.17 * Math.cos((x / w) * 5.4 + 0.6) +
-            0.06 * Math.sin((x / w) * 10);
-          for (let y = 0; y < h; y++) {
-            const distance = (y / h - ridge) / 0.21;
-            density[y * w + x] = 0.02 + 0.37 * Math.exp(-distance * distance);
-          }
+          density[i] = 0.32 * (1 - light);
         }
       }
 
@@ -71,18 +62,20 @@ export default function Dither({
       for (let i = 0; i < frame.data.length; i += 4) {
         frame.data[i] = frame.data[i + 1] = frame.data[i + 2] = ink;
       }
-      const drift = new Float32Array(w);
+      const center = new Float32Array(w);
       function draw() {
-        const time = motion.matches ? 0 : performance.now() / 4500;
+        const time = motion.matches ? 0 : performance.now() / 5000;
         for (let x = 0; x < w; x++)
-          drift[x] = 0.028 * Math.sin((x / w) * 7 + time);
+          center[x] = 0.16 + 0.12 * Math.sin((x / w) * 4 + time);
         for (let y = 0; y < h; y++) {
           const fade = Math.min(1, (1 - y / h) * 1.75);
-          const wave = 0.024 * Math.sin((y / h) * 9 - time);
+          const row = (y % 8) * 8;
           for (let x = 0; x < w; x++) {
             const i = y * w + x;
-            const tone = (density[i] + drift[x] + wave) * fade;
-            frame.data[i * 4 + 3] = tone > thresholds[i] ? 255 : 0;
+            const distance = (y / h - center[x]) / 0.36;
+            const tone = Math.max(0, 1 - distance * distance);
+            const amount = density[i] + (photo ? 0.06 : 0.32) * tone * tone;
+            frame.data[i * 4 + 3] = amount * fade > bayer[row + (x % 8)] ? 255 : 0;
           }
         }
         ctx!.putImageData(frame, 0, 0);
