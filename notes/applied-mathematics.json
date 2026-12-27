@@ -1042,43 +1042,46 @@
       {
         "heading": "Hooke's law",
         "points": [
-          "**Hooke's law**: tension T = kx = λx/ℓ, where x is the extension beyond natural length ℓ and k is the stiffness.",
-          "A string or spring that is slack (shorter than natural length) exerts no force.",
-          "Elastic energy stored = ½kx².",
-          "Use extension in metres: a 1.5 cm extension is 0.015 m."
+          "**Hooke's law**: tension T = kx = λx/ℓ, where x is the extension beyond the natural length ℓ, k is the stiffness and λ the modulus of elasticity (k = λ/ℓ).",
+          "A string is slack when shorter than its natural length. It then exerts no force, so T = 0.",
+          "**Elastic energy** stored = ½kx² = λx²/(2ℓ).",
+          "Use extension in metres: 1.5 cm is 0.015 m. Convert lengths before substituting."
         ]
       },
       {
-        "heading": "Equilibrium",
+        "heading": "Equilibrium problems",
         "points": [
-          "Hanging mass: kx = mg gives the static extension; for stiffness 3mg/ℓ it is ℓ/3.",
-          "Two symmetric strings: find the stretched length by Pythagoras, subtract the natural length for the extension.",
-          "Vertical balance: 2T sin α = mg, then k = T ÷ extension."
+          "Hanging mass: kx = mg gives the static extension. For stiffness 3mg/ℓ, the extension is ℓ/3.",
+          "Symmetric strings: find the stretched length by trigonometry or Pythagoras, then subtract the natural length.",
+          "Example: 64 cm anchors, tan α = 3/4, so each half-length is 32 ÷ (4/5) = 40 cm and the extension is 40 − 33 = 7 cm.",
+          "Vertical balance: 2T sin α = mg, so T = 24g ÷ (2 × 3/5) = 196 N and k = 196 ÷ 0.07 = 2800 N/m."
         ]
       },
       {
-        "heading": "SHM on a string",
+        "heading": "Proving SHM on a string",
         "points": [
-          "For downward displacement x from equilibrium, ma = mg − k(e + x) = −kx, so ω² = k/m.",
-          "This holds only while the string is taut, so x must not take the string past its natural length.",
-          "Show the proof by writing the equation of motion and simplifying to a = −ω²x."
+          "Let e be the static extension, so mg = ke. Take x as downward displacement from equilibrium.",
+          "Equation of motion: ma = mg − k(e + x) = −kx, so a = −(k/m)x.",
+          "For stiffness 3mg/ℓ: a = −(3g/ℓ)x. This is of the form −ω²x, so the motion is **simple harmonic**, with ω² = 3g/ℓ.",
+          "The result is valid only while the string stays taut, which means the string must not rise above its natural length."
         ]
       },
       {
-        "heading": "Slack string",
+        "heading": "Slack string and projectile phase",
         "points": [
-          "The string goes slack at natural length, a distance e above equilibrium.",
-          "Find the speed there from v² = ω²(A² − x²).",
-          "After that only gravity acts, so the extra rise is v²/(2g).",
-          "Total rise above equilibrium = e + v²/(2g)."
+          "The string goes slack at natural length, a distance e above equilibrium (x = −e).",
+          "Speed there from v² = ω²(A² − x²), with A the amplitude. Example: A = 2ℓ/3 and x = ℓ/3 give v² = (3g/ℓ)(4ℓ²/9 − ℓ²/9) = gℓ.",
+          "After that only gravity acts, so extra rise = v²/(2g) = ℓ/2.",
+          "Total rise above equilibrium = e + v²/(2g) = ℓ/3 + ℓ/2 = 5ℓ/6."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Always define the equilibrium position and the direction of displacement.",
-          "Check the string is taut throughout before claiming SHM.",
-          "Give units and keep exact values in terms of ℓ and g."
+          "Always define the equilibrium position and the positive direction before writing the equation of motion.",
+          "Check the string is taut throughout before claiming SHM, and state this condition.",
+          "Keep exact answers in terms of ℓ and g, and give units when numbers are used.",
+          "Separate the SHM phase from the free-flight phase; marks are given for each stage and for the final combined height."
         ]
       }
     ],
@@ -1086,111 +1089,167 @@
       {
         "heading": "Integration by parts",
         "points": [
-          "Formula: ∫u dv = uv − ∫v du.",
-          "Choose u as the part that simplifies when differentiated (polynomial or logarithm) and dv as the part you can integrate (eᵗ, sin, cos).",
-          "Repeat the process when the polynomial has degree 2 or more.",
-          "Check by differentiating the result."
+          "**Formula**: ∫u dv = uv − ∫v du.",
+          "Choose u as the part that simplifies when differentiated (a polynomial or a logarithm) and dv as the part you can integrate (eᵗ, sin, cos).",
+          "Repeat the process when the polynomial has degree 2 or more; each round reduces its degree by one.",
+          "Check the answer by differentiating it; you should recover the original integrand."
         ]
       },
       {
-        "heading": "Standard examples",
+        "heading": "Worked example: ∫t²eᵗ dt",
         "points": [
-          "∫t²eᵗ dt = (t² − 2t + 2)eᵗ + C.",
-          "∫t e⁻ᵗ dt = −(t + 1)e⁻ᵗ + C.",
-          "∫t² ln(2t) dt = t³[ln(2t) − 1/3]/3 + C, using u = ln(2t).",
-          "∫t² sin 2t dt: two rounds of parts give −t²cos2t/2 + t sin2t/2 + cos2t/4."
+          "First round: u = t², dv = eᵗ dt, so du = 2t dt and v = eᵗ. This gives t²eᵗ − 2∫teᵗ dt.",
+          "Second round: u = t, dv = eᵗ dt gives ∫teᵗ dt = teᵗ − eᵗ.",
+          "Combine: ∫t²eᵗ dt = t²eᵗ − 2teᵗ + 2eᵗ + C = (t² − 2t + 2)eᵗ + C.",
+          "Similarly ∫t e⁻ᵗ dt = −(t + 1)e⁻ᵗ + C."
+        ]
+      },
+      {
+        "heading": "Logarithms and trigonometric functions",
+        "points": [
+          "For ∫t² ln(2t) dt take u = ln(2t), dv = t² dt, so du = dt/t and v = t³/3.",
+          "Then uv − ∫v du = t³ln(2t)/3 − ∫t²/3 dt = (t³/3)[ln(2t) − 1/3] + C.",
+          "For ∫t² sin 2t dt two rounds give −t²cos 2t/2 + t sin 2t/2 + cos 2t/4.",
+          "Work in radians; evaluating a definite integral between 0 and π/2 uses cos π = −1 and sin π = 0."
         ]
       },
       {
         "heading": "Applications",
         "points": [
           "Velocity from acceleration and displacement from velocity: integrate, then use the starting condition to fix the constant.",
-          "Population models: P(t) = integral + C with P(0) given.",
-          "A particle returns to the origin when s = 0 for t > 0, so ignore the root t = 0.",
-          "Evaluate using radians and round only the final answer."
+          "Example: v = 2te⁻ᵗ with s(0) = 0 gives s = −2(t + 1)e⁻ᵗ + C, and C = 2, so s = 2 − 2(t + 1)e⁻ᵗ.",
+          "Population: P(t) = integral + C with P(0) given. For dP/dt = t²eᵗ and P(0) = 2200, C = 2198.",
+          "A particle returns to the origin when s = 0 for t > 0, so ignore the root t = 0. Solving ln(2t) = 1/3 gives t = e^(1/3)/2 ≈ 0.70 s."
+        ]
+      },
+      {
+        "heading": "Evaluating answers",
+        "points": [
+          "Substitute the time into every occurrence of t before rounding.",
+          "Keep exact values such as e⁵ or e⁻³ until the final decimal.",
+          "P(5) = 17e⁵ + 2198 ≈ 4,721 people; round a population to a whole number.",
+          "s(3) = 2 − 8e⁻³ ≈ 1.60 m. State the unit in the final answer."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Show u, dv, du and v clearly so marks for method are secured.",
-          "State the constant of integration and use the initial condition.",
-          "Keep exact values like e⁵ until the final decimal."
+          "Write out u, dv, du and v clearly so the method marks are secured even if arithmetic slips.",
+          "State the constant of integration and use the initial condition to find it.",
+          "Check which sign applies when subtracting the second integral; most errors come from signs.",
+          "Decide whether to give an exact or decimal answer, and round only at the end."
         ]
       }
     ],
     "Dimensional Analysis": [
       {
-        "heading": "Dimensions",
+        "heading": "Basic dimensions and units",
         "points": [
-          "Basic units: mass (kg), length (m), time (s).",
-          "Force = kg m s⁻². Velocity = m s⁻¹. Acceleration = m s⁻². Momentum = kg m s⁻¹.",
-          "Numbers, angles (radians) and trigonometric ratios are dimensionless.",
-          "Constants like 4 or ½ have no units."
+          "The base quantities are mass (kg), length (m) and time (s).",
+          "Velocity = m s⁻¹. Acceleration = m s⁻². Force = kg m s⁻². Momentum = kg m s⁻¹.",
+          "Numbers, angles in radians and trigonometric ratios are **dimensionless**: they have no units.",
+          "Constants such as 4 or ½ have no units, so they never affect a dimensional check."
         ]
       },
       {
         "heading": "Checking a formula",
         "points": [
-          "Replace each symbol with its units and simplify.",
-          "Every term in a sum must have the same units, for example ut and ½at² are both lengths.",
-          "Both sides of an equation must match.",
-          "Taking a square root halves each power, so √(m²) = m."
+          "Replace each symbol with its units and simplify using the laws of indices.",
+          "Every term in a sum must have the same units. In s = ut + ½at², both ut and ½at² must be lengths.",
+          "Both sides of an equation must have matching units.",
+          "Taking a square root halves each power, so √(m²) = m and √(s⁻²) = s⁻¹."
         ]
       },
       {
-        "heading": "Examples",
+        "heading": "Worked checks",
         "points": [
-          "a = v²/r gives (m/s)²/m = m/s².",
-          "√(g tan α/r) gives √[(m/s²)/m] = s⁻¹, an angular speed.",
-          "A velocity formula must reduce to m/s, which identifies the correct one among alternatives."
+          "a = v²/r: (m/s)² ÷ m = m/s², which is the unit of acceleration.",
+          "s = ut + ½at²: [ut] = (m/s)(s) = m and [½at²] = (m/s²)(s²) = m, matching s.",
+          "√(4Fs/(mω²)): units √[(kg m s⁻²)(m) ÷ (kg s⁻²)] = √(m²) = m, a displacement.",
+          "√(g tan α/r): √[(m/s²) ÷ m] = s⁻¹, which is an angular speed."
+        ]
+      },
+      {
+        "heading": "Choosing between formulas",
+        "points": [
+          "Compute the units of each candidate and keep the one that reduces to the required quantity.",
+          "For velocity, √(2ps/(mt)) gives √[(kg m/s)(m) ÷ (kg s)] = m/s, so it is correct.",
+          "The alternative √(2pm/(st)) gives √(kg²/s²) = kg/s, which is not a velocity, so it is rejected.",
+          "State the rejected formula's units to show why it fails."
+        ]
+      },
+      {
+        "heading": "Using the result",
+        "points": [
+          "Angular speed ω in rad/s converts to turns per minute by 60ω ÷ 2π.",
+          "Example: ω ≈ 0.927 rad/s gives about 8.85 turns per minute, so eight complete turns.",
+          "Count only fully completed turns when asked; do not round up."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
           "Show the units of each part step by step, using brackets such as [ut] = (m/s)(s) = m.",
-          "State that the result matches the quantity expected.",
-          "Remember to convert 2π radians per turn when counting turns per minute."
+          "End with a sentence stating that the result matches the quantity expected.",
+          "Remember that radians and trigonometric ratios drop out of the units.",
+          "Convert 2π radians per turn when counting turns, and show the substitution."
         ]
       }
     ],
     "Vectors": [
       {
-        "heading": "Components",
+        "heading": "Components and magnitude",
         "points": [
-          "A vector (x, y) = xi + yj, with i east and j north.",
-          "Magnitude = √(x² + y²). Direction = tan⁻¹(y/x) measured from the axis you state.",
-          "Resolving: a vector of length r at angle θ from east is (r cos θ, r sin θ).",
-          "Negative components mean west or south.",
-          "Ratio triangles (3-4-5, 5-12-13) give exact components."
+          "A vector (x, y) = xi + yj, with i pointing east and j north. Negative components mean west or south.",
+          "**Magnitude**: |v| = √(x² + y²). For (3, 4) it is 5; for (−20, −30) it is √1300 ≈ 36.06.",
+          "**Direction**: tan⁻¹(y/x), measured from the axis you name, for example 63.43° north of west for (−2, 4).",
+          "Resolving: a vector of length r at angle θ from east is (r cos θ, r sin θ). 6 km at 60° north of east is (3, 3√3).",
+          "Ratio triangles such as 3-4-5 and 5-12-13 give exact components: 26 kN with tan θ = 12/5 is 26(5, 12)/13 = (10, 24)."
         ]
       },
       {
-        "heading": "Operations",
+        "heading": "Adding, subtracting and scaling",
         "points": [
-          "Add and subtract vectors component by component.",
-          "Scalar multiple: k(x, y) = (kx, ky).",
-          "A resultant force or velocity is the vector sum of its parts.",
-          "To solve qa + rb = c, equate the i and j components to get two equations."
+          "Add and subtract vectors component by component: (2, 5) − (3, 4) = (−1, 1).",
+          "Scalar multiple: k(x, y) = (kx, ky). For example −q/2 − r with q = (6, 8) and r = (−4, 3) gives (−3, −4) − (−4, 3) = (1, −7).",
+          "A **resultant** is the vector sum of the individual forces or velocities, combining magnitude and direction.",
+          "To solve qa + rb = c, equate the i and j components and solve the two simultaneous equations."
         ]
       },
       {
         "heading": "Dot product",
         "points": [
-          "**Dot product**: a·b = x₁x₂ + y₁y₂.",
+          "**Dot product**: a·b = x₁x₂ + y₁y₂. It is a scalar, with units that are the product of the units, such as m²/s².",
           "a·b = |a||b| cos θ, so cos θ = a·b ÷ (|a||b|).",
-          "If a·b = 0 the vectors are perpendicular.",
-          "A negative dot product means an obtuse angle; take the acute angle if asked.",
-          "For a vector perpendicular to (a, b), try (b, −a) and scale to the required length."
+          "If a·b = 0, the vectors are perpendicular. For (6, 8) and (−4, 3), −24 + 24 = 0, so the angle is 90°.",
+          "A negative dot product means an obtuse angle. If asked for the acute crossing angle, take the supplement or use the magnitude."
+        ]
+      },
+      {
+        "heading": "Worked methods",
+        "points": [
+          "Perpendicular vectors: if (p, q) is perpendicular to (14, −9), then 14p − 9q = 0, so (p, q) = k(9, 14). Scale to the required length with k = ±21/√277.",
+          "Angle between (2, 5) and (3, 4): cos θ = 26 ÷ (√29 × 5), giving about 15.07°.",
+          "Simultaneous equations: qa + rb = (1, 13) with a = (2, 5), b = (3, 4) gives 2q + 3r = 1 and 5q + 4r = 13, so q = 5 and r = −3.",
+          "Remember both signs: perpendicular vectors of a given length come in an opposite pair."
+        ]
+      },
+      {
+        "heading": "Common mistakes",
+        "points": [
+          "Mixing up which axis the angle is measured from. State clearly, for example ‘north of west’.",
+          "Dropping negative signs when a component points west or south.",
+          "Forgetting that the dot product multiplies matching components, not i by j.",
+          "Giving a dot product without squared units, or an angle in radians when degrees are expected."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Write each vector as components first.",
+          "Write each vector as components first, then perform the operation.",
           "Include units (m/s, kN, km) with each answer; a dot product has squared units.",
-          "Give angles to two decimal places and state the reference direction."
+          "Give angles to two decimal places and state the reference direction.",
+          "Show the formula cos θ = a·b ÷ (|a||b|) before substituting, so method marks are secured."
         ]
       }
     ]

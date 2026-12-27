@@ -363,37 +363,59 @@
     ],
     "Materials - Metal": [
       {
-        "heading": "Types",
+        "heading": "Types of metal",
         "points": [
-          "**Ferrous metals** contain iron: mild steel, cast iron, stainless steel.",
-          "**Non-ferrous metals** do not: copper, aluminium, brass, bronze, gold.",
-          "**Alloy**: a metal mixed with at least one other element to improve its properties."
+          "**Ferrous metals** contain iron: mild steel, cast iron, stainless steel, tool steel. Most are magnetic and most rust unless protected.",
+          "**Non-ferrous metals** contain no iron: copper, aluminium, brass, bronze, gold, zinc, tin. They resist rust.",
+          "**Alloy**: a metal mixed with at least one other element to improve its properties. Brass is copper and zinc; bronze is copper and tin; stainless steel adds chromium.",
+          "**Pure metals** such as copper and gold are used for their conductivity and workability."
         ]
       },
       {
-        "heading": "Properties and uses",
+        "heading": "Properties defined",
         "points": [
-          "**Copper**: ductile, readily formed and bent, good conductor, takes a bright polish; used for wiring, pipes and decorative lamps.",
-          "**Gold**: conducts well, malleable and resists tarnish, so electronic contacts keep a low resistance.",
+          "**Hardness**: resistance to indentation and scratching, important for a steel lock.",
+          "**Ductility**: ability to be drawn into wire. **Malleability**: ability to be hammered or pressed into shape without cracking.",
+          "**Toughness**: ability to absorb impact without breaking. **Strength**: ability to resist force without failing.",
+          "**Corrosion resistance**: ability to resist chemical attack such as rust or tarnish.",
+          "**Conductivity**: ability to carry electricity or heat."
+        ]
+      },
+      {
+        "heading": "Metals and their uses",
+        "points": [
+          "**Copper**: ductile, readily formed and bent, excellent conductor, takes a bright polish; used for wiring, pipes and decorative lamps.",
+          "**Gold**: conducts well, is malleable and resists tarnish, so electronic contacts keep a low resistance because no insulating film forms.",
           "**Aluminium**: light and corrosion resistant. **Mild steel**: strong and cheap but rusts without protection. **Cast iron**: good for casting.",
-          "**Hardness**: resistance to indentation and scratching, important for a steel lock."
+          "**Stainless steel**: resists corrosion and keeps a clean surface, used for cutlery and sinks.",
+          "**Brass**: easy to machine and corrosion resistant, used for taps and fittings."
         ]
       },
       {
-        "heading": "Forming and finishing",
+        "heading": "Forming and shaping",
         "points": [
-          "**Pressing** sheet metal into two channel halves gives a stiff, hollow, low-mass section with an internal cavity for wiring or a battery.",
-          "Sheet metal can be cut, bent, folded and formed over shapes.",
-          "**Annealing** softens metal after work hardening.",
-          "Finishes include painting, plating and polishing."
+          "**Pressing** sheet metal into two channel halves gives a stiff, hollow, low-mass section with an internal cavity for a battery or wiring.",
+          "Material is placed away from the bending axis, so a hollow section resists bending well for its mass.",
+          "Sheet metal can be cut, bent, folded, drawn and formed over shapes. Casting suits complex solid shapes.",
+          "**Annealing** softens metal after **work hardening**, so it can be shaped again without cracking."
+        ]
+      },
+      {
+        "heading": "Finishing and sustainability",
+        "points": [
+          "Finishes: painting, plating (such as chrome), anodising aluminium and polishing. Each protects the metal and improves its look.",
+          "Polishing suits copper for decorative items because the surface takes a bright finish without opaque paint.",
+          "Metals are widely recycled, which reduces the energy and ore needed for new material.",
+          "Reclaimed or recycled material keeps serviceable material out of the waste stream."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Pair each metal with a property and a use.",
-          "Say why the property matters for the product given, such as polish for a decorative lamp.",
-          "Define terms like hardness exactly."
+          "Pair each metal with a property and a use, and then explain why the property suits the product.",
+          "Give two distinct properties when asked for two, for example readily formed and takes a polish.",
+          "Define terms like hardness exactly, in one clear sentence.",
+          "When asked to illustrate benefits of a process, sketch and label: pressed halves, flange, hollow section, cavity."
         ]
       }
     ],
@@ -518,69 +540,104 @@
       {
         "heading": "Types and key terms",
         "points": [
-          "**Thermoplastics** soften when heated and can be reshaped: acrylic, PVC, polythene, polystyrene, nylon.",
+          "**Thermoplastics** soften when heated and can be reshaped again and again: acrylic, PVC, polythene, polystyrene, nylon.",
           "**Thermosetting plastics** have permanent cross-links, so once cured they do not remelt: epoxy resin, melamine, polyester resin.",
-          "**Monomer**: a small molecule that links with others to form a polymer.",
-          "**Plasticity**: ability to deform permanently without breaking; **brittleness**: fracture with little plastic deformation."
+          "**Monomer**: a small molecule that links with others to form a polymer. A **polymer** is the long chain made of many monomers.",
+          "**Plasticity**: ability to deform permanently without breaking; the new shape remains after the load is removed. **Brittleness**: fracture with little plastic deformation.",
+          "**Malleable** putty reshapes under pressure without splitting; **self-curing** putty hardens after exposure without a separate curing treatment."
         ]
       },
       {
-        "heading": "Properties and uses",
+        "heading": "Common plastics and uses",
         "points": [
-          "**HDPE** (high-density polyethylene): tough, used in crates and bottles.",
-          "**Nylon**: resists wear and runs quietly, so suits gears.",
-          "**Acrylic**: rigid, clear and easy to polish.",
-          "**PVC**: durable and weather resistant, used in pipes.",
-          "**Polyurethane**: moulded for impact-resistant soles and curved chair sides; foamed it is soft and compressible for linings; UV-stabilised flexible grades suit outdoor bollards."
+          "**HDPE** (high-density polyethylene): tough and chemical resistant, used for crates and bottles. The HD distinguishes it from lower-density polyethylene.",
+          "**Nylon**: resists wear and runs more quietly than metal gears, so it suits beater gears and bearings.",
+          "**Acrylic**: rigid, clear and easy to polish. **PVC**: durable and weather resistant, used in pipes and window frames.",
+          "**Polystyrene**: rigid and easy to mould in its solid form; in foam form it is used for packaging."
+        ]
+      },
+      {
+        "heading": "Polyurethane",
+        "points": [
+          "**Moulded polyurethane** has good impact resistance, which suits shoe soles that withstand repeated contact with the ground.",
+          "**Foamed polyurethane** is soft and compressible, so it cushions the foot as an inner lining.",
+          "It can be moulded to a curved profile, so chair sides can be reproduced consistently from one mould.",
+          "**UV-stabilised flexible polyurethane** flexes under impact and recovers its shape, while the stabiliser resists outdoor degradation. It suits cycle lane bollards."
         ]
       },
       {
         "heading": "Foams and packaging",
         "points": [
-          "**Expanded polystyrene (EPS)**: its cellular structure compresses to absorb impact energy.",
-          "Foam packaging is lightweight, which cuts freight cost, and can be moulded to fit the product closely so it cannot move."
+          "**Expanded polystyrene (EPS)**: its cellular structure compresses to absorb impact energy, so it protects goods in transit.",
+          "Foam packaging is lightweight, which reduces freight charges.",
+          "It can be moulded to fit the product closely, so the item cannot move in the box.",
+          "EPS is a good thermal insulator because the trapped air limits heat transfer."
+        ]
+      },
+      {
+        "heading": "Heat behaviour",
+        "points": [
+          "Thermoplastics can be heated and reshaped, for example by vacuum forming or injection moulding.",
+          "Thermosets, once cured, char rather than melt. This suits items exposed to heat, such as handles and electrical fittings.",
+          "Permanent cross-links lock the thermoset network, which is why it cannot be reshaped.",
+          "Thermoplastics are easier to recycle because they can be reheated and reformed."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Say whether the plastic is thermo or thermosetting and why that suits the job.",
-          "Link a named property directly to the product, such as wear resistance for gears.",
-          "Expand abbreviations in full, such as HDPE and EPS, and define terms in one clear sentence."
+          "State whether the plastic is thermo or thermosetting and why that suits the job.",
+          "Link a named property directly to the product, such as wear resistance for gears or impact resistance for soles.",
+          "Expand abbreviations in full (HDPE, EPS) and define terms in one clear sentence.",
+          "When asked for two reasons, give two separate properties rather than rephrasing one."
         ]
       }
     ],
     "Materials - Fabrics": [
       {
-        "heading": "Fibres",
+        "heading": "Fibre types",
         "points": [
-          "**Natural fibres**: cotton, wool, silk, linen.",
-          "**Synthetic fibres**: nylon, polyester, acrylic, elastane.",
-          "**Blended fabrics** combine benefits of different fibres."
+          "**Natural fibres** come from plants or animals: cotton, linen (plant); wool, silk (animal).",
+          "**Synthetic fibres** are made from polymers: nylon, polyester, acrylic, elastane.",
+          "**Blended fabrics** combine two or more fibres to gain the benefits of each, for example polyester-cotton.",
+          "Synthetic fibres are strong, cheap and easy to care for; natural fibres are generally comfortable and breathable."
         ]
       },
       {
         "heading": "Properties and uses",
         "points": [
-          "**Nylon**: light and resistant to tearing, so woven nylon suits sails and parachutes.",
-          "**Kevlar**: high tensile strength, so its fibres resist tearing in protective boots and clothing.",
-          "**Polyester**: durable and dries quickly.",
-          "**Neoprene**: insulating and flexible, used in wetsuits.",
-          "**Cotton**: breathable and soft."
+          "**Nylon**: light and resistant to tearing, so woven nylon suits sails, parachutes and rucksacks.",
+          "**Kevlar**: very high tensile strength, so its fibres resist tearing in protective boots, gloves and body armour.",
+          "**Polyester**: durable, resists creasing and dries quickly. **Elastane**: stretches and recovers, used in sportswear.",
+          "**Neoprene**: insulating and flexible, used in wetsuits. **Cotton**: breathable, soft and absorbent.",
+          "**Wool**: warm because it traps air. **Silk**: smooth and strong for its weight."
         ]
       },
       {
         "heading": "Fabric construction",
         "points": [
-          "**Woven** fabrics are stable; **knitted** fabrics stretch; **non-woven** fabrics are bonded fibres.",
+          "**Woven** fabrics are made by interlacing warp and weft threads. They are stable and hold their shape under tension.",
+          "**Knitted** fabrics are made of interlocking loops, so they stretch and recover easily.",
+          "**Non-woven** fabrics are made of fibres bonded together by heat, adhesive or pressure, such as felt.",
           "A woven fabric such as nylon holds its shape under tension, which suits a sail."
+        ]
+      },
+      {
+        "heading": "Choosing a fabric",
+        "points": [
+          "Match the property to the demand of the product: tension, abrasion, heat, water, comfort or weight.",
+          "A sail needs a flexible, low-mass fabric that catches the wind and resists tearing under tension.",
+          "A protective boot body needs high tensile strength, such as Kevlar, so that sharp objects do not cut through.",
+          "Think about care and cost as well: some fabrics shrink, crease or wear quickly."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
           "Choose a fabric and give a property that fits the use, such as light and tear resistant for a sail.",
-          "Explain why the property matters: a low-mass fabric catches wind while resisting tension."
+          "Explain why the property matters: a low-mass fabric catches wind while resisting tension.",
+          "Use correct terms (tensile strength, tear resistance, breathable) rather than saying strong or good.",
+          "Where two reasons are asked, give two different properties."
         ]
       }
     ],
@@ -1421,52 +1478,86 @@
     ],
     "Materials - Smart": [
       {
-        "heading": "What they are",
+        "heading": "What smart materials are",
         "points": [
           "A **smart material** changes a property predictably in response to an external stimulus, often reversibly.",
-          "The response is inherent in the material, not commanded by a separate mechanism.",
-          "Name the stimulus (heat, light, pressure) and the response (colour, shape, charge)."
+          "The response is inherent in the material, not commanded by a separate mechanism, sensor or controller.",
+          "**Stimulus**: the input (heat, light, pressure, moisture, electric field). **Response**: the change (colour, shape, charge, permeability).",
+          "In an answer, always name both: the stimulus and the response."
         ]
       },
       {
-        "heading": "Examples",
+        "heading": "Shape memory alloys",
         "points": [
-          "**Shape memory alloy** (nickel–titanium, Nitinol): a trained element regains its original form when warmed, as in flexible spectacle frames.",
-          "**Thermochromic** materials change colour with temperature: mug indicators and temperature strips show heat without a moving pointer.",
-          "**Photochromic** materials darken with UV light, as in spectacle lenses; they change how much light passes through.",
-          "**Piezoelectric** materials develop an electrical charge when stressed, for example a pressure sensor."
+          "**Shape memory alloy** (nickel–titanium, Nitinol): a trained element regains its original form when warmed.",
+          "Uses include flexible spectacle frames that spring back after bending and actuators that move when heated.",
+          "The stimulus is temperature and the response is a change of shape.",
+          "Compare with piezoelectric behaviour, where the response is an electrical signal rather than a shape change."
+        ]
+      },
+      {
+        "heading": "Colour-changing materials",
+        "points": [
+          "**Thermochromic** materials change colour with temperature. They are used in mug indicators and temperature strips.",
+          "A thermochromic strip shows heat without a moving pointer, because regions change colour at set temperatures.",
+          "**Photochromic** materials darken in UV light, as in spectacle lenses; they change how much light passes through.",
+          "Thermochromic pigment can also give a visible warning that a surface is too hot."
+        ]
+      },
+      {
+        "heading": "Piezoelectric materials",
+        "points": [
+          "**Piezoelectric** materials develop an electrical charge when stressed, for example a quartz pressure sensor.",
+          "They convert mechanical input into an electrical signal and can also deform when a voltage is applied.",
+          "Uses include sensors, lighters and microphones.",
+          "Quartz also keeps accurate time in watches because of its stable response."
         ]
       },
       {
         "heading": "Smart textiles",
         "points": [
-          "A fabric is smart if it responds to its environment, for example changing permeability with moisture.",
-          "The useful property adapts to conditions, as in some sports clothing."
+          "A fabric is **smart** if it responds to its environment, for example changing permeability with moisture.",
+          "The useful property adapts to conditions, so the wearer stays comfortable without adjusting anything.",
+          "Other examples include fabrics that change colour with temperature or that warm with an electric current.",
+          "Such textiles are used in sports clothing and protective wear."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
           "Define the term, then give an example with its stimulus, response and use.",
-          "Compare types by what the response is: shape change or an electrical signal.",
-          "Say what the change achieves, such as a visible warning or a changed light transmission."
+          "Compare types by what the response is: shape change, colour change or an electrical signal.",
+          "Say what the change achieves, such as a visible warning or a change in light transmission.",
+          "Two stimuli and applications means two separate pairs, for example UV with lenses and temperature with a mug."
         ]
       }
     ],
     "Materials - Wood": [
       {
-        "heading": "Types",
+        "heading": "Types of timber",
         "points": [
-          "**Hardwood** comes from broadleaf trees (oak, beech); **softwood** from conifers (pine, spruce). Tropical hardwoods are slow to replace.",
+          "**Hardwood** comes from broadleaf deciduous trees such as oak, beech and ash. It is usually dense and slow growing, and so more expensive.",
+          "**Softwood** comes from conifers such as pine and spruce. It grows quickly, is cheaper and is widely used in construction.",
+          "**Tropical hardwoods** such as mahogany and teak are slow to replace, so demand puts forests under pressure.",
           "**Manufactured boards** (plywood, MDF, chipboard) are made from bonded veneers, fibres or chips."
+        ]
+      },
+      {
+        "heading": "Manufactured boards",
+        "points": [
+          "**Plywood**: thin veneers glued with the grain at right angles in alternate layers, giving strength in both directions.",
+          "**MDF**: fine fibres bonded under heat and pressure. It has a smooth surface for painting but swells if wet.",
+          "**Chipboard**: wood chips bonded with resin, cheap and used for furniture carcasses.",
+          "Boards come in large, stable sheets and make use of waste wood and smaller trees."
         ]
       },
       {
         "heading": "Lamination",
         "points": [
-          "**Lamination**: bond thin wood layers together over a shaped former.",
+          "**Lamination**: bonding thin layers of wood together over a shaped former or mould.",
           "Each thin strip bends easily, and the combined layers keep the curved profile once the glue sets.",
-          "Used for curved table parts and chair frames."
+          "The grain runs the same way in each layer, giving strength along the curve.",
+          "Used for curved table parts, chair frames and sports equipment."
         ]
       },
       {
@@ -1474,15 +1565,17 @@
         "points": [
           "Reducing demand for tropical hardwood limits depletion of slow-replacing trees.",
           "It also preserves forest wildlife habitats, since harvesting can exceed regrowth and fragment ecosystems.",
-          "Fast-growing softwoods and certified, managed timber are alternatives."
+          "Fast-growing softwoods and certified, managed timber from replanted forests are alternatives.",
+          "Reclaimed wood keeps serviceable timber out of the waste stream and reduces demand for newly cut timber."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Explain lamination in steps and say why it works: thin layers bend, glue holds the shape.",
-          "Give two distinct environmental reasons when asked.",
-          "Match the timber to the use."
+          "Explain lamination in steps and say why it works: thin layers bend, then glue holds the shape.",
+          "Give two distinct environmental reasons when asked, such as depletion and habitat loss.",
+          "Match the timber or board to the use and name a property that justifies it.",
+          "Use correct terms: hardwood, softwood, veneer, former, grain."
         ]
       }
     ]

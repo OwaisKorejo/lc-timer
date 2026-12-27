@@ -858,33 +858,60 @@
       {
         "heading": "Energy sources",
         "points": [
-          "**Non-renewable**: coal, oil, peat, natural gas. They are finite, take millions of years to form and release carbon dioxide when burned.",
-          "**Renewable**: wind, solar, hydro, biomass. They are naturally replenished, so they cannot run out.",
-          "Always give one named example with each definition, for example wind renewable and coal non-renewable."
+          "**Non-renewable**: coal, oil, peat and natural gas. They are finite, take millions of years to form and release carbon dioxide when burned.",
+          "**Renewable**: wind, solar, hydro, biomass and tidal power. They are naturally replenished, so they cannot be used up.",
+          "**Fossil fuels**: coal, oil and gas formed from ancient plants and animals. Burning them releases greenhouse gases.",
+          "Always give one named example with each definition, for example wind is renewable and coal is non-renewable.",
+          "When asked to contrast, state both definitions and give the reason: wind is continually renewed, whereas coal deposits take millions of years to form."
+        ]
+      },
+      {
+        "heading": "Renewable energy in practice",
+        "points": [
+          "**Wind power**: turbines turn moving air into electricity. Ireland's windy, coastal climate makes it a suitable source.",
+          "**Solar energy**: panels convert sunlight into electricity or heat water. Sunlight provides a renewable flow of energy.",
+          "**Hydro power**: moving water turns turbines. **Biomass**: burning plant or waste material, which can be regrown.",
+          "Neither wind nor solar requires fuel to be burned during generation, so operating emissions are very low.",
+          "A named source must be specific. Write 'wind power' or 'solar energy', not just 'natural energy'."
         ]
       },
       {
         "heading": "Benefits of renewables",
         "points": [
-          "Little operating air pollution, because wind and solar need no fuel burned to generate electricity.",
-          "Fewer greenhouse gas emissions, helping reduce climate change.",
-          "Reduce reliance on imported fuels. Wind power suits Ireland's windy climate."
+          "Little direct air pollution, because no fuel is burned while the turbine or panel generates electricity.",
+          "Fewer greenhouse gas emissions, which helps to reduce climate change.",
+          "Reduced reliance on imported fuels, which improves a country's energy security.",
+          "The supply is sustainable, so resources remain available for future generations.",
+          "Give one source and one benefit together when asked, for example wind produces electricity with low operating emissions."
         ]
       },
       {
         "heading": "Saving energy at home",
         "points": [
-          "Heating: insulate the attic, walls and hot-water cylinder, fit draught excluders, use timers and thermostats. Slower heat loss means less fuel used.",
-          "Lighting: use LED lamps, which give the same light for less electricity, and switch off lights in empty rooms.",
-          "Appliances: switch off instead of leaving on standby, choose high energy ratings, and use full loads."
+          "**Heating**: insulate the attic, walls and hot-water cylinder, fit draught excluders, and use timers and thermostats. Slower heat loss means the boiler runs less.",
+          "**Lighting**: use LED lamps, which give equivalent light for less electricity, and switch off lights in empty rooms.",
+          "**Appliances**: switch off rather than leaving on standby, because standby still uses power while the appliance is idle.",
+          "Choose appliances with a high energy rating, and use full loads in the washing machine and dishwasher.",
+          "Use a lower wash temperature and a clothes line rather than a tumble dryer where possible."
+        ]
+      },
+      {
+        "heading": "Disposing of appliances",
+        "points": [
+          "Old electrical goods fall under **WEEE** (waste electrical and electronic equipment) rules.",
+          "Use a WEEE collection point or retailer take-back when buying a replacement.",
+          "Specialist recycling recovers valuable materials and safely handles hazardous components.",
+          "Do not put old appliances in the household bin, because hazardous parts can pollute the environment."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Give two renewable and two non-renewable examples when asked to contrast them.",
+          "Give two renewable and two non-renewable examples when asked, such as solar and wind against coal and oil.",
           "Pair every saving measure with the reason it saves energy, such as insulation slows heat loss.",
-          "Dispose of old appliances through WEEE collection or retailer take-back so materials are recycled."
+          "Read the question for the number of points asked for and answer each separately.",
+          "Answer in full sentences with a reason, because a bare list of words earns fewer marks.",
+          "Link energy saving to cost: lower bills as well as less environmental damage."
         ]
       }
     ],

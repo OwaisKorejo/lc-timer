@@ -534,30 +534,49 @@
     ],
     "Developments & Envelopments": [
       {
-        "heading": "Wrapping a label",
+        "heading": "Developments and envelopment",
         "points": [
-          "**Envelopment** is wrapping a flat shape (a label) onto a curved surface and showing it in elevation.",
-          "On a cylinder, horizontal distances on the flat label become **arc lengths** around the circle; one full turn = πd (e.g. 60π mm for Ø60 mm).",
-          "Heights above the base stay unchanged when the label is wrapped.",
-          "Equal steps along the label correspond to equal arcs on the plan circle."
+          "A **development** is the flat pattern of a surface; folded or rolled, it forms the solid. An **envelopment** is the reverse: wrapping a flat shape (such as a label) onto a curved surface and showing it in elevation.",
+          "A cylinder develops into a rectangle with width πd (the circumference) and height equal to the cylinder height.",
+          "Heights measured above the base are the same on the cylinder and on the flat label. Only horizontal distances change.",
+          "On a cylinder, distances along the flat label become **arc lengths** around the plan circle."
         ]
       },
       {
-        "heading": "Method steps",
+        "heading": "Key relationships",
         "points": [
-          "Divide the plan circle into equal arcs from the front contact point and project each division up as a generator.",
-          "Mark matching equal lengths along the flat label from its centre line.",
-          "Read the height of each label edge at every step and transfer it to the matching generator.",
-          "Join the points with smooth curves and distinguish the back edges (hidden) from the front."
+          "One full turn of a Ø60 mm cylinder is 60π mm (about 188.5 mm); for Ø70 mm it is 70π mm (about 219.9 mm).",
+          "Circumference = π × diameter. A label covering part of a turn takes the same fraction of the circumference.",
+          "Equal steps along the flat label match equal arcs on the plan circle. This is why equal divisions are used on both.",
+          "A **generator** is a straight line on the cylinder surface, parallel to the axis. Each division of the plan circle projects up as one generator."
+        ]
+      },
+      {
+        "heading": "Method for a wrapped label",
+        "points": [
+          "Draw the plan circle and divide it into equal arcs (twelve is typical), starting from the front contact point. Number the divisions.",
+          "Project each division up into the elevation to give numbered generators.",
+          "Mark equal lengths along the flat label either side of its centre line, matching the arc length of each division.",
+          "Read the height of each label edge (and any curved edge) at each division and transfer these heights to the matching generators.",
+          "Join the points with smooth curves. Use full line for the front and dashed line for the back."
+        ]
+      },
+      {
+        "heading": "Common errors",
+        "points": [
+          "Using chord lengths instead of arc lengths, or using unequal divisions, so the label does not match the cylinder.",
+          "Moving heights along the wrong generator. Number every division on the plan, on the flat label and on the elevation to avoid this.",
+          "Forgetting that the label centre line must sit at the chosen start point, which sets where the front contact is.",
+          "Drawing the back portion as full line, which makes the view look wrong."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Use enough divisions (typically twelve around the circle) so the curve is smooth.",
-          "Label the generators or divisions in plan and elevation so they correspond.",
-          "Check the total developed length matches the circumference fraction wrapped.",
-          "Dash the portion of the label on the back of the cylinder."
+          "Show the equal divisions and construction lines. Marks go for the method as well as the final curve.",
+          "Label generators and divisions in both views so each point can be traced.",
+          "Check that the total developed length matches the fraction of the circumference wrapped.",
+          "Draw a smooth curve through the points freehand or with a french curve; do not join with straight segments."
         ]
       }
     ],
@@ -1437,38 +1456,57 @@
     ],
     "Helices": [
       {
-        "heading": "Constructing a helix",
+        "heading": "What a helix is",
         "points": [
-          "A **helix** winds around a cylinder: each turn advances the **pitch** along the axis.",
-          "Divide the plan circle into twelve equal parts and the pitch (or total rise) into the same number of equal steps.",
-          "Project each point up from the plan to its matching level in the elevation and join the points with a smooth curve.",
-          "Pitch = total rise ÷ number of turns; 540° is 1½ turns, so a 180 mm descent gives a 120 mm pitch."
+          "A **helix** is the curve traced by a point moving around a cylinder while advancing along its axis at a steady rate.",
+          "The **pitch** is the distance the point advances along the axis in one complete turn. The **lead** equals the pitch for a single helix.",
+          "Pitch = total rise ÷ number of turns. For 540° (1½ turns) and a 180 mm descent, the pitch is 180 ÷ 1.5 = 120 mm.",
+          "A helix can be **right-hand** or **left-hand**. Check which the question requires before drawing."
         ]
       },
       {
-        "heading": "Chutes and spirals",
+        "heading": "Construction steps",
         "points": [
-          "A rectangular section moving round a column traces **four helices**, one for each corner (inner and outer radii at two heights).",
-          "Plot each radius at every station and repeat 40 mm higher (or the section height) for the other corners.",
-          "Join smooth helices and show hidden curves dashed.",
-          "Ignore wall thickness if told to."
+          "Draw the plan circle and divide it into twelve equal parts. Number the points in the direction of travel.",
+          "In the elevation, divide the pitch (or the total rise) into the same number of equal steps and draw a horizontal line at each level.",
+          "Project each plan point up to its matching level. For 540°, continue the numbering round a second time and to half a further turn.",
+          "Join the points with a smooth curve. Dash the portion that is hidden at the back of the cylinder."
         ]
       },
       {
-        "heading": "Solid geometry",
+        "heading": "Chutes, spirals and four helices",
         "points": [
-          "A regular **tetrahedron** has four equal faces; the angle between the lines from its centre to the vertices is about 109.47°, with cosine −1/3.",
-          "Draw the solid with one face horizontal, find the centre on the altitude and use a true-shape section through two vertices to measure the angle.",
-          "Equal arms from a common centre are separated by equal angles.",
-          "Use true lengths, not plan lengths, when measuring angles."
+          "A rectangular section moving round a column traces **four helices**, one for each corner.",
+          "Use two radii (the inner and outer, for example Ø60 and Ø160 circles) and two heights (the section is, for example, 40 mm deep).",
+          "Plot the inner and outer radii at each station, then repeat the curves 40 mm higher for the other corners.",
+          "Show hidden parts as dashed curves. Ignore wall thickness when told to."
+        ]
+      },
+      {
+        "heading": "Solid geometry: tetrahedron",
+        "points": [
+          "A regular **tetrahedron** has four equal equilateral faces. The lines from its centre to its four vertices are separated by equal angles.",
+          "The angle between two such lines is about 109.47°, and its cosine is −1/3.",
+          "Draw the tetrahedron with one face horizontal. Locate the centre on the altitude (one quarter of the way up from the base).",
+          "Take a true-shape section through the centre and two vertices, then measure the included angle."
+        ]
+      },
+      {
+        "heading": "Common errors",
+        "points": [
+          "Using plan lengths for angles rather than true lengths. Angles in space must be measured on a true-shape view.",
+          "Different numbers of divisions in plan and elevation, so the points do not match.",
+          "Starting the second turn at the wrong level or reversing the direction of travel.",
+          "Forgetting the dashed lines for the portion of the helix behind the column."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Use twelve divisions or more and number them on both views so the helix is accurate.",
-          "Smooth the curve and dash the back portion that is hidden.",
-          "Check the pitch and direction (right or left hand) stated in the question."
+          "Use twelve divisions or more and number them on both views so every point can be checked.",
+          "Draw a smooth curve and distinguish the hidden portion with dashed line.",
+          "Calculate the pitch first and write it on the drawing; it shows the method.",
+          "Read the question for hand of helix, number of turns, radii and any thickness to ignore."
         ]
       }
     ]

@@ -1704,26 +1704,45 @@
       {
         "heading": "Features of Protista",
         "points": [
-          "**Protista** are a kingdom of mostly single-celled **eukaryotes**, with a membrane-bound nucleus.",
-          "They typically live in fresh water such as ponds, where prey is plentiful.",
-          "Unlike a bacterium, an **Amoeba** has a true nucleus. Unlike a plant cell, it has no cellulose cell wall, so it can change shape."
+          "**Protista**: a kingdom of mostly single-celled **eukaryotes**, meaning the cell has a membrane-bound nucleus.",
+          "Amoeba is a unicellular predator that lives in fresh water such as a pond, where prey is plentiful.",
+          "It engulfs food, so it is a heterotroph; some protists (algae such as Chlorella) photosynthesise instead.",
+          "Unlike a bacterium, Amoeba has a true nucleus. Unlike a plant cell, it has no cellulose cell wall, so it can change shape."
         ]
       },
       {
-        "heading": "Amoeba structure",
+        "heading": "Amoeba structure and function",
         "points": [
-          "**Nucleus**: controls the cell.",
-          "**Pseudopodium** (false foot): a temporary extension of cytoplasm used for movement and for engulfing food.",
+          "**Nucleus**: controls the activities of the cell.",
+          "**Pseudopodium** (false foot): a temporary extension of cytoplasm used for locomotion and for engulfing food.",
           "**Food vacuole**: where ingested food is digested.",
-          "**Contractile vacuole**: expels excess water that enters by osmosis, so the cell does not burst."
+          "**Contractile vacuole**: expels excess water that enters by osmosis, so the cell does not burst.",
+          "**Cytoplasm**: the jelly-like fluid in which the organelles are held."
         ]
       },
       {
-        "heading": "Importance and safety",
+        "heading": "Feeding and water balance",
         "points": [
-          "Photosynthetic protists (algae such as Chlorella) are producers at the base of aquatic food chains.",
+          "Pseudopodia flow around a prey cell and enclose it in a food vacuole (phagocytosis).",
+          "Enzymes digest the food; useful products pass into the cytoplasm and waste is expelled.",
+          "Fresh water is more dilute than the cytoplasm, so water enters continually by osmosis.",
+          "The contractile vacuole fills and then contracts to expel the extra water."
+        ]
+      },
+      {
+        "heading": "Amoeba compared with other cells",
+        "points": [
+          "Bacterium: no membrane-bound nucleus (prokaryote) and has a cell wall. Amoeba is a flexible eukaryote with no wall.",
+          "Plant cell: has a cellulose cell wall and chloroplasts; Amoeba has neither.",
+          "Amoeba shape changes constantly because the boundary is a flexible cell membrane."
+        ]
+      },
+      {
+        "heading": "Importance and safe practice",
+        "points": [
+          "Photosynthetic protists are producers at the base of aquatic food chains.",
           "Some protists cause disease, such as the malaria parasite Plasmodium.",
-          "**Asepsis**: absence of pathogens. **Sterility**: absence of all viable microorganisms.",
+          "**Asepsis**: absence of pathogens. **Sterility**: absence of all viable microorganisms, including harmless ones.",
           "School microbial waste goes to trained staff for autoclaving and approved disposal, never into ordinary rubbish."
         ]
       },
@@ -1731,8 +1750,9 @@
         "heading": "Exam tips",
         "points": [
           "Learn to label an Amoeba: nucleus, pseudopodium, contractile vacuole, food vacuole, cytoplasm.",
-          "Give the function of each part, e.g. contractile vacuole removes excess water by osmosis.",
-          "Contrast Amoeba with a bacterium: membrane-bound nucleus, no cell wall."
+          "Give the function of each part, for example the contractile vacuole removes excess water entering by osmosis.",
+          "Give two contrasts with a bacterium: membrane-bound nucleus and no cell wall.",
+          "Name the kingdom (Protista) and a habitat (freshwater pond) with a reason."
         ]
       }
     ]

@@ -582,37 +582,57 @@
     ],
     "Ledger Accounts": [
       {
+        "heading": "Purpose of ledger accounts",
+        "points": [
+          "**Ledger account**: a T-shaped record of one item, with debits on the left and credits on the right, each line showing date, details and amount.",
+          "Every transaction is entered twice: a debit in one account and a credit in another (double entry).",
+          "At the year end, balance each account, carry the balance down, and transfer expense totals to the profit and loss account.",
+          "Expense accounts normally carry a debit balance; income accounts a credit balance."
+        ]
+      },
+      {
         "heading": "Prepayments and accruals",
         "points": [
-          "**Prepayment**: expense paid in advance for the next period; a current asset.",
-          "**Accrual**: expense owed but not yet paid; a current liability.",
+          "**Prepayment**: an expense paid in advance for the next period. It is a current asset and appears as a balance carried down on the credit side of the expense account.",
+          "**Accrual**: an expense owed but not yet paid. It is a current liability and appears on the debit side of the expense account.",
           "Expense for the year = cash paid + opening prepayment + closing accrual − opening accrual − closing prepayment.",
-          "Work out the prepayment by time: if a payment covers January to March next year, three months of it is prepaid."
+          "Work out a prepayment by time. If an October payment covers a year and the year end is 31 December, the months from January onward belong to the next year."
         ]
       },
       {
-        "heading": "Bad debts and provision",
+        "heading": "Worked example: rent account",
         "points": [
-          "**Bad debt**: an amount owed that will never be collected; written off as an expense.",
-          "**Provision for bad debts**: an estimate of future bad debts, a percentage of debtors left after write-offs.",
-          "Charge to profit and loss = bad debts written off + increase in provision (a decrease is a credit).",
-          "Bankruptcy dividend: bank is debited with the amount received; the remaining balance is written off against the provision or bad debts."
+          "Debit side: opening prepaid rent (balance b/d) plus all rent paid during the year.",
+          "Credit side: the closing prepayment (balance c/d) and the transfer to profit and loss.",
+          "The profit and loss figure is the balancing amount, for example £5,220 for 2000 with a £1,340 prepayment.",
+          "Next year the closing prepayment becomes the opening balance b/d on the debit side."
         ]
       },
       {
-        "heading": "Ledger layout",
+        "heading": "Bad debts and the provision",
         "points": [
-          "Use T-accounts with date, details and amount.",
-          "Balance each account and carry down the balance.",
-          "Transfer the expense to the profit and loss account at the year end."
+          "**Bad debt**: an amount owed that will never be collected. It is written off by crediting the debtor's account and debiting bad debts.",
+          "**Provision for bad debts**: an estimate of future bad debts, found as a percentage of debtors remaining after write-offs.",
+          "Bankruptcy dividend: debit bank with the amount received, then write off the rest. A 25% dividend on a £1,200 debt gives £300 to bank and £900 written off.",
+          "Where a provision exists, the remainder may be charged against the provision, not straight to profit and loss."
+        ]
+      },
+      {
+        "heading": "Provision account method",
+        "points": [
+          "Step 1: take the opening provision and deduct the bad debts written off against it, for example £1,320 − £900 − £200 = £220.",
+          "Step 2: calculate the new provision, for example 5% of £26,000 debtors = £1,300, the closing balance c/d.",
+          "Step 3: the difference is the charge. £1,300 − £220 = £1,080 increase, debited to profit and loss.",
+          "If the new provision is smaller than the balance, the decrease is a credit to profit and loss."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Balance each account with ‘balance c/d’ and ‘balance b/d’.",
-          "Show workings: opening provision less write-offs, then the new percentage of remaining debtors.",
-          "Show the profit and loss charge as the difference between old and new provision."
+          "Label every line: ‘balance c/d’ on the closing figure and ‘balance b/d’ at the start of the next period.",
+          "Show workings for the provision: opening, less write-offs, then the new percentage of remaining debtors.",
+          "Check time apportionment carefully; count months from the payment date to the year end.",
+          "Marks go for correct sides, correct narrations and the final profit and loss charge, so show each stage."
         ]
       }
     ],

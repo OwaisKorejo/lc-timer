@@ -61,8 +61,8 @@
       {
         "heading": "What a commentary is",
         "points": [
-          "**Commentary**: a short argued response of about 100–150 words to a statement or idea from the text.",
-          "**Take a position**: agree, partly agree, or disagree, and say so in the first sentence.",
+          "**Commentary** (коментар): a short argued response of about 100–150 words to a statement or idea from the text.",
+          "**Take a position**: agree, partly agree or disagree, and say so in the first sentence.",
           "**Stay focused**: one clear line of argument, not a list of everything you know.",
           "**Write in Bulgarian**, in paragraphs, with clear sentences and correct spelling."
         ]
@@ -70,37 +70,46 @@
       {
         "heading": "Structure",
         "points": [
-          "**Opening**: restate the claim briefly and give your view (Съгласен съм отчасти, защото ...).",
-          "**Example**: a concrete personal situation, such as a friend losing a job or a sister studying abroad.",
+          "**Opening**: restate the claim briefly and give your view (Съгласен съм отчасти, защото ...; Съгласна съм, че ...).",
+          "**Example**: a concrete personal situation, such as a friend who lost a job, a sister studying abroad or a school exhibition.",
           "**Counterpoint**: show where the claim does not hold, using Но, Обаче or Въпреки това.",
-          "**Conclusion**: a sentence that ties the example back to your view."
+          "**Conclusion**: one sentence that ties the example back to your view, for example В крайна сметка ..."
         ]
       },
       {
         "heading": "Using examples",
         "points": [
-          "**Make them specific**: named situations (a school exhibition, a family dinner) beat general statements.",
-          "**Two contrasting cases**: showing the same idea in two situations makes the argument testable.",
+          "**Make them specific**: a named situation, such as a family dinner or a phone call, beats a general statement.",
+          "**Two contrasting cases**: showing the same idea in two situations makes the argument testable. A doctor can offer false comfort or informed hope.",
           "**Explain the link**: say what the example proves about the statement.",
-          "**Real-life topics seen**: social media and selfies, optimism, language loss, art and technology, friendship, reading formats."
+          "**Topics seen**: selfies and social media, optimism, language loss, art and technology, friendship, reading formats, privacy and anonymity."
+        ]
+      },
+      {
+        "heading": "Ideas that recur",
+        "points": [
+          "Distinguish similar ideas: occasional selfies that keep contact versus daily posting for approval.",
+          "Distinguish neutrality from method: historians can be rigorous without being wholly objective.",
+          "Separate losing a language unintentionally from deliberately maintaining it, for example by writing to a grandmother weekly.",
+          "Equal tests do not mean an equal start: tutors, work and time differ between students."
         ]
       },
       {
         "heading": "Useful phrases",
         "points": [
-          "**Giving a view**: Според мен, Смятам, че, Бих казал, че.",
-          "**Contrasting**: Но, Обаче, От друга страна, Въпреки това.",
-          "**Explaining**: затова, така, следователно, защото.",
-          "**Concluding**: В крайна сметка, Така че, Накрая."
+          "**Giving a view**: Според мен (in my opinion), Смятам, че (I think that), Бих казал, че (I would say that).",
+          "**Contrasting**: Но (but), Обаче (however), От друга страна (on the other hand), Въпреки това (nevertheless).",
+          "**Explaining**: затова (therefore), така (thus), следователно (consequently), защото (because).",
+          "**Concluding**: В крайна сметка (in the end), Така че (so), Накрая (finally)."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "**Keep to the word limit**: about 100 words unless told otherwise.",
+          "**Keep to the word limit**: about 100 words unless told otherwise, with no long preamble.",
           "**Use a personal example**: the marking scheme rewards ideas tested in real situations.",
-          "**Distinguish ideas**: for example, occasional selfies keeping contact versus daily posting for approval.",
-          "**Do not just summarise** the text; respond to the question asked."
+          "**Do not just summarise** the text; respond to the question that was asked.",
+          "**Check accuracy**: gender agreement, verb forms and spelling affect the language marks."
         ]
       }
     ],

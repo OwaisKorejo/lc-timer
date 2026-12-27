@@ -304,21 +304,32 @@
     ],
     "Particles": [
       {
+        "heading": "What the question tests",
+        "points": [
+          "Gap-fill sentences where you supply the missing particle (助詞) and sometimes copy out the completed phrase.",
+          "Particles are tiny words that mark the role of the word before them, so each sentence has a pattern to spot.",
+          "The most tested ones: に, で, へ, を, は, が, から, まで, の, と, より.",
+          "Work out the verb after the gap first, then the kind of word before it: place, time, person or thing."
+        ]
+      },
+      {
         "heading": "Place and time: に, で, へ",
         "points": [
-          "**に**: location of existence (あります/います), time, destination and result: コンビニのとなりにあります; 七時に; 先生になりたい.",
-          "**で**: place of an action, means or tool: カフェで食べます; 電車で行きます; 日本語で話します.",
-          "**へ**: direction (行きます): バスで大学へ行きます; に also works.",
-          "Both に and で can appear: 電車で銀座に行きます."
+          "**に**: location of existence with あります or います, time, destination and result: コンビニのとなりにあります; 七時に; 先生になりたい.",
+          "**で**: place of an action, means or tool: カフェで食べます; 電車で行きます; 自転車で15分かかります.",
+          "**へ**: direction with 行きます: バスで大学へ行きます. に also works, so either fits a destination.",
+          "Both can appear in one sentence: 電車で銀座に行きます.",
+          "A day or time takes に: 土曜日にプールで泳ぎます."
         ]
       },
       {
         "heading": "Subject, topic and object",
         "points": [
           "**は**: topic: 英語はたのしいです.",
-          "**が**: marks what exists, what is liked or good at: 日本が大好きです; 日本語が上手です; コンビニがあります.",
+          "**が**: marks what exists, what is liked, or what you are good at: 日本が大好きです; 日本語が上手です; コンビニがあります.",
           "**を**: direct object: ばんご飯を食べます; プレゼントをあげる.",
-          "Use が with 好き, 上手, ほしい and ある/いる (existence)."
+          "Use が with 好き, 上手, ほしい and ある/いる.",
+          "Remember: place of action takes で, whereas the thing eaten or bought takes を."
         ]
       },
       {
@@ -326,17 +337,18 @@
         "points": [
           "**から**: start or origin: 夜7時から; アイルランドから来ました; よしさんからもらいました.",
           "**まで**: end point: 8時半まで.",
-          "Together: 四月から九月まで; 月曜日から土曜日まで.",
-          "から also means 'because' after a clause."
+          "Together they give a range: 四月から九月まで; 月曜日から土曜日まで.",
+          "**から** also means because after a clause, but in gap-fills it usually marks a starting point."
         ]
       },
       {
-        "heading": "Linking and comparing",
+        "heading": "Linking, accompanying and comparing",
         "points": [
-          "**の**: links nouns: 寮の友だち; 家の下に; 歌舞伎のチケット.",
-          "**と**: 'and' or 'with': 友だちと映画を見ます; ダンスと歌.",
-          "**より**: than; with **のほうが**: 東京より埼玉のほうが好きです.",
-          "**と**: quotes or reports: 安いと言っています; ハンサムだと聞きました; 楽しいと思います."
+          "**の**: links nouns: 寮の友だち; 家の下に; 歌舞伎のチケット; カナダのトロント.",
+          "**と**: and, or with: 友だちと映画を見ます; ダンスと歌.",
+          "**より**: than. With **のほうが** it compares: 東京より埼玉のほうが好きです.",
+          "**と**: quotes or reports: 安いと言っています; ハンサムだと聞きました; たのしいと思います.",
+          "The thing you prefer takes のほうが; the standard you compare with takes より."
         ]
       },
       {
@@ -344,17 +356,17 @@
         "points": [
           "**と** after a verb gives a natural result: 秋になると、山が赤くなります.",
           "**に** marks the recipient: 家族にプレゼントをあげる.",
-          "**に** marks the result with なる: 春になったら.",
-          "**で** marks the means, such as インターネットで買いました."
+          "**に** marks the result with なる: 春になったら; 先生になりたい.",
+          "**で** marks means, such as インターネットで買いました."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Look at the verb after the gap first: あります/います means に or が; 食べます needs を (food) or で (place).",
+          "Look at the verb after the gap first: あります or います means に or が; 食べます needs を for food or で for place.",
           "Check whether the word before the gap is a place, time, person or thing.",
           "Some gaps have two answers (行きます takes に or へ), but give the one that fits the main pattern.",
-          "Write the completed phrase if asked, and check the whole sentence makes sense."
+          "Write the completed phrase if asked, and read the whole sentence to check it makes sense."
         ]
       }
     ],

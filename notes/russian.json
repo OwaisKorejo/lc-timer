@@ -460,46 +460,59 @@
     ],
     "Cyrillic Handwriting": [
       {
-        "heading": "What it tests",
+        "heading": "What the task is",
         "points": [
-          "You copy a short Russian phrase by hand in joined cursive script.",
-          "The task tests handwriting and accuracy, not translation.",
-          "Typed or block capitals do not show cursive."
+          "You copy a short Russian phrase or sentence by hand in joined cursive script, taken from a notice, advert or description in the exam.",
+          "It tests handwriting and accuracy, not translation or comprehension. Typed letters or block capitals do not show cursive.",
+          "Examples from past papers: успеете на работу, минимальная цена, носить шлем, для повседневной жизни, a ballet or music school notice.",
+          "Each phrase is marked for correct letter forms, joining, spelling and marks. A very short answer still needs every letter right."
         ]
       },
       {
         "heading": "Joining and spacing",
         "points": [
-          "Join the letters within each word.",
-          "Leave a clear space between words: на работу has two separate words.",
-          "Short prepositions like в, на, для stay separate from the next word."
+          "Join the letters within each word in one flowing movement; lift the pen only between words.",
+          "Leave a clear space between words. На работу is two words; do not run them together.",
+          "Short prepositions в, на, для, к stay separate from the next word: для отдыха, в горах, на двухэтажном автобусе.",
+          "Do not join a capital to a word if it breaks the shape; keep initial capitals clear: Наши, Москву, Алтая."
         ]
       },
       {
         "heading": "Tricky letters",
         "points": [
-          "**т** is written like a cursive m with three strokes.",
-          "**д** has a loop below the line.",
-          "**ц** and **щ** finish with a short tail descending below the line.",
-          "**ш** has three strokes, and **у** has a loop below the line."
+          "**т**: written like a cursive m, with three strokes and a bar above in some styles. Do not confuse it with п.",
+          "**д**: has a loop below the line. **у** and **р** also descend; the tail of **у** has a loop.",
+          "**ц** and **щ**: finish with a short tail descending below the line. In ballet notices, keep final ц different from и.",
+          "**ш**: three strokes, like a cursive w with a bottom line; **и** is a single hook. Count strokes in шлем and минимальная.",
+          "**э**, **я**, **ю**: keep their distinct shapes; their forms differ from the print versions."
         ]
       },
       {
-        "heading": "Signs and marks",
+        "heading": "Signs and marks that must be kept",
         "points": [
-          "**Soft sign (ь)** must be kept: стиральная, очень, посетить.",
-          "**Breve (й)** needs its mark: опытный, концертный.",
-          "Dots on **ё** matter: Орлёнок.",
-          "Capital letters stay capitals: Москву, Наши."
+          "**Soft sign ь**: needs its own stroke. Examples: стиральная, очень, фестиваль, посетить, носить, заряжать, музыкальная.",
+          "**Short й**: needs the breve above it. Examples: концертный, опытный, международный, российские.",
+          "**Dots on ё**: write them in Орлёнок.",
+          "**Capital letters** and punctuation stay as in the original: Наши цены очень низкие. keeps the full stop.",
+          "Double letters stay double: the сс in российские."
+        ]
+      },
+      {
+        "heading": "Spelling and endings",
+        "points": [
+          "Copy the case endings exactly: для работы, для себя, посмотрите на Москву, на двухэтажном автобусе.",
+          "Adjectives agree with nouns: -ый/-ий for masculine, -ая for feminine, -ое for neuter, -ые/-ие for plural.",
+          "Infinitives end in -ть with the soft sign: носить, посетить, заряжать.",
+          "The hyphen and brackets in a description, such as age ranges like 11-16 лет, must be copied too."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Copy every letter, ending and mark exactly; each letter counts.",
-          "Practise the whole alphabet in cursive and common endings such as -ый, -ая, -ие.",
-          "Write slowly and clearly so every letter can be read.",
-          "Check the finished phrase against the original."
+          "Copy every letter, ending and mark exactly; a missing soft sign or breve loses the mark.",
+          "Practise the whole alphabet in cursive and common endings -ый, -ая, -ие, -ной, -ого.",
+          "Write slowly and clearly so every letter is readable; a clear neat line beats speed.",
+          "Check the finished phrase letter by letter against the original, including spaces."
         ]
       }
     ]

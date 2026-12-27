@@ -235,56 +235,68 @@
     ],
     "Aural – News and Weather": [
       {
-        "heading": "What to expect",
+        "heading": "What the section tests",
         "points": [
-          "Radio items: short news stories, then a weather forecast. Played twice.",
-          "News ranges from events and festivals to studies, strikes, accidents, records and odd stories.",
-          "Questions ask for numbers, places, reasons and consequences."
+          "Radio news items and a weather forecast, played twice. Answers are in English and short, but must be precise.",
+          "Typical question types: what happened, where and when, how many, why, two details, and describe or contrast two forecasts.",
+          "Stories range widely: accidents, strikes, events, studies, records, protests, crimes and strange human-interest items.",
+          "Marks go for the exact detail asked: a figure, place, time or reason. A vague answer earns nothing."
         ]
       },
       {
         "heading": "Weather vocabulary",
         "points": [
-          "**Sonnig**: sunny; **Regen**, **Schauer**: rain, showers; **Gewitter**: thunderstorm; **Hagel**: hail; **Nebel**: fog.",
-          "**Höchsttemperaturen**: daytime highs; **nachts**: at night; **bis zu**: up to (a maximum).",
-          "Winds: **Nordwestwind**, **Südostwind**, **Westwind**. The direction is where the wind comes from.",
-          "**Abkühlung**: cooling; **Hitzewelle**: heatwave."
+          "**Sonnig**: sunny. **Wolkig**: cloudy. **Regen**, **Schauer**: rain, showers. **Gewitter**: thunderstorm. **Hagel**: hail. **Nebel**: fog. **Schnee**: snow.",
+          "**Höchsttemperaturen**: daytime highs. **Tiefstwerte**: lowest values. **nachts**: at night. **bis zu**: up to, a maximum. **Hitzewelle**: heatwave.",
+          "**Wind**: **Nordwestwind**, **Südostwind**, **Westwind**. The direction names where the wind comes from.",
+          "**Frisch**: fresh or cool and breezy. **Schwül**: humid. **Sturmwarnung**: storm warning. **Abkühlung**: cooling. **mild**: mild."
         ]
       },
       {
         "heading": "Forecast technique",
         "points": [
-          "Forecasts split north and south. Note which region each detail belongs to.",
-          "Note the day temperature and the night temperature separately.",
-          "Write units: °C, km/h. Include the range if given (12–16°C).",
-          "Weekend changes usually contrast with the coming days."
+          "Forecasts usually split the country into north and south, so note which region each detail belongs to.",
+          "Record day and night temperatures separately, with the unit: 12–16°C by day and 4°C overnight.",
+          "Note wind direction and strength together, such as a light easterly or north-easterly up to 120 km/h.",
+          "Weekend changes usually contrast with the coming days: for example sunshine and heat, then thunderstorms and rain.",
+          "Listen for the change word, such as 'dagegen' (in contrast), 'später' (later) and 'am Wochenende' (at the weekend)."
         ]
       },
       {
         "heading": "News vocabulary",
         "points": [
-          "**Streik**: strike; **Brücke**: bridge; **Feuerwehr**: fire brigade; **Verletzte**: injured people.",
-          "**Studie**: study; **immer mehr**: more and more; **laut**: according to.",
-          "**Veranstaltung**: event; **Messe**: trade fair; **Teilnehmer**: participants.",
-          "**Einbrecher**: burglar; **gestohlen**: stolen; **Polizei**: police."
+          "**Streik**: strike. **Brücke**: bridge. **Feuerwehr**: fire brigade. **Verletzte**: injured people. **Einbrecher**: burglar. **gestohlen**: stolen. **Polizei**: police.",
+          "**Studie**: study. **laut**: according to. **immer mehr**: more and more. **Teilnehmer**: participants. **Veranstaltung**: event. **Messe**: trade fair.",
+          "**Demonstration**: protest. **Forderung**: demand. **Verspätung**: delay. **Flughafen**: airport. **Bahn**: railway. **Personalmangel**: staff shortage.",
+          "**Weltmeisterschaft**: world championship. **gewinnen**: to win. **Preis**: prize. **Rekord**: record."
         ]
       },
       {
-        "heading": "Numbers and detail",
+        "heading": "Numbers, dates and trends",
         "points": [
-          "Report the exact figure and what it counts (jumpers, knitters, members, groups).",
-          "Years such as 1673 and amounts such as 120 Millionen Euro are often tested.",
-          "A part of a total is not added to it: 760 of 3,000.",
-          "Trend words: **steigen** (rise), **sinken** (fall), **gleich bleiben** (stay the same)."
+          "Write the exact figure and what it counts: sailors, exhibitors, pupils, contestants, jumpers, kilometres.",
+          "Years and sums are often tested, such as 1673 or €120 million, so practise hearing large numbers in German.",
+          "Part of a total is not the total: a count of exhibitors differs from a count of visitors.",
+          "Trend words: **steigen** (rise), **sinken** (fall), **gleich bleiben** (stay the same), **fast** (nearly), **mehr als** (more than).",
+          "**Zweijährlich** or 'alle zwei Jahre' is a past interval; check whether the item says it is now annual."
+        ]
+      },
+      {
+        "heading": "Listening strategy",
+        "points": [
+          "Read the questions before the first playing and predict the type of answer: number, place, reason or two details.",
+          "Use the first playing for the main point and the second to fill gaps and check numbers.",
+          "Listen for signal words: 'weil' and 'deshalb' for reasons, 'aber' and 'dagegen' for contrast, 'zuerst' and 'danach' for order.",
+          "Do not leave blanks; write what you caught, as partial detail can still earn marks."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Read questions first to know which detail to hear for each item.",
-          "Give the number of facts asked for; extra wrong facts can cost marks.",
-          "Distinguish the cause from the result, and the current news from background.",
-          "Do not confuse the direction a wind comes from with the region the forecast covers."
+          "Give exactly the number of details asked for; extra wrong details can cost marks.",
+          "Separate cause from result, and the main news from background.",
+          "Do not confuse the direction a wind comes from with the region the forecast covers.",
+          "Include units and the period, such as per year, per hour, overnight or by day."
         ]
       }
     ],
@@ -517,154 +529,188 @@
     ],
     "Written Production": [
       {
-        "heading": "What to expect",
+        "heading": "What the task involves",
         "points": [
-          "A longer written task on several linked topics, about 160 words at Higher Level.",
-          "Starts with a photo description in three or four sentences, then asks for opinions on set topics.",
-          "Topics have covered technology, travel, health, transport, generations, school and work."
+          "A longer written task of about 160 words at Higher Level, in German, on several linked prompts.",
+          "Usually it begins with a photo description in three or four sentences, then asks for opinions, suggestions and personal examples on set topics.",
+          "Topics recur: technology and social media, travel and holidays, health and sport, transport, generations and family, school, work and the environment.",
+          "Where you are told to choose a number of prompts, choose the ones you can answer with reasons and vocabulary you know."
         ]
       },
       {
         "heading": "Photo description",
         "points": [
-          "Four sentences, four visible details: who, where, clothes, action.",
-          "Use present tense and position words: **im Hintergrund**, **in der Mitte**, **links**, **rechts**.",
-          "Do not assume relationships or locations that cannot be seen."
+          "Write four short sentences, each with one visible detail: who is there, where they are, what they wear or hold, and what they are doing.",
+          "Use present tense: 'Auf dem Foto sehe ich zwei Personen. Sie sitzen an einem Tisch.'",
+          "Position phrases: **im Hintergrund** (in the background), **in der Mitte** (in the middle), **links**, **rechts**, **vor**, **hinter**, **neben**, **auf dem Bild**.",
+          "Describe only what you can see; do not invent relationships, names or places that the picture does not show.",
+          "'Man sieht' and 'es gibt' vary your sentence openings, as does 'Sie tragen' (they are wearing)."
         ]
       },
       {
         "heading": "Opinions with reasons",
         "points": [
-          "State your view, then support it: **weil**, **denn**, **da**, **zum Beispiel**.",
-          "Balance advantage and disadvantage: **einerseits… andererseits**, **allerdings**, **dagegen**.",
-          "Include a personal example or an Irish example when asked.",
-          "Speculate with **vielleicht**, **vermutlich**, **könnte**."
+          "State your view, then support it: 'Ich finde das gut, weil…' / 'denn' / 'da'. Remember that 'weil' sends the verb to the end of the clause.",
+          "Weigh sides: **einerseits… andererseits** (on one hand… on the other), **allerdings** (however), **dagegen** (by contrast), **trotzdem** (nevertheless).",
+          "Support with an example: **zum Beispiel**, or a personal or Irish example, such as 'In Irland spielen viele Mädchen Camogie'.",
+          "Introduce views with 'Meiner Meinung nach…', 'Ich bin der Ansicht, dass…' and 'Ich halte das für sinnvoll'.",
+          "Speculate with **vielleicht** (perhaps), **vermutlich** (presumably) and **könnte** (could)."
         ]
       },
       {
         "heading": "Suggestions and hypotheses",
         "points": [
-          "**Man könnte…** or **Schulen sollten…** for proposals.",
-          "**Würde** plus infinitive for hypothetical choices: Ich würde ein Stipendium finanzieren.",
-          "Use **um… zu** and **damit** to give purposes.",
-          "Link two actions to show cause and effect."
+          "For proposals use 'Man könnte…', 'Schulen sollten…' or 'Die Stadt müsste…'.",
+          "For hypothetical choices use 'würde' plus infinitive: 'Ich würde zuerst richtig lange ausschlafen.'",
+          "Give purposes with **um… zu** (in order to) or **damit** (so that): 'Ich möchte saubere Duschen, damit wir auch bei Regen kochen können.'",
+          "Link cause and effect: **deshalb** or **deswegen** (therefore), **so** (in this way), **dadurch** (as a result)."
         ]
       },
       {
-        "heading": "Typical topic vocabulary",
+        "heading": "Vocabulary by topic",
         "points": [
-          "**Homeoffice**: working from home; **Arbeitsweg**: commute; **Miete**: rent; **Kosten**: costs.",
-          "**Gesundheit**: health; **Rückenschmerzen**: backache; **Schließfach**: locker.",
-          "**Toleranz**: tolerance; **Vorurteil**: prejudice; **Chancengleichheit**: equal opportunity.",
-          "**Datenschutz**: data protection; **Ablenkung**: distraction."
+          "**Homeoffice**: working from home. **Arbeitsweg**: commute. **Miete**: rent. **Kosten**: costs. **Mitgliedsbeitrag**: membership fee.",
+          "**Gesundheit**: health. **Rückenschmerzen**: backache. **Schließfach**: locker. **Ablenkung**: distraction. **Datenschutz**: data protection.",
+          "**Verkehr**: traffic. **Führerschein**: driving licence. **Monatsticket**: monthly pass. **Pendler**: commuter.",
+          "**Toleranz**: tolerance. **Vorurteil**: prejudice. **Generationen**: generations. **Fürsorge**: care. **Privatsphäre**: privacy."
+        ]
+      },
+      {
+        "heading": "Accuracy",
+        "points": [
+          "Verb second in main clauses: 'Heute spiele ich Fußball.' The verb goes to the end after weil, dass, damit and wenn.",
+          "Use correct tenses: present for facts and descriptions, past (Perfekt) for experiences, and 'würde' or 'könnte' for hypotheticals.",
+          "Check gender and case of nouns, adjective endings and capital letters on all nouns.",
+          "Take care with spelling of umlauts and ß, and with word order after time phrases, which go before the verb: 'Danach würde ich…'."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Choose the prompts you can handle best if you have a choice, and cover the number of topics required.",
-          "Give a reason for every opinion. A bare opinion earns few marks.",
-          "Plan quickly: description, topic 1, topic 2 and so on, with about two to four sentences each.",
-          "Check verb position, tenses and cases at the end."
+          "Cover every prompt that must be answered, giving each two to four sentences with a reason.",
+          "Give a reason for every opinion; a bare statement such as 'Ich finde es gut' earns few marks.",
+          "Plan quickly: description, topic 1, topic 2 and so on, then watch the 160-word target.",
+          "Use a range of structures, such as weil, dass, um… zu and würde, and avoid repeating the same pattern.",
+          "Leave a minute to check verb position, tenses and cases."
         ]
       }
     ],
     "Reading Comprehension – Text III": [
       {
-        "heading": "What to expect",
+        "heading": "What the section tests",
         "points": [
-          "Mostly an Ordinary Level text with short questions in English, multiple choice, true or false and sentence completion.",
-          "Topics include happiness, tourism, apps and bullying, phones, school life, sport and living away from home."
+          "A reading text at Ordinary Level with an introduction and short articles or profiles, followed by mixed questions.",
+          "Question types: short answers in English, multiple choice (a–d), true or false, and sentence completion (Satzergänzung).",
+          "Topics seen: happiness, film tourism and overtourism, cyberbullying apps, school ratings, phone boxes, life after the Abitur, sport, family life and living away from home.",
+          "Questions follow the order of the text, so work through it from top to bottom."
         ]
       },
       {
         "heading": "Short fact answers",
         "points": [
-          "Answer exactly what is asked: how many, where, who, when.",
-          "Give lists in full: three uses of a smartphone, four things inside a van.",
-          "Include numbers and names precisely (110,000 phone boxes before, 30,000 now).",
-          "Separate two linked facts: the complaint about size and the broken hairdryer."
+          "Answer exactly what is asked: who, what, where, when or how many.",
+          "Give lists in full: three uses of a smartphone (calls, texts, uploading photos) or four things inside a van (cooker, sink, fridge, folding table).",
+          "Include figures and names precisely: 110,000 phone boxes before, 30,000 now; a prize for a whole class.",
+          "Separate linked facts into separate points, such as a complaint about size and a separate complaint about a broken hairdryer.",
+          "One mark usually needs one clear fact, so do not copy a whole sentence if only one detail is needed."
         ]
       },
       {
         "heading": "Cause and effect",
         "points": [
-          "Many answers have a reason: because pupils can ask teachers about problems, because only a polished side appears online.",
-          "Look for **weil**, **denn**, **deshalb** in the German text.",
-          "Contrast words: **aber**, **trotzdem**, **dagegen** signal a change of point.",
-          "A problem and its effect can be two marks."
+          "Many questions ask why. Look for **weil**, **denn**, **deshalb**, **darum** (because, therefore) in the German.",
+          "Contrast words show a change of point: **aber**, **trotzdem**, **dagegen**, **obwohl** (although).",
+          "A problem and its effect often earn two marks: for example, crowds in a village bring little local income.",
+          "Reasons can be personal: she knew everyone at home and wanted to meet new people, so she moved away.",
+          "Expectation words such as 'erwarten' and 'hoffen' show what people hope for, not what is proved."
         ]
       },
       {
-        "heading": "Multiple choice and completion",
+        "heading": "Multiple choice, completion and true or false",
         "points": [
-          "Read all options before choosing; one detail in the text decides the answer.",
-          "Check people and places: Benedikt is from Stuttgart in Germany; the barbecue prize is for a whole class.",
-          "For sentence completion, check the grammar of the ending as well as the meaning.",
-          "True or false: compare each detail. Fünftgrößten means fifth-largest."
+          "Read all options before choosing, since one detail in the text usually decides which is correct.",
+          "Check people and places: a boy from Stuttgart is German; a competition for Austria is open to Austrian classes only.",
+          "For sentence completion, check that the grammar of the ending fits the sentence, as well as the meaning.",
+          "For true or false, compare every detail: **fünftgrößten** means fifth-largest and a quarter means 25%.",
+          "**Jedes zweite Wochenende** means every other weekend, not twice a week. Check numbers and frequencies."
         ]
       },
       {
         "heading": "Useful vocabulary",
         "points": [
-          "**Gruppenreisen**: group travel; **Einnahmen**: income; **Souvenirs**: souvenirs.",
-          "**Hilfsbereitschaft**: willingness to help; **Abitur**: school leaving exam.",
-          "**Verabredung**: meeting arrangement; **Wecker**: alarm clock; **hochladen**: to upload."
+          "**Gruppen**: groups. **Einnahmen**: income. **Hilfsbereitschaft**: willingness to help. **Abitur**: school leaving exam.",
+          "**Verabredung**: arrangement to meet. **Wecker**: alarm clock. **hochladen**: to upload. **Mobbing**: bullying.",
+          "**Heimat**: home area. **Freiheit**: freedom. **Auswanderer**: emigrant. **Sehenswürdigkeit**: sight. **Dorf**: village.",
+          "**Unterkunft**: accommodation. **Jugendherberge**: youth hostel. **Studium**: university course. **Ehrenamt**: voluntary work."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Answer in the language asked for; many questions here are in English.",
-          "Do not add information that is not in the text.",
-          "Watch similar numbers and times: eine Stunde, zwei Stunden, vier Stunden.",
-          "Always attempt true or false and multiple choice."
+          "Answer in English where the question is in English, and keep to the number of details asked for.",
+          "Do not add information that is not in the text; extra incorrect details can lose a mark.",
+          "Watch similar numbers and times: eine Stunde, zwei Stunden, vier Stunden, and years or ages.",
+          "Always attempt multiple choice and true or false, since a sensible guess costs nothing.",
+          "Use headings, names and pictures in the text to find the right paragraph quickly."
         ]
       }
     ],
     "Picture Story": [
       {
-        "heading": "What to expect",
+        "heading": "What the task involves",
         "points": [
-          "An Ordinary Level task based on a series of pictures with a short story opening to complete.",
-          "Tasks: finish gaps in the opening, then describe later pictures in a set number of sentences.",
-          "Marks go for covering each picture and for correct German."
+          "An Ordinary Level writing task based on a series of pictures telling one story, usually with the first picture already summarised in a short opening.",
+          "Part one: complete gaps in the opening, usually with short phrases such as 'für die Pizzeria' or 'ihre Klasse'.",
+          "Part two: describe the remaining pictures, with a set number of sentences for each, such as 3, 3, 2, 2, 2 or twelve sentences in total.",
+          "Marks reward covering every picture, following the sentence counts, and accurate German."
         ]
       },
       {
         "heading": "Completing the opening",
         "points": [
-          "Match the grammar of the gap: modal verb plus infinitive (Sie möchte eine Reise machen).",
-          "After a time phrase the verb comes before the subject: **Im August gibt es…**",
-          "After **weil** the verb goes last: weil sie ihr Deutsch verbessern möchte.",
-          "Use correct articles and prepositions: für die Pizzeria, mit Rucksack und Fahrrad."
+          "Match the grammar of the gap. A modal verb needs an infinitive: 'Sie möchte eine Reise machen.'",
+          "After a time phrase, the verb comes before the subject: 'Im August gibt es ein Festival.'",
+          "After **weil** the verb goes last: 'weil sie ihr Deutsch verbessern möchte'.",
+          "Use the right case: **für** takes the accusative (für die Pizzeria), and a person who is told something takes the dative (seiner Klasse).",
+          "**Ankommen** and **fahren** form the perfect with sein: 'ist angekommen'. Check the text before and after the gap to fit it."
         ]
       },
       {
         "heading": "Describing each picture",
         "points": [
-          "Write the number of sentences asked for each picture (for example 3, 3, 2, 2, 2).",
-          "Say who is there, where they are and what they do. Use present tense.",
-          "Include visible detail: clothes, objects, signs, a speech bubble, time on a clock.",
-          "Link pictures with **dann**, **danach**, **am nächsten Morgen**, **plötzlich**."
+          "Write exactly the number of sentences asked for each picture. Extra sentences gain nothing, and too few lose marks.",
+          "In each picture say who is there, where they are and what they are doing, using the present tense.",
+          "Add visible detail: clothes, objects, a sign, a time on a clock, a speech bubble, a ticket or a map.",
+          "Use names and pronouns correctly, such as 'Emil packt seine Kamera ein. Er nimmt auch ein paar Bücher mit.'",
+          "Describe only what the pictures show; do not invent a different plot."
         ]
       },
       {
-        "heading": "Useful structures",
+        "heading": "Linking the story",
         "points": [
-          "**sich freuen auf**: to look forward to; **sich treffen**: to meet; **sich interessieren für**.",
-          "Perfect with sein for movement: ist angekommen.",
-          "Verb second after adverbs: **Plötzlich laufen Wildschweine über den Weg.**",
-          "Use **gern**, **lieber**, **am liebsten** for preferences."
+          "Time phrases: **am nächsten Morgen** (the next morning), **danach** (afterwards), **dann** (then), **später** (later), **am Abend** (in the evening).",
+          "**Plötzlich** (suddenly) shows a surprise: 'Plötzlich laufen Wildschweine über den Weg.'",
+          "Remember verb second after these openers: 'Danach fährt er mit dem Zug nach Wien.'",
+          "Use **und**, **aber** and **weil** to join ideas, and end with the final outcome of the story."
+        ]
+      },
+      {
+        "heading": "Useful vocabulary",
+        "points": [
+          "**Bahnhof**: station. **Zug**: train. **Gepäck**: luggage. **Rucksack**: rucksack. **Handy**: mobile phone. **Landkarte**: map.",
+          "**Zimmer**: room. **Hostel** or **Jugendherberge**: hostel. **Strand**: beach. **Küste**: coast. **Zelt**: tent. **Campingplatz**: campsite.",
+          "**Lehrer**: teacher. **Klasse**: class. **Sporthalle**: sports hall. **Kuchen**: cake. **Geld sammeln**: to raise money.",
+          "**Kennenlernen**: to get to know. **sich freuen auf**: to look forward to. **besuchen**: to visit. **übernachten**: to stay overnight."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Count your sentences per picture. Too few lose marks; extra detail beyond the limit gains nothing.",
-          "Describe only what the pictures show; do not invent a different plot.",
-          "Keep sentences short and accurate; simple correct German scores better than complicated mistakes.",
-          "Read the gap-fill words aloud in your head; the right ending or order usually sounds correct."
+          "Count sentences per picture before moving on, and keep a note of the totals.",
+          "Keep sentences short and correct: simple, accurate German scores better than complicated sentences with mistakes.",
+          "Check verb position, endings and cases at the end, and make sure each sentence has a verb.",
+          "If you do not know a word, describe around it with a word you do know, such as 'ein großer Tisch' for something specific.",
+          "Read the opening and the gap-fill lines aloud in your head; the correct ending or word order usually sounds right."
         ]
       }
     ]

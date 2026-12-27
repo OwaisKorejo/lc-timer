@@ -102,47 +102,61 @@
     ],
     "Commentary": [
       {
-        "heading": "What it is",
+        "heading": "What the commentary is",
         "points": [
-          "**Kommentti**: a short opinion piece (about 100–150 words in recent papers) reacting to a claim or idea from the reading text.",
-          "Write in Finnish. You judge the idea using your own experience, not just repeat the text.",
-          "The task often begins 'Kommentoi...', 'Arvioi...' or 'Pohdi...'."
+          "**Kommentti**: a short Finnish opinion text of about 100–150 words (older papers say 'noin sadalla sanalla') reacting to a claim from the reading text.",
+          "You judge the claim using reasons and your own experience; you do not retell the text.",
+          "Task verbs: 'kommentoi' (comment), 'arvioi' (assess), 'pohdi' (consider), 'selitä' (explain), 'esitä oma mielipiteesi' (give your opinion).",
+          "Prompts often ask you to use experience: 'kokemustesi valossa' means in the light of your own experiences."
         ]
       },
       {
         "heading": "Structure",
         "points": [
-          "**Opening**: say how you read the claim, or define its key terms, e.g. what **polarisaatio** means.",
-          "**Middle**: give your view with a reason and a concrete example from daily life, school or family.",
-          "**Ending**: a short conclusion, ideally with a limit or condition ('mutta vain jos...').",
-          "Keep to one main idea; there is no room for more."
+          "**Avaus** (opening): show how you understand the claim, or define a key term such as polarisaatio, täystyöllisyys or talouskasvu.",
+          "**Perustelu** (reason): give your view with one reason and one concrete example from school, home or daily life.",
+          "**Rajaus** (limit): add a condition or exception, for example 'mutta vain jos…', to show you have weighed the claim.",
+          "**Lopetus** (ending): finish with a sentence that answers the question directly.",
+          "With around 100–150 words, develop one main idea well and avoid several thin ones."
         ]
       },
       {
         "heading": "Using examples",
         "points": [
-          "A short personal scene works well: a friend asks for help, a week without a phone, a family talk.",
-          "The example must prove your point; say what it shows.",
-          "Compare two situations, e.g. praising only the fastest worker versus rewarding the whole group.",
-          "Separate legal status from feeling, or a rule from how it works in practice."
+          "A short personal scene works well: a week without a phone after nine, a friend asking for help moving, a family talk.",
+          "The example must prove your point, so add a sentence saying what it shows.",
+          "Compare two situations to test a claim, such as rewarding only the fastest worker against rewarding the whole group.",
+          "Separate things the question mixes: legal status and sense of belonging, a rule and how it works in practice, or lasting care and first attachment.",
+          "Use a counter-example to show a claim is too general, for example a comic strip scene that fits one family but not all."
         ]
       },
       {
-        "heading": "Useful phrases",
+        "heading": "Topics that come up",
         "points": [
-          "**Minusta**: in my view. **Mielestäni**: in my opinion.",
-          "**Toisaalta**: on the other hand. **Kuitenkin**: however.",
-          "**Tämä osoittaa, että**: this shows that. **Siksi**: therefore.",
-          "**Olen osittain samaa mieltä**: I partly agree."
+          "Technology and wellbeing, such as limits on smart device use.",
+          "Society and values: extremism and silence, equality and civil marriage, citizenship and identity.",
+          "Work and economy: full employment, growth, showy spending and status, competition against shared rewards.",
+          "Relationships and language: trust and words, parenting and attachment, friendships ending, untranslatable expressions and family roots.",
+          "Health and access: using nature in care, digital services and whether everyone can reach them."
+        ]
+      },
+      {
+        "heading": "Useful Finnish phrases",
+        "points": [
+          "**Minusta** and **mielestäni**: in my view. **Olen osittain samaa mieltä**: I partly agree. **En ole samaa mieltä**: I disagree.",
+          "**Toisaalta**: on the other hand. **Kuitenkin**: however. **Siksi**: therefore. **Esimerkiksi**: for example.",
+          "**Tämä osoittaa, että**: this shows that. **Tämä tarkoittaa**: this means. **Lopuksi**: finally.",
+          "**Mielestäni on tärkeää, että**: I think it is important that. **Se riippuu**: it depends."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Respect the word limit; the question says 'noin sadalla sanalla'.",
-          "Marks reward addressing the exact claim in the question, clear organisation and a view that is reasoned.",
-          "Explain concepts briefly before using them, e.g. täystyöllisyys, talouskasvu.",
-          "Write simple, correct sentences; avoid long ones you may get wrong."
+          "Address the exact claim in the question; marks reward a reasoned view on that claim, not a general essay on the topic.",
+          "Stay near the word limit and keep paragraphs short, since the text is a single focused comment.",
+          "Define abstract words briefly before using them so your meaning is clear.",
+          "Write simple, correct sentences with accurate case endings and consonant gradation, such as 'kauppa' and 'kaupassa', instead of risky long ones.",
+          "Check spelling of ä and ö and double letters, because they change meaning."
         ]
       }
     ],

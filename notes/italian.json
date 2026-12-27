@@ -364,27 +364,30 @@
       {
         "heading": "What the adverts contain",
         "points": [
-          "Short job adverts for jobs such as waiter, minibus guide, pizza chef, babysitter, secretary, plumber and driver.",
+          "Short job adverts for jobs such as waiter, minibus driver-guide, pizza chef, babysitter, secretary, plumber, driver and shop assistant.",
           "Each lists the role, hours, pay, requirements, personal qualities and how to apply.",
-          "Some are written by applicants who describe their experience and availability."
+          "Some are written by applicants who describe their experience and availability, such as a waitress with four years' experience.",
+          "Questions ask for a set number of details, such as two duties or three qualities, and sometimes use true or false."
         ]
       },
       {
         "heading": "Hours and contract",
         "points": [
           "**tempo pieno**: full-time. **part-time**: part-time. **temporaneo**: temporary.",
-          "**settimane di prova**: probation weeks. **turni**: shifts.",
-          "**dalle … alle …**: from … to … (08:30 to 16:30). Convert 24-hour times: 13:00 is 1 pm.",
-          "**riposo compensativo**: time off in lieu. **fino alle**: until."
+          "**settimane di prova**: probation weeks. **turni**: shifts. **riposo compensativo**: time off in lieu.",
+          "**dalle … alle …**: from … to …, so 08:30 to 16:30. **fino alle**: until.",
+          "Convert 24-hour times: 13:00 is 1 pm and 21:00 is 9 pm.",
+          "**inizio del lavoro**: the starting date. Earlier dates in an advert may be for publication or applications."
         ]
       },
       {
         "heading": "Requirements",
         "points": [
           "**esperienza**: experience. **almeno**: at least. **non necessaria**: not needed.",
-          "**patente di guida**: driving licence. **diploma**: school-leaving qualification.",
-          "**dimestichezza con il computer**: computer skills. **conoscenza**: knowledge.",
-          "**maggiorenne**: over 18. **disponibilità immediata**: able to start immediately."
+          "**patente di guida**: driving licence. **diploma**: school-leaving qualification, not a university degree.",
+          "**dimestichezza con il computer**: practical familiarity with computers. **conoscenza**: knowledge, such as of a language or a city.",
+          "**maggiorenne**: over 18. **disponibilità immediata**: able to start immediately.",
+          "**conoscenza del territorio**: knowledge of the area, going beyond the city itself."
         ]
       },
       {
@@ -393,16 +396,17 @@
           "**affidabile**: reliable. **puntuale**: punctual. **paziente**: patient.",
           "**flessibile**: flexible. **energico**: energetic. **discreto**: discreet.",
           "**socievole**: sociable. **responsabile**: responsible. **vivace**: lively.",
-          "**capacità comunicative**: communication skills. **gioco di squadra**: teamwork."
+          "**capacità comunicative**: communication skills. **gioco di squadra**: teamwork.",
+          "**voglia di imparare**: willingness to learn, sometimes valued instead of experience."
         ]
       },
       {
         "heading": "How to apply",
         "points": [
-          "**inviare il CV**: send your CV. **tramite e-mail**: by email.",
-          "**portare il CV**: bring your CV to a location.",
-          "Some adverts ask for a recorded video or a contact phone number, or to apply via a profile.",
-          "**recapito telefonico**: contact phone number."
+          "**inviare il CV**: send your CV. **tramite e-mail**: by email. **portare il CV**: bring your CV to a location.",
+          "Some adverts ask for a video, a profile message on social media, or a contact phone number (**recapito telefonico**).",
+          "**dati personali**: personal details to include in the application.",
+          "Note what the employer offers, such as **alloggio** (accommodation) or reimbursement of expenses."
         ]
       },
       {
@@ -410,8 +414,8 @@
         "points": [
           "Read each advert separately and match the details to the right one.",
           "Give the number of qualities or requirements asked. Do not mix up personal qualities with experience.",
-          "True/false: check phrases like **non necessaria** and **a tempo pieno** carefully.",
-          "Write the answer in English or Italian as required, using the same facts as the ad."
+          "In true or false items, check phrases like **non necessaria** and **a tempo pieno** carefully.",
+          "Answer in English as required, using the same facts as the ad, and include both parts when asked for two details."
         ]
       }
     ],

@@ -49,89 +49,125 @@
     ],
     "Commentary": [
       {
-        "heading": "What it is",
+        "heading": "What the commentary is",
         "points": [
-          "**Kommentaar**: a short piece in Estonian of 100–150 words (older papers say 'umbes 100 sõna') giving your reasoned view on an idea from the text.",
-          "It is a considered opinion with a justification, not a summary. Many titles ask you to 'põhjenda artikli toel' (justify using the article)."
+          "**Kommentaar**: a short Estonian text of 100–150 words (older papers say 'umbes 100 sõna') giving your reasoned view on an idea from the article or a statement.",
+          "It is a justified opinion, not a summary. Prompts such as 'põhjenda artikli toel' ask you to use ideas from the text as support.",
+          "Prompts use verbs like 'kommenteeri', 'selgita', 'põhjenda', 'arutle' and 'esita oma arvamus'. Answer exactly the question set.",
+          "Questions are often phrased as a claim to test, such as whether protest can achieve its aims or whether prejudice harms communication."
         ]
       },
       {
-        "heading": "Structure",
+        "heading": "Structure for 100–150 words",
         "points": [
-          "**Opening**: state your position on the question in one or two sentences.",
-          "**Development**: one or two reasons, each with a concrete example from school, family or local life.",
-          "**Closing**: a short conclusion that answers the question, often with a qualification."
+          "**Seisukoht** (position): state your answer in one or two sentences, often 'Minu arvates…' or 'Nõustun osaliselt'.",
+          "**Põhjendus** (reason): give one clear reason and support it with a short, concrete example from school, family or local life.",
+          "**Nüanss** (qualification): test your claim with a limit or counter-example, which is what lifts an answer above a plain opinion.",
+          "**Lõpetus** (closing): finish with one sentence that answers the question, rather than starting a new idea."
         ]
       },
       {
-        "heading": "Typical topics",
+        "heading": "Ideas that recur",
         "points": [
-          "Whether protest can achieve its aims, especially for minorities.",
-          "Raising smart people, not just users of smart devices; fake news and attention.",
-          "Zero waste: going beyond choosing sustainable goods to not buying at all.",
-          "Nature as a calm, non-judging space; prejudice and communication; fear behind rash acts."
+          "Distinguish two things the question blurs: attention against real change, recognition against implementation, or choosing greener goods against not buying at all.",
+          "Apply a principle to a small scene: a wheelchair user unable to enter a library, a school café cup, a pond visited after a poor grade.",
+          "Test absolute words in a quotation, such as 'kõikide' (all), and show an exception.",
+          "Explain a cause by contrast: a quiet classmate may be shy or still learning the language, so prejudice blocks understanding."
         ]
       },
       {
-        "heading": "Useful phrases",
+        "heading": "Useful Estonian phrases",
         "points": [
-          "**Minu arvates**: in my opinion. **Nõustun osaliselt**: I partly agree.",
-          "**Ühelt poolt… teiselt poolt**: on one hand… on the other. **Samas**: at the same time.",
-          "**Seetõttu**: for that reason. **Näiteks**: for example.",
-          "**Ometi**: yet, nevertheless."
+          "**Minu arvates**: in my opinion. **Nõustun osaliselt**: I partly agree. **Ma ei nõustu**: I disagree.",
+          "**Näiteks**: for example. **Seetõttu**: for that reason. **Samas**: at the same time. **Ometi**: yet, nevertheless.",
+          "**Ühelt poolt… teiselt poolt**: on one hand… on the other. **Kuigi**: although. **Seega**: so, therefore.",
+          "**Mulle tundub**: it seems to me. **See näitab, et**: this shows that. **Lõppkokkuvõttes**: in the end."
+        ]
+      },
+      {
+        "heading": "Language accuracy",
+        "points": [
+          "Estonian has no articles and no future tense. Use present tense with context, or 'hakkab' plus the infinitive.",
+          "Check case endings after prepositions and in lists, such as 'koolis' (in school), 'kooli' (to school) and 'koolist' (from school).",
+          "Spell õ, ä, ö, ü correctly; they change meaning, for example 'õpe' (teaching) and 'ope'.",
+          "Keep sentences simple and correct rather than long and error-filled; examiners reward clear, accurate expression."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Strong answers build on one specific, personal example (a pond after a bad grade, a school café cup) and use it to test the claim.",
-          "Separate two things the question mixes, such as attention against real change, or choosing greener goods against not buying.",
-          "Check any absolute word in the claim (for example 'kõikide') and test it with a counter-example.",
-          "Stay within the word limit; check case endings, spelling and õ, ä, ö, ü."
+          "Stay inside the word limit: write about 100–150 words and count them.",
+          "Open with the answer, not background, because a short text has no room for a long introduction.",
+          "Use one strong, personal, believable example and develop it, instead of listing several thin ones.",
+          "Show a limit to your own claim, using words like 'osaliselt' or 'küll… aga'.",
+          "Leave a minute to proofread spelling and endings."
         ]
       }
     ],
     "Essay Writing": [
       {
-        "heading": "What it is",
+        "heading": "What the essay task is",
         "points": [
-          "An essay of at least 300 words (older papers 'umbes 300 sõna') in Estonian, on a stated theme, quotation or proverb.",
-          "Titles say 'arutle', 'käsitle', 'kaalu poolt- ja vastuargumente': discuss and take a reasoned position."
+          "**Kirjand**: an Estonian essay of about 300 words ('vähemalt 300 sõna' in newer papers), on a theme, quotation or proverb.",
+          "Verbs such as 'arutle', 'kaalu poolt- ja vastuargumente', 'põhjenda oma seisukohta' ask you to argue and weigh both sides, then conclude.",
+          "Titles often include a quotation, such as 'Rasked ajad toovad meis esile parima', so explain what the quotation means before arguing.",
+          "Marks reward relevance to the title, development of ideas, range of language and accuracy."
         ]
       },
       {
         "heading": "Planning",
         "points": [
-          "Make a short plan: main idea, two or three paragraphs, conclusion.",
-          "Build around one concrete scene or example, such as a village chat group, a flooded street, a school meeting or a grandmother's kitchen.",
-          "Plan a counter-example or limit to your claim so the essay shows both sides."
+          "Spend a few minutes on a plan: your position, two or three paragraph ideas, a counter-point and a conclusion.",
+          "Choose one concrete scene to build around: a village chat group, a school closure meeting, a power cut, a grandmother's kitchen or a river in flood.",
+          "Underline the key words in the title and check each plan paragraph answers them.",
+          "Decide your conclusion first, so the essay moves towards it and does not wander."
         ]
       },
       {
         "heading": "Structure",
         "points": [
-          "**Sissejuhatus**: open with a short scene or question, then your standpoint.",
-          "**Arendus**: one argument per paragraph, each with an example; weigh the opposite view.",
-          "**Kokkuvõte**: bring the ideas together and answer the title, often returning to the opening scene.",
-          "Link ideas with seega (so), kuigi (although), lisaks (in addition), ometi (yet)."
+          "**Sissejuhatus** (introduction): open with a short scene or question, then state your standpoint in one or two sentences.",
+          "**Arendus** (development): one argument per paragraph, each supported by an example, with an opposing view weighed in at least one.",
+          "**Kokkuvõte** (conclusion): bring ideas together, answer the title, and often return to the opening scene.",
+          "Link paragraphs: 'seega' (so), 'kuigi' (although), 'lisaks' (in addition), 'ometi' (yet), 'seevastu' (in contrast), 'esiteks… teiseks' (firstly… secondly)."
         ]
       },
       {
         "heading": "Recurring themes",
         "points": [
-          "Young people's engagement and humans as part of the environment.",
-          "Technology bringing both benefit and harm, and the future of work and skills.",
-          "Reading, beauty and perception, how space shapes thought.",
-          "Truth and fake news, equal weight of opinions, judging by appearance, happiness, friendship and dreams."
+          "Young people's engagement; humans as part of the environment; pollution and attitudes; technology bringing both benefit and harm.",
+          "Truth and fake news, whether all opinions deserve equal weight, and false alarms spread on social media.",
+          "The future of work and skills, such as critical thinking and communication alongside learning new software.",
+          "Reading, beauty and perception, space shaping thought, friendship, happiness, dreams, hope and national identity.",
+          "Money and influence, such as whether the payer calls the tune, and honesty, such as the difference between omission and lying."
+        ]
+      },
+      {
+        "heading": "Argument techniques",
+        "points": [
+          "Test big claims with a counter-example, such as a school closure that saves money for the council but costs a child a home place.",
+          "Separate facts you can check from opinions and values, for example by asking where and how a journey is measured.",
+          "Compare two small cases to show cause: two school fairs with different waste systems separate personal attitude from conditions.",
+          "Qualify superlatives such as 'greatest' or 'only', and say when a claim holds and when it does not.",
+          "Return to your opening scene in the last paragraph with a new understanding."
+        ]
+      },
+      {
+        "heading": "Language",
+        "points": [
+          "Use varied vocabulary and sentence patterns, including subordinate clauses with 'kuna', 'et', 'kui' and 'kuigi'.",
+          "Check case endings, partitive forms and verb agreement, and spell õ, ä, ö, ü accurately.",
+          "Useful stance phrases: 'Minu meelest' (in my view), 'Ühelt poolt… teiselt poolt' (on one hand… on the other), 'Samas' (at the same time).",
+          "Avoid translating English idioms word for word; choose simple, correct Estonian."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Answer the actual title: marks reward relevance, argument and development; look at key words and quotation wording.",
-          "Show range of vocabulary and varied sentence structure, with accurate Estonian.",
-          "Present both sides where it suits, then reach a clear conclusion of your own.",
-          "Reach 300 words and leave time to proofread spelling and case endings."
+          "Answer the actual title, not a similar topic you have prepared.",
+          "Reach the word count; stronger essays develop ideas fully rather than listing them.",
+          "Show both sides where the question asks for them, then reach a clear conclusion of your own.",
+          "Spend the last few minutes proofreading endings and spelling."
         ]
       }
     ]

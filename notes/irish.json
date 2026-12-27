@@ -395,38 +395,60 @@
     ],
     "Grammar": [
       {
-        "heading": "Autonomous verb",
+        "heading": "What the Grammar question tests",
         "points": [
-          "**An briathar saor** (autonomous verb) names no doer: **rugadh** (was born), **déantar** (is done), **meastar** (is thought).",
-          "Past: ends in **-adh** or **-eadh**, such as **roghnaíodh** (was chosen), **rugadh**.",
-          "Present: ends in **-tar** or **-ear**, such as **tuigtear** (is understood), **déantar**.",
-          "Future: ends in **-far** or **-fear**, such as **cuimhneofar** (will be remembered), **ginfear**."
+          "You are given a passage (alt) and asked to find forms such as an autonomous verb, a genitive noun or a comparative adjective.",
+          "Each question names the tense or case and the paragraph number, so read the instruction exactly.",
+          "The answer is a word or short phrase copied from the passage, with the explanation showing you know why.",
+          "Typical pairings: autonomous past with comparative, autonomous future with comparative, or genitive plural with autonomous present."
         ]
       },
       {
-        "heading": "Genitive case",
+        "heading": "Autonomous verb (An briathar saor)",
         "points": [
-          "The **ginideach** (genitive) shows possession or follows certain prepositions, such as **i measc na dteangacha** (among the languages).",
-          "Singular: **sonas** becomes **sonais**; **gealach** becomes **gealaí**.",
-          "Plural: after the article the genitive plural eclipses the noun, such as **na gcluichí**.",
-          "Prepositions like **i measc** take the genitive."
+          "**An briathar saor**: a verb form that names no doer, so the sentence says what was done without saying who did it.",
+          "Past: ends in **-adh** or **-eadh**, such as **rugadh** (was born) and **roghnaíodh** (was chosen).",
+          "Present: ends in **-tar** or **-ear**, such as **tuigtear** (is understood), **déantar** (is done) and **meastar** (is thought).",
+          "Future: ends in **-far** or **-fear**, such as **cuimhneofar** (will be remembered) and **ginfear** (will be produced).",
+          "Conditional autonomous: ends in **-faí**, such as **dhéanfaí** (would be done); check which tense is asked for."
         ]
       },
       {
-        "heading": "Comparison and mood",
+        "heading": "Genitive case (An ginideach)",
         "points": [
-          "The **breischéim** (comparative) is used with **níos**: **níos tirime** (drier), **níos faide** (longer).",
-          "Spot it by the **níos** before the adjective.",
-          "The **modh coinníollach** (conditional) shows what would happen or could happen: **bheadh** (would be), **d'fhéadfadh** (could)."
+          "**An ginideach**: the case used to show possession, and after certain prepositions such as **i measc** (among) and compound prepositions.",
+          "Singular examples: **sonas** becomes **sonais** (the secret of happiness); **gealach** becomes **gealaí**.",
+          "Genitive plural after the article usually eclipses the noun: **na gcluichí** (of the games).",
+          "**i measc na dteangacha** (among the languages) shows the plural genitive after a preposition that governs it.",
+          "The question may specify singular or plural, and masculine or feminine, so check before choosing the word."
+        ]
+      },
+      {
+        "heading": "Comparison of adjectives",
+        "points": [
+          "**An bhreischéim** (comparative) is used with **níos**: **níos tirime** (drier), **níos faide** (longer).",
+          "Spot it by **níos** before the adjective, and note the adjective often takes an ending such as -e or -ime.",
+          "The superlative uses **is** and is not the same as the comparative, so do not confuse them.",
+          "Some comparatives are irregular, so learn the common ones such as níos fearr (better) and níos measa (worse)."
+        ]
+      },
+      {
+        "heading": "Conditional mood (An modh coinníollach)",
+        "points": [
+          "**An modh coinníollach**: shows what would happen or could happen, depending on a condition.",
+          "**bheadh** means would be; it refers to an imagined situation, such as if she were alive.",
+          "**d'fhéadfadh** means could or might, and expresses possibility.",
+          "The conditional often follows **dá** (if), as in dá mbeadh (if it were)."
         ]
       },
       {
         "heading": "Exam tips",
         "points": [
-          "Read the passage and find the exact form asked for: tense, autonomous or genitive.",
-          "Copy the word exactly as it appears, with spelling and any eclipsis.",
-          "Check the ending to decide the tense: **-adh** past, **-tar** present, **-far** future.",
-          "Do not answer with an ordinary verb when the autonomous form is asked for."
+          "Find the exact form asked for: tense, autonomous or genitive, then match it to the passage paragraph.",
+          "Copy the word exactly as it appears, including spelling, accents and any eclipsis.",
+          "Check the ending to decide the tense: -adh past, -tar present, -far future.",
+          "Do not give an ordinary verb with a named doer when the autonomous form is requested.",
+          "Give one answer per part, because extra answers can cost the mark."
         ]
       }
     ],
