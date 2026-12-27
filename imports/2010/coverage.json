@@ -1,7 +1,7 @@
 {
   "year": 2010,
-  "entries": 2041,
-  "images": 709,
+  "entries": 2723,
+  "images": 965,
   "notes": [
     "English-version papers only in this checkpoint; an uncited file is not a claim that no questions exist. No PDFs are included.",
     "Mathematics: all numbered parts for the nine EV papers, including Project Maths options. Ordinary Paper 2 Q11(b)(i) cites the inequalities on scheme page 89; its graph continues on page 90.",
@@ -11,7 +11,9 @@
     "German and Spanish: written papers only. Spanish Higher B has a separate reading insert; C Q2 note labelled (c) in print but (b) in scheme.",
     "Combined Physics & Chemistry: discrepancies on Higher Q9(a) and Ordinary Q12(b)(i) discussed in entries.",
     "Accounting: scheme discrepancies at Higher Q1(b) and Ordinary Q5(a)(iii), (v); latter answer found under (c)(i) on same page.",
-    "Agricultural Economics: both levels and Part II optional questions. Higher Part II Q3(b)(i) distinguishes the printed ceiling from the supported price used in the scheme."
+    "Agricultural Economics: both levels and Part II optional questions. Higher Part II Q3(b)(i) distinguishes the printed ceiling from the supported price used in the scheme.",
+    "English: both papers at both levels, including separate options. Longer writing prompts have sample excerpts, not full essays.",
+    "Agricultural Science: excludes pre-filled examples."
   ],
   "files": {
     "exampapers/2010/LC032ALP000EV.pdf": {
@@ -129,8 +131,8 @@
     "exampapers/2010/LC024ALP000EV.pdf": {
       "subject": "Agricultural Science",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 69,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC024ALP000IV.pdf": {
@@ -143,8 +145,8 @@
     "exampapers/2010/LC024GLP000EV.pdf": {
       "subject": "Agricultural Science",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 102,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC024GLP000IV.pdf": {
@@ -157,8 +159,8 @@
     "markingschemes/2010/LC024ALP000EV.pdf": {
       "subject": "Agricultural Science",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 69,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC024ALP000IV.pdf": {
@@ -171,8 +173,8 @@
     "markingschemes/2010/LC024GLP000EV.pdf": {
       "subject": "Agricultural Science",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 102,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC024GLP000IV.pdf": {
@@ -472,8 +474,8 @@
     "exampapers/2010/LC033ALP000EV.pdf": {
       "subject": "Business",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 71,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC033ALP000IV.pdf": {
@@ -486,8 +488,8 @@
     "exampapers/2010/LC033GLP000EV.pdf": {
       "subject": "Business",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 92,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC033GLP000IV.pdf": {
@@ -500,8 +502,8 @@
     "markingschemes/2010/LC033ALP000EV.pdf": {
       "subject": "Business",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 71,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC033ALP000IV.pdf": {
@@ -514,8 +516,8 @@
     "markingschemes/2010/LC033GLP000EV.pdf": {
       "subject": "Business",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 92,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC033GLP000IV.pdf": {
@@ -850,8 +852,8 @@
     "exampapers/2010/LC034ALP000EV.pdf": {
       "subject": "Economics",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 77,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC034ALP000IV.pdf": {
@@ -864,8 +866,8 @@
     "exampapers/2010/LC034GLP000EV.pdf": {
       "subject": "Economics",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 107,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC034GLP000IV.pdf": {
@@ -878,8 +880,8 @@
     "markingschemes/2010/LC034ALP000EV.pdf": {
       "subject": "Economics",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 77,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC034ALP000IV.pdf": {
@@ -892,8 +894,8 @@
     "markingschemes/2010/LC034GLP000EV.pdf": {
       "subject": "Economics",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 107,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC034GLP000IV.pdf": {
@@ -962,43 +964,43 @@
     "exampapers/2010/LC002ALP100EV.pdf": {
       "subject": "English",
       "label": "Paper One / Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 19,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC002ALP200EV.pdf": {
       "subject": "English",
       "label": "Paper Two / Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 23,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC002GLP100EV.pdf": {
       "subject": "English",
       "label": "Paper One / Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 19,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC002GLP200EV.pdf": {
       "subject": "English",
       "label": "Paper Two / Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 103,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC002ALP000EV.pdf": {
       "subject": "English",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 42,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC002GLP000EV.pdf": {
       "subject": "English",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 122,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC552ALP000EV.pdf": {
