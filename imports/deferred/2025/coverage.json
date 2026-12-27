@@ -1,0 +1,62 @@
+{
+  "year": 2025,
+  "sitting": "deferred",
+  "status": "partial",
+  "entries": 279,
+  "parts": 443,
+  "subjects": 5,
+  "papers": 14,
+  "schemes": 7,
+  "bySubject": {
+    "Biology": 26,
+    "English": 26,
+    "Geography": 57,
+    "Irish": 36,
+    "Mathematics": 134
+  },
+  "byPaper": {
+    "LC025ALP038EV.pdf": 7,
+    "LC025ALP040EV.pdf": 19,
+    "LC002ALP100EV.pdf": 10,
+    "LC002ALP200EV.pdf": 16,
+    "LC005ALP042EV.pdf": 11,
+    "LC005ALP043EV.pdf": 46,
+    "LC001ALP100IV.pdf": 9,
+    "LC001ALP200IV.pdf": 10,
+    "LC001GLP100IV.pdf": 9,
+    "LC001GLP200IV.pdf": 8,
+    "LC003ALP100EV.pdf": 31,
+    "LC003ALP200EV.pdf": 36,
+    "LC003GLP100EV.pdf": 36,
+    "LC003GLP200EV.pdf": 31
+  },
+  "inserts": [
+    "LC005CLP003EV.pdf",
+    "LC005CLPC00EV.pdf"
+  ],
+  "source": "SEC deferred PDFs: https://exam-papers.stikleaf.com/{folder}/2025/lc/{numeric subject code}/{filename}",
+  "omissions": {
+    "Biology": [
+      "LC025ALP038EV.pdf Q8–10 (pp. 10–12; scheme pp. 14–16): omitted Section B practical pages in full, including the apparatus-based photosynthesis question.",
+      "LC025ALP040EV.pdf Q17(a)–(b) (p. 9; scheme pp. 31–32): excluded the entire page containing a genetic engineering procedure question, including the adjacent nervous system task."
+    ],
+    "English": [
+      "LC002ALP100EV.pdf II 1, 2 and 5 and LC002ALP200EV.pdf I A(i–ii), B(i–ii), C(ii) and E(i–ii): no corresponding question-specific guidance in the deferred scheme."
+    ],
+    "Geography": [
+      "LC005ALP042EV.pdf Q9 and LC005ALP043EV.pdf Q7A and Q10A: the archive includes the Longford map and legend, but not the separate aerial photograph."
+    ],
+    "Irish": [
+      "Paper 1, both levels: no accompanying listening recording in this archive.",
+      "LC001ALP200IV.pdf 2B(a,b), 3B(a,b), 4C and 4E: no matching question-specific notes in the deferred scheme.",
+      "LC001GLP200IV.pdf 2A(c) An Lasair Choille, 2B and 3B: no matching question-specific notes in the deferred scheme."
+    ]
+  },
+  "notes": [
+    "English versions except Irish, where the Irish versions are used. Physical PDF page numbers start at 1. The same-level deferred scheme covers both papers or booklets in each pair.",
+    "Open-ended responses are illustrative approaches, not official model essays. The shared English comprehension A(ii) prompt occurs in all three text options as printed.",
+    "Geography Part One Q3: scheme p. 4 appears to transpose the processes for drumlin and pyramidal peak. Part Two p. 2 and scheme p. 5 differ on overall question choice; no sitting-wide rule is inferred.",
+    "Higher Mathematics Paper 1 Q7(b): follow the two-decimal instruction, not the scheme’s rounding annotation. Paper 2 starts on scheme p. 26 despite the erroneous Paper 1 heading on p. 31. Q4(b) corrects the scheme’s interchanged intermediate trigonometric terms.",
+    "Ordinary Mathematics Paper 1 Q9(a)(iii): the scheme estimates 350 m from the graph; interpolating the table gives about 320 m. Paper 2 Q2(b)(ii) is labelled Q2(c) in the scheme. For Q10(b)(iii), the scheme gives 0.0129 using joint probabilities, but the question assumes three rainy days, giving 0.0469 conditionally."
+  ]
+}
