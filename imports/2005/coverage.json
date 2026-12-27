@@ -1,7 +1,7 @@
 {
   "year": 2005,
   "complete": false,
-  "rows": 5157,
+  "rows": 5205,
   "scope": "Individual references only. EV where present; IV for Irish. One exam and one scheme page per entry; inserts and continuation pages are not separate entries. Open-ended examples follow marking criteria, not necessarily model answers. Aural references are to written papers and marking schemes, not recordings.",
   "notes": {
     "Mathematics": "All six English-version papers, including Section B options. The Higher Paper 2 Q2(b)(i) vector components are split to cite both scheme pages.",
@@ -32,7 +32,8 @@
     "Religious Education": "Both written papers including choice of traditions. Coursework assessment criteria not indexed separately.",
     "Classical Studies": "Both levels, all written topics and options. Separate Paper X booklets supply illustrations. Some SEC entries (e.g. Higher Topics 1(ii)(c) and 10(i)(a)) give marks only; for Caerwent see https://coflein.gov.uk/en/site/401216.",
     "Construction Studies": "Both written papers and Common Level DVD stand practical. The Common test is assessed in the Higher scheme LC029ALP1EV.pdf, pp.39–40; p.38 is its cover.",
-    "Art": "History and Appreciation written papers. Separate picture booklets are supporting material."
+    "Art": "History and Appreciation written papers. Separate picture booklets are supporting material.",
+    "Irish": "All three written levels and Foundation listening. Higher and Ordinary listening A–C omitted: SEC gives only marks, not answers. Ordinary Paper 2 A Q1(a) Amuigh Liom Féin (i–ii) are rubric guides only, not a verified plot or character account. For open choices, literary responses are illustrative rather than a complete set of possible text pairings; compositions include concise plans and examples. Páidín Mháire and Fiosracht Mhná examples draw partly on adaptation synopses. Supporting references: https://thisisgalway.ie/an-taibhdhearc-bru-theatre-present-new-co-production-neill-paidin-as-part-of-galway-theatre-festival/ ; https://irishplayography.com/play/fiosracht-mhna ; https://www.siopaleabhar.com/tairgi/maire-nic-artain ; https://www.cjfallon.ie/book/a-thig-na-tit-orm/ ; https://irishplayography.com/play/an-giall-behan ; https://press.syr.edu/supressbooks/1895/peig/ ; https://examlearndata.s3-eu-west-1.amazonaws.com/emails/An+Lasair+Choille.pdf ."
   },
   "files": [
     {
@@ -1006,13 +1007,13 @@
       "path": "exampapers/2005/LC001ALP200IV.pdf",
       "level": "Paper Two / Higher Level (IV)",
       "status": "cited",
-      "rows": 45
+      "rows": 68
     },
     {
       "subject": "Irish",
       "path": "exampapers/2005/LC001ALPA00IV.pdf",
       "level": "Aural Paper / Higher Level (IV)",
-      "status": "not indexed",
+      "status": "not indexed: marks only, no listening answer key",
       "rows": 0
     },
     {
@@ -1041,13 +1042,13 @@
       "path": "exampapers/2005/LC001GLP200IV.pdf",
       "level": "Paper Two / Ordinary Level (IV)",
       "status": "cited",
-      "rows": 34
+      "rows": 59
     },
     {
       "subject": "Irish",
       "path": "exampapers/2005/LC001GLPA00IV.pdf",
       "level": "Aural Paper / Ordinary Level (IV)",
-      "status": "not indexed",
+      "status": "not indexed: marks only, no listening answer key",
       "rows": 0
     },
     {
@@ -1055,7 +1056,7 @@
       "path": "markingschemes/2005/LC001ALP1IV.pdf",
       "level": "Paper One / Higher Level (IV)",
       "status": "cited",
-      "rows": 74
+      "rows": 97
     },
     {
       "subject": "Irish",
@@ -1069,7 +1070,7 @@
       "path": "markingschemes/2005/LC001GLP1IV.pdf",
       "level": "Paper One / Ordinary Level (IV)",
       "status": "cited",
-      "rows": 59
+      "rows": 84
     },
     {
       "subject": "Italian",
