@@ -1,7 +1,7 @@
 {
   "year": 2007,
-  "rows": 5167,
-  "pages": 1570,
+  "rows": 5269,
+  "pages": 1620,
   "notes": [
     "Coverage is per SEC archive file. Indexed means entries are present, not that every unnumbered instruction is a separate question. Page numbers count PDF pages, including covers.",
     "Biology: Higher Q8(b), Higher Q10(c)(iii), Ordinary Q12(c) excluded; corresponding practical sections masked in page images.",
@@ -21,7 +21,11 @@
     "Russian Ordinary bilingual aural paper Section IV Q2(ii) is omitted: no answer on scheme p15.",
     "Ancient Greek: no matching Ordinary Leaving Certificate scheme (p8 is Junior Certificate). The Higher scheme answers different prompts from the archived Higher Irish-language paper, including a different passage in Q1B. No matches inferred.",
     "Arabic: marking schemes only. Papers without a matching scheme are listed individually. Music was not fetched or indexed.",
-    "Screenshots are original page renders. Section bounds are used where anchors are sufficiently clear; ambiguous labels and illustrated material retain page context. Separate source documents and illustration sheets are not additional question entries."
+    "Screenshots are original page renders. Section bounds are used where anchors are sufficiently clear; ambiguous labels and illustrated material retain page context. Separate source documents and illustration sheets are not additional question entries.",
+    "History (Early Modern) Ordinary: picture X and Y are on p15, with prompts on pp5 and 14. Higher and Ordinary document questions are on p2 with documents opposite on p3. Latin Higher Q5 B has additional illustrations on p7.",
+    "The scheme for Ordinary Technical Drawing 2B provides assessment criteria rather than finished drawings. Where an answer spans several pages, only the cited page is rendered for that entry.",
+    "Economics Higher Section B Q4(a)(i) continues on scheme p19. Link Modules B Q2(ii) and Q3 continue on pp7 and 8 respectively.",
+    "Spanish Higher Section B and Geography aerial photograph use separate supplementary files. Classical Studies Paper X is a separate illustration booklet."
   ],
   "files": [
     {
@@ -294,14 +298,14 @@
       "subject": "Art",
       "path": "exampapers/2007/LC014ALP013EV.pdf",
       "label": "History and Appreciation / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "illustration booklet, not indexed separately",
       "rows": 0
     },
     {
       "subject": "Art",
       "path": "exampapers/2007/LC014ALP028EV.pdf",
       "label": "Drawing / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "duplicate of craftwork 011EV (identical PDF)",
       "rows": 0
     },
     {
@@ -364,14 +368,14 @@
       "subject": "Art",
       "path": "exampapers/2007/LC014GLP013EV.pdf",
       "label": "History and Appreciation / Ordinary Level (EV)",
-      "status": "not indexed",
+      "status": "illustration booklet, not indexed separately",
       "rows": 0
     },
     {
       "subject": "Art",
       "path": "exampapers/2007/LC014GLP028EV.pdf",
       "label": "Drawing / Ordinary Level (EV)",
-      "status": "not indexed",
+      "status": "duplicate of craftwork 011EV (identical PDF)",
       "rows": 0
     },
     {
@@ -1309,7 +1313,7 @@
       "subject": "Link Modules",
       "path": "exampapers/2007/LC462CL P00OIV.pdf",
       "label": "/ Common Level (IV)",
-      "status": "portfolio rubric, not an exam question",
+      "status": "Irish version not indexed",
       "rows": 0
     },
     {
@@ -1848,8 +1852,8 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2007/LC028ALP214EV.pdf",
       "label": "Paper Two: Section A / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 43
     },
     {
       "subject": "Technical Drawing",
@@ -1862,8 +1866,8 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2007/LC028ALP215EV.pdf",
       "label": "Paper Two: Section B / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 17
     },
     {
       "subject": "Technical Drawing",
@@ -1904,8 +1908,8 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2007/LC028GLP214EV.pdf",
       "label": "Paper Two: Section A / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 27
     },
     {
       "subject": "Technical Drawing",
@@ -1918,8 +1922,8 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2007/LC028GLP215EV.pdf",
       "label": "Paper Two: Section B / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 15
     },
     {
       "subject": "Technical Drawing",
@@ -1933,14 +1937,14 @@
       "path": "markingschemes/2007/LC028ALPO00EV.pdf",
       "label": "Higher Level (EV)",
       "status": "cited",
-      "rows": 20
+      "rows": 80
     },
     {
       "subject": "Technical Drawing",
       "path": "markingschemes/2007/LC028GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
       "status": "cited",
-      "rows": 16
+      "rows": 58
     }
   ]
 }
