@@ -1,7 +1,7 @@
 {
   "year": 2003,
-  "rows": 3226,
-  "images": 1114,
+  "rows": 3553,
+  "images": 1158,
   "notes": [
     "Only the new rows and their cited screenshots are included. Page numbers are one-based PDF indices. Multiple unnumbered prompts can share the printed part reference.",
     "Higher Mathematics Paper 2 Q11 (c) (ii): scheme page 92 has missing formula glyphs in the original PDF. The answer follows from the stated parallel tangent condition.",
@@ -280,37 +280,50 @@
       "subject": "Ancient Greek",
       "path": "exampapers/2003/LC007ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
+      "status": "cited",
       "cachedForReview": true,
-      "rows": 0,
-      "pages": []
+      "rows": 39,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "subject": "Ancient Greek",
       "path": "exampapers/2003/LC007GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
+      "status": "cited",
       "cachedForReview": true,
-      "rows": 0,
-      "pages": []
+      "rows": 13,
+      "pages": [
+        2,
+        3
+      ]
     },
     {
       "subject": "Ancient Greek",
       "path": "markingschemes/2003/LC007ALP1EV.PDF",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "cited",
       "cachedForReview": true,
-      "rows": 0,
-      "pages": []
+      "rows": 39,
+      "pages": [
+        2
+      ]
     },
     {
       "subject": "Ancient Greek",
       "path": "markingschemes/2003/LC007GLP1EV.PDF",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
+      "status": "cited",
       "cachedForReview": true,
-      "rows": 0,
-      "pages": []
+      "rows": 13,
+      "pages": [
+        2
+      ]
     },
     {
       "subject": "Applied Mathematics",
@@ -412,7 +425,7 @@
       "subject": "Art",
       "path": "exampapers/2003/LC014ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
+      "status": "no marking scheme in 2003 archive",
       "cachedForReview": false,
       "rows": 0,
       "pages": []
@@ -421,7 +434,7 @@
       "subject": "Art",
       "path": "exampapers/2003/LC014ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "no marking scheme in 2003 archive",
       "cachedForReview": false,
       "rows": 0,
       "pages": []
@@ -439,7 +452,7 @@
       "subject": "Art",
       "path": "exampapers/2003/LC014GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
+      "status": "no marking scheme in 2003 archive",
       "cachedForReview": false,
       "rows": 0,
       "pages": []
@@ -581,14 +594,16 @@
       "label": "Paper One / Ordinary Level (EV)",
       "status": "cited",
       "cachedForReview": true,
-      "rows": 67,
+      "rows": 91,
       "pages": [
         2,
         3,
         4,
         5,
         6,
-        7
+        7,
+        8,
+        9
       ]
     },
     {
@@ -606,7 +621,7 @@
       "label": "Paper One / Ordinary Level (EV)",
       "status": "cited",
       "cachedForReview": true,
-      "rows": 67,
+      "rows": 91,
       "pages": [
         8,
         9,
@@ -615,7 +630,9 @@
         12,
         13,
         14,
-        15
+        15,
+        16,
+        17
       ]
     },
     {
@@ -748,11 +765,13 @@
       "label": "Higher Level (EV)",
       "status": "cited",
       "cachedForReview": true,
-      "rows": 32,
+      "rows": 78,
       "pages": [
         2,
         3,
-        4
+        4,
+        5,
+        6
       ]
     },
     {
@@ -768,7 +787,7 @@
       "subject": "Classical Studies",
       "path": "exampapers/2003/LC008ALPO04EV.pdf",
       "label": "Picture/Illustration / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "supporting insert, no standalone question",
       "cachedForReview": true,
       "rows": 0,
       "pages": []
@@ -786,7 +805,7 @@
       "subject": "Classical Studies",
       "path": "exampapers/2003/LC008GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
+      "status": "no Ordinary marking scheme in 2003 archive",
       "cachedForReview": true,
       "rows": 0,
       "pages": []
@@ -804,7 +823,7 @@
       "subject": "Classical Studies",
       "path": "exampapers/2003/LC008GLPO04EV.pdf",
       "label": "Picture/Illustration / Ordinary Level (EV)",
-      "status": "not indexed",
+      "status": "no Ordinary marking scheme in 2003 archive",
       "cachedForReview": true,
       "rows": 0,
       "pages": []
@@ -815,7 +834,7 @@
       "label": "Paper One / Higher Level (EV)",
       "status": "cited",
       "cachedForReview": true,
-      "rows": 32,
+      "rows": 78,
       "pages": [
         3,
         4,
@@ -826,7 +845,15 @@
         9,
         10,
         11,
-        12
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
       ]
     },
     {
@@ -1551,7 +1578,7 @@
       "subject": "Hebrew Studies",
       "path": "markingschemes/2003/LC009ALP1EV.PDF",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "no exam paper in 2003 archive",
       "cachedForReview": false,
       "rows": 0,
       "pages": []
@@ -1580,10 +1607,12 @@
       "label": "Ordinary Level (EV)",
       "status": "cited",
       "cachedForReview": true,
-      "rows": 62,
+      "rows": 163,
       "pages": [
         2,
-        3
+        3,
+        4,
+        5
       ]
     },
     {
@@ -1610,18 +1639,23 @@
       "label": "Paper One / Ordinary Level (EV)",
       "status": "cited",
       "cachedForReview": true,
-      "rows": 62,
+      "rows": 163,
       "pages": [
         5,
         6,
-        7
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
       ]
     },
     {
       "subject": "Home Economics S & S",
       "path": "exampapers/2003/LC098ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
+      "status": "no marking scheme in 2003 archive",
       "cachedForReview": false,
       "rows": 0,
       "pages": []
@@ -1639,7 +1673,7 @@
       "subject": "Home Economics S & S",
       "path": "exampapers/2003/LC098GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
+      "status": "no marking scheme in 2003 archive",
       "cachedForReview": false,
       "rows": 0,
       "pages": []
@@ -1672,11 +1706,14 @@
       "label": "Paper Two / Higher Level (IV)",
       "status": "cited",
       "cachedForReview": true,
-      "rows": 31,
+      "rows": 54,
       "pages": [
         3,
+        4,
+        5,
         6,
         7,
+        8,
         9,
         10,
         11
@@ -1686,7 +1723,7 @@
       "subject": "Irish",
       "path": "exampapers/2003/LC001ALPA00IV.pdf",
       "label": "Aural Paper / Higher Level (IV)",
-      "status": "not indexed",
+      "status": "mark allocation only; no matching answer key in scheme",
       "cachedForReview": true,
       "rows": 0,
       "pages": []
@@ -1761,7 +1798,7 @@
       "subject": "Irish",
       "path": "exampapers/2003/LC001GLPA00IV.pdf",
       "label": "Aural Paper / Ordinary Level (IV)",
-      "status": "not indexed",
+      "status": "mark allocation only; no matching answer key in scheme",
       "cachedForReview": true,
       "rows": 0,
       "pages": []
@@ -1772,10 +1809,11 @@
       "label": "Paper One / Higher Level (EV)",
       "status": "cited",
       "cachedForReview": true,
-      "rows": 56,
+      "rows": 79,
       "pages": [
         2,
         3,
+        4,
         5,
         6,
         7
@@ -1918,10 +1956,16 @@
       "subject": "Latin",
       "path": "exampapers/2003/LC006ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
+      "status": "cited",
       "cachedForReview": true,
-      "rows": 0,
-      "pages": []
+      "rows": 81,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "subject": "Latin",
@@ -1954,10 +1998,17 @@
       "subject": "Latin",
       "path": "markingschemes/2003/LC006ALP1EV.PDF",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "cited",
       "cachedForReview": true,
-      "rows": 0,
-      "pages": []
+      "rows": 81,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
     },
     {
       "subject": "Latin",
@@ -1972,7 +2023,7 @@
       "subject": "Link Modules",
       "path": "markingschemes/2003/LC462CLP1EV.PDF",
       "label": "Paper One / Common Level (EV)",
-      "status": "not indexed",
+      "status": "no exam paper in 2003 archive",
       "cachedForReview": false,
       "rows": 0,
       "pages": []
@@ -2043,7 +2094,7 @@
       "subject": "Mathematics",
       "path": "exampapers/2003/LC003BLP100IV .pdf",
       "label": "/ Foundation Level (V )",
-      "status": "not indexed",
+      "status": "not indexed: Irish translation",
       "cachedForReview": false,
       "rows": 0,
       "pages": []
@@ -2647,7 +2698,7 @@
       "subject": "Russian",
       "path": "markingschemes/2003/LC099ALP1EV.PDF",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "no exam paper in 2003 archive",
       "cachedForReview": false,
       "rows": 0,
       "pages": []
@@ -2656,7 +2707,7 @@
       "subject": "Russian",
       "path": "markingschemes/2003/LC099GLP1EV.PDF",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
+      "status": "no exam paper in 2003 archive",
       "cachedForReview": false,
       "rows": 0,
       "pages": []
@@ -2688,7 +2739,7 @@
       "subject": "Spanish",
       "path": "exampapers/2003/LC012ALPC00EV.pdf",
       "label": "Source Paper / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "supporting insert, no standalone question",
       "cachedForReview": true,
       "rows": 0,
       "pages": []
@@ -2854,7 +2905,6 @@
       "cachedForReview": true,
       "rows": 16,
       "pages": [
-        3,
         11,
         13,
         14,
