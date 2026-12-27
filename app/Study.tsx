@@ -303,44 +303,29 @@ export default function Home({ route = "" }: { route?: string }) {
       </header>
       {tab === "home" && (
         <section className="study-home">
-          <h1>
-            Leaving&nbsp;Cert <em>revision</em>
-          </h1>
-          <p>
-            Free notes, past papers and practice questions for Irish students.
-          </p>
-          <nav aria-label="Study tools">
+          <h1>studyfree</h1>
+          <div>
             <Link href="/questions">
               <svg aria-hidden viewBox="0 0 24 24">
                 <path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14" />
               </svg>
-              <span>
-                Questions by topic<small>Practise with worked answers</small>
-              </span>
+              questions by topic
             </Link>
             <Link href="/notes">
               <svg aria-hidden viewBox="0 0 24 24">
                 <path d="M6 3h13a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1ZM3 7h4M3 12h4M3 17h4M10 8h6M10 12h5" />
               </svg>
-              <span>
-                Revision notes<small>Review the key points</small>
-              </span>
+              notes
             </Link>
             <Link href="/papers">
               <svg aria-hidden viewBox="0 0 24 24">
                 <path d="M10 21H4V3h10l5 5v3M14 3v5h5M7 9h4M7 13h3M19 19l3 3" />
                 <circle cx="16" cy="16" r="4" />
               </svg>
-              <span>
-                Past papers<small>Find exams and marking schemes</small>
-              </span>
+              past paper finder
             </Link>
-          </nav>
+          </div>
           <Link href="/study" className="session-link">
-            <svg aria-hidden viewBox="0 0 24 24">
-              <circle cx="12" cy="14" r="8" />
-              <path d="M12 10v4l3 2M10 2h4M12 2v4M18 8l2-2" />
-            </svg>
             {study.session ? "manage study session" : "start study session"}
           </Link>
         </section>
