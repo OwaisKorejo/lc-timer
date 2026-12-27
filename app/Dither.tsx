@@ -27,7 +27,7 @@ export default function Dither({
 
     function render() {
       window.clearInterval(timer);
-      const pixel = Math.max(2, Math.ceil(canvas.clientWidth / 900));
+      const pixel = Math.max(1.5, canvas.clientWidth / 1050);
       const w = (canvas.width = Math.ceil(canvas.clientWidth / pixel));
       const h = (canvas.height = Math.ceil(canvas.clientHeight / pixel));
       if (!w || !h) return;
@@ -45,7 +45,7 @@ export default function Dither({
               0.7152 * pixels[j + 1] +
               0.0722 * pixels[j + 2]) /
             255;
-          density[i] = dark ? light : 1 - light;
+          density[i] = 0.06 + 0.46 * (1 - light);
         }
       } else {
         for (let x = 0; x < w; x++) {
@@ -55,24 +55,24 @@ export default function Dither({
             0.06 * Math.sin((x / w) * 10);
           for (let y = 0; y < h; y++) {
             const distance = (y / h - ridge) / 0.21;
-            density[y * w + x] = 0.035 + 0.56 * Math.exp(-distance * distance);
+            density[y * w + x] = 0.02 + 0.37 * Math.exp(-distance * distance);
           }
         }
       }
 
       const frame = ctx!.createImageData(w, h);
-      const ink = dark ? 255 : 0;
+      const ink = dark && !photo ? 255 : 0;
       for (let i = 0; i < frame.data.length; i += 4) {
         frame.data[i] = frame.data[i + 1] = frame.data[i + 2] = ink;
       }
       const drift = new Float32Array(w);
       function draw() {
-        const time = motion.matches ? 0 : performance.now() / 3200;
+        const time = motion.matches ? 0 : performance.now() / 4500;
         for (let x = 0; x < w; x++)
-          drift[x] = 0.04 * Math.sin((x / w) * 7 + time);
+          drift[x] = 0.028 * Math.sin((x / w) * 7 + time);
         for (let y = 0; y < h; y++) {
           const fade = Math.min(1, (1 - y / h) * 1.75);
-          const wave = 0.035 * Math.sin((y / h) * 9 - time);
+          const wave = 0.024 * Math.sin((y / h) * 9 - time);
           for (let x = 0; x < w; x++) {
             const i = y * w + x;
             const tone = (density[i] + drift[x] + wave) * fade;
@@ -104,11 +104,11 @@ export default function Dither({
   }, [photo, dark]);
 
   return (
-    <canvas
-      className="backdrop"
-      ref={ref}
-      aria-hidden
-      data-photo={photo ? "yes" : "no"}
-    />
+    <div className="backdrop" aria-hidden>
+      <div className="drift">
+        {photo && <img src={photo} alt="" />}
+        <canvas ref={ref} data-photo={photo ? "yes" : "no"} />
+      </div>
+    </div>
   );
 }
