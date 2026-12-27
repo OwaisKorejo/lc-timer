@@ -1,0 +1,4767 @@
+{
+  "year": 2009,
+  "status": "partial",
+  "entries": 5931,
+  "subjects": 48,
+  "papers": 109,
+  "schemes": 75,
+  "sourceImages": 1731,
+  "regions": 5931,
+  "bySubject": {
+    "Accounting": 102,
+    "Agricultural Economics": 115,
+    "Agricultural Science": 172,
+    "Ancient Greek": 47,
+    "Applied Mathematics": 68,
+    "Art": 266,
+    "Biology": 294,
+    "Bulgarian": 13,
+    "Business": 150,
+    "Chemistry": 202,
+    "Classical Studies": 84,
+    "Construction Studies": 77,
+    "Czech": 13,
+    "Danish": 13,
+    "Design & Communication Graphics": 54,
+    "Dutch": 17,
+    "Economics": 212,
+    "Engineering": 113,
+    "English": 166,
+    "Estonian": 13,
+    "Finnish": 13,
+    "French": 153,
+    "Geography": 308,
+    "German": 183,
+    "Hebrew Studies": 34,
+    "History": 250,
+    "History (Early Modern)": 222,
+    "Home Economics S & S": 171,
+    "Hungarian": 13,
+    "Irish": 291,
+    "Italian": 199,
+    "Japanese": 271,
+    "Latin": 112,
+    "Latvian": 13,
+    "Link Modules": 43,
+    "Lithuanian": 13,
+    "Mathematics": 323,
+    "Modern Greek": 13,
+    "Physics": 205,
+    "Physics & Chemistry": 295,
+    "Polish": 13,
+    "Portuguese": 13,
+    "Romanian": 13,
+    "Russian": 130,
+    "Slovakian": 13,
+    "Spanish": 186,
+    "Swedish": 13,
+    "Technology": 234
+  },
+  "notes": [
+    "New entries only. Filenames and PDF page numbers, not printed folios, identify sources. Where a question or solution spans pages the entry links to its main page.",
+    "Cited means one or more assessed prompts were indexed, not independent certification that every possible subdivision has been exhausted. Review uncited files and the notes below for known gaps.",
+    "The text answers include original explanations, illustrative responses and essay outlines. For open tasks the screenshot may be a rubric, worked drawing or transcript rather than a prescribed response.",
+    "The archive lists parallel Irish-language editions, not indexed again except for the Irish subject. Separate inserts and source texts remain in the catalogue; no audio, video or standalone coursework files are included.",
+    "The two History periods share the LC004 marking schemes. DCG solution sheets printed sideways have been turned upright. Whole-page regions are retained for uncertain subnumbering and shared figures.",
+    "Ordinary Irish listening uses the shared Higher transcript, not a model answer. The Common construction practical uses its grading pages in the Higher booklet. Two archive level labels need the cover-based corrections recorded in the file notes."
+  ],
+  "files": [
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2009/LC032ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 59,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2009/LC032ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2009/LC032GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 43,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "Q1 uses the building cost shown in the scheme and reconciled by the trial balance."
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2009/LC032GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2009/LC032ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 59,
+      "pages": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2009/LC032ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2009/LC032GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 43,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2009/LC032GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2009/LC026ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 58,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2009/LC026ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2009/LC026GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 57,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2009/LC026GP000IV.pdf",
+      "archiveLabel": "/ (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "markingschemes/2009/LC026ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 58,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "markingschemes/2009/LC026GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 57,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2009/LC024ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "partial",
+      "entries": 75,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "Q4(d) omitted; that item is masked on the shared question and solution pages."
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2009/LC024ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2009/LC024GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 97,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2009/LC024GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2009/LC024ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 75,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "note": "Q4(d) masked on page 7."
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2009/LC024GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 97,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2009/LC007ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 47,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2009/LC007GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "unpaired",
+      "entries": 0,
+      "pages": [],
+      "note": "No matching Ordinary Level scheme in the 2009 catalogue."
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "markingschemes/2009/LC007ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 47,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2009/LC020ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 34,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2009/LC020ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2009/LC020GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 34,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2009/LC020GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2009/LC020ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 34,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2009/LC020GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 34,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "path": "exampapers/2009/LC059ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "not indexed",
+      "entries": 0,
+      "pages": []
+    },
+    {
+      "subject": "Arabic",
+      "path": "exampapers/2009/LC059GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "entries": 0,
+      "pages": []
+    },
+    {
+      "subject": "Arabic",
+      "path": "markingschemes/2009/LC059ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "not indexed",
+      "entries": 0,
+      "pages": []
+    },
+    {
+      "subject": "Arabic",
+      "path": "markingschemes/2009/LC059GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "entries": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 64,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014ALP009EV.pdf",
+      "archiveLabel": "Imaginative Composition / Higher Level (EV)",
+      "status": "cited",
+      "entries": 20,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014ALP009IV.pdf",
+      "archiveLabel": "Imaginative Composition / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014ALP010EV.pdf",
+      "archiveLabel": "Design / Higher Level (EV)",
+      "status": "cited",
+      "entries": 41,
+      "pages": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014ALP010IV.pdf",
+      "archiveLabel": "Design / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014ALP011EV.pdf",
+      "archiveLabel": "Craftwork / Higher Level (EV)",
+      "status": "unpaired",
+      "entries": 0,
+      "pages": [],
+      "note": "Craftwork Q1–14 omitted: published Design criteria cover a different examination."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014ALP011IV.pdf",
+      "archiveLabel": "Craftwork / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014ALP012EV.pdf",
+      "archiveLabel": "Life Sketching / Higher Level (EV)",
+      "status": "cited",
+      "entries": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014ALP012IV.pdf",
+      "archiveLabel": "Life Sketching / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014ALP013EV.pdf",
+      "archiveLabel": "History and Appreciation / Higher Level (EV)",
+      "status": "supplement",
+      "entries": 0,
+      "pages": [],
+      "note": "Supporting material, not a separate set of questions."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 82,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014GLP009EV.pdf",
+      "archiveLabel": "Imaginative Composition / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 20,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014GLP009IV.pdf",
+      "archiveLabel": "Imaginative Composition / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014GLP010EV.pdf",
+      "archiveLabel": "Design / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 33,
+      "pages": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014GLP010IV.pdf",
+      "archiveLabel": "Design / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014GLP011EV.pdf",
+      "archiveLabel": "Craftwork / Ordinary Level (EV)",
+      "status": "unpaired",
+      "entries": 0,
+      "pages": [],
+      "note": "Craftwork Q1–14 omitted: published Design criteria cover a different examination."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014GLP011IV.pdf",
+      "archiveLabel": "Craftwork / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014GLP012EV.pdf",
+      "archiveLabel": "Life Sketching / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 3,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014GLP012IV.pdf",
+      "archiveLabel": "Life Sketching / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2009/LC014GLP013EV.pdf",
+      "archiveLabel": "History and Appreciation / Ordinary Level (EV)",
+      "status": "supplement",
+      "entries": 0,
+      "pages": [],
+      "note": "Supporting material, not a separate set of questions."
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2009/LC014ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 128,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2009/LC014GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 138,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2009/LC025ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 147,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2009/LC025ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2009/LC025GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 147,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "note": "Q14(c) uses printed jump from (vi) to (viii); the scheme calls it (vii)."
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2009/LC025GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2009/LC025ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 147,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2009/LC025ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2009/LC025GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 147,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2009/LC025GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Bulgarian",
+      "path": "exampapers/2009/LC559ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Bulgarian",
+      "path": "markingschemes/2009/LC559ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2009/LC033ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 66,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2009/LC033ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2009/LC033GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 84,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2009/LC033GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2009/LC033ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 66,
+      "pages": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2009/LC033APL000IV.pdf",
+      "archiveLabel": "Unknown Paper / Unknown Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2009/LC033GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 84,
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2009/LC033GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2009/LC022ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 103,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2009/LC022ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2009/LC022GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 99,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2009/LC022GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2009/LC022ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 103,
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2009/LC022ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2009/LC022GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 99,
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2009/LC022GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2009/LC008ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "partial",
+      "entries": 84,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": "Topic 10 (i)(a): the paper requests label l but the scheme scores only aa, d, k and m. No answer was inferred for l."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2009/LC008ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2009/LC008ALP004EV.pdf",
+      "archiveLabel": "Picture/Illustration / Higher Level (EV)",
+      "status": "supplement",
+      "entries": 0,
+      "pages": [],
+      "note": "Supporting material, not a separate set of questions."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2009/LC008ALP004IV.pdf",
+      "archiveLabel": "Picture/Illustration / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2009/LC008GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "unpaired",
+      "entries": 0,
+      "pages": [],
+      "note": "No matching Ordinary Level scheme in the 2009 catalogue."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2009/LC008GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2009/LC008GLP004EV.pdf",
+      "archiveLabel": "Picture/Illustration / Ordinary Level (EV)",
+      "status": "supplement",
+      "entries": 0,
+      "pages": [],
+      "note": "Supporting material, not a separate set of questions."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2009/LC008GLP004IV.pdf",
+      "archiveLabel": "Picture/Illustration / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "markingschemes/2009/LC008ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 84,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2009/LC029ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 40,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2009/LC029ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2009/LC029CLP029EV.pdf",
+      "archiveLabel": "Project / Common Level (EV)",
+      "status": "cited",
+      "entries": 8,
+      "pages": [
+        2
+      ],
+      "note": "Common woodwork practical, p2. The eight components cite LC029ALP000EV.pdf pp32–34."
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2009/LC029GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 29,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2009/LC029GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2009/LC029ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 48,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2009/LC029ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2009/LC029GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 29,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2009/LC029GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Czech",
+      "path": "exampapers/2009/LC547ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "note": "Part II: different quotation in the scheme; model commentary follows the exam prompt."
+    },
+    {
+      "subject": "Czech",
+      "path": "markingschemes/2009/LC547ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Danish",
+      "path": "exampapers/2009/LC038ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "subject": "Danish",
+      "path": "markingschemes/2009/LC038ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2009/LC562ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 21,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2009/LC562ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2009/LC562ALP014EV.pdf",
+      "archiveLabel": "Section A / Higher Level (EV)",
+      "status": "cited",
+      "entries": 8,
+      "pages": [
+        2
+      ],
+      "note": "The contour map on page 3 is a supporting sheet for the main paper C-1."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2009/LC562ALP014IV.pdf",
+      "archiveLabel": "Section A / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2009/LC562GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 20,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2009/LC562GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2009/LC562GLP014EV.pdf",
+      "archiveLabel": "Section A / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 5,
+      "pages": [
+        2
+      ],
+      "note": "The contour map on page 3 is a supporting sheet for the main paper C-1."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2009/LC562GLP014IV.pdf",
+      "archiveLabel": "Section A / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "markingschemes/2009/LC562ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 29,
+      "pages": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "markingschemes/2009/LC562ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "markingschemes/2009/LC562GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 25,
+      "pages": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "markingschemes/2009/LC562GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Dutch",
+      "path": "exampapers/2009/LC017ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 17,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Dutch",
+      "path": "markingschemes/2009/LC017ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 17,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2009/LC034ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 85,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2009/LC034ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2009/LC034GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 127,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "note": "Section A Q9(D): the paper and scheme use different Keynes terms."
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2009/LC034GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2009/LC034ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 85,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2009/LC034GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 127,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2009/LC027ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 113,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2009/LC027ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2009/LC027GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "entries": 0,
+      "pages": []
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2009/LC027GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2009/LC027ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 113,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2009/LC027ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2009/LC027GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "entries": 0,
+      "pages": []
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2009/LC027GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2009/LC002ALP100EV.pdf",
+      "archiveLabel": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "entries": 19,
+      "pages": [
+        3,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2009/LC002ALP200EV.pdf",
+      "archiveLabel": "Paper Two / Higher Level (EV)",
+      "status": "cited",
+      "entries": 23,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2009/LC002GLP100EV.pdf",
+      "archiveLabel": "Paper One / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 22,
+      "pages": [
+        3,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2009/LC002GLP200EV.pdf",
+      "archiveLabel": "Paper Two / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 102,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ]
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2009/LC002ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 42,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2009/LC002GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 124,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "subject": "Estonian",
+      "path": "exampapers/2009/LC552ALP000ev.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Estonian",
+      "path": "markingschemes/2009/LC552ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Finnish",
+      "path": "exampapers/2009/LC049ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "note": "Part III: the scheme repeats the hardship option in English in place of the consumer topic. The general essay rubric applies to both."
+    },
+    {
+      "subject": "Finnish",
+      "path": "markingschemes/2009/LC049ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2009/LC010ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 32,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2009/LC010ALPA00EV.pdf",
+      "archiveLabel": "Aural Paper / Higher Level (EV)",
+      "status": "cited",
+      "entries": 28,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2009/LC010GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 73,
+      "pages": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2009/LC010GLPA00EV.pdf",
+      "archiveLabel": "Aural Paper / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 20,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2009/LC010ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 60,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2009/LC010ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2009/LC010GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 93,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2009/LC010GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2009/LC005ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 143,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2009/LC005ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2009/LC005ALP004EV.pdf",
+      "archiveLabel": "Picture/Illustration / Higher Level (EV)",
+      "status": "supplement",
+      "entries": 0,
+      "pages": [],
+      "note": "Supporting material, not a separate set of questions."
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2009/LC005GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 165,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2009/LC005GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2009/LC005GLP003EV.pdf",
+      "archiveLabel": "Map / Ordinary Level (EV)",
+      "status": "supplement",
+      "entries": 0,
+      "pages": [],
+      "note": "Supporting material, not a separate set of questions."
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2009/LC005ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 143,
+      "pages": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2009/LC005ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2009/LC005GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 165,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2009/LC005GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2009/LC011ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 48,
+      "pages": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2009/LC011ALPA00EV.pdf",
+      "archiveLabel": "Aural Paper / Higher Level (EV)",
+      "status": "cited",
+      "entries": 31,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2009/LC011GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 82,
+      "pages": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        16,
+        18,
+        19
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2009/LC011GLPA00EV.pdf",
+      "archiveLabel": "Aural Paper / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 22,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2009/LC011GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2009/LC011ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 79,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2009/LC011ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2009/LC011GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 104,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22
+      ]
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "exampapers/2009/LC009ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 34,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "exampapers/2009/LC009GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "unpaired",
+      "entries": 0,
+      "pages": [],
+      "note": "No matching Ordinary Level scheme in the 2009 catalogue."
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "markingschemes/2009/LC009ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 34,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2009/LC004ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 80,
+      "pages": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2009/LC004ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2009/LC004GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 170,
+      "pages": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2009/LC004GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2009/LC004ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 146,
+      "pages": [
+        9,
+        10,
+        11,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        27,
+        28,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2009/LC004ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2009/LC004GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 326,
+      "pages": [
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2009/LC004GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2009/LC096ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 66,
+      "pages": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2009/LC096ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2009/LC096GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 156,
+      "pages": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2009/LC096GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2009/LC098ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 81,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2009/LC098ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2009/LC098GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 90,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2009/LC098GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2009/LC098ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 81,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2009/LC098ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2009/LC098GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 90,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2009/LC098GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Hungarian",
+      "path": "exampapers/2009/LC551ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Hungarian",
+      "path": "markingschemes/2009/LC551ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2009/LC001ALP100IV.pdf",
+      "archiveLabel": "Paper One / Higher Level (IV)",
+      "status": "cited",
+      "entries": 29,
+      "pages": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2009/LC001ALP200IV.pdf",
+      "archiveLabel": "Paper Two / Higher Level (IV)",
+      "status": "cited",
+      "entries": 62,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2009/LC001ALPA00IV.pdf",
+      "archiveLabel": "Aural Paper / Higher Level (IV)",
+      "status": "cited",
+      "entries": 45,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2009/LC001BLP000IV.pdf",
+      "archiveLabel": "Foundation Level (IV)",
+      "status": "cited",
+      "entries": 46,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2009/LC001BLPA00IV.pdf",
+      "archiveLabel": "Aural Paper / Foundation Level (IV)",
+      "status": "cited",
+      "entries": 22,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2009/LC001GLP100IV.pdf",
+      "archiveLabel": "Paper One / Ordinary Level (IV)",
+      "status": "cited",
+      "entries": 21,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2009/LC001GLP200IV.pdf",
+      "archiveLabel": "Paper Two / Ordinary Level (IV)",
+      "status": "cited",
+      "entries": 32,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2009/LC001GLPA001IV.pdf",
+      "archiveLabel": "/ Ordinary Level (IV)",
+      "status": "cited",
+      "entries": 34,
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "note": "Ordinary listening: answers drawn from the shared transcript in LC001ALP000IV.pdf pp28–31, not official model answers."
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2009/LC001ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "cited",
+      "entries": 170,
+      "pages": [
+        4,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2009/LC001BLP000IV.pdf",
+      "archiveLabel": "Foundation Level (IV)",
+      "status": "cited",
+      "entries": 68,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        13,
+        17,
+        22,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2009/LC001GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "cited",
+      "entries": 53,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2009/LC013ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 60,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2009/LC013ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2009/LC013ALP002EV.pdf",
+      "archiveLabel": "Formulas / Higher Level (EV)",
+      "status": "cited",
+      "entries": 29,
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "note": "Listening paper despite the archive’s Formulas label."
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2009/LC013ALP002IV.pdf",
+      "archiveLabel": "Formulas / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2009/LC013GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 82,
+      "pages": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2009/LC013GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2009/LC013GLP002EV.pdf",
+      "archiveLabel": "Formulas / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 28,
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "note": "Listening paper despite the archive’s Formulas label."
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2009/LC013GLP002IV.pdf",
+      "archiveLabel": "Formulas / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2009/LC013ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 89,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2009/LC013GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 110,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2009/LC058ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 98,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        11,
+        12,
+        13,
+        15
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2009/LC058ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2009/LC058ALPA00EV.pdf",
+      "archiveLabel": "Aural Paper / Higher Level (EV)",
+      "status": "cited",
+      "entries": 54,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2009/LC058ALPA00IV.pdf",
+      "archiveLabel": "Aural Paper / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2009/LC058GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 77,
+      "pages": [
+        3,
+        5,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2009/LC058GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2009/LC058GLPA00EV.pdf",
+      "archiveLabel": "Aural Paper / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 42,
+      "pages": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2009/LC058GLPA00IV.pdf",
+      "archiveLabel": "Aural Paper / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Japanese",
+      "path": "markingschemes/2009/LC058ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 152,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "markingschemes/2009/LC058GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 119,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2009/LC006ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 54,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2009/LC006ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2009/LC006GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 58,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2009/LC006GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2009/LC006ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 54,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2009/LC006GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 58,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Latvian",
+      "path": "exampapers/2009/LC549ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "subject": "Latvian",
+      "path": "markingschemes/2009/LC549ALP000ev.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2009/LC462CLP000EV.pdf",
+      "archiveLabel": "Common Level (EV)",
+      "status": "cited",
+      "entries": 43,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2009/LC462CLP000IV.pdf",
+      "archiveLabel": "Common Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2009/LC462CLP016EV.pdf",
+      "archiveLabel": "Case Study / Common Level (EV)",
+      "status": "supplement",
+      "entries": 0,
+      "pages": [],
+      "note": "Supporting material, not a separate set of questions."
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2009/LC462CLP016IV.pdf",
+      "archiveLabel": "Case Study / Common Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Link Modules",
+      "path": "markingschemes/2009/LC462ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 43,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "note": "Cover confirms Common Level despite AL filename."
+    },
+    {
+      "subject": "Link Modules",
+      "path": "markingschemes/2009/LC462ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Lithuanian",
+      "path": "exampapers/2009/LC550ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "path": "markingschemes/2009/LC550ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003ALP100EV.pdf",
+      "archiveLabel": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "entries": 41,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003ALP100IV.pdf",
+      "archiveLabel": "Paper One / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003ALP200EV.pdf",
+      "archiveLabel": "Paper Two / Higher Level (EV)",
+      "status": "cited",
+      "entries": 58,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003ALP200IV.pdf",
+      "archiveLabel": "Paper Two / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003BLP100EV.pdf",
+      "archiveLabel": "Paper One / Foundation Level (EV)",
+      "status": "cited",
+      "entries": 46,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003BLP100IV.pdf",
+      "archiveLabel": "Paper One / Foundation Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003BLP200EV.pdf",
+      "archiveLabel": "Paper Two / Foundation Level (EV)",
+      "status": "cited",
+      "entries": 49,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003BLP200IV.pdf",
+      "archiveLabel": "Paper Two / Foundation Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003GLP100EV.pdf",
+      "archiveLabel": "Paper One / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 48,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003GLP100IV.pdf",
+      "archiveLabel": "Paper One / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003GLP200EV.pdf",
+      "archiveLabel": "Paper Two / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 81,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2009/LC003GLP200IV.pdf",
+      "archiveLabel": "Paper Two / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2009/LC003ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 99,
+      "pages": [
+        5,
+        6,
+        9,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        39,
+        40,
+        41,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        60,
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2009/LC003ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2009/LC003BLP000EV.pdf",
+      "archiveLabel": "Foundation Level (EV)",
+      "status": "cited",
+      "entries": 95,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        38,
+        39,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2009/LC003BLP000IV.pdf",
+      "archiveLabel": "Foundation Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2009/LC003GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 129,
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2009/LC003GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Modern Greek",
+      "path": "exampapers/2009/LC019ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Modern Greek",
+      "path": "markingschemes/2009/LC019ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2009/LC067ALP006EV.pdf",
+      "archiveLabel": "Composing / Higher Level (EV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2009/LC067ALP006IV.pdf",
+      "archiveLabel": "Composing / Higher Level (IV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2009/LC067ALP007EV.pdf",
+      "archiveLabel": "Elective / Higher Level (EV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2009/LC067ALP007IV.pdf",
+      "archiveLabel": "Elective / Higher Level (IV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2009/LC067ALP008EV.pdf",
+      "archiveLabel": "Listening / Higher Level (EV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2009/LC067ALP008IV.pdf",
+      "archiveLabel": "Listening / Higher Level (IV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2009/LC067GLP006EV.pdf",
+      "archiveLabel": "Composing / Ordinary Level (EV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2009/LC067GLP006IV.pdf",
+      "archiveLabel": "Composing / Ordinary Level (IV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2009/LC067GLP008EV.pdf",
+      "archiveLabel": "Listening / Ordinary Level (EV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2009/LC067GLP008IV.pdf",
+      "archiveLabel": "Listening / Ordinary Level (IV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2009/LC067ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2009/LC067ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2009/LC067GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2009/LC067GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "excluded",
+      "entries": 0,
+      "pages": [],
+      "note": "No Music files retrieved; scores and recordings excluded."
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2009/LC021ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 103,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2009/LC021ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2009/LC021GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 102,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2009/LC021GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2009/LC021ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 103,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2009/LC021ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2009/LC021GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 102,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2009/LC021GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2009/LC023ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 147,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2009/LC023ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2009/LC023GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 148,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "Q6(a)(ii) numerical discrepancy and Q10 heading error noted. See explanations."
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2009/LC023GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2009/LC023ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 147,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2009/LC023GP000EV.pdf",
+      "archiveLabel": "/ (EV)",
+      "status": "cited",
+      "entries": 148,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "note": "Cover confirms Ordinary Level despite missing L in filename."
+    },
+    {
+      "subject": "Polish",
+      "path": "exampapers/2009/LC548ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Polish",
+      "path": "markingschemes/2009/LC548ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "path": "exampapers/2009/LC018ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "path": "markingschemes/2009/LC018ALP000ev.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Religious Education",
+      "path": "markingschemes/2009/LC223ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "unpaired",
+      "entries": 0,
+      "pages": [],
+      "note": "No corresponding exam paper in the 2009 catalogue."
+    },
+    {
+      "subject": "Religious Education",
+      "path": "markingschemes/2009/LC223GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "unpaired",
+      "entries": 0,
+      "pages": [],
+      "note": "No corresponding exam paper in the 2009 catalogue."
+    },
+    {
+      "subject": "Romanian",
+      "path": "exampapers/2009/LC553ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Romanian",
+      "path": "markingschemes/2009/LC553ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2009/LC099ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 91,
+      "pages": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2009/LC099ALPA00EV.pdf",
+      "archiveLabel": "Aural Paper / Higher Level (EV)",
+      "status": "cited",
+      "entries": 39,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2009/LC099GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "unpaired",
+      "entries": 0,
+      "pages": [],
+      "note": "No matching Ordinary Level scheme in the 2009 catalogue."
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2009/LC099GLPA00EV.pdf",
+      "archiveLabel": "Aural Paper / Ordinary Level (EV)",
+      "status": "unpaired",
+      "entries": 0,
+      "pages": [],
+      "note": "No matching Ordinary Level scheme in the 2009 catalogue."
+    },
+    {
+      "subject": "Russian",
+      "path": "markingschemes/2009/LC099ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 130,
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        17,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "subject": "Slovakian",
+      "path": "exampapers/2009/LC554ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "note": "Q2: conflicting water-use figures in source documents are noted in the response."
+    },
+    {
+      "subject": "Slovakian",
+      "path": "markingschemes/2009/LC554ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2009/LC012ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 78,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2009/LC012ALP000IV.pdf",
+      "archiveLabel": "Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2009/LC012ALP008EV.pdf",
+      "archiveLabel": "Listening / Higher Level (EV)",
+      "status": "cited",
+      "entries": 34,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "Q5 numbering follows the paper rather than the mislabelled scheme."
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2009/LC012ALP008IV.pdf",
+      "archiveLabel": "Listening / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2009/LC012ALP015EV.pdf",
+      "archiveLabel": "Section B / Higher Level (EV)",
+      "status": "supplement",
+      "entries": 0,
+      "pages": [],
+      "note": "Supporting material, not a separate set of questions."
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2009/LC012ALP015IV.pdf",
+      "archiveLabel": "Section B / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2009/LC012GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 49,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2009/LC012GLP000IV.pdf",
+      "archiveLabel": "Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2009/LC012GLP008EV.pdf",
+      "archiveLabel": "Listening / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 25,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2009/LC012GLP008IV.pdf",
+      "archiveLabel": "Listening / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2009/LC012ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 112,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2009/LC012GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 74,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "subject": "Swedish",
+      "path": "exampapers/2009/LC039ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Swedish",
+      "path": "markingschemes/2009/LC039ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2009/LC065ALP014EV.pdf",
+      "archiveLabel": "Section A / Higher Level (EV)",
+      "status": "cited",
+      "entries": 38,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "note": "Q9 uses the paper’s nonstandard resistor colour chart; explanation distinguishes the standard convention."
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2009/LC065ALP014IV.pdf",
+      "archiveLabel": "Section A / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2009/LC065ALP015EV.pdf",
+      "archiveLabel": "Section B / Higher Level (EV)",
+      "status": "cited",
+      "entries": 95,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2009/LC065ALP015IV.pdf",
+      "archiveLabel": "Section B / Higher Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2009/LC065GLP014EV.pdf",
+      "archiveLabel": "Section A / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 24,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2009/LC065GLP014IV.pdf",
+      "archiveLabel": "Section A / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2009/LC065GLP015EV.pdf",
+      "archiveLabel": "Section B / Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 77,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2009/LC065GLP015IV.pdf",
+      "archiveLabel": "Section B / Ordinary Level (IV)",
+      "status": "alternate language",
+      "entries": 0,
+      "pages": [],
+      "note": "Irish-language version not separately indexed."
+    },
+    {
+      "subject": "Technology",
+      "path": "markingschemes/2009/LC065ALP000EV.pdf",
+      "archiveLabel": "Higher Level (EV)",
+      "status": "cited",
+      "entries": 133,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "subject": "Technology",
+      "path": "markingschemes/2009/LC065GLP000EV.pdf",
+      "archiveLabel": "Ordinary Level (EV)",
+      "status": "cited",
+      "entries": 101,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    }
+  ]
+}
