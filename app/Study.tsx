@@ -235,12 +235,9 @@ export default function Home({ route = "" }: { route?: string }) {
       className={`flex flex-1 flex-col items-center gap-10 ${browsing ? "fixed inset-0 overflow-y-auto overscroll-contain px-4 pt-[calc(44px+2.15rem)] pb-10" : "relative justify-center px-5 py-24 select-none"}`}
     >
       <InitialIcon />
-      <Appearance />
+      <Appearance showHome={tab !== "home"} />
       <header className="corners">
         <div>
-          <Link href="/" aria-label="studyfree home" className="brand-icon">
-            <img src="/studyfree.svg" width="36" height="36" alt="" />
-          </Link>
           <button
             type="button"
             className="icon-link"
@@ -262,19 +259,14 @@ export default function Home({ route = "" }: { route?: string }) {
               <circle cx="15.5" cy="17" r="2.5" />
             </svg>
           </button>
-          <div className="brand">
-            <Link href="/" className="home-link">
-              studyfree
-            </Link>
-            <a
-              className="credit"
-              href="https://owaiskorejo.com"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Made by Owais ↗
-            </a>
-          </div>
+          <a
+            className="credit"
+            href="https://owaiskorejo.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            made by <span>Owais</span>
+          </a>
         </div>
         <div className="corner-clock">
           {!hidden &&
