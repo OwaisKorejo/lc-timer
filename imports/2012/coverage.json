@@ -1,0 +1,2386 @@
+{
+  "year": 2012,
+  "rows": 5869,
+  "subjects": 48,
+  "papersWithRows": 120,
+  "sourcePages": 2007,
+  "index": "Exam Finder, app/questions/archive.json at 460de94",
+  "source": "State Examinations Commission PDFs via https://exam-papers.stikleaf.com/{exampapers|markingschemes}/2012/lc/{subject number}/{filename}. The ash12321/exam-papers Leaving Cert collection starts in 2016.",
+  "scope": "New English-version rows and Irish subject papers only. Page numbers are one-based PDF pages. Extended writing, design, sketch and essay tasks use sample arguments, outlines or design proposals, not full-length submissions. Choice questions can use one valid example. Supporting inserts have no separate practice rows. Religious Education has indexed schemes but no 2012 question paper.",
+  "papers": [
+    {
+      "subject": "Accounting",
+      "paper": "LC032ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 47,
+      "schemes": [
+        "LC032ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Accounting",
+      "paper": "LC032ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "paper": "LC032GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 45,
+      "schemes": [
+        "LC032GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Accounting",
+      "paper": "LC032GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "paper": "LC026ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 46,
+      "schemes": [
+        "LC026ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Agricultural Economics",
+      "paper": "LC026ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "paper": "LC026GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 51,
+      "schemes": [
+        "LC026GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Agricultural Economics",
+      "paper": "LC026GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 68,
+      "schemes": [
+        "LC024ALP000EV.pdf"
+      ],
+      "gaps": [
+        "Q3 Option One omitted: scheme p7 includes unsafe microbiology procedure. No image of that scheme page."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 97,
+      "schemes": [
+        "LC024GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "paper": "LC007ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 47,
+      "schemes": [
+        "LC007ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Ancient Greek",
+      "paper": "LC007ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "paper": "LC007GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "No Ordinary Level scheme listed for 2012 in Exam Finder."
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "paper": "LC007GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 33,
+      "schemes": [
+        "LC020ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 38,
+      "schemes": [
+        "LC020GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "paper": "LC059ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 41,
+      "schemes": [
+        "LC059ALP000EV.pdf"
+      ],
+      "gaps": [
+        "Q12 د invalid per scheme p8 (no marks); Q11 أ uses the printed vowel, correcting the scheme’s inconsistent justification. Q15 model extracts, not full 300–400 word essays."
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "paper": "LC059GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 42,
+      "schemes": [
+        "LC059GLP000EV.pdf"
+      ],
+      "gaps": [
+        "Q3 scheme letter ب conflicts with the printed option د; answer identified by wording. Q7–8 out of syllabus per scheme p4, included using its original criteria. Q15 provides model extracts rather than 300–400 word essays."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP009EV.pdf",
+      "details": "Imaginative Composition / Higher Level (EV)",
+      "rows": 3,
+      "schemes": [
+        "LC014ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP009IV.pdf",
+      "details": "Imaginative Composition / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP010EV.pdf",
+      "details": "Design / Higher Level (EV)",
+      "rows": 33,
+      "schemes": [
+        "LC014ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP010IV.pdf",
+      "details": "Design / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP011EV.pdf",
+      "details": "Craftwork / Higher Level (EV)",
+      "rows": 41,
+      "schemes": [
+        "LC014ALP011EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP011IV.pdf",
+      "details": "Craftwork / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP012EV.pdf",
+      "details": "Life Sketching / Higher Level (EV)",
+      "rows": 2,
+      "schemes": [
+        "LC014ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP012IV.pdf",
+      "details": "Life Sketching / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP013EV.pdf",
+      "details": "History and Appreciation / Higher Level (EV)",
+      "rows": 43,
+      "schemes": [
+        "LC014ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP013IV.pdf",
+      "details": "History and Appreciation / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALPC00EV.pdf",
+      "details": "Source Paper / Higher Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Illustrations for the history and appreciation paper, not separate questions."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALPC00IV.pdf",
+      "details": "Source Paper / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP009EV.pdf",
+      "details": "Imaginative Composition / Ordinary Level (EV)",
+      "rows": 3,
+      "schemes": [
+        "LC014GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP009IV.pdf",
+      "details": "Imaginative Composition / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP010EV.pdf",
+      "details": "Design / Ordinary Level (EV)",
+      "rows": 33,
+      "schemes": [
+        "LC014GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP010IV.pdf",
+      "details": "Design / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP011EV.pdf",
+      "details": "Craftwork / Ordinary Level (EV)",
+      "rows": 41,
+      "schemes": [
+        "LC014GLP011EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP011IV.pdf",
+      "details": "Craftwork / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP012EV.pdf",
+      "details": "Life Sketching / Ordinary Level (EV)",
+      "rows": 2,
+      "schemes": [
+        "LC014GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP012IV.pdf",
+      "details": "Life Sketching / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP013EV.pdf",
+      "details": "History and Appreciation / Ordinary Level (EV)",
+      "rows": 49,
+      "schemes": [
+        "LC014GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP013IV.pdf",
+      "details": "History and Appreciation / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLPC00EV.pdf",
+      "details": "Source Paper / Ordinary Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Illustrations for the history and appreciation paper, not separate questions."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLPC00IV.pdf",
+      "details": "Source Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 137,
+      "schemes": [
+        "LC025ALP000EV.pdf"
+      ],
+      "gaps": [
+        "Q7 and Q8 excluded together because scheme p8 covers the leaf yeast culture practical; do not render scheme p8 or paper p6."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 147,
+      "schemes": [
+        "LC025GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Bulgarian",
+      "paper": "LC559ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC559ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 53,
+      "schemes": [
+        "LC033ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 73,
+      "schemes": [
+        "LC033GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 105,
+      "schemes": [
+        "LC022ALP000EV.pdf"
+      ],
+      "gaps": [
+        "Q2 omitted: scheme p6 contains flammable gas preparation; paper p2 contains a prompt only, shared with Q1."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 96,
+      "schemes": [
+        "LC022GLP000EV.pdf"
+      ],
+      "gaps": [
+        "Q1 omitted: paper p2 and scheme p5 show flammable gas preparation."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 82,
+      "schemes": [
+        "LC008ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008ALP004EV.pdf",
+      "details": "Picture/Illustration / Higher Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Paper X is an illustration supplement A–H (pages 1–5); question prompts are indexed in the main paper."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008ALP004IV.pdf",
+      "details": "Picture/Illustration / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 95,
+      "schemes": [
+        "LC008GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008GLP004EV.pdf",
+      "details": "Picture/Illustration / Ordinary Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Paper X is an illustration supplement A–H (pages 1–5); question prompts are indexed in the main paper."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008GLP004IV.pdf",
+      "details": "Picture/Illustration / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 34,
+      "schemes": [
+        "LC029ALP000EV.pdf"
+      ],
+      "gaps": [
+        "Q8(a) mains wiring layout omitted; scheme p. 14 excluded. The paper p. 4 contains the prompt, not a worked wiring procedure."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029CLP018EV.pdf",
+      "details": "Practical Paper / Common Level (EV)",
+      "rows": 24,
+      "schemes": [
+        "LC029ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 33,
+      "schemes": [
+        "LC029GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Czech",
+      "paper": "LC547ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC547ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Danish",
+      "paper": "LC038ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC038ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP014EV.pdf",
+      "details": "Section A / Higher Level (EV)",
+      "rows": 6,
+      "schemes": [
+        "LC562ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP014IV.pdf",
+      "details": "Section A / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP015EV.pdf",
+      "details": "Section B / Higher Level (EV)",
+      "rows": 27,
+      "schemes": [
+        "LC562ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP015IV.pdf",
+      "details": "Section B / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP014EV.pdf",
+      "details": "Section A / Ordinary Level (EV)",
+      "rows": 6,
+      "schemes": [
+        "LC562GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP014IV.pdf",
+      "details": "Section A / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP015EV.pdf",
+      "details": "Section B / Ordinary Level (EV)",
+      "rows": 17,
+      "schemes": [
+        "LC562GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP015IV.pdf",
+      "details": "Section B / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Dutch",
+      "paper": "LC017ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC017ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 61,
+      "schemes": [
+        "LC034ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 88,
+      "schemes": [
+        "LC034GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 94,
+      "schemes": [
+        "LC027ALP000EV.pdf"
+      ],
+      "gaps": [
+        "Q3(a)(iii), Q3(b) and Q3(c) excluded: their only scheme page (11) includes flame-hardening and quenching instructions."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027CLP018EV.pdf",
+      "details": "Practical Paper / Common Level (EV)",
+      "rows": 10,
+      "schemes": [
+        "LC027ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027CLP018IV.pdf",
+      "details": "Practical Paper / Common Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 82,
+      "schemes": [
+        "LC027GLP000EV.pdf"
+      ],
+      "gaps": [
+        "Q3(a) and (b) excluded because their only answer page (11) includes hot-metal quenching instructions."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "English",
+      "paper": "LC002ALP100EV.pdf",
+      "details": "Paper One / Higher Level (EV)",
+      "rows": 19,
+      "schemes": [
+        "LC002ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "English",
+      "paper": "LC002ALP200EV.pdf",
+      "details": "Paper Two / Higher Level (EV)",
+      "rows": 23,
+      "schemes": [
+        "LC002ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "English",
+      "paper": "LC002GLP100EV.pdf",
+      "details": "Paper One / Ordinary Level (EV)",
+      "rows": 24,
+      "schemes": [
+        "LC002GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "English",
+      "paper": "LC002GLP200EV.pdf",
+      "details": "Paper Two / Ordinary Level (EV)",
+      "rows": 90,
+      "schemes": [
+        "LC002GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Estonian",
+      "paper": "LC552ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC552ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Finnish",
+      "paper": "LC049ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC049ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "French",
+      "paper": "LC010ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 31,
+      "schemes": [
+        "LC010ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "French",
+      "paper": "LC010ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "French",
+      "paper": "LC010ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "rows": 28,
+      "schemes": [
+        "LC010ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "French",
+      "paper": "LC010GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 73,
+      "schemes": [
+        "LC010GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "French",
+      "paper": "LC010GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "French",
+      "paper": "LC010GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "rows": 20,
+      "schemes": [
+        "LC010GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 134,
+      "schemes": [
+        "LC005ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005CLP003EV.pdf",
+      "details": "Map / Common Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Common supporting map, image or source material; tasks indexed under the level-specific Geography papers."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005CLP004EV.pdf",
+      "details": "Picture/Illustration / Common Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Common supporting map, image or source material; tasks indexed under the level-specific Geography papers."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005CLPC00EV.pdf",
+      "details": "Source Paper / Common Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Common supporting map, image or source material; tasks indexed under the level-specific Geography papers."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 136,
+      "schemes": [
+        "LC005GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 49,
+      "schemes": [
+        "LC011ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "German",
+      "paper": "LC011ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "rows": 25,
+      "schemes": [
+        "LC011ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "German",
+      "paper": "LC011ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 78,
+      "schemes": [
+        "LC011GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "German",
+      "paper": "LC011GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "rows": 20,
+      "schemes": [
+        "LC011GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "German",
+      "paper": "LC011GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "History",
+      "paper": "LC004ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 53,
+      "schemes": [
+        "LC004ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "History",
+      "paper": "LC004ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "History",
+      "paper": "LC004GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 153,
+      "schemes": [
+        "LC004GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "History",
+      "paper": "LC004GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "paper": "LC096ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 53,
+      "schemes": [
+        "LC004ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "History (Early Modern)",
+      "paper": "LC096ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "paper": "LC096GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 153,
+      "schemes": [
+        "LC004GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "History (Early Modern)",
+      "paper": "LC096GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 83,
+      "schemes": [
+        "LC098ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 88,
+      "schemes": [
+        "LC098GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Hungarian",
+      "paper": "LC551ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC551ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001ALP100IV.pdf",
+      "details": "Paper One / Higher Level (IV)",
+      "rows": 38,
+      "schemes": [
+        "LC001ALP000IV.pdf"
+      ],
+      "gaps": [
+        "Composition responses are concise worked examples, not full-length exam scripts."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001ALP200IV.pdf",
+      "details": "Paper Two / Higher Level (IV)",
+      "rows": 54,
+      "schemes": [
+        "LC001ALP000IV.pdf"
+      ],
+      "gaps": [
+        "4E Cúrsaí Eitilte: story not reproduced; specific obstacles on Theo’s journey could not be verified."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001BLP000IV.pdf",
+      "details": "Foundation Level (IV)",
+      "rows": 79,
+      "schemes": [
+        "LC001BLP000IV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001GLP100IV.pdf",
+      "details": "Paper One / Ordinary Level (IV)",
+      "rows": 29,
+      "schemes": [
+        "LC001GLP000IV.pdf"
+      ],
+      "gaps": [
+        "Composition responses are concise worked examples, not full-length exam scripts."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001GLP200IV.pdf",
+      "details": "Paper Two / Ordinary Level (IV)",
+      "rows": 46,
+      "schemes": [
+        "LC001GLP000IV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 42,
+      "schemes": [
+        "LC013ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "rows": 27,
+      "schemes": [
+        "LC013ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 73,
+      "schemes": [
+        "LC013GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "rows": 26,
+      "schemes": [
+        "LC013GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 99,
+      "schemes": [
+        "LC058ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "rows": 40,
+      "schemes": [
+        "LC058ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 83,
+      "schemes": [
+        "LC058GLP000EV.pdf"
+      ],
+      "gaps": [
+        "Q5(v) favourite teacher appears on paper but is skipped in the scheme’s list; included under the general Q5 rubric."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "rows": 33,
+      "schemes": [
+        "LC058GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Latin",
+      "paper": "LC006ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 52,
+      "schemes": [
+        "LC006ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Latin",
+      "paper": "LC006ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Latin",
+      "paper": "LC006GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 55,
+      "schemes": [
+        "LC006GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Latin",
+      "paper": "LC006GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Latvian",
+      "paper": "LC549ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC549ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Link Modules",
+      "paper": "LC462CLP000EV.pdf",
+      "details": "Common Level (EV)",
+      "rows": 42,
+      "schemes": [
+        "LC462CLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Link Modules",
+      "paper": "LC462CLP000IV.pdf",
+      "details": "Common Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "paper": "LC462CLP016EV.pdf",
+      "details": "Case Study / Common Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Companion case study only; questions indexed under the main Link Modules paper."
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "paper": "LC462CLP016IV.pdf",
+      "details": "Case Study / Common Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "paper": "LC550ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC550ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP100EV.pdf",
+      "details": "Paper One / Higher Level (EV)",
+      "rows": 45,
+      "schemes": [
+        "LC003ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP100IV.pdf",
+      "details": "Paper One / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP130EV.pdf",
+      "details": "Paper One: Project Maths / Higher Level (EV)",
+      "rows": 34,
+      "schemes": [
+        "LC003ALP030EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP130IV.pdf",
+      "details": "Paper One: Project Maths / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP200EV.pdf",
+      "details": "Paper Two / Higher Level (EV)",
+      "rows": 29,
+      "schemes": [
+        "LC003ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP200IV.pdf",
+      "details": "Paper Two / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP230EV.pdf",
+      "details": "Paper Two: Project Maths / Higher Level (EV)",
+      "rows": 29,
+      "schemes": [
+        "LC003ALP030EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP230IV.pdf",
+      "details": "Paper Two: Project Maths / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP100EV.pdf",
+      "details": "Paper One / Foundation Level (EV)",
+      "rows": 45,
+      "schemes": [
+        "LC003BLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP100IV.pdf",
+      "details": "Paper One / Foundation Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP130EV.pdf",
+      "details": "Paper One: Project Maths / Foundation Level (EV)",
+      "rows": 35,
+      "schemes": [
+        "LC003BLP030EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP130IV.pdf",
+      "details": "Paper One: Project Maths / Foundation Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP200EV.pdf",
+      "details": "Paper Two / Foundation Level (EV)",
+      "rows": 38,
+      "schemes": [
+        "LC003BLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP200IV.pdf",
+      "details": "Paper Two / Foundation Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP230EV.pdf",
+      "details": "Paper Two: Project Maths / Foundation Level (EV)",
+      "rows": 39,
+      "schemes": [
+        "LC003BLP030EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP230IV.pdf",
+      "details": "Paper Two: Project Maths / Foundation Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP100EV.pdf",
+      "details": "Paper One / Ordinary Level (EV)",
+      "rows": 48,
+      "schemes": [
+        "LC003GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP100IV.pdf",
+      "details": "Paper One / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP130EV.pdf",
+      "details": "Paper One: Project Maths / Ordinary Level (EV)",
+      "rows": 34,
+      "schemes": [
+        "LC003GLP030EV.pdf"
+      ],
+      "gaps": [
+        "Q7 (a)–(g) omitted, including all nine subparts and related images (paper pp. 10–13, scheme pp. 14–17): child medication dosing procedures."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP130IV.pdf",
+      "details": "Paper One: Project Maths / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP200EV.pdf",
+      "details": "Paper Two / Ordinary Level (EV)",
+      "rows": 43,
+      "schemes": [
+        "LC003GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP200IV.pdf",
+      "details": "Paper Two / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP230EV.pdf",
+      "details": "Paper Two: Project Maths / Ordinary Level (EV)",
+      "rows": 43,
+      "schemes": [
+        "LC003GLP030EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP230IV.pdf",
+      "details": "Paper Two: Project Maths / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Modern Greek",
+      "paper": "LC019ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC019ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP006EV.pdf",
+      "details": "Composing / Higher Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Not included: score and listening material excluded. No music pages reproduced."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP006IV.pdf",
+      "details": "Composing / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP007EV.pdf",
+      "details": "Elective / Higher Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Not included: score and listening material excluded. No music pages reproduced."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP007IV.pdf",
+      "details": "Elective / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP008EV.pdf",
+      "details": "Listening / Higher Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Not included: score and listening material excluded. No music pages reproduced."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP008IV.pdf",
+      "details": "Listening / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP006EV.pdf",
+      "details": "Composing / Ordinary Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Not included: score and listening material excluded. No music pages reproduced."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP006IV.pdf",
+      "details": "Composing / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP008EV.pdf",
+      "details": "Listening / Ordinary Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Not included: score and listening material excluded. No music pages reproduced."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP008IV.pdf",
+      "details": "Listening / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 86,
+      "schemes": [
+        "LC021ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 95,
+      "schemes": [
+        "LC021GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 157,
+      "schemes": [
+        "LC023ALP000EV.pdf"
+      ],
+      "gaps": [
+        "Q11(h) hazardous gas preparation omitted; Q11(i) shares excluded scheme p27. Paper p8 only asks for the procedure."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 133,
+      "schemes": [
+        "LC023GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Polish",
+      "paper": "LC548ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 14,
+      "schemes": [
+        "LC548ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Portuguese",
+      "paper": "LC018ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC018ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Romanian",
+      "paper": "LC553ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC553ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 64,
+      "schemes": [
+        "LC099ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "rows": 20,
+      "schemes": [
+        "LC099ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 57,
+      "schemes": [
+        "LC099GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "rows": 19,
+      "schemes": [
+        "LC099GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Slovakian",
+      "paper": "LC554ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC554ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 65,
+      "schemes": [
+        "LC012ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALP015EV.pdf",
+      "details": "Section B / Higher Level (EV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Section B loose insert contains only the reading passage; questions cited on main paper pages 8–9."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALP015IV.pdf",
+      "details": "Section B / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "rows": 40,
+      "schemes": [
+        "LC012ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "rows": 47,
+      "schemes": [
+        "LC012GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "rows": 28,
+      "schemes": [
+        "LC012GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Swedish",
+      "paper": "LC039ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "rows": 13,
+      "schemes": [
+        "LC039ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP014EV.pdf",
+      "details": "Section A / Higher Level (EV)",
+      "rows": 29,
+      "schemes": [
+        "LC065ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP014IV.pdf",
+      "details": "Section A / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP015EV.pdf",
+      "details": "Section B / Higher Level (EV)",
+      "rows": 64,
+      "schemes": [
+        "LC065ALP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP015IV.pdf",
+      "details": "Section B / Higher Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP014EV.pdf",
+      "details": "Section A / Ordinary Level (EV)",
+      "rows": 18,
+      "schemes": [
+        "LC065GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP014IV.pdf",
+      "details": "Section A / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP015EV.pdf",
+      "details": "Section B / Ordinary Level (EV)",
+      "rows": 63,
+      "schemes": [
+        "LC065GLP000EV.pdf"
+      ],
+      "gaps": []
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP015IV.pdf",
+      "details": "Section B / Ordinary Level (IV)",
+      "rows": 0,
+      "schemes": [],
+      "gaps": [
+        "Parallel Irish-language version; not duplicated as a second practice set."
+      ]
+    }
+  ],
+  "commonPracticalRubrics": {
+    "LC027CLP018EV.pdf": "Lock mechanism: paper pp. 1, 3–4; LC027ALP000EV.pdf p. 22. Common assessment appended to Higher scheme.",
+    "LC029CLP018EV.pdf": "Tablet computer stand: paper p. 2; LC029ALP000EV.pdf pp. 36–38. Common assessment appended to Higher scheme."
+  }
+}

@@ -15,8 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "lc timer",
-  description: "Countdown to the Leaving Cert.",
+  title: "studyfree",
+  description:
+    "Practise Leaving Cert questions by topic, find past papers and run a study timer.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

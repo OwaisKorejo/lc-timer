@@ -1,0 +1,5240 @@
+{
+  "year": 2008,
+  "rows": 4884,
+  "images": 1777,
+  "notes": [
+    "Dutch: markingschemes/2008/LC017AP000EV.pdf must change from \"/ (EV)\" to \"Higher Level (EV)\" (scheme cover p1).",
+    "Slovakian: markingschemes/2008/LC554LCP000EV.pdf must change from \"Unknown Level (EV)\" to \"Higher Level (EV)\" (scheme cover p1).",
+    "Construction Studies: exampapers/2008/LC029CLP029EV.pdf is Practical Test / Common Level (EV), not Project / Common Level (EV). Common practical rows use markingschemes/2008/LC029ALP000EV.pdf pp37–38 after the Higher theory section; extend the 2007/2010 test exception to 2008 for this pairing.",
+    "Exam Finder index; ash12321/exam-papers Leaving Cert files begin in 2016, so 2008 PDFs were retrieved by SEC filename from exam-papers.stikleaf.com. No music files were retrieved.",
+    "Page numbers count PDF pages from one. Where a task spans pages, the citation points to the relevant prompt and marking detail. Some multi-item answers are grouped. Open responses include model examples or outlines, not official essays.",
+    "Rows and page counts refer to this import only. Five pre-existing Technical Drawing rows are not repeated. Irish translations of English-version papers are not separate practice items."
+  ],
+  "files": [
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2008/LC032ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 66,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "notes": [
+        "Q1–9 covered. Q3 uses the printed bar receipt €110,460, consistent with scheme sales. Q8 uses €42,000 other-overhead change from the table."
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2008/LC032ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2008/LC032GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 45,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "notes": [
+        "Q1–9 covered. Q1 prints (b) twice; trading and balance sheet are distinguished by name."
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2008/LC032GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2008/LC032ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 66,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2008/LC032GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 45,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2008/LC026ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 46,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "Part I Q1–20 and Part II Q1–6 including all alternatives covered; statistics refer to exam period."
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2008/LC026ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2008/LC026GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 46,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "Part I Q1–20 and Part II Q1–6 covered. Q5(c): scheme omits tonnes-to-kg conversion; row explains both results."
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2008/LC026GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "markingschemes/2008/LC026ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 46,
+      "pages": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "markingschemes/2008/LC026GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 46,
+      "pages": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2008/LC024ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 34,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "Q4–6 omitted because scheme p7 contains a hazardous concentrated-acid milk assay. Q3 option two (c) addresses forage management only."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2008/LC024ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2008/LC024GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 27,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "notes": [
+        "Q6–8 and Q9(a–d) omitted: scheme p6 includes unsafe outdated veterinary treatment advice."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2008/LC024GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2008/LC024ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 34,
+      "pages": [
+        5,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2008/LC024GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 27,
+      "pages": [
+        5,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2008/LC007ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 41,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "41 rows. All numbered questions and alternatives covered with concise model responses.",
+        "Q3 A (i) translation allocation begins on scheme PDF p4 and continues on p5. Q4 B (iv) B/C images on paper p7; question text on p6."
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2008/LC007ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2008/LC007GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 25,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "25 rows. All numbered questions and alternatives covered with concise model responses."
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2008/LC007GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "markingschemes/2008/LC007ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 41,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "markingschemes/2008/LC007GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 25,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2008/LC020ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 31,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "Complete EV Q1–10. Q6(a) uses the taut-string model in the scheme; the requested instant precedes slackening."
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2008/LC020ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2008/LC020GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 40,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "Complete EV Q1–9 including force diagrams and statement of Archimedes’ principle."
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2008/LC020GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2008/LC020ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 31,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2008/LC020GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 40,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "path": "exampapers/2008/LC059ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 40,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "notes": [
+        "40 rows covering Q1–15, both literature alternatives and all six composition options. Q7–8: the numbered rubric on scheme p3 addresses unrelated verses; answers use the printed passages on paper p4, not the mismatched content points. Q4 accepts either A or B. Q15 models are abridged; option و references the picture on p9."
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "path": "exampapers/2008/LC059GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 42,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "notes": [
+        "42 rows covering Q1–15, both literature alternatives and all six composition options. Q15 models are abridged; option و references the picture on p9."
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "path": "markingschemes/2008/LC059ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 40,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "path": "markingschemes/2008/LC059GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 42,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 39,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "Q1–20 covered with worked examples for elective prompts. Q21 omitted: the history rubric ends at Q20 on p14; p15 starts the practical scheme."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014ALP002EV.pdf",
+      "label": "Formulas / Higher Level (EV)",
+      "status": "cited",
+      "rows": 2,
+      "pages": [
+        3
+      ],
+      "notes": [
+        "Life Sketching poses (a) and (b); identified by PDF title M69 despite archive Formulas label."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014ALP002IV.pdf",
+      "label": "Formulas / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014ALP009EV.pdf",
+      "label": "Imaginative Composition / Higher Level (EV)",
+      "status": "cited",
+      "rows": 3,
+      "pages": [
+        2
+      ],
+      "notes": [
+        "Q1–3; Passage A example, abstract via imaginative route."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014ALP009IV.pdf",
+      "label": "Imaginative Composition / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014ALP010EV.pdf",
+      "label": "Design / Higher Level (EV)",
+      "status": "cited",
+      "rows": 11,
+      "pages": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "notes": [
+        "Q1–11; one worked design per choice brief, technical criteria p22."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014ALP010IV.pdf",
+      "label": "Design / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014ALP011EV.pdf",
+      "label": "Craftwork / Higher Level (EV)",
+      "status": "cited",
+      "rows": 14,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "Q1–14 with one worked craft choice each. Q5 starts on p4 and continues with format requirements on p5. Design and finished-object guidance only."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014ALP011IV.pdf",
+      "label": "Craftwork / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014ALP013EV.pdf",
+      "label": "History and Appreciation / Higher Level (EV)",
+      "status": "not cited",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Illustration insert only; used alongside LC014ALP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 50,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "All Q1–20 and labelled parts; one worked option where a choice is required."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014GLP009EV.pdf",
+      "label": "Imaginative Composition / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 3,
+      "pages": [
+        2
+      ],
+      "notes": [
+        "Q1–3; Passage A example, abstract via imaginative route."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014GLP009IV.pdf",
+      "label": "Imaginative Composition / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014GLP010EV.pdf",
+      "label": "Design / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 11,
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "Q1–11; one worked design per choice brief, technical criteria p21."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014GLP010IV.pdf",
+      "label": "Design / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014GLP011EV.pdf",
+      "label": "Craftwork / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 14,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "Q1–14 with one worked craft choice each; design and finished-object guidance only."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014GLP011IV.pdf",
+      "label": "Craftwork / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014GLP012EV.pdf",
+      "label": "Life Sketching / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 2,
+      "pages": [
+        3
+      ],
+      "notes": [
+        "Both life poses, full figure option for second pose."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014GLP012IV.pdf",
+      "label": "Life Sketching / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2008/LC014GLP013EV.pdf",
+      "label": "History and Appreciation / Ordinary Level (EV)",
+      "status": "not cited",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Illustration insert only; used alongside LC014GLP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2008/LC014ALP001EV.pdf",
+      "label": "Sample Paper / Higher Level (EV)",
+      "status": "cited",
+      "rows": 69,
+      "pages": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        18,
+        19,
+        20,
+        22,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2008/LC014GLP001EV.pdf",
+      "label": "Sample Paper / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 80,
+      "pages": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        17,
+        18,
+        19,
+        21,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2008/LC025ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 112,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "notes": [
+        "Q15 (all options) omitted: paper p11 and scheme p13 share microbial growth and processing content."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2008/LC025ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2008/LC025GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 93,
+      "pages": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        11
+      ],
+      "notes": [
+        "Q7–9 omitted: scheme p6 includes microbial cultivation procedures; paper p5 also excluded."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2008/LC025GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2008/LC025ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 112,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2008/LC025ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2008/LC025GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 93,
+      "pages": [
+        5,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2008/LC025GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Bulgarian",
+      "path": "exampapers/2008/LC559ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "Part I Q1 (five subparts) and Q2–6, Part II and both Part III choices covered. Q3 scheme starts on p. 2 and continues on p. 3."
+      ]
+    },
+    {
+      "subject": "Bulgarian",
+      "path": "markingschemes/2008/LC559ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2008/LC033ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 48,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "notes": [
+        "All ten short questions, Fruit First ABQ and seven long questions including optional institutions. Multi-page support notes cited at start of relevant answer: ABQ A pp.13–14, B pp.15–16, C pp.16–18; Q1 C pp.20–21, Q5 A pp.28–29."
+      ]
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2008/LC033ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2008/LC033GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 59,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "notes": [
+        "All 15 short questions and all eight long questions including subparts. Grouped answer lists and matching tables kept together."
+      ]
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2008/LC033GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2008/LC033ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 48,
+      "pages": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2008/LC033GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 59,
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2008/LC022ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 54,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "Q9 omitted: scheme p15 contains flammable gas preparation apparatus. Paper p6 only requests a drawing and has no preparation instructions. Q3 graph calculation keyed to written scheme p8; model graph follows on p9."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2008/LC022ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2008/LC022GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 35,
+      "pages": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "notes": [
+        "Q1 omitted: paper p2 hazardous chromium(VI) oxidation procedure. Q9–10 omitted: paper p6 includes apparatus for flammable gas production."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2008/LC022GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2008/LC022ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 54,
+      "pages": [
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2008/LC022GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 35,
+      "pages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        17,
+        18
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2008/LC008ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 85,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "85 rows. All numbered questions and alternatives covered with concise model responses.",
+        "Topics 8 and 10 use companion Paper X (LC008ALP004EV.pdf)."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2008/LC008ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2008/LC008ALP004EV.pdf",
+      "label": "Picture/Illustration / Higher Level (EV)",
+      "status": "not cited",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Illustration supplement only; questions indexed under the main paper."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2008/LC008ALP004IV.pdf",
+      "label": "Picture/Illustration / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2008/LC008GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 100,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "100 rows. All numbered questions and alternatives covered with concise model responses.",
+        "Topics 8 and 10 use companion Paper X (LC008GLP004EV.pdf).",
+        "Topic 6 (iii)(a) rubric spans scheme PDF pp9–10; Topic 9 questions follow paper numbering despite the scheme’s offset numbering."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2008/LC008GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2008/LC008GLP004EV.pdf",
+      "label": "Picture/Illustration / Ordinary Level (EV)",
+      "status": "not cited",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Illustration supplement only; questions indexed under the main paper."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2008/LC008GLP004IV.pdf",
+      "label": "Picture/Illustration / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "markingschemes/2008/LC008ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 85,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "markingschemes/2008/LC008GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 100,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2008/LC029ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 37,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "Q1–10 including both Q10 options except Q9(a): omitted mains wiring procedure and scheme p19. Paper p4 contains prompts only. Q5(b) heating period is 3,080 h (scheme p11 mistypes hours; seconds correct)."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2008/LC029ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2008/LC029CLP029EV.pdf",
+      "label": "Practical Test / Common Level (EV)",
+      "status": "cited",
+      "rows": 7,
+      "pages": [
+        2
+      ],
+      "notes": [
+        "One drawing task divided by practical assessment categories A–G. The common rubric follows Higher theory on PDF pages 37–38."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2008/LC029GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 28,
+      "pages": [
+        2,
+        3
+      ],
+      "notes": [
+        "Complete Q1–9, including all seven Q8 choices. Construction details are exam examples, not current specifications."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2008/LC029GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2008/LC029ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 44,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        25,
+        37,
+        38
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2008/LC029GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 28,
+      "pages": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "subject": "Czech",
+      "path": "exampapers/2008/LC547ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "Part I Q1 (five subparts) and Q2–6, Part II and both Part III choices covered. Part I Q1(e): paper p. 3 asks for experiment; scheme p. 2 instead defines pionýr. Answer explains the printed word from the passage and flags the discrepancy."
+      ]
+    },
+    {
+      "subject": "Czech",
+      "path": "markingschemes/2008/LC547ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Danish",
+      "path": "exampapers/2008/LC038ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "Part I Q1 (five items) and Q2–6, Part II commentary and both Part III essay choices. No omissions."
+      ]
+    },
+    {
+      "subject": "Danish",
+      "path": "markingschemes/2008/LC038ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "subject": "Dutch",
+      "path": "exampapers/2008/LC017ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "Part I Q1 (five items) and Q2–6, Part II commentary and both Part III essay choices. No omissions."
+      ]
+    },
+    {
+      "subject": "Dutch",
+      "path": "markingschemes/2008/LC017AP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2008/LC034ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 61,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "Section A Q1–9 and Section B Q1–8 covered, including all choices. Q8(c) explains rounding."
+      ]
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2008/LC034ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2008/LC034GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 72,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "notes": [
+        "Section A Q1–9 and Section B Q1–8 covered, including all choices. Q2(b) states the tax convention explicitly."
+      ]
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2008/LC034GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2008/LC034ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 61,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2008/LC034GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 72,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2008/LC027ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 98,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "notes": [
+        "EV Q1–8, both alternatives and optional items. The extrusion diagram and Q6(a)(ii) labels establish A screw, B hopper despite an inconsistent letter in the scheme prose."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2008/LC027ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2008/LC027GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 71,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "EV Q1–7 including alternatives. Q1(i), (j), (l) and Q5(a)(ii), Q6(b) use combined or representative answers as permitted. Practical-only rubric at scheme p19 has no corresponding standalone archive paper."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2008/LC027GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2008/LC027ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 98,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2008/LC027GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 71,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2008/LC002ALP100EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "rows": 19,
+      "pages": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "notes": [
+        "All 19 tasks. Text 3 room images/descriptions span PDF pages 6–7; prompts are on 7. Extended writing uses concise samples."
+      ]
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2008/LC002ALP200EV.pdf",
+      "label": "Paper Two / Higher Level (EV)",
+      "status": "cited",
+      "rows": 23,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "All 23 tasks, including comparative alternatives and poetry. Essay responses are illustrative short models, not full scripts. Choose different texts for Sections I and II."
+      ]
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2008/LC002GLP100EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 19,
+      "pages": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "notes": [
+        "All 19 tasks. The cartoon is on PDF page 2 and the calendar photos on 6; prompts are on 3 and 7. Extended writing uses concise samples."
+      ]
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2008/LC002GLP200EV.pdf",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 89,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "notes": [
+        "All 89 tasks, counting both parts of Section I I Q3 (i) separately. Follow paper numbering for D Q3 (iii), printed as (iv) in the scheme. Seagull Q2 guidance begins on scheme PDF page 33 after the quotation on 32. Responses are concise models."
+      ]
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2008/LC002ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 42,
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2008/LC002GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 108,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "subject": "Estonian",
+      "path": "exampapers/2008/LC552ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 9,
+      "pages": [
+        3
+      ],
+      "notes": [
+        "Part I (a)–(f), Part II and both Part III alternatives covered. No omissions."
+      ]
+    },
+    {
+      "subject": "Estonian",
+      "path": "markingschemes/2008/LC552ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 9,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Finnish",
+      "path": "exampapers/2008/LC049ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 14,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "Part I Q1 (a)–(d), Q2 (a)–(c), Q3–6, Part II and both Part III alternatives covered. No omissions."
+      ]
+    },
+    {
+      "subject": "Finnish",
+      "path": "markingschemes/2008/LC049ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 14,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2008/LC010ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 32,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "notes": [
+        "All written questions covered (32 rows), including optional tasks. Archive label Sample Paper on scheme; contents match the written and listening tests."
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2008/LC010ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "status": "cited",
+      "rows": 28,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "All listening questions covered (28 rows), including all sections. Archive label Sample Paper on scheme; contents match the written and listening tests."
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2008/LC010GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 63,
+      "pages": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14
+      ],
+      "notes": [
+        "All written questions covered (63 rows), including optional tasks. Archive label Sample Paper on scheme; contents match the written and listening tests. English wording followed for C(b) (two weeks), as confirmed by scheme."
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2008/LC010GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 20,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "All listening questions covered (20 rows), including all sections. Archive label Sample Paper on scheme; contents match the written and listening tests."
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2008/LC010ALP001EV.pdf",
+      "label": "Sample Paper / Higher Level (EV)",
+      "status": "cited",
+      "rows": 60,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2008/LC010ALP001IV.pdf",
+      "label": "Sample Paper / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2008/LC010GLP001EV.pdf",
+      "label": "Sample Paper / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 83,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2008/LC010GLP001IV.pdf",
+      "label": "Sample Paper / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2008/LC005ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 70,
+      "pages": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27
+      ],
+      "notes": [
+        "70 rows. Missing full Galway aerial photograph: omit Part One Q5 (i–ii), Q6 and Part Two Q8 A, Q10 B, Q11 A. The crop on p5 alone cannot establish the horizon or locations.",
+        "Higher Part One scheme PDF p4 gives the scoring rubric only; answers derived from paper figures and accompanying OS map. Part Two includes all option essays as concise model outlines; sketch and graph instructions describe what to draw."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2008/LC005ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2008/LC005ALP003EV.pdf",
+      "label": "Map / Higher Level (EV)",
+      "status": "not cited",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Single-page Galway OS map resource used for both levels; no standalone questions."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2008/LC005GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 84,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "notes": [
+        "84 rows. Missing full Galway aerial photograph: omit Part One Q8 (ii), (iv) and Part Two Q11 A, Q12 C (i–ii). Q8 (i), (iii) are explicitly answered on scheme PDF p7; Q12 C (iii) gives a general traffic solution.",
+        "Uses the Galway OS extract supplied for Higher, matching the Ordinary scheme locations. Covers the standard EV paper, not modified-paper scheme appendices."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2008/LC005GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2008/LC005ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 70,
+      "pages": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2008/LC005ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2008/LC005GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 84,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2008/LC005GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2008/LC011ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 37,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "notes": [
+        "Texts I–II and both alternatives in both writing sections. Text I p2 mentions a song title in prose only; no score, audio or musical content reconstructed."
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2008/LC011ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2008/LC011ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "status": "cited",
+      "rows": 24,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "Listening Parts I–IV. All responses keyed to the written paper’s marking scheme."
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2008/LC011ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2008/LC011GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 67,
+      "pages": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        16,
+        18,
+        19
+      ],
+      "notes": [
+        "Texts I–III and both writing options. Grammar Q1 (iv)/(v) follows the paper order, reversed in the scheme."
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2008/LC011GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2008/LC011GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 20,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "Listening Parts I–IV. All responses keyed to the written paper’s marking scheme."
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2008/LC011GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2008/LC011ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 61,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2008/LC011GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 87,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23
+      ]
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "markingschemes/2008/LC009GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "unpaired",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "No corresponding question paper in the Exam Finder index for 2008."
+      ]
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "markingschemes/2008/LC009ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "unpaired",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "No corresponding question paper in the Exam Finder index for 2008."
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2008/LC004ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 52,
+      "pages": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "52/52 parts including choices. Section 1 questions on PDF p. 2 refer to documents on p. 3. Essay answers are illustrative outlines; topic rubrics give marking criteria."
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2008/LC004ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2008/LC004GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 153,
+      "pages": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "notes": [
+        "153/153 parts including choices. Section 1 questions on PDF p. 2 refer to documents on p. 3. Essay answers are illustrative outlines; topic rubrics give marking criteria."
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2008/LC004GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2008/LC004ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 105,
+      "pages": [
+        9,
+        10,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        26,
+        27,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2008/LC004ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2008/LC004GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 306,
+      "pages": [
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2008/LC004GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2008/LC096ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 53,
+      "pages": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "53/53 parts including choices. Section 1 questions on PDF p. 2 refer to documents on p. 3. Essay answers are illustrative outlines; topic rubrics give marking criteria. Early Modern uses the combined History scheme."
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2008/LC096ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2008/LC096GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 153,
+      "pages": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "notes": [
+        "153/153 parts including choices. Section 1 questions on PDF p. 2 refer to documents on p. 3. Essay answers are illustrative outlines; topic rubrics give marking criteria. Early Modern uses the combined History scheme."
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2008/LC096GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2008/LC098ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 52,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "notes": [
+        "All written questions included."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2008/LC098ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2008/LC098GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 63,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "notes": [
+        "All written questions included."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2008/LC098GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2008/LC098ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 52,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2008/LC098ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2008/LC098GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 63,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2008/LC098GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Hungarian",
+      "path": "exampapers/2008/LC551ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "13 rows covering all parts, including all five vocabulary items and both essay options. Long essays are condensed models."
+      ]
+    },
+    {
+      "subject": "Hungarian",
+      "path": "markingschemes/2008/LC551ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2008/LC001ALP100IV.pdf",
+      "label": "Paper One / Higher Level (IV)",
+      "status": "cited",
+      "rows": 29,
+      "pages": [
+        3,
+        5,
+        7
+      ],
+      "notes": [
+        "Q1 all nine alternatives as condensed original models; Q2 A and B all subparts."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2008/LC001ALP200IV.pdf",
+      "label": "Paper Two / Higher Level (IV)",
+      "status": "cited",
+      "rows": 59,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "notes": [
+        "Q1 A and B, Q2 A–D, Q3 A–C, Q4 all named options; one model text per choice. Concise literary readings cite the marking rubrics, not official model answers. Gealt? prompts on p8, poem on p9.",
+        "Omitted Q1 B(a) optional autobiography: no corresponding option in scheme pp14–15. Omitted Q2 A(a)(ii) and B(a)(i)–(ii): scheme p15 gives only a general rubric and specific plot evidence could not be verified for these alternatives."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2008/LC001ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "status": "cited",
+      "rows": 45,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "notes": [
+        "All three announcements, conversations and news items, including separately labelled fact slots."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2008/LC001BLP000IV.pdf",
+      "label": "Foundation Level (IV)",
+      "status": "cited",
+      "rows": 60,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "notes": [
+        "Q1–6 all alternatives and application fields. Picture writing uses illustrative names, dates and details."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2008/LC001BLPA00IV.pdf",
+      "label": "Aural Paper / Foundation Level (IV)",
+      "status": "cited",
+      "rows": 22,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "All Q1–12 listening items including picture and map choices."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2008/LC001GLP100IV.pdf",
+      "label": "Paper One / Ordinary Level (IV)",
+      "status": "cited",
+      "rows": 21,
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "notes": [
+        "Q1 all nine alternatives as brief models; Q2 A and B complete."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2008/LC001GLP200IV.pdf",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "status": "cited",
+      "rows": 36,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "Both courses, all alternatives; one illustrative text per open choice. Jack’s second printed (ii) follows scheme numbering (iii); duplicate option numbers in B distinguished by topic."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2008/LC001GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "status": "cited",
+      "rows": 34,
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "notes": [
+        "All grids and questions; scheme pp15–19 provide the transcript rather than the p14 mark totals."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2008/LC001ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "cited",
+      "rows": 133,
+      "pages": [
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2008/LC001BLP000IV.pdf",
+      "label": "Foundation Level (IV)",
+      "status": "cited",
+      "rows": 82,
+      "pages": [
+        4,
+        5,
+        6,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2008/LC001GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "cited",
+      "rows": 91,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2008/LC013ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 40,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "notes": [
+        "All written questions covered (40 rows), including optional tasks."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2008/LC013ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2008/LC013ALP002EV.pdf",
+      "label": "Formulas / Higher Level (EV)",
+      "status": "cited",
+      "rows": 25,
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "notes": [
+        "All listening questions covered (25 rows), including dialogues. Archive label Formulas; PDF is the listening test."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2008/LC013ALP002IV.pdf",
+      "label": "Formulas / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2008/LC013GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 65,
+      "pages": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "notes": [
+        "All written questions covered (65 rows), including optional tasks."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2008/LC013GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2008/LC013GLP002EV.pdf",
+      "label": "Formulas / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 27,
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "notes": [
+        "All listening questions covered (27 rows), including dialogues. Archive label Formulas; PDF is the listening test. English wording followed for Dialogue 3 Q7 (Rimini), as confirmed by scheme."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2008/LC013GLP002IV.pdf",
+      "label": "Formulas / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2008/LC013ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 65,
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2008/LC013GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 92,
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2008/LC058ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 66,
+      "pages": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        15,
+        16
+      ],
+      "notes": [
+        "Q1–5 including both Q5 choices. Q4 survey prompts combined into one model response. Q5 ア carries conflicting character guidance in Japanese and English."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2008/LC058ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2008/LC058ALP002EV.pdf",
+      "label": "Formulas / Higher Level (EV)",
+      "status": "cited",
+      "rows": 47,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "Listening Parts A–D (archive label Formulas). Part A includes the unnumbered distractors."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2008/LC058ALP002IV.pdf",
+      "label": "Formulas / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2008/LC058GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 59,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "notes": [
+        "Q1–4 including the eight speech prompts in one model."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2008/LC058GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2008/LC058GLP002EV.pdf",
+      "label": "Formulas / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 45,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "Listening Parts A–D (archive label Formulas)."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2008/LC058GLP002IV.pdf",
+      "label": "Formulas / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "markingschemes/2008/LC058ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 113,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "path": "markingschemes/2008/LC058GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 104,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ]
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2008/LC006ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 43,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "43 rows. All numbered questions and alternatives covered with concise model responses.",
+        "Q5 B (iii) B/C images on paper p7; question text on p6."
+      ]
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2008/LC006ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2008/LC006GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 47,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "notes": [
+        "47 rows. All numbered questions and alternatives covered with concise model responses."
+      ]
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2008/LC006GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2008/LC006ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 43,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2008/LC006GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 47,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Latvian",
+      "path": "exampapers/2008/LC549ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "Part I Q1 (a)–(e), Q2–6, Part II and both Part III alternatives covered. No omissions."
+      ]
+    },
+    {
+      "subject": "Latvian",
+      "path": "markingschemes/2008/LC549ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2008/LC462CLP000EV.pdf",
+      "label": "Common Level (EV)",
+      "status": "cited",
+      "rows": 39,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "notes": [
+        "All eight audiovisual prompts answered from the scheme (DVD not required for these rows), all case-study and general questions with subparts. Personal tasks use model examples."
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2008/LC462CLP000IV.pdf",
+      "label": "Common Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "path": "markingschemes/2008/LC462CLP000EV.pdf",
+      "label": "Common Level (EV)",
+      "status": "cited",
+      "rows": 39,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "path": "markingschemes/2008/LC462CLP000IV.pdf",
+      "label": "Common Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "path": "exampapers/2008/LC550ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "Part I Q1 (a)–(e), Q2–6, Part II and both Part III alternatives covered. No omissions."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "path": "markingschemes/2008/LC550ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003ALP100EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "rows": 32,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "All numbered questions and subparts covered, including alternatives. No omissions."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003ALP100IV.pdf",
+      "label": "Paper One / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003ALP200EV.pdf",
+      "label": "Paper Two / Higher Level (EV)",
+      "status": "cited",
+      "rows": 59,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "All numbered questions and subparts covered, including alternatives. No omissions."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003ALP200IV.pdf",
+      "label": "Paper Two / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003BLP100EV.pdf",
+      "label": "Paper One / Foundation Level (EV)",
+      "status": "cited",
+      "rows": 44,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "Complete EV Q1–7 including the graph and all subparts."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003BLP100IV.pdf",
+      "label": "Paper One / Foundation Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003BLP200EV.pdf",
+      "label": "Paper Two / Foundation Level (EV)",
+      "status": "cited",
+      "rows": 53,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "Complete EV Q1–8 including table, curve, construction and all subparts."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003BLP200IV.pdf",
+      "label": "Paper Two / Foundation Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003GLP100EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 47,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "All numbered questions and subparts covered, including alternatives. No omissions."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003GLP100IV.pdf",
+      "label": "Paper One / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003GLP200EV.pdf",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 72,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "notes": [
+        "All numbered questions and subparts covered, including alternatives. No omissions."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2008/LC003GLP200IV.pdf",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2008/LC003ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 91,
+      "pages": [
+        9,
+        10,
+        12,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2008/LC003ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2008/LC003BLP000EV.pdf",
+      "label": "Foundation Level (EV)",
+      "status": "cited",
+      "rows": 97,
+      "pages": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        46,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2008/LC003BLP000IV.pdf",
+      "label": "Foundation Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2008/LC003GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 119,
+      "pages": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        77
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2008/LC003GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Modern Greek",
+      "path": "exampapers/2008/LC019ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "13 rows covering all groups, including all five vocabulary items and both essay options. Long essays are condensed models."
+      ]
+    },
+    {
+      "subject": "Modern Greek",
+      "path": "markingschemes/2008/LC019ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2008/LC067ALP006EV.pdf",
+      "label": "Composing / Higher Level (EV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2008/LC067ALP006IV.pdf",
+      "label": "Composing / Higher Level (IV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2008/LC067ALP007EV.pdf",
+      "label": "Elective / Higher Level (EV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2008/LC067ALP007IV.pdf",
+      "label": "Elective / Higher Level (IV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2008/LC067ALP008EV.pdf",
+      "label": "Listening / Higher Level (EV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2008/LC067ALP008IV.pdf",
+      "label": "Listening / Higher Level (IV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2008/LC067GLP006EV.pdf",
+      "label": "Composing / Ordinary Level (EV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2008/LC067GLP006IV.pdf",
+      "label": "Composing / Ordinary Level (IV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2008/LC067GLP008EV.pdf",
+      "label": "Listening / Ordinary Level (EV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2008/LC067GLP008IV.pdf",
+      "label": "Listening / Ordinary Level (IV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2008/LC067ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2008/LC067GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "excluded",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Music papers and schemes omitted to avoid reproducing protected material."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2008/LC021ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 99,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "notes": [
+        "Q1–12 including both alternatives; Q12(c) balances the stated reaction without treating slow-neutron U-238 fission as established."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2008/LC021ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2008/LC021GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 93,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "notes": [
+        "Q1–12 including all options."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2008/LC021GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2008/LC021ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 99,
+      "pages": [
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2008/LC021ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2008/LC021GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 93,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2008/LC021GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2008/LC023ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 129,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "notes": [
+        "Q1–9 and all Q12 options covered. Q10–11 omitted: shared paper p8 includes flammable gas generation apparatus and a hazardous preparation prompt; scheme p25 includes unsafe heating and concentrated-acid procedures."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2008/LC023ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2008/LC023GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 122,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "notes": [
+        "Q1–12 including all options. Q2(a)(iv) retains full precision; Q12(a) identifies hydrogen by its characteristic observation, not an ignition procedure."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2008/LC023GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2008/LC023ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 129,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        26,
+        27
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2008/LC023GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 122,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "subject": "Polish",
+      "path": "exampapers/2008/LC548ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "Part I Q1 (five subparts) and Q2–6, Part II and both Part III choices covered. Q2 scheme prompt on p. 2, answer on p. 3."
+      ]
+    },
+    {
+      "subject": "Polish",
+      "path": "markingschemes/2008/LC548ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "path": "exampapers/2008/LC018ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "Part I Q1 (five items) and Q2–6, Part II commentary and both Part III essay choices. No omissions."
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "path": "markingschemes/2008/LC018ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Religious Education",
+      "path": "markingschemes/2008/LC223ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "unpaired",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "No corresponding question paper in the Exam Finder index for 2008."
+      ]
+    },
+    {
+      "subject": "Religious Education",
+      "path": "markingschemes/2008/LC223GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "unpaired",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "No corresponding question paper in the Exam Finder index for 2008."
+      ]
+    },
+    {
+      "subject": "Romanian",
+      "path": "exampapers/2008/LC553ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        4
+      ],
+      "notes": [
+        "Part I Q1 (five subparts) and Q2–6, Part II and both Part III choices covered."
+      ]
+    },
+    {
+      "subject": "Romanian",
+      "path": "markingschemes/2008/LC553ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2008/LC099ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 57,
+      "pages": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "notes": [
+        "All written questions covered (57 rows); multiple details within a single prompt grouped."
+      ]
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2008/LC099ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "status": "cited",
+      "rows": 21,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "All listening questions covered (21 rows); multiple details within a single prompt grouped."
+      ]
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2008/LC099GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 56,
+      "pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14
+      ],
+      "notes": [
+        "All written questions covered (56 rows); multiple details within a single prompt grouped."
+      ]
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2008/LC099GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 26,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "All listening questions covered (26 rows); multiple details within a single prompt grouped."
+      ]
+    },
+    {
+      "subject": "Russian",
+      "path": "markingschemes/2008/LC099ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 78,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "subject": "Russian",
+      "path": "markingschemes/2008/LC099GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 82,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "subject": "Slovakian",
+      "path": "exampapers/2008/LC554ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "Part I Q1 (five items) and Q2–6, Part II commentary and both Part III essay choices. No omissions."
+      ]
+    },
+    {
+      "subject": "Slovakian",
+      "path": "markingschemes/2008/LC554LCP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2008/LC012ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 53,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "notes": [
+        "All written questions covered (53 rows); multiple details within a single prompt grouped.",
+        "Section B p. 9 second printed Q2 indexed as Q3 per scheme. Section A Q1(a) 5 uses events outside the extract, checked against https://www.joseplorman.com/es/obra/novelas-y-cuentos/laventura-de-said/ and https://www.lavanguardia.com/vida/junior-report/20210521/7471492/rostro-humano-detras-inmigrante.html."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2008/LC012ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2008/LC012ALP008EV.pdf",
+      "label": "Listening / Higher Level (EV)",
+      "status": "cited",
+      "rows": 25,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "All listening questions covered (25 rows); multiple details within a single prompt grouped."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2008/LC012ALP008IV.pdf",
+      "label": "Listening / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2008/LC012ALP015EV.pdf",
+      "label": "Section B / Higher Level (EV)",
+      "status": "not cited",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Section B reading insert only; questions cited to LC012ALP000EV.pdf pp. 8–9."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2008/LC012ALP015IV.pdf",
+      "label": "Section B / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2008/LC012GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 35,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "notes": [
+        "All written questions covered (35 rows); multiple details within a single prompt grouped."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2008/LC012GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2008/LC012GLP008EV.pdf",
+      "label": "Listening / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 25,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "All listening questions covered (25 rows); multiple details within a single prompt grouped."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2008/LC012GLP008IV.pdf",
+      "label": "Listening / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2008/LC012ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 78,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2008/LC012GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 60,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "subject": "Swedish",
+      "path": "exampapers/2008/LC039ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        3,
+        4
+      ],
+      "notes": [
+        "Part I Q1 (five items) and Q2–6, Part II commentary and both Part III essay choices. No omissions."
+      ]
+    },
+    {
+      "subject": "Swedish",
+      "path": "markingschemes/2008/LC039ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 13,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028ALP100EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "rows": 18,
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "notes": [
+        "EV Q1–7. The five baseline cards Q1 (a), Q1 (b), Q3 (a), Q5 (a), Q6 (a)(i) are not duplicated. Separate follow-on cards cover the sphere plan, moving point and hyperbola construction. Sideways answer sheets rotated for readability."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028ALP100IV.pdf",
+      "label": "Paper One / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028ALP204EV.pdf",
+      "label": "Paper Two: Picture/Illustration / Higher Level (EV)",
+      "status": "not cited",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Contour worksheet for LC028ALP215EV.pdf Q7; no independent questions."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028ALP205EV.pdf",
+      "label": "Paper Two: Diagram / Higher Level (EV)",
+      "status": "not cited",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Companion drawing sheet for LC028ALP214EV.pdf; no independent questions."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028ALP214EV.pdf",
+      "label": "Paper Two: Section A / Higher Level (EV)",
+      "status": "cited",
+      "rows": 37,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "EV Paper II(A) Q1–6, including both Q6 sections. Companion figures LC028ALP205EV.pdf pp2–6. Q6A(a) corrects the printed arithmetic: 1.25 × 10 = 12.5 mm."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028ALP214IV.pdf",
+      "label": "Paper Two: Section A / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028ALP215EV.pdf",
+      "label": "Paper Two: Section B / Higher Level (EV)",
+      "status": "cited",
+      "rows": 12,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "EV Paper II(B) Q1–7. Q7 uses LC028ALP204EV.pdf p1; graphical constructions are described, not redrawn."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028ALP215IV.pdf",
+      "label": "Paper Two: Section B / Higher Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028GLP100EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 15,
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "notes": [
+        "EV Q1–7 including the constructions and all labelled parts."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028GLP100IV.pdf",
+      "label": "Paper One / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028GLP204EV.pdf",
+      "label": "Paper Two: Picture/Illustration / Ordinary Level (EV)",
+      "status": "not cited",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Contour worksheet for LC028GLP215EV.pdf Q7; no independent questions."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028GLP205EV.pdf",
+      "label": "Paper Two: Diagram / Ordinary Level (EV)",
+      "status": "not cited",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Companion drawing sheet for LC028GLP214EV.pdf; no independent questions."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028GLP205IV.pdf",
+      "label": "Paper Two: Diagram / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028GLP214EV.pdf",
+      "label": "Paper Two: Section A / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 26,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "EV Paper II(A) Q1–5, including both Q5 sections. Companion figures LC028GLP205EV.pdf pp2–3."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028GLP214IV.pdf",
+      "label": "Paper Two: Section A / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028GLP215EV.pdf",
+      "label": "Paper Two: Section B / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 14,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "notes": [
+        "EV Paper II(B) Q1–7. Q7 uses LC028GLP204EV.pdf p1. Receiver height estimated from the supplied scheme drawing, not a printed value."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2008/LC028GLP215IV.pdf",
+      "label": "Paper Two: Section B / Ordinary Level (IV)",
+      "status": "translation",
+      "rows": 0,
+      "pages": [],
+      "notes": [
+        "Irish-language parallel version; see EV coverage."
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "markingschemes/2008/LC028ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 67,
+      "pages": [
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        35,
+        36,
+        38,
+        40,
+        41,
+        42,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "markingschemes/2008/LC028GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 55,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        27,
+        29,
+        30,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        52
+      ]
+    }
+  ]
+}

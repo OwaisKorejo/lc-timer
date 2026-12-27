@@ -1,0 +1,2615 @@
+{
+  "year": 2010,
+  "entries": 6143,
+  "images": 1902,
+  "notes": [
+    "English-version papers plus Irish where cited; an uncited file is not a claim that no questions exist. No PDFs are included.",
+    "Mathematics: all numbered parts for the nine EV papers, including Project Maths options. Ordinary Paper 2 Q11(b)(i) separates inequalities on scheme page 89 from the graph on page 90.",
+    "Applied Mathematics and Physics: all EV questions and options. Chemistry: entries by labelled part; some multi-instruction prompts share one response.",
+    "French: The Higher email instructions are answered in one response.",
+    "Biology: Higher Q8(b)(iii)–(iv) and Ordinary Q7(b) practical sections omitted, including on shared page images. Ordinary Q11(c)(vii) has no matching answer in the supplied marking scheme.",
+    "Spanish Higher B has a separate reading insert; C Q2 note labelled (c) in print but (b) in scheme.",
+    "Combined Physics & Chemistry: discrepancies on Higher Q9(a) and Ordinary Q12(b)(i) discussed in entries.",
+    "Accounting: scheme discrepancies at Higher Q1(b) and Ordinary Q5(a)(iii), (v); latter answer found under (c)(i) on same page.",
+    "Agricultural Economics: both levels and Part II optional questions. Higher Part II Q3(b)(i) distinguishes the printed ceiling from the supported price used in the scheme.",
+    "English: both papers at both levels, including separate options. Longer writing prompts have sample excerpts, not full essays.",
+    "Agricultural Science: excludes pre-filled examples.",
+    "Design & Communication Graphics: worked drawings on scheme pages 14–22 rotated upright where needed. C-1 refers to the companion contour map on Section A page 3. Higher C-3 drawing has a stray B-2 caption; its cooker hood drawing matches C-3.",
+    "Common Construction practical uses Higher scheme pages 36–38 once. Link Modules EV marking scheme cover identifies Common Level despite missing archive label. No matching 2010 archive paper for Religious Education or Office Admin And Customer; no Danish scheme, no Ordinary Hebrew Studies or Ancient Greek scheme listed.",
+    "Economics: repeated Ordinary Q6(b)(i) labels disambiguated. Engineering: written questions only.",
+    "Home Economics: written questions only, not coursework assignments unique to the schemes.",
+    "Language composition questions use sample passages and reasoning, not full-length essays.",
+    "Geography: no separate Carrick-on-Suir OS sheet or aerial photograph. Omitted Higher Part 2 Q1A and Q9A; Ordinary Part 1 Q5(i), Q7(i) and the grid reference for Q7(ii); Ordinary Part 2 Q2A, Q8A, Q9B(i–ii), Q10C(i–ii) and Q12A. Long answers are outlines.",
+    "Classical Studies: all ten topics, with separate illustration inserts not indexed as standalone questions.",
+    "Art: EV written questions only. Illustration supplements contain no standalone questions. Practical marking schedules lack separate practical papers.",
+    "Japanese: Ordinary Q1 3(iii) ten bottles is (c), not (d) as labelled by the scheme.",
+    "Latin and Ancient Greek translation responses are models based on the printed passages, not official translations. Schemes may specify only mark allocations.",
+    "Aural papers: written question sheets and written marking guidance only; no recordings.",
+    "Arabic: Higher Q10 omitted the underlined term محتاجة because its answer is absent from the scheme. Ordinary Q11(d–e) discrepancies are explained in the entries.",
+    "Hebrew Studies: original model responses and citations to the shared assessment rubric.",
+    "Russian Higher aural Section I Q1(i) omitted because the Higher scheme begins at Q1(ii); no full verified answer. The written Ordinary music-culture option is text only.",
+    "German Higher aural weather question retains printed English Q6; marking scheme numbers it Q5.",
+    "Parallel Irish translations of other subjects are not indexed separately. For multi-page responses one representative source page is cited per entry.",
+    "Irish written: Ordinary Paper 2 Q1 A(a) Coileach Ghleann Phádraig (i) lacks verified plot evidence; Q1 B(a) short-story (i) asks about events but the scheme marks emotion. Both omitted. Writing and literature examples are models.",
+    "Irish Ordinary aural: the Ordinary scheme gives only mark allocations on page 10. Answers cite the matching written transcript in the Higher scheme on pages 26–30.",
+    "History: document questions cite page 2; documents on page 3. Source discrepancies for Early Modern Ordinary Rinuccini A1–A2 and Boyne A1, and Later Modern Ordinary Topic 5/6 are noted in the entries."
+  ],
+  "files": {
+    "exampapers/2010/LC032ALP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC032ALP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC032GLP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (EV)",
+      "entries": 46,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC032GLP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC032ALP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC032ALP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC032GLP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (EV)",
+      "entries": 46,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC032GLP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC026ALP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (EV)",
+      "entries": 55,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC026ALP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC026GLP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 46,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC026GLP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC026ALP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (EV)",
+      "entries": 55,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC026ALP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC026GLP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 46,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC026GLP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC024ALP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (EV)",
+      "entries": 69,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC024ALP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC024GLP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (EV)",
+      "entries": 102,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC024GLP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC024ALP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (EV)",
+      "entries": 69,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC024ALP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC024GLP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (EV)",
+      "entries": 102,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC024GLP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC007ALP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (EV)",
+      "entries": 47,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC007ALP000IV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC007GLP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Ordinary Level (EV)",
+      "entries": 0,
+      "status": "no corresponding scheme in archive",
+      "cached": true
+    },
+    "exampapers/2010/LC007GLP000IV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC007ALP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (EV)",
+      "entries": 47,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC020ALP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 35,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC020ALP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC020GLP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 39,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC020GLP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC020ALP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 35,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC020ALP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC020GLP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 39,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC020GLP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC059ALP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Higher Level (EV)",
+      "entries": 41,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC059GLP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Ordinary Level (EV)",
+      "entries": 40,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC059ALP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Higher Level (EV)",
+      "entries": 41,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC059GLP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Ordinary Level (EV)",
+      "entries": 40,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC014ALP000EV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (EV)",
+      "entries": 84,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC014ALP000IV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC014ALP013EV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Higher Level (EV)",
+      "entries": 0,
+      "status": "supplement: no separate questions",
+      "cached": true
+    },
+    "exampapers/2010/LC014ALP013IV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC014GLP000EV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (EV)",
+      "entries": 103,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC014GLP000IV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC014GLP013EV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "supplement: no separate questions",
+      "cached": true
+    },
+    "exampapers/2010/LC014GLP013IV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC014AL011EV.pdf": {
+      "subject": "Art",
+      "label": "/ Higher Level (EV)",
+      "entries": 0,
+      "status": "not indexed",
+      "cached": true
+    },
+    "markingschemes/2010/LC014AL011IV.pdf": {
+      "subject": "Art",
+      "label": "/ Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC014ALP000EV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (EV)",
+      "entries": 84,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC014ALP000IV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC014GLP000EV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (EV)",
+      "entries": 103,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC014GLP000IV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC025ALP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (EV)",
+      "entries": 140,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC025ALP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC025GLP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (EV)",
+      "entries": 142,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC025GLP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC025ALP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (EV)",
+      "entries": 140,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC025ALP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC025GLP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (EV)",
+      "entries": 142,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC025GLP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC559ALP000EV.pdf": {
+      "subject": "Bulgarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC559ALP000EV.pdf": {
+      "subject": "Bulgarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC033ALP000EV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (EV)",
+      "entries": 71,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC033ALP000IV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC033GLP000EV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (EV)",
+      "entries": 92,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC033GLP000IV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC033ALP000EV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (EV)",
+      "entries": 71,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC033ALP000IV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC033GLP000EV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (EV)",
+      "entries": 92,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC033GLP000IV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC022ALP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 99,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC022ALP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC022GLP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 95,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC022GLP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC022ALP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 99,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC022ALP000Iv.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC022GLP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 95,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC022GLP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC008ALP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (EV)",
+      "entries": 85,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC008ALP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC008ALP004EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Higher Level (EV)",
+      "entries": 0,
+      "status": "supplement: no separate questions",
+      "cached": true
+    },
+    "exampapers/2010/LC008ALP004IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC008GLP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 102,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC008GLP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC008GLP004EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "supplement: no separate questions",
+      "cached": true
+    },
+    "exampapers/2010/LC008GLP004IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC008GLP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 102,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC008ALP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (EV)",
+      "entries": 85,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC008ALP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC008GLP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC029ALP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (EV)",
+      "entries": 32,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC029ALP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC029CLP029EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Project / Common Level (EV)",
+      "entries": 10,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC029GLP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 31,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC029GLP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC029ALP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC029ALP000Iv.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC029GLP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 31,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC029GLP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC547ALP000EV.pdf": {
+      "subject": "Czech",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC547ALP000EV.pdf": {
+      "subject": "Czech",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC038ALP000EV.pdf": {
+      "subject": "Danish",
+      "label": "Higher Level (EV)",
+      "entries": 0,
+      "status": "no corresponding scheme in archive",
+      "cached": false
+    },
+    "exampapers/2010/LC562ALP000EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Higher Level (EV)",
+      "entries": 24,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC562ALP000IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC562ALP014EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Higher Level (EV)",
+      "entries": 7,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC562ALP014IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC562GLP000EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Ordinary Level (EV)",
+      "entries": 15,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC562GLP000IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC562GLP014EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Ordinary Level (EV)",
+      "entries": 8,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC562GLP014IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC562ALP000EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Higher Level (EV)",
+      "entries": 31,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC562ALP000IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC562GLP000EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Ordinary Level (EV)",
+      "entries": 23,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC562GLP000IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC017ALP000EV.pdf": {
+      "subject": "Dutch",
+      "label": "Higher Level (EV)",
+      "entries": 15,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC017ALP000EV.pdf": {
+      "subject": "Dutch",
+      "label": "Higher Level (EV)",
+      "entries": 15,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC034ALP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (EV)",
+      "entries": 77,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC034ALP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC034GLP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 107,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC034GLP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC034ALP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (EV)",
+      "entries": 77,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC034ALP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC034GLP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 107,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC034GLP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC027ALP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (EV)",
+      "entries": 104,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC027ALP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC027GLP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (EV)",
+      "entries": 87,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC027GLP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC027ALP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (EV)",
+      "entries": 104,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC027ALP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC027GLP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (EV)",
+      "entries": 87,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC027GLP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC002ALP100EV.pdf": {
+      "subject": "English",
+      "label": "Paper One / Higher Level (EV)",
+      "entries": 19,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC002ALP200EV.pdf": {
+      "subject": "English",
+      "label": "Paper Two / Higher Level (EV)",
+      "entries": 23,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC002GLP100EV.pdf": {
+      "subject": "English",
+      "label": "Paper One / Ordinary Level (EV)",
+      "entries": 19,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC002GLP200EV.pdf": {
+      "subject": "English",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "entries": 103,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC002ALP000EV.pdf": {
+      "subject": "English",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC002GLP000EV.pdf": {
+      "subject": "English",
+      "label": "Ordinary Level (EV)",
+      "entries": 122,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC552ALP000EV.pdf": {
+      "subject": "Estonian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC552ALP000EV.pdf": {
+      "subject": "Estonian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC049ALP000EV.pdf": {
+      "subject": "Finnish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC049ALP000EV.pdf": {
+      "subject": "Finnish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC010ALP000EV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (EV)",
+      "entries": 32,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC010ALP000IV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC010ALPA00EV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 28,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC010ALPA00IV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC010GLP000EV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (EV)",
+      "entries": 73,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC010GLP000IV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC010GLPA00EV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 20,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC010GLPA00IV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC010ALP000EV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (EV)",
+      "entries": 60,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC010ALP000IV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC010GLP000EV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (EV)",
+      "entries": 93,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC010GLP000IV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC005ALP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (EV)",
+      "entries": 134,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC005ALP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC005GLP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (EV)",
+      "entries": 139,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC005GLP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC005ALP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (EV)",
+      "entries": 134,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC005ALP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC005GLP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (EV)",
+      "entries": 139,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC005GLP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC011ALP000EV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (EV)",
+      "entries": 65,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC011ALP000IV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC011ALPA00EV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 24,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC011ALPA00IV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC011GLP000EV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (EV)",
+      "entries": 80,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC011GLP000IV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC011GLPA00EV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 23,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC011GLPA00IV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC011ALP000EV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (EV)",
+      "entries": 89,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC011ALP000IV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC011GLP000EV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (EV)",
+      "entries": 103,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC011GLP000IV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC009ALP000EV.pdf": {
+      "subject": "Hebrew Studies",
+      "label": "Higher Level (EV)",
+      "entries": 30,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC009GLP000EV.pdf": {
+      "subject": "Hebrew Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 0,
+      "status": "no corresponding scheme in archive",
+      "cached": true
+    },
+    "markingschemes/2010/LC009ALP000EV.pdf": {
+      "subject": "Hebrew Studies",
+      "label": "Higher Level (EV)",
+      "entries": 30,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC004ALP000EV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (EV)",
+      "entries": 69,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC004ALP000IV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC004GLP000EV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (EV)",
+      "entries": 165,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC004GLP000IV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC004ALP000EV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (EV)",
+      "entries": 133,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC004ALP000IV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC004GLP000EV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (EV)",
+      "entries": 326,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC004GLP000IV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC096ALP000EV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Higher Level (EV)",
+      "entries": 64,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC096ALP000IV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC096GLP000EV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Ordinary Level (EV)",
+      "entries": 161,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC096GLP000IV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC098ALP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (EV)",
+      "entries": 88,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC098ALP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC098GLP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (EV)",
+      "entries": 96,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC098GLP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC098ALP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (EV)",
+      "entries": 88,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC098ALP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC098GLP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (EV)",
+      "entries": 96,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC098GLP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC551ALP000EV.pdf": {
+      "subject": "Hungarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC551ALP000EV.pdf": {
+      "subject": "Hungarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC001ALP100IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper One / Higher Level (IV)",
+      "entries": 29,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC001ALP200IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper Two / Higher Level (IV)",
+      "entries": 66,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC001ALPA00IV.pdf": {
+      "subject": "Irish",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 45,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC001BLP100IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper One / Foundation Level (IV)",
+      "entries": 59,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC001BLPA00IV.pdf": {
+      "subject": "Irish",
+      "label": "Aural Paper / Foundation Level (IV)",
+      "entries": 22,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC001GLP100IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper One / Ordinary Level (IV)",
+      "entries": 23,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC001GLP200IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "entries": 40,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC001GLPA00IV.pdf": {
+      "subject": "Irish",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 34,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC001ALP000EV.pdf": {
+      "subject": "Irish",
+      "label": "Higher Level (EV)",
+      "entries": 174,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC001BLP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Foundation Level (IV)",
+      "entries": 81,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC001GLP000EV.pdf": {
+      "subject": "Irish",
+      "label": "Ordinary Level (EV)",
+      "entries": 63,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC013ALP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC013ALP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC013ALPA00EV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 28,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC013ALPA00IV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC013GLP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (EV)",
+      "entries": 62,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC013GLP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC013GLPA00EV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 31,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC013GLPA00IV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC013ALP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (EV)",
+      "entries": 70,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC013ALP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC013GLP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (EV)",
+      "entries": 93,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC013GLP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC058ALP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (EV)",
+      "entries": 106,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC058ALP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC058ALPA00EV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 50,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC058ALPA00IV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC058GLP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (EV)",
+      "entries": 84,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC058GLP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC058GLPA00EV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 41,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC058GLPA00IV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC058ALP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (EV)",
+      "entries": 156,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC058ALP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC058GLP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (EV)",
+      "entries": 125,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC058GLP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC006ALP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (EV)",
+      "entries": 66,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC006ALP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC006GLP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (EV)",
+      "entries": 57,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC006GLP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC006ALP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (EV)",
+      "entries": 66,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC006ALP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC006GLP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (EV)",
+      "entries": 57,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC006GLP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC549ALP000EV.pdf": {
+      "subject": "Latvian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC549ALP000EV.pdf": {
+      "subject": "Latvian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC462CLP000EV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC462CLP000IV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC462CCLP000EV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC462CLP000IV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC550ALP000EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC550ALP000EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC003ALP100EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Higher Level (EV)",
+      "entries": 40,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC003ALP100IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC003ALP200EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Higher Level (EV)",
+      "entries": 57,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC003ALP200IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC003ALP230EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Higher Level (EV)",
+      "entries": 35,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC003ALP230IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC003BLP100EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Foundation Level (EV)",
+      "entries": 45,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC003BLP100IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Foundation Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC003BLP200EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Foundation Level (EV)",
+      "entries": 52,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC003BLP200IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Foundation Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC003BLP230EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Foundation Level (EV)",
+      "entries": 36,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC003BLP230IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Foundation Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC003GLP100EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Ordinary Level (EV)",
+      "entries": 40,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC003GLP100IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC003GLP200EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "entries": 75,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC003GLP200IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC003GLP230EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Ordinary Level (EV)",
+      "entries": 46,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC003GLP230IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC003ALP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 97,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC003ALP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC003ALP030EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Project Maths / Higher Level (EV)",
+      "entries": 35,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC003ALP030IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Project Maths / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC003BLP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Foundation Level (EV)",
+      "entries": 97,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC003BLP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Foundation Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC003BLP030EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Project Maths / Foundation Level (EV)",
+      "entries": 36,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC003BLP030iV.pdf": {
+      "subject": "Mathematics",
+      "label": "Project Maths / Foundation Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC003GLP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 115,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC003GLP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC003GLP030EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Project Maths / Ordinary Level (EV)",
+      "entries": 46,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC003GLP030IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Project Maths / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC019ALP000EV.pdf": {
+      "subject": "Modern Greek",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC019ALP000EV.pdf": {
+      "subject": "Modern Greek",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC067ALP006EV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Higher Level (EV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "exampapers/2010/LC067ALP006IV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Higher Level (IV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "exampapers/2010/LC067ALP007EV.pdf": {
+      "subject": "Music",
+      "label": "Elective / Higher Level (EV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "exampapers/2010/LC067ALP007IV.pdf": {
+      "subject": "Music",
+      "label": "Elective / Higher Level (IV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "exampapers/2010/LC067ALP008EV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Higher Level (EV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "exampapers/2010/LC067ALP008IV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Higher Level (IV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "exampapers/2010/LC067GLP006EV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "exampapers/2010/LC067GLP006IV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "exampapers/2010/LC067GLP008EV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "exampapers/2010/LC067GLP008IV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "markingschemes/2010/LC067ALP000EV.pdf": {
+      "subject": "Music",
+      "label": "Higher Level (EV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "markingschemes/2010/LC067ALP00IV.pdf": {
+      "subject": "Music",
+      "label": "/ Higher Level (IV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "markingschemes/2010/LC067GLP000EV.pdf": {
+      "subject": "Music",
+      "label": "Ordinary Level (EV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "markingschemes/2010/LC067GLP000IV.pdf": {
+      "subject": "Music",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "excluded: music",
+      "cached": false
+    },
+    "markingschemes/2010/LC847CLP016EV.pdf": {
+      "subject": "Office Admin And Customer",
+      "label": "Case Study / Common Level (EV)",
+      "entries": 0,
+      "status": "not indexed",
+      "cached": false
+    },
+    "exampapers/2010/LC021ALP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (EV)",
+      "entries": 102,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC021ALP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC021GLP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (EV)",
+      "entries": 106,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC021GLP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC021ALP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (EV)",
+      "entries": 102,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC021ALP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC021GLP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (EV)",
+      "entries": 106,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC021GLP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC023ALP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 167,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC023ALP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC023GLP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 133,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC023GLP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC023ALP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 167,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC023ALP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC023GLP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 133,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC023GLP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC548ALP000EV.pdf": {
+      "subject": "Polish",
+      "label": "Higher Level (EV)",
+      "entries": 10,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC548ALP000EV.pdf": {
+      "subject": "Polish",
+      "label": "Higher Level (EV)",
+      "entries": 10,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC018ALP000EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC018ALP000EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC223ALP000EV.pdf": {
+      "subject": "Religious Education",
+      "label": "Higher Level (EV)",
+      "entries": 0,
+      "status": "not indexed",
+      "cached": false
+    },
+    "markingschemes/2010/LC223ALP000IV.pdf": {
+      "subject": "Religious Education",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC223GLP000EV.pdf": {
+      "subject": "Religious Education",
+      "label": "Ordinary Level (EV)",
+      "entries": 0,
+      "status": "not indexed",
+      "cached": false
+    },
+    "markingschemes/2010/LC223GLP000IV.pdf": {
+      "subject": "Religious Education",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC553ALP000EV.pdf": {
+      "subject": "Romanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC553ALP000EV.pdf": {
+      "subject": "Romanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC099ALP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (EV)",
+      "entries": 65,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC099ALP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC099ALPA00EV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 17,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC099ALPA00IV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC099GLP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (EV)",
+      "entries": 57,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC099GLP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC099GLPA00EV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 18,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC099GLPA00IV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC099ALP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (EV)",
+      "entries": 82,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC099ALP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC099GLP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (EV)",
+      "entries": 75,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC099GLP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC554ALP000EV.pdf": {
+      "subject": "Slovakian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC554ALP000EV.pdf": {
+      "subject": "Slovakian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC012ALP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (EV)",
+      "entries": 70,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC012ALP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC012ALP015EV.pdf": {
+      "subject": "Spanish",
+      "label": "Section B / Higher Level (EV)",
+      "entries": 0,
+      "status": "supplement: no separate questions",
+      "cached": true
+    },
+    "exampapers/2010/LC012ALP015IV.pdf": {
+      "subject": "Spanish",
+      "label": "Section B / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC012ALPA00EV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 35,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC012ALPA00IV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC012GLP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (EV)",
+      "entries": 49,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC012GLP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC012GLPA00EV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 25,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC012GLPA00IV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC012ALP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (EV)",
+      "entries": 105,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC012ALP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC012GLP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (EV)",
+      "entries": 74,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC012GLP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC039ALP000EV.pdf": {
+      "subject": "Swedish",
+      "label": "Higher Level (EV)",
+      "entries": 14,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC039ALP000EV.pdf": {
+      "subject": "Swedish",
+      "label": "Higher Level (EV)",
+      "entries": 14,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC065ALP014EV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Higher Level (EV)",
+      "entries": 38,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC065ALP014IV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC065ALP015EV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Higher Level (EV)",
+      "entries": 87,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC065ALP015IV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC065GLP014EV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Ordinary Level (EV)",
+      "entries": 24,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC065GLP014IV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "exampapers/2010/LC065GLP015EV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Ordinary Level (EV)",
+      "entries": 83,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2010/LC065GLP015IV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC065ALP000EV.pdf": {
+      "subject": "Technology",
+      "label": "Higher Level (EV)",
+      "entries": 125,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC065ALP000IV.pdf": {
+      "subject": "Technology",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    },
+    "markingschemes/2010/LC065GLP000EV.pdf": {
+      "subject": "Technology",
+      "label": "Ordinary Level (EV)",
+      "entries": 107,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2010/LC065GLP000IV.pdf": {
+      "subject": "Technology",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "not indexed: Irish version",
+      "cached": false
+    }
+  }
+}

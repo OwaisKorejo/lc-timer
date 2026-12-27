@@ -34,4 +34,35 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# lc-timer
+# studyfree
+
+Use the top-left appearance control to select a theme or a local background. Backgrounds are resized and saved only in browser storage. The days link opens the countdown. Starting a study session replaces that link with the focus timer, and breaks stay visible even when focus time is hidden.
+
+## Study by question
+
+The home screen links to topic practice and the [past paper finder](http://localhost:3000/#papers). The finder filters the Leaving Cert archive by subject, year, level, language and document type. The copy icon writes just the visible question or marking-scheme crop to the clipboard as PNG. Clipboard access requires HTTPS or localhost and a browser that permits image writes.
+
+Open the **questions** tab or link directly to `/#questions/Mathematics/Algebra`.
+The timer stays mounted while you practise. Selecting an exam section loads just that subject’s questions and crops. Search also matches the original, more detailed topic tags.
+
+The dev and build scripts run `node scripts/build-subjects.mjs` to generate the section index and per-subject JSON. Rerun it after editing data or section rules during development. Section names follow the [Studyclix Leaving Cert index](https://www.studyclix.ie/sitemap.xml) where available, with related choices grouped under their exam section. For subjects without a matching index, follow the structure of the paper.
+
+- `python3 scripts/refresh_archive.py` refreshes the public [Exam Finder](https://examfinder.ie/) Leaving Cert PDF index. It does not rehost SEC files or create new worked questions.
+- `app/questions/questions.json` contains selected, adapted practice questions, not an exhaustive transcription. Before adding an entry, check the subject, level, year, paper variant, question part and answer against the paper and marking scheme. Use one-based PDF pages (including covers), not printed page numbers. Use original explanations and identify sample responses for open-ended questions.
+- `node --test scripts/questions.test.mjs` checks catalogue integrity, source references and required fields. It does not verify the content of external PDFs or the accuracy of solutions.
+
+Source documents: State Examinations Commission, including copies in the [Irish State Exam Papers dataset](https://huggingface.co/datasets/ash12321/exam-papers) and the [2008 Technical Drawing paper](https://exam-papers.stikleaf.com/exampapers/2008/lc/28/LC028ALP100EV.pdf) and [marking scheme](https://exam-papers.stikleaf.com/markingschemes/2008/lc/28/LC028ALP000EV.pdf). The archive links to the SEC originals.
+
+### Source screenshots
+
+The browser uses static WebP images generated from the original exam and marking-scheme PDFs, not screenshots of the adapted text. Each cited page is stored once. Questions and answers use independent regions; if labels are ambiguous or the page is scanned, the viewer can show the full page. Select the image to see the full-resolution source. Marking schemes may provide a rubric rather than a model answer.
+
+To add questions, keep the source PDFs outside Git under `<archive>/{exampapers,markingschemes}/<year>/<filename>`. Run the following from the repository root with Python 3.12, PyMuPDF 2.3 and Pillow 13.0.0 in a virtual environment:
+
+```sh
+python scripts/render_pages.py <archive>
+python scripts/page_regions.py <archive>
+node --test scripts/questions.test.mjs
+```
+
+The renderer skips existing images. Remove an affected WebP before rebuilding if a source changes. Check the question and scheme crops visually, especially scans, tables and multi-page tasks. Commit the generated images and region index alongside the entries. No Python runtime or source PDFs are needed for deployment.

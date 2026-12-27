@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Generated subject bundles
+/public/practice/
+/app/questions/catalogue.json
