@@ -1,10 +1,10 @@
 {
   "year": 2010,
-  "entries": 5937,
-  "images": 1873,
+  "entries": 6143,
+  "images": 1902,
   "notes": [
     "English-version papers plus Irish where cited; an uncited file is not a claim that no questions exist. No PDFs are included.",
-    "Mathematics: all numbered parts for the nine EV papers, including Project Maths options. Ordinary Paper 2 Q11(b)(i) cites the inequalities on scheme page 89; its graph continues on page 90.",
+    "Mathematics: all numbered parts for the nine EV papers, including Project Maths options. Ordinary Paper 2 Q11(b)(i) separates inequalities on scheme page 89 from the graph on page 90.",
     "Applied Mathematics and Physics: all EV questions and options. Chemistry: entries by labelled part; some multi-instruction prompts share one response.",
     "French: The Higher email instructions are answered in one response.",
     "Biology: Higher Q8(b)(iii)–(iv) and Ordinary Q7(b) practical sections omitted, including on shared page images. Ordinary Q11(c)(vii) has no matching answer in the supplied marking scheme.",
@@ -29,7 +29,10 @@
     "Hebrew Studies: original model responses and citations to the shared assessment rubric.",
     "Russian Higher aural Section I Q1(i) omitted because the Higher scheme begins at Q1(ii); no full verified answer. The written Ordinary music-culture option is text only.",
     "German Higher aural weather question retains printed English Q6; marking scheme numbers it Q5.",
-    "Parallel Irish translations of other subjects are not indexed separately. For multi-page responses one representative source page is cited per entry."
+    "Parallel Irish translations of other subjects are not indexed separately. For multi-page responses one representative source page is cited per entry.",
+    "Irish written: Ordinary Paper 2 Q1 A(a) Coileach Ghleann Phádraig (i) lacks verified plot evidence; Q1 B(a) short-story (i) asks about events but the scheme marks emotion. Both omitted. Writing and literature examples are models.",
+    "Irish Ordinary aural: the Ordinary scheme gives only mark allocations on page 10. Answers cite the matching written transcript in the Higher scheme on pages 26–30.",
+    "History: document questions cite page 2; documents on page 3. Source discrepancies for Early Modern Ordinary Rinuccini A1–A2 and Boyne A1, and Later Modern Ordinary Topic 5/6 are noted in the entries."
   ],
   "files": {
     "exampapers/2010/LC032ALP000EV.pdf": {
@@ -1337,7 +1340,7 @@
     "markingschemes/2010/LC004GLP000EV.pdf": {
       "subject": "History",
       "label": "Ordinary Level (EV)",
-      "entries": 230,
+      "entries": 326,
       "status": "cited",
       "cached": true
     },
@@ -1365,7 +1368,7 @@
     "exampapers/2010/LC096GLP000EV.pdf": {
       "subject": "History (Early Modern)",
       "label": "Ordinary Level (EV)",
-      "entries": 65,
+      "entries": 161,
       "status": "cited",
       "cached": true
     },
@@ -1456,35 +1459,35 @@
     "exampapers/2010/LC001ALP200IV.pdf": {
       "subject": "Irish",
       "label": "Paper Two / Higher Level (IV)",
-      "entries": 64,
+      "entries": 66,
       "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC001ALPA00IV.pdf": {
       "subject": "Irish",
       "label": "Aural Paper / Higher Level (IV)",
-      "entries": 0,
-      "status": "not indexed: Irish version",
+      "entries": 45,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC001BLP100IV.pdf": {
       "subject": "Irish",
       "label": "Paper One / Foundation Level (IV)",
-      "entries": 54,
+      "entries": 59,
       "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC001BLPA00IV.pdf": {
       "subject": "Irish",
       "label": "Aural Paper / Foundation Level (IV)",
-      "entries": 0,
-      "status": "not indexed: Irish version",
+      "entries": 22,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC001GLP100IV.pdf": {
       "subject": "Irish",
       "label": "Paper One / Ordinary Level (IV)",
-      "entries": 22,
+      "entries": 23,
       "status": "cited",
       "cached": true
     },
@@ -1498,28 +1501,28 @@
     "exampapers/2010/LC001GLPA00IV.pdf": {
       "subject": "Irish",
       "label": "Aural Paper / Ordinary Level (IV)",
-      "entries": 0,
-      "status": "not indexed: Irish version",
+      "entries": 34,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC001ALP000EV.pdf": {
       "subject": "Irish",
       "label": "Higher Level (EV)",
-      "entries": 93,
+      "entries": 174,
       "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC001BLP000IV.pdf": {
       "subject": "Irish",
       "label": "Foundation Level (IV)",
-      "entries": 54,
+      "entries": 81,
       "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC001GLP000EV.pdf": {
       "subject": "Irish",
       "label": "Ordinary Level (EV)",
-      "entries": 62,
+      "entries": 63,
       "status": "cited",
       "cached": true
     },
@@ -1904,7 +1907,7 @@
     "exampapers/2010/LC003GLP200EV.pdf": {
       "subject": "Mathematics",
       "label": "Paper Two / Ordinary Level (EV)",
-      "entries": 74,
+      "entries": 75,
       "status": "cited",
       "cached": true
     },
@@ -1988,7 +1991,7 @@
     "markingschemes/2010/LC003GLP000EV.pdf": {
       "subject": "Mathematics",
       "label": "Ordinary Level (EV)",
-      "entries": 114,
+      "entries": 115,
       "status": "cited",
       "cached": true
     },
