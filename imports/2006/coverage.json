@@ -2,7 +2,7 @@
   "year": 2006,
   "complete": false,
   "source": "https://exam-papers.stikleaf.com/{folder}/2006/lc/{numeric subject code}/{filename}",
-  "rows": 1144,
+  "rows": 1840,
   "notes": {
     "Scope": "Partial year import. The file list covers every 2006 archive path. Rows count references, not whole questions. Uncited papers have no imported entries. Question and scheme numbers are physical PDF pages.",
     "Mathematics": "Both English-version papers at all three levels including optional questions. Ordinary Paper 1 Q3(c) and Paper 2 Q11(b)(i) split by separately marked tasks.",
@@ -18,8 +18,8 @@
       "subject": "Accounting",
       "path": "exampapers/2006/LC032ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 45
     },
     {
       "subject": "Accounting",
@@ -32,8 +32,8 @@
       "subject": "Accounting",
       "path": "exampapers/2006/LC032GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 41
     },
     {
       "subject": "Accounting",
@@ -46,21 +46,21 @@
       "subject": "Accounting",
       "path": "markingschemes/2006/LC032ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 45
     },
     {
       "subject": "Accounting",
       "path": "markingschemes/2006/LC032GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 41
     },
     {
       "subject": "Agricultural Economics",
       "path": "exampapers/2006/LC026ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -74,7 +74,7 @@
       "subject": "Agricultural Economics",
       "path": "exampapers/2006/LC026GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -88,14 +88,14 @@
       "subject": "Agricultural Economics",
       "path": "markingschemes/2006/LC026ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
       "subject": "Agricultural Economics",
       "path": "markingschemes/2006/LC026GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -459,8 +459,8 @@
       "subject": "Business",
       "path": "exampapers/2006/LC033ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 45
     },
     {
       "subject": "Business",
@@ -473,8 +473,8 @@
       "subject": "Business",
       "path": "exampapers/2006/LC033GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 89
     },
     {
       "subject": "Business",
@@ -487,15 +487,15 @@
       "subject": "Business",
       "path": "markingschemes/2006/LC033ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 45
     },
     {
       "subject": "Business",
       "path": "markingschemes/2006/LC033GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 89
     },
     {
       "subject": "Chemistry",
@@ -613,7 +613,7 @@
       "subject": "Construction Studies",
       "path": "exampapers/2006/LC029ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -627,14 +627,14 @@
       "subject": "Construction Studies",
       "path": "exampapers/2006/LC029CLP029EV.pdf",
       "label": "Project / Common Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
       "subject": "Construction Studies",
       "path": "exampapers/2006/LC029GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -648,14 +648,14 @@
       "subject": "Construction Studies",
       "path": "markingschemes/2006/LC029ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
       "subject": "Construction Studies",
       "path": "markingschemes/2006/LC029GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -690,15 +690,15 @@
       "subject": "Economics",
       "path": "exampapers/2006/LC034ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 69
     },
     {
       "subject": "Economics",
       "path": "exampapers/2006/LC034GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 89
     },
     {
       "subject": "Economics",
@@ -711,8 +711,8 @@
       "subject": "Economics",
       "path": "markingschemes/2006/LC034ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 69
     },
     {
       "subject": "Economics",
@@ -725,8 +725,8 @@
       "subject": "Economics",
       "path": "markingschemes/2006/LC034GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 89
     },
     {
       "subject": "Engineering",
@@ -788,15 +788,15 @@
       "subject": "English",
       "path": "exampapers/2006/LC002GLP100EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 21
     },
     {
       "subject": "English",
       "path": "exampapers/2006/LC002GLP200EV.pdf",
       "label": "Paper Two / Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 117
     },
     {
       "subject": "English",
@@ -809,8 +809,8 @@
       "subject": "English",
       "path": "markingschemes/2006/LC002GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 138
     },
     {
       "subject": "Estonian",
@@ -872,7 +872,7 @@
       "subject": "Geography",
       "path": "exampapers/2006/LC005ALPO16EV.pdf",
       "label": "Case Study / Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -886,7 +886,7 @@
       "subject": "Geography",
       "path": "exampapers/2006/LC005GLPO16EV.pdf",
       "label": "Case Study / Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -900,14 +900,14 @@
       "subject": "Geography",
       "path": "markingschemes/2006/LC005ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
       "subject": "Geography",
       "path": "markingschemes/2006/LC005GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -921,8 +921,8 @@
       "subject": "German",
       "path": "exampapers/2006/LC011ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 36
     },
     {
       "subject": "German",
@@ -935,22 +935,22 @@
       "subject": "German",
       "path": "exampapers/2006/LC011GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 76
     },
     {
       "subject": "German",
       "path": "markingschemes/2006/LC011ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 36
     },
     {
       "subject": "German",
       "path": "markingschemes/2006/LC011GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 76
     },
     {
       "subject": "Hebrew Studies",
@@ -1152,15 +1152,15 @@
       "subject": "Irish",
       "path": "exampapers/2006/LC001BLPA00IV.pdf",
       "label": "Aural Paper / Foundation Level (IV)",
-      "status": "not indexed: Irish version",
-      "rows": 0
+      "status": "cited",
+      "rows": 22
     },
     {
       "subject": "Irish",
       "path": "exampapers/2006/LC001BLPO00IV.pdf",
       "label": "Foundation Level (IV)",
-      "status": "not indexed: Irish version",
-      "rows": 0
+      "status": "cited",
+      "rows": 46
     },
     {
       "subject": "Irish",
@@ -1194,8 +1194,8 @@
       "subject": "Irish",
       "path": "markingschemes/2006/LC001BLPO00IV.pdf",
       "label": "Foundation Level (IV)",
-      "status": "not indexed: Irish version",
-      "rows": 0
+      "status": "cited",
+      "rows": 68
     },
     {
       "subject": "Irish",
@@ -1208,42 +1208,42 @@
       "subject": "Italian",
       "path": "exampapers/2006/LC013ALPA00EV.pdf",
       "label": "Aural Paper / Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
       "subject": "Italian",
       "path": "exampapers/2006/LC013ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
       "subject": "Italian",
       "path": "exampapers/2006/LC013GLPA00EV.pdf",
       "label": "Aural Paper / Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
       "subject": "Italian",
       "path": "exampapers/2006/LC013GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
       "subject": "Italian",
       "path": "markingschemes/2006/LC013ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
       "subject": "Italian",
       "path": "markingschemes/2006/LC013GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -1341,7 +1341,7 @@
       "subject": "Link Modules",
       "path": "exampapers/2006/LC462CLPO00EV.pdf",
       "label": "Common Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -1355,14 +1355,14 @@
       "subject": "Link Modules",
       "path": "markingschemes/2006/LC462CLP014EV.pdf",
       "label": "Section A / Common Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
       "subject": "Link Modules",
       "path": "markingschemes/2006/LC462CLPO00EV.pdf",
       "label": "Common Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -1775,7 +1775,7 @@
       "subject": "Spanish",
       "path": "exampapers/2006/LC012ALPA00EV.pdf",
       "label": "Aural Paper / Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -1789,7 +1789,7 @@
       "subject": "Spanish",
       "path": "exampapers/2006/LC012ALPO001EV.pdf",
       "label": "/ Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -1810,7 +1810,7 @@
       "subject": "Spanish",
       "path": "exampapers/2006/LC012GLPA00EV.pdf",
       "label": "Aural Paper / Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -1824,7 +1824,7 @@
       "subject": "Spanish",
       "path": "exampapers/2006/LC012GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
@@ -1838,14 +1838,14 @@
       "subject": "Spanish",
       "path": "markingschemes/2006/LC012ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
       "subject": "Spanish",
       "path": "markingschemes/2006/LC012GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not reviewed",
+      "status": "cached; not indexed",
       "rows": 0
     },
     {
