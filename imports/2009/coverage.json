@@ -1,18 +1,19 @@
 {
   "year": 2009,
   "status": "partial",
-  "entries": 5931,
-  "subjects": 48,
-  "papers": 109,
-  "schemes": 75,
-  "sourceImages": 1731,
-  "regions": 5931,
+  "entries": 6110,
+  "subjects": 49,
+  "papers": 112,
+  "schemes": 78,
+  "sourceImages": 1782,
+  "regions": 6110,
   "bySubject": {
     "Accounting": 102,
     "Agricultural Economics": 115,
     "Agricultural Science": 172,
     "Ancient Greek": 47,
     "Applied Mathematics": 68,
+    "Arabic": 81,
     "Art": 266,
     "Biology": 294,
     "Bulgarian": 13,
@@ -25,7 +26,7 @@
     "Design & Communication Graphics": 54,
     "Dutch": 17,
     "Economics": 212,
-    "Engineering": 113,
+    "Engineering": 211,
     "English": 166,
     "Estonian": 13,
     "Finnish": 13,
@@ -61,7 +62,7 @@
     "New entries only. Filenames and PDF page numbers, not printed folios, identify sources. Where a question or solution spans pages the entry links to its main page.",
     "Cited means one or more assessed prompts were indexed, not independent certification that every possible subdivision has been exhausted. Review uncited files and the notes below for known gaps.",
     "The text answers include original explanations, illustrative responses and essay outlines. For open tasks the screenshot may be a rubric, worked drawing or transcript rather than a prescribed response.",
-    "The archive lists parallel Irish-language editions, not indexed again except for the Irish subject. Separate inserts and source texts remain in the catalogue; no audio, video or standalone coursework files are included.",
+    "The archive lists parallel Irish-language editions, not indexed again except for the Irish subject. Separate inserts and source texts remain in the catalogue; no audio or video is included. Scheme-only assessments such as Geography investigation, Engineering practical and Home Economics coursework are not separate questions.",
     "The two History periods share the LC004 marking schemes. DCG solution sheets printed sideways have been turned upright. Whole-page regions are retained for uncertain subnumbering and shared figures.",
     "Ordinary Irish listening uses the shared Higher transcript, not a model answer. The Common construction practical uses its grading pages in the Higher booklet. Two archive level labels need the cover-based corrections recorded in the file notes."
   ],
@@ -489,33 +490,70 @@
       "subject": "Arabic",
       "path": "exampapers/2009/LC059ALP000EV.pdf",
       "archiveLabel": "Higher Level (EV)",
-      "status": "not indexed",
-      "entries": 0,
-      "pages": []
+      "status": "cited",
+      "entries": 42,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
     },
     {
       "subject": "Arabic",
       "path": "exampapers/2009/LC059GLP000EV.pdf",
       "archiveLabel": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "entries": 0,
-      "pages": []
+      "status": "cited",
+      "entries": 39,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
     },
     {
       "subject": "Arabic",
       "path": "markingschemes/2009/LC059ALP000EV.pdf",
       "archiveLabel": "Higher Level (EV)",
-      "status": "not indexed",
-      "entries": 0,
-      "pages": []
+      "status": "cited",
+      "entries": 42,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
     },
     {
       "subject": "Arabic",
       "path": "markingschemes/2009/LC059GLP000EV.pdf",
       "archiveLabel": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "entries": 0,
-      "pages": []
+      "status": "cited",
+      "entries": 39,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
     },
     {
       "subject": "Art",
@@ -1740,9 +1778,14 @@
       "subject": "Engineering",
       "path": "exampapers/2009/LC027GLP000EV.pdf",
       "archiveLabel": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "entries": 0,
-      "pages": []
+      "status": "cited",
+      "entries": 98,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "subject": "Engineering",
@@ -1793,9 +1836,24 @@
       "subject": "Engineering",
       "path": "markingschemes/2009/LC027GLP000EV.pdf",
       "archiveLabel": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "entries": 0,
-      "pages": []
+      "status": "cited",
+      "entries": 98,
+      "pages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
     },
     {
       "subject": "Engineering",
