@@ -36,13 +36,16 @@ for name, years in sorted(subjects.items()):
                 raise ValueError(path)
             seen.add(path)
             details = row['details']
-            # The index omits the level printed on the scheme cover.
+            # Correct inconsistent index labels against the original covers.
             if path in {
                 'markingschemes/2007/LC003GPO00EV.pdf',
                 'markingschemes/2009/LC023GP000EV.pdf',
             }:
                 details = 'Ordinary Level (EV)'
-            elif path == 'markingschemes/2010/LC462CCLP000EV.pdf':
+            elif path in {
+                'markingschemes/2009/LC462ALP000EV.pdf',
+                'markingschemes/2010/LC462CCLP000EV.pdf',
+            }:
                 details = 'Common Level (EV)'
             elif path in {
                 'exampapers/2007/LC029CLP029EV.pdf',
