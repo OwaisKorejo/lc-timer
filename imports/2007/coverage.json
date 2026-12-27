@@ -1,7 +1,7 @@
 {
   "year": 2007,
-  "rows": 2168,
-  "pages": 692,
+  "rows": 2645,
+  "pages": 912,
   "notes": [
     "Coverage is per SEC archive file. Indexed means entries are present, not that every unnumbered instruction is a separate question. Page numbers count PDF pages, including covers.",
     "Biology: Higher Q8(b), Higher Q10(c)(iii), Ordinary Q12(c) excluded; corresponding practical sections masked in page images.",
@@ -742,43 +742,43 @@
       "subject": "English",
       "path": "exampapers/2007/LC002ALP100EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 19
     },
     {
       "subject": "English",
       "path": "exampapers/2007/LC002ALP200EV.pdf",
       "label": "Paper Two / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 22
     },
     {
       "subject": "English",
       "path": "exampapers/2007/LC002GLP100EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 19
     },
     {
       "subject": "English",
       "path": "exampapers/2007/LC002GLP200EV.pdf",
       "label": "Paper Two / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 97
     },
     {
       "subject": "English",
       "path": "markingschemes/2007/LC002ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 41
     },
     {
       "subject": "English",
       "path": "markingschemes/2007/LC002GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 116
     },
     {
       "subject": "Estonian",
@@ -889,43 +889,43 @@
       "subject": "German",
       "path": "exampapers/2007/LC011ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 50
     },
     {
       "subject": "German",
       "path": "exampapers/2007/LC011ALPA00EV.pdf",
       "label": "Aural Paper / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 29
     },
     {
       "subject": "German",
       "path": "exampapers/2007/LC011GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 95
     },
     {
       "subject": "German",
       "path": "exampapers/2007/LC011GLPA00EV.pdf",
       "label": "Aural Paper / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 25
     },
     {
       "subject": "German",
       "path": "markingschemes/2007/LC011ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 79
     },
     {
       "subject": "German",
       "path": "markingschemes/2007/LC011GLPO00ev.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 120
     },
     {
       "subject": "Hebrew Studies",
@@ -1106,15 +1106,15 @@
       "subject": "Irish",
       "path": "exampapers/2007/LC001BLP000IV.pdf",
       "label": "Foundation Level (IV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 61
     },
     {
       "subject": "Irish",
       "path": "exampapers/2007/LC001BLPA00IV.pdf",
       "label": "Aural Paper / Foundation Level (IV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 22
     },
     {
       "subject": "Irish",
@@ -1148,8 +1148,8 @@
       "subject": "Irish",
       "path": "markingschemes/2007/LC001BLPO00IV.pdf",
       "label": "Foundation Level (IV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 83
     },
     {
       "subject": "Irish",
@@ -1302,8 +1302,8 @@
       "subject": "Link Modules",
       "path": "exampapers/2007/LC462CLP000EV.pdf",
       "label": "Common Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 38
     },
     {
       "subject": "Link Modules",
@@ -1323,8 +1323,8 @@
       "subject": "Link Modules",
       "path": "markingschemes/2007/LC462CLPO00EV.pdf",
       "label": "Common Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 38
     },
     {
       "subject": "Lithuanian",
