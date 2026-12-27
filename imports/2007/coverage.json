@@ -1,7 +1,7 @@
 {
   "year": 2007,
-  "rows": 5269,
-  "pages": 1620,
+  "rows": 5559,
+  "pages": 1683,
   "notes": [
     "Coverage is per SEC archive file. Indexed means entries are present, not that every unnumbered instruction is a separate question. Page numbers count PDF pages, including covers.",
     "Biology: Higher Q8(b), Higher Q10(c)(iii), Ordinary Q12(c) excluded; corresponding practical sections masked in page images.",
@@ -25,7 +25,8 @@
     "History (Early Modern) Ordinary: picture X and Y are on p15, with prompts on pp5 and 14. Higher and Ordinary document questions are on p2 with documents opposite on p3. Latin Higher Q5 B has additional illustrations on p7.",
     "The scheme for Ordinary Technical Drawing 2B provides assessment criteria rather than finished drawings. Where an answer spans several pages, only the cited page is rendered for that entry.",
     "Economics Higher Section B Q4(a)(i) continues on scheme p19. Link Modules B Q2(ii) and Q3 continue on pp7 and 8 respectively.",
-    "Spanish Higher Section B and Geography aerial photograph use separate supplementary files. Classical Studies Paper X is a separate illustration booklet."
+    "Spanish Higher Section B and Geography aerial photograph use separate supplementary files. Classical Studies Paper X is a separate illustration booklet.",
+    "Art: Higher imaginative composition/still life, design and life sketching omitted because the Higher scheme does not contain corresponding rubrics. Ordinary and Higher craftwork use the OL/HL criteria in LC014ALPO00EV.pdf pp15–28. Files ending 028EV are identical to the respective 011EV craftwork papers. Specifically, Ordinary LC014GLP011EV.pdf maps to LC014ALPO00EV.pdf pages 15–28: each Design Development criterion explicitly specifies OL/HL."
   ],
   "files": [
     {
@@ -228,8 +229,8 @@
       "subject": "Art",
       "path": "exampapers/2007/LC014ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 64
     },
     {
       "subject": "Art",
@@ -242,7 +243,7 @@
       "subject": "Art",
       "path": "exampapers/2007/LC014ALP009EV.pdf",
       "label": "Imaginative Composition / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "no matching Higher rubric",
       "rows": 0
     },
     {
@@ -256,7 +257,7 @@
       "subject": "Art",
       "path": "exampapers/2007/LC014ALP010EV.pdf",
       "label": "Design / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "no matching Higher rubric",
       "rows": 0
     },
     {
@@ -270,8 +271,8 @@
       "subject": "Art",
       "path": "exampapers/2007/LC014ALP011EV.pdf",
       "label": "Craftwork / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 44
     },
     {
       "subject": "Art",
@@ -284,7 +285,7 @@
       "subject": "Art",
       "path": "exampapers/2007/LC014ALP012EV.pdf",
       "label": "Life Sketching / Higher Level (EV)",
-      "status": "not indexed",
+      "status": "no matching Higher rubric",
       "rows": 0
     },
     {
@@ -312,8 +313,8 @@
       "subject": "Art",
       "path": "exampapers/2007/LC014GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 78
     },
     {
       "subject": "Art",
@@ -326,8 +327,8 @@
       "subject": "Art",
       "path": "exampapers/2007/LC014GLP009EV.pdf",
       "label": "Imaginative Composition / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 20
     },
     {
       "subject": "Art",
@@ -340,15 +341,15 @@
       "subject": "Art",
       "path": "exampapers/2007/LC014GLP010EV.pdf",
       "label": "Design / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 33
     },
     {
       "subject": "Art",
       "path": "exampapers/2007/LC014GLP011EV.pdf",
       "label": "Craftwork / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 48
     },
     {
       "subject": "Art",
@@ -361,8 +362,8 @@
       "subject": "Art",
       "path": "exampapers/2007/LC014GLP012EV.pdf",
       "label": "Life Sketching / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 3
     },
     {
       "subject": "Art",
@@ -382,15 +383,15 @@
       "subject": "Art",
       "path": "markingschemes/2007/LC014ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 156
     },
     {
       "subject": "Art",
       "path": "markingschemes/2007/LC014GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 134
     },
     {
       "subject": "Biology",
