@@ -1,0 +1,1152 @@
+{
+  "subject": "Engineering",
+  "sections": {
+    "Q1 – Short Questions": [
+      {
+        "heading": "Pioneers",
+        "points": [
+          "**Faraday**: discovered electromagnetic induction. A changing magnetic flux produces an emf, the principle behind generators and transformers.",
+          "**Tesla**: developed polyphase AC systems and the induction motor driven by a rotating magnetic field.",
+          "**Kaplan**: invented the propeller water turbine with adjustable blades, efficient at low heads and varying flow."
+        ]
+      },
+      {
+        "heading": "Design and safety",
+        "points": [
+          "**Factor of safety**: failure (breaking) load ÷ allowable working load. 25 kN ÷ 5 kN = 5.",
+          "**Ergonomics**: fitting products to people, e.g. adjustable desks suit different heights and allow posture changes.",
+          "**Safety sign colours**: red = prohibition or fire equipment, yellow = warning, green = safe condition or first aid, blue = mandatory action.",
+          "**Quality control**: inspect samples against the specification and investigate deviations such as tool wear."
+        ]
+      },
+      {
+        "heading": "Materials and finishes",
+        "points": [
+          "**Anodising**: thickens the oxide layer on aluminium, giving corrosion and wear resistance.",
+          "**Titanium and carbon composites**: very high strength-to-weight ratio, used in sports gear and aircraft panels.",
+          "**Stainless steel**: resilient (springs back) and corrosion resistant, e.g. dental braces.",
+          "**Elastomer**: rubber-like polymer that deforms a lot and recovers; light cross-linking stops permanent flow.",
+          "**Creep**: slow permanent deformation under steady stress, worse at high temperature, e.g. turbine blades.",
+          "**Allotropy**: one element in different crystal forms. Iron changes from BCC ferrite to FCC austenite near 910°C.",
+          "**Amorphous v crystalline**: amorphous has no long-range order; crystalline has a repeating lattice."
+        ]
+      },
+      {
+        "heading": "Processes and testing",
+        "points": [
+          "**Extrusion**: a ram forces a billet through a shaped die, giving a long constant cross-section.",
+          "**Injection moulding**: molten plastic is forced into a mould cavity, cools, then is ejected.",
+          "**Froth flotation**: air bubbles carry treated mineral particles to a skimmer; waste settles.",
+          "**Pyrometallurgy** uses high-temperature smelting; **hydrometallurgy** uses leaching in aqueous solutions.",
+          "**Brinell** uses a ball indenter; **Vickers** uses a 136° diamond pyramid.",
+          "**Quenching media**: water, oil, brine, each cooling at a different rate."
+        ]
+      },
+      {
+        "heading": "Fits and measuring",
+        "points": [
+          "**Clearance fit**: smallest hole is bigger than largest shaft, so parts move freely.",
+          "**Interference fit**: smallest shaft is bigger than largest hole, so assembly needs force or heating.",
+          "**Parallax error**: false reading from viewing a scale at an angle; look straight on.",
+          "**Absolute v incremental** (CNC): absolute is from a fixed datum; incremental is from the current position. X20 to X35 is +15.",
+          "**Securing a wheel**: key in matching keyways carries torque; a radial grub screw stops axial movement."
+        ]
+      },
+      {
+        "heading": "Electronics and energy",
+        "points": [
+          "**Heatsink**: conducting base with fins that spreads heat to the air to prevent overheating.",
+          "**Electromagnet**: current in a coil makes a field, strengthened by a soft iron core, lost when switched off.",
+          "**Bridge rectifier**: four diodes turn AC into pulsating DC of constant polarity.",
+          "**Metallic bonding**: delocalised electrons move through the ion lattice and carry current.",
+          "**Renewables**: waves and solar are variable and costly to maintain; fuel cells emit water, not tailpipe CO₂."
+        ]
+      },
+      {
+        "heading": "Nanotechnology",
+        "points": [
+          "**Nanotechnology**: engineering at roughly 1–100 nm, where properties differ from bulk.",
+          "**Buckyball (C₆₀)**: spherical cage of 60 carbons in pentagons and hexagons.",
+          "**Graphene**: one-atom-thick carbon sheet; stiff and strong in plane, bends easily.",
+          "**Carbon nanotube**: graphene rolled into a hollow cylinder, single or multiwall.",
+          "**AFM**: sharp tip on a cantilever scans the surface; laser reflection shows its bending."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give the exact number of points asked for, each linked to the product in the question.",
+          "Name a property and say why it suits the use, e.g. 'low mass, so less lift needed'.",
+          "Include figures and units in calculations, and label sketches clearly.",
+          "For benefit and drawback questions, give one of each, specific to the context."
+        ]
+      }
+    ],
+    "Testing of Materials and Products": [
+      {
+        "heading": "Mechanical properties",
+        "points": [
+          "**Hardness**: resistance to local permanent indentation or scratching.",
+          "**Toughness**: energy absorbed before fracture; a tough material takes both stress and deformation.",
+          "**Brittle**: breaks with little plastic strain. **Ductile**: stretches and necks before breaking.",
+          "**Compressive, tensile, shear strength**: resisting crushing, pulling apart, and layers sliding past each other.",
+          "**Elastic** extension disappears on unloading; **plastic** extension is permanent."
+        ]
+      },
+      {
+        "heading": "Fatigue and creep",
+        "points": [
+          "**Fatigue**: cracks start and grow under repeated stress until fracture, below the static breaking strength.",
+          "**Creep**: slow permanent strain under steady load, faster at higher temperature or stress, e.g. turbine blades.",
+          "Fatigue depends on number of cycles; creep depends on time under load.",
+          "**Fatigue remedies**: generous fillets, smooth finishes and quality inspection, as sharp changes and scratches concentrate stress."
+        ]
+      },
+      {
+        "heading": "Tensile testing",
+        "points": [
+          "Specimen is held in grips with a load cell and an extensometer on the gauge length; load is plotted against extension.",
+          "**UTS** = maximum load ÷ original cross-sectional area. For 12 mm bar: area = π × 6² = 113.1 mm².",
+          "**Young's modulus** (E) = stress ÷ strain on the straight elastic part. 110 N/mm² ÷ 0.00125 = 88 GPa.",
+          "Strain is dimensionless: if the axis shows strain × 1000, divide by 1000 before calculating E.",
+          "**0.1% proof stress**: draw a line parallel to the elastic slope, offset by 0.001 of the gauge length, and read stress at the intersection.",
+          "**Key points on the graph**: elastic limit, yield, ultimate tensile strength (peak), necking (falling curve), fracture."
+        ]
+      },
+      {
+        "heading": "Reading curves",
+        "points": [
+          "Curve height shows strength; horizontal extent shows ductility; steepness shows stiffness.",
+          "Mild steel shows a distinct yield point; copper yields smoothly; brass or cast materials fracture with little extension.",
+          "Ductile fracture gives a cup-and-cone with necking; brittle fracture is flat with no narrowing.",
+          "Plot with equal-interval axes and join points with a smooth curve, keeping any yield dip."
+        ]
+      },
+      {
+        "heading": "Hardness and impact tests",
+        "points": [
+          "**Brinell**: hard ball indenter; measure the circular impression's diameter.",
+          "**Vickers**: square-based diamond pyramid, 136° between faces; measure both diagonals and use the mean d. HV ≈ 1.8544 F/d².",
+          "A smaller impression at the same load means a harder material.",
+          "**Charpy**: notched bar supported at both ends, notch away from the striker. **Izod**: vertical cantilever, notch towards the striker.",
+          "Absorbed energy = mg(h₁ − h₂) from the pendulum's start and rebound heights."
+        ]
+      },
+      {
+        "heading": "Non-destructive testing",
+        "points": [
+          "**NDT** checks every part for flaws without damaging it, saving sound components.",
+          "**Radiography**: X-rays pass through the part; a void absorbs less so it shows darker on film. Needs shielding and limited exposure time.",
+          "**Ultrasound**: probe sends a pulse and an internal flaw returns an earlier echo; depth = vt/2. No ionising radiation.",
+          "**Penetrant** finds surface cracks; **eddy current** finds surface flaws in conductive metals like aluminium.",
+          "**Macro v micro**: visual or low magnification shows large cracks; a microscope shows grains and inclusions."
+        ]
+      },
+      {
+        "heading": "Corrosion and welds",
+        "points": [
+          "**Galvanising**: zinc coating excludes moisture and corrodes first if scratched.",
+          "**Porosity** in a weld means trapped gas from contamination or poor shielding; it reduces load area and concentrates stress."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the formula, substitution and units for UTS and modulus calculations.",
+          "Use original area for UTS, and the peak load, not the fracture load.",
+          "Sketches should be labelled: source, specimen, detector, indenter, pendulum heights.",
+          "Match the test to the defect: surface flaw needs penetrant, internal flaw needs radiography or ultrasound."
+        ]
+      }
+    ],
+    "Heat Treatment": [
+      {
+        "heading": "Iron–carbon diagram",
+        "points": [
+          "**Eutectoid point**: about 0.83% carbon and 723°C. Solid austenite becomes **pearlite** on slow cooling.",
+          "**Eutectic point**: about 4.3% carbon and about 1140°C. Liquid becomes austenite and cementite together.",
+          "Eutectic involves liquid turning into two solids; eutectoid is entirely solid-state, one solid into two.",
+          "**Upper critical line** varies with carbon; the **lower critical line** is the horizontal 723°C line.",
+          "Regions: above liquidus is liquid; then austenite plus liquid; austenite; austenite plus cementite. Below 723°C: ferrite plus pearlite (under 0.83% C) or pearlite plus cementite (over)."
+        ]
+      },
+      {
+        "heading": "Steel structures",
+        "points": [
+          "**Austenite**: face-centred cubic iron with dissolved carbon, stable at high temperature.",
+          "**Ferrite**: soft, nearly pure body-centred cubic iron.",
+          "**Pearlite**: layers of ferrite and cementite, formed by slow cooling through the eutectoid.",
+          "**Martensite**: hard needle-like structure from rapid quenching, with trapped carbon distorting the lattice.",
+          "**Carbon content**: low carbon (0.2–0.3%) is ductile and weldable; high carbon (1.5%) is hard and brittle."
+        ]
+      },
+      {
+        "heading": "Heat treatments",
+        "points": [
+          "**Annealing**: heat, then cool very slowly in the furnace to soften, relieve stress and improve machinability.",
+          "**Normalising**: heat above the upper critical temperature, then air cool to refine grain and reduce stress.",
+          "**Hardening**: heat to austenite, then quench in water, oil or brine to form martensite.",
+          "**Tempering**: reheat after quenching to relieve stress and reduce brittleness, trading some hardness for toughness.",
+          "**Recrystallisation**: new strain-free grains replace cold-worked grains on annealing, restoring ductility.",
+          "**Work hardening**: cold working raises strength and hardness but lowers ductility."
+        ]
+      },
+      {
+        "heading": "Surface hardening",
+        "points": [
+          "**Purpose**: hard wear-resistant skin with a tough core that absorbs shock, e.g. gear teeth, plough points.",
+          "**Induction hardening**: AC coil induces currents in the surface, then a water spray quenches it to martensite.",
+          "**Flame hardening**: gas flame heats the surface directly, then a spray quench follows.",
+          "**Hazards**: open flame, hot surfaces, steam, quench splashes, toxic carburising atmospheres, electrical shock."
+        ]
+      },
+      {
+        "heading": "Cast iron and alloys",
+        "points": [
+          "**Cast iron**: about 2.5–4% carbon; strong in compression, casts into complex shapes. **Mild steel**: up to about 0.3% carbon.",
+          "**Grey iron**: graphite flakes, machinable and good at damping vibration.",
+          "**White iron**: carbon as hard cementite, very hard and brittle, pale fracture.",
+          "**18/10 stainless steel**: about 18% chromium and 10% nickel; corrosion resistant, austenitic.",
+          "**High-speed steel**: tungsten and vanadium carbides keep the cutting edge hard when hot."
+        ]
+      },
+      {
+        "heading": "Temperature measurement",
+        "points": [
+          "**Optical pyrometer**: a calibrated filament is matched to the furnace's brightness; when it disappears, read the temperature. Non-contact.",
+          "**Thermocouple pyrometer**: two unlike metals joined at a hot junction produce an emf relative to a reference junction, read on a calibrated meter.",
+          "In optical readings the filament looks dim, matched or bright; only the matched reading is correct."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Label eutectic and eutectoid with both carbon % and temperature, and state the transformation.",
+          "Link process to structure to property, e.g. rapid quench, martensite, hard but brittle.",
+          "For hazard questions, give a cause and the matching precaution.",
+          "Sketch heating equipment with the coil, heated layer and core labelled."
+        ]
+      }
+    ],
+    "Structure of Materials & Equilibrium Diagrams": [
+      {
+        "heading": "Crystal structures",
+        "points": [
+          "**BCC** (body-centred cubic): atom at the cube centre, e.g. alpha iron (ferrite). **FCC**: atom on each face, e.g. gamma iron, copper. **HCP**: alternating compact hexagonal layers.",
+          "**FCC** has many close-packed planes and slip directions, so it is often ductile.",
+          "**Crystalline**: repeating long-range order. **Amorphous**: no long-range order, e.g. glass, acrylic.",
+          "**Allotropy**: an element exists in more than one crystal form. Iron changes between BCC and FCC on heating.",
+          "FCC austenite dissolves far more carbon than BCC ferrite."
+        ]
+      },
+      {
+        "heading": "Defects",
+        "points": [
+          "**Vacancy**: a missing atom. **Interstitial**: an extra atom in a gap. **Substitutional**: a foreign atom replacing a host atom.",
+          "**Dislocation**: a line defect, an extra half-plane of atoms ending inside the crystal.",
+          "Dislocations glide under stress, allowing slip and permanent deformation at lower stress than a perfect lattice.",
+          "Anything that blocks dislocations raises strength: cold work, precipitates and interstitial atoms.",
+          "**Cold working**: grains elongate and dislocation density rises, so strength and hardness increase while ductility falls."
+        ]
+      },
+      {
+        "heading": "Solidification",
+        "points": [
+          "**Dendritic growth**: nuclei form, grow branching tree-like arms into the liquid, and neighbouring crystals meet at grain boundaries.",
+          "**Pure metal** cooling curve has a flat arrest at one freezing temperature.",
+          "**Alloy** curve changes slope at the start and end of freezing, because latent heat slows cooling across a range.",
+          "**Solid solution**: single phase. **Substitutional** (copper–nickel) replaces atoms; **interstitial** (iron–carbon) fits small atoms in gaps."
+        ]
+      },
+      {
+        "heading": "Equilibrium diagrams",
+        "points": [
+          "Plot % composition horizontally and temperature vertically. The **liquidus** is the upper line (first solid forms); the **solidus** is the lower line (last liquid freezes).",
+          "Pure metals melt at the 0% and 100% ends, where liquidus and solidus meet.",
+          "**Eutectic**: composition with the lowest freezing point, where liquid becomes two solids at one temperature, e.g. Cd–Zn 14% Zn at 266°C.",
+          "**Intermetallic compound**: ordered phase with its own structure, e.g. CuAl₂, often hard and brittle.",
+          "To construct a diagram, plot both series from the table and join each smoothly."
+        ]
+      },
+      {
+        "heading": "Lever rule",
+        "points": [
+          "Draw a horizontal tie line at the given temperature across the two-phase region.",
+          "Each phase amount is proportional to the arm of the tie line on the opposite side of the alloy composition.",
+          "Example: 60% Zn, ends at 34% and 100%: solid : liquid = (60 − 34) : (100 − 60) = 26 : 40 = 13 : 20.",
+          "State which phase each ratio refers to, and simplify the ratio."
+        ]
+      },
+      {
+        "heading": "Age hardening",
+        "points": [
+          "**Solution treat**: heat to dissolve the alloying element.",
+          "**Quench**: rapid cooling traps a supersaturated solid solution.",
+          "**Ageing**: fine precipitates form over time and block dislocations, raising hardness (e.g. aluminium–copper).",
+          "Copper–beryllium springs resist permanent set and creep."
+        ]
+      },
+      {
+        "heading": "Extraction and corrosion",
+        "points": [
+          "**Aluminium**: bauxite is refined to alumina at Aughinish, Co. Limerick, then electrolysed in molten cryolite.",
+          "**Electrolysis**: aluminium ions gain electrons at the cathode; oxygen discharges at carbon anodes giving CO₂.",
+          "**Recycling metal**: sort, remelt, cast, roll, form into new products, saving ore and energy.",
+          "**Sacrificial anode**: zinc connected to steel or bronze corrodes first. It is used up and must be inspected and replaced.",
+          "**Prevention**: galvanising, paint, stainless steel (chromium film), drainage and avoiding dissimilar metal contact.",
+          "**Bronze** resists seawater corrosion and wear, so suits propellers."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the tie line on the diagram and write both arm lengths before the ratio.",
+          "Label liquidus, solidus, eutectic point and temperature on constructed diagrams.",
+          "Sketch defects on a dot lattice and name each one.",
+          "Always give the reason: dislocations or precipitates impede movement."
+        ]
+      }
+    ],
+    "Welding": [
+      {
+        "heading": "Arc welding (MMA)",
+        "points": [
+          "**MMA**: a flux-coated consumable electrode strikes an arc to the work; the electrode melts into the joint as filler.",
+          "**Coating functions**: releases shielding gas, forms a protective slag, and helps stabilise the arc.",
+          "**Slag** shields hot metal from oxygen and slows cooling; chip it off between runs to avoid slag inclusions.",
+          "**Return clamp**: completes the current path from the work back to the power source.",
+          "**Multi-run welds**: fill thick joints in stages, and later runs reheat and refine earlier deposits."
+        ]
+      },
+      {
+        "heading": "Power supply",
+        "points": [
+          "**Transformer**: steps mains voltage down to a low voltage and high current for the arc.",
+          "**Bridge rectifier**: four diodes, alternate pairs conduct, giving pulsating DC.",
+          "**Capacitor**: smooths ripple by supplying charge between peaks.",
+          "Order of circuit: AC supply, transformer, rectifier, capacitor, DC output."
+        ]
+      },
+      {
+        "heading": "MIG and TIG",
+        "points": [
+          "**MIG**: continuous consumable wire acts as electrode and filler, inert gas (argon) shields the pool. Fast for long seams and car panels.",
+          "**TIG**: non-consumable tungsten electrode, argon shield, separate filler rod. Precise heat control gives clean joints on thin stainless steel and aluminium.",
+          "TIG suits thin material because it limits distortion and burn-through and avoids flux inclusions.",
+          "Label sketches: electrode, arc, gas nozzle and shield, molten pool, filler rod."
+        ]
+      },
+      {
+        "heading": "Gas welding",
+        "points": [
+          "**Equipment**: oxygen and acetylene cylinders, regulators with gauges, hoses, torch.",
+          "**Neutral flame**: balanced gases, sharp inner cone; used on steel.",
+          "**Oxidising flame**: excess oxygen; used on brass. **Carburising flame**: excess acetylene with a feather.",
+          "**Safety features**: flashback arrestors, colour-coded hoses, and different thread handedness on fittings.",
+          "**Dissolved acetylene** is held in solvent in a porous filling, avoiding unstable free compressed gas."
+        ]
+      },
+      {
+        "heading": "Other processes",
+        "points": [
+          "**Resistance spot welding**: electrodes squeeze overlapping sheets; current forms a fused nugget, e.g. car panels.",
+          "**Seam welding**: roller electrodes make overlapping spots for a leak-tight seam, e.g. tanks and radiators.",
+          "**Submerged arc**: wire fed under a granular flux blanket; suits long straight seams and heavy pipes.",
+          "**Friction welding**: a rotating rod against a fixed rod; friction heats the joint and axial force joins it without melting.",
+          "**Laser welding**: narrow heat-affected zone and fast automation. **Electroslag**: thick vertical sections in one pass."
+        ]
+      },
+      {
+        "heading": "Defects",
+        "points": [
+          "**Porosity**: gas cavities from moisture, oil or poor shielding. Prevent by cleaning, drying and good gas cover.",
+          "**Cracks**: restrained contraction on cooling tears the weld and concentrates stress.",
+          "**Slag inclusions**: slag trapped under a later pass.",
+          "**Incomplete fusion**: not enough heat to bond at the joint face. **Spatter** is mainly cosmetic.",
+          "X-ray radiography finds hidden porosity."
+        ]
+      },
+      {
+        "heading": "Safety",
+        "points": [
+          "**Hazards** of arc welding: electric shock, arc radiation, fumes, burns.",
+          "**Precautions**: dry area and insulated leads, rated shield or auto-darkening helmet, local fume extraction, gloves, screens.",
+          "**Spot welding** risks: trapped fingers and hot metal.",
+          "**Underwater welding**: conductive water raises shock and drowning risk."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Pair each hazard with a specific remedy and say why it works.",
+          "Choose a process and give two reasons linked to the material and thickness.",
+          "Draw clear labelled diagrams; marks go to each correctly labelled part.",
+          "State the function of each part, e.g. 'capacitor smooths the output'."
+        ]
+      }
+    ],
+    "Polymers": [
+      {
+        "heading": "Polymer types",
+        "points": [
+          "**Thermoplastic**: linear or branched chains; softens again on heating and can be remelted and recycled.",
+          "**Thermoset**: dense permanent cross-links; stays rigid, cannot be remelted. Good for kettle parts and sockets (urea formaldehyde).",
+          "**Elastomer**: coiled chains with sparse cross-links; stretches a lot and recovers.",
+          "**Linear v cross-linked**: cross-linked chains have bridges between strands so they cannot slide.",
+          "**Amorphous** regions are irregular; **crystalline** regions pack in order."
+        ]
+      },
+      {
+        "heading": "Polymer chemistry",
+        "points": [
+          "**Addition polymerisation**: unsaturated monomers such as ethene join as double bonds open; nothing is lost.",
+          "**Condensation polymerisation**: monomers join and release a small molecule such as water.",
+          "**Copolymer**: two or more monomers in one chain, e.g. ABS.",
+          "**Catalyst** speeds polymerisation; **inhibitor** slows it.",
+          "**Glass transition**: amorphous regions become rubbery as chains gain mobility."
+        ]
+      },
+      {
+        "heading": "Additives",
+        "points": [
+          "**Plasticiser**: increases flexibility by letting chains move.",
+          "**UV stabiliser**: slows sunlight and heat degradation, delaying fading and brittleness.",
+          "**Pigment** gives colour; **foaming agent** forms gas cells for a light, insulating product.",
+          "**Fibre reinforcement**: glass or carbon fibres add stiffness and strength; the resin matrix passes load to the fibres.",
+          "**Sandwich structures**: a honeycomb core keeps skins apart for stiffness with low mass."
+        ]
+      },
+      {
+        "heading": "Forming processes",
+        "points": [
+          "**Injection moulding**: screw melts granules and injects them into a split mould; cool and eject. Complex discrete shapes.",
+          "**Extrusion**: screw pushes melt through a die. Constant section like tube, hose, seals. Hollow tube uses a mandrel then cooling bath.",
+          "**Blow moulding**: air inflates a warm tube inside a split mould; bottles.",
+          "**Rotational moulding**: closed mould turns on two axes to coat the walls; large hollow items like barriers.",
+          "**Vacuum forming**: heated sheet pulled onto a former by atmospheric pressure when air is removed.",
+          "**Compression and transfer moulding**: thermoset charge cured under heat and pressure.",
+          "**Calendering**: rollers form continuous sheet. **3D printing**: builds sliced layers from a CAD model."
+        ]
+      },
+      {
+        "heading": "Coatings and selection",
+        "points": [
+          "**Dip coating**: heated metal goes into fluidised powder (air through a porous plate); powder fuses into a protective skin, e.g. baskets.",
+          "**Nylon**: wear resistant, low friction for gears and bearings. **Polycarbonate**: clear and impact resistant.",
+          "**Acrylic**: transmits light and can be tinted. **EPS**: crushable and insulating. **HDPE**: low water absorption, resists decay.",
+          "**Carbon composite**: high strength and stiffness at low weight."
+        ]
+      },
+      {
+        "heading": "Sustainability",
+        "points": [
+          "**Bioplastic** (PLA) comes from renewable plant sugars; origin does not guarantee breakdown in soil.",
+          "**Recycling**: thermoplastics remelt; thermosets can be ground as filler.",
+          "**Marine harm**: animals ingest or are entangled by plastic, and fragments enter food chains.",
+          "**Upcycling**: turn waste into a higher-value product, e.g. PET bottles into fabric.",
+          "**Rapid prototyping**: test fit, get feedback and compare versions without tooling."
+        ]
+      },
+      {
+        "heading": "Safety",
+        "points": [
+          "**Strip heater**: never leave unattended, avoid touching the element, use heat-resistant gloves, switch off after use.",
+          "**3D printing**: extraction for particles; keep clear of hot and moving parts.",
+          "**Adhesives**: ventilation and eye protection."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Match the process to the shape: constant section means extrusion, complex discrete shape means injection moulding.",
+          "Draw labelled diagrams: hopper, screw, die, mould, former, air direction.",
+          "Link structure to property, e.g. cross-links stop chains sliding so thermosets cannot soften.",
+          "For material choices give a property and the reason it fits the product."
+        ]
+      }
+    ],
+    "Machining & Metrology": [
+      {
+        "heading": "Cutting tools",
+        "points": [
+          "**Rake angle** directs chip flow; **clearance angle** stops the flank rubbing the machined surface.",
+          "**Carbide inserts**: tungsten carbide grains in a cobalt binder, pressed and sintered. They stay hard when hot and tips are indexed or replaced quickly.",
+          "**Forming**: the surface copies the tool profile. **Generating**: the surface comes from the tool path, e.g. taper turning.",
+          "**Built-up edge**: work material welds to the tool tip under pressure and friction, changing its geometry.",
+          "**Chips**: ductile metals give continuous curls; brittle cast iron gives short discontinuous chips.",
+          "**Machinability** falls with high hardness and work hardening."
+        ]
+      },
+      {
+        "heading": "Lathe and milling",
+        "points": [
+          "**Lathe operations**: facing (flat end), parallel turning (cylinder), drilling, knurling (raised grip pattern), taper turning.",
+          "**Three-jaw chuck** centres round stock; **four-jaw** has independent jaws for square or offset work.",
+          "**Milling cutters**: slot drill for keyways, dovetail cutter for tapered slides, T-slot cutter for undercuts.",
+          "**Countersink**: cone for countersunk heads. **Counterbore**: flat-bottomed recess. **Reamer**: finishes an existing hole to size.",
+          "**Tapping a blind hole**: drill deeper than the thread and use a bottoming tap near the end."
+        ]
+      },
+      {
+        "heading": "Grinding",
+        "points": [
+          "**Surface grinding**: wheel over work on a reciprocating table, producing flat fine finishes.",
+          "**Cylindrical grinding**: work between centres gives accurate diameter and smooth finish.",
+          "**Loading**: chips clog the wheel gaps. **Glazing**: grain tips flatten and rub instead of cut.",
+          "**Dressing** removes dull grains and clogged material to expose a fresh cutting face.",
+          "**Hazards**: flying particles, wheel burst, entanglement. Use guards, eye protection, secure mounting, a stop switch."
+        ]
+      },
+      {
+        "heading": "CNC and CAM",
+        "points": [
+          "**CNC milling** is subtractive: a programmed cutter removes material from stock.",
+          "**G-code** is the programmed moves; a **stepper motor** turns in pulse-counted steps; a **leadscrew** converts rotation to carriage travel.",
+          "**Simulation**: preview the program to find collisions before cutting.",
+          "**CAD** defines the shape; **CAM** produces the machine path.",
+          "**Advantages**: accuracy, repeatability, fast batches. **Disadvantages**: high cost and programming time.",
+          "**Safety**: enclosure, door interlock, emergency stop, axis travel limits, collision checks."
+        ]
+      },
+      {
+        "heading": "Measurement",
+        "points": [
+          "**Plug gauge**: GO end must enter the bore, NO-GO must not; checks both limits. A **gap gauge** checks shafts.",
+          "**Feeler gauge** measures narrow gaps with calibrated leaves.",
+          "**Errors**: zero error shifts all readings; dirt on faces adds thickness; parallax.",
+          "**Laser measurement** in CNC gives fast feedback on drift.",
+          "**Instruments**: micrometer for thickness, calipers for diameters, protractor for angles, V-block for round stock."
+        ]
+      },
+      {
+        "heading": "Limits and fits",
+        "points": [
+          "**Nominal size**: the stated reference size, e.g. Ø50.00 ± 0.50 has nominal 50.00 mm.",
+          "**Upper limit**: greatest acceptable size. **Lower limit**: smallest. **Tolerance** = upper − lower.",
+          "**Clearance fit**: shaft smaller than bore, parts move. **Interference fit**: shaft larger than bore, held by contact pressure.",
+          "Draw clearance with a visible gap, and interference with overlapping outlines."
+        ]
+      },
+      {
+        "heading": "Fluids and safety",
+        "points": [
+          "**Cutting fluid** cools and lubricates. Prevent rancidity with filtration and the right concentration. Wear eye protection and clean spills.",
+          "**Lubricant seals** retain the oil film and keep abrasive debris out.",
+          "**Guarding**: chuck guard against jaws and chips, interlocked guards, bandsaw blade covers and automatic stop.",
+          "Secure a machine vice to a drill table through its lugs and slots.",
+          "Balance rotating wheels to avoid vibration."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a cause and a reason for each safety feature.",
+          "Sketch tool geometry with rake and clearance clearly marked.",
+          "Quote nominal, upper and lower limits exactly as in the drawing.",
+          "For CNC advantages, include both accuracy and the cost trade-off."
+        ]
+      }
+    ],
+    "Mechanisms": [
+      {
+        "heading": "Gears and belts",
+        "points": [
+          "**Spur gears** have straight teeth on parallel shafts. **Helical gears** have angled teeth: quieter and share load better.",
+          "**Bevel gears**: conical gears that change drive direction between intersecting shafts, usually 90°.",
+          "**Idler gear**: reverses nothing overall in ratio but makes driver and output turn the same way.",
+          "**Compound train**: gears fixed on one shaft multiply ratios for a big reduction in small space.",
+          "**Toothed belt** v chain: quieter, no lubrication, no slip so keeps timing.",
+          "**Stepped pulleys**: small driver and large driven gives low speed; reverse for high speed."
+        ]
+      },
+      {
+        "heading": "Worm and rack",
+        "points": [
+          "**Worm drive**: a worm turns a wheel on a perpendicular shaft; single-start gives one tooth per turn.",
+          "Worm gives a large reduction, high torque, fine adjustment and is self-locking, e.g. guitar tuner, net tensioner.",
+          "**Rack and pinion**: rotation becomes linear motion, e.g. steering and forklift lifts.",
+          "**Steering**: column, pinion, rack, tie rods, steering arms."
+        ]
+      },
+      {
+        "heading": "Linkages and motion",
+        "points": [
+          "**Reciprocation**: straight-line back and forth, e.g. piston. **Oscillation**: swinging about a pivot, e.g. pendulum.",
+          "**Crank and connecting rod** turns rotation into reciprocation, e.g. can crusher.",
+          "**Scissor mechanism**: pulling pivots together raises the platform; used in hydraulic beds and lifts.",
+          "**Toggle clamp**: links go just past centre against a stop, giving high force and resistance to reopening.",
+          "**Ratchet and pawl**: a sprung pawl rides over sloped teeth and blocks reverse rotation, e.g. winch.",
+          "**Universal joint**: cross between two yokes transmits torque across an angle.",
+          "**Lever**: pivots about a **fulcrum**; distances to effort and load set the turning effect.",
+          "**Leadscrew**: a captive nut cannot turn, so each screw turn moves it one lead."
+        ]
+      },
+      {
+        "heading": "Actuators and electrics",
+        "points": [
+          "**Solenoid**: energised coil pulls an iron plunger; spring returns it. Used in latches.",
+          "**Relay**: small coil current pulls an armature to switch a separate high-current circuit; a spring resets it.",
+          "**DPDT switch** reverses a DC motor by swapping polarity.",
+          "**LDR**: resistance falls as light increases. **Capacitor** stores energy as charge on plates across a dielectric.",
+          "**Thermostat**: feedback that switches heating around a set point, saving cost.",
+          "**Servo** sets a shaft angle, e.g. a camera tilt. **Limit switch** gives a reference position and prevents overtravel.",
+          "**Battery** discharging: chemical energy to electrical energy."
+        ]
+      },
+      {
+        "heading": "Design and safety",
+        "points": [
+          "**Adjustable height**: nested tubes with holes and a locking pin.",
+          "**Folding designs**: hinges with positive locking pins in both positions; saves storage but extended parts may strike obstacles.",
+          "**Safety harness**: adjustable multi-point nylon straps and a single quick-release steel buckle.",
+          "**Roller bearings** carry high radial loads with low friction.",
+          "**Three-wheeled vehicle**: two front wheels give a wide track for stability and braking."
+        ]
+      },
+      {
+        "heading": "Hydraulics and drives",
+        "points": [
+          "**Hydraulic ram**: pumped fluid extends it; releasing fluid through a valve lowers it smoothly.",
+          "**Single-acting air ram**: air extends, spring returns.",
+          "**Independent wheel drive**: a separate motor channel per wheel.",
+          "**Dividing head** indexes a workpiece at accurate angles.",
+          "**Solar panels**: photovoltaic gives electricity; thermal collectors heat water."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Sketches must show the input, the driven part and every pivot, guide or lock.",
+          "Say how motion is converted: rotation to linear, direction change, speed change.",
+          "Explain why the mechanism suits the task, e.g. 'self-locking so the load cannot back-drive'.",
+          "Label ratios clearly: small driver to large driven gives slower output with more torque."
+        ]
+      }
+    ],
+    "Energy, Electronics & Robotics": [
+      {
+        "heading": "Robotics",
+        "points": [
+          "**Industrial robots** repeat precise movements: spot welding, spray painting, component placement, handling.",
+          "**Degrees of freedom**: number of independent movements. **Working envelope**: volume the tool can reach.",
+          "**Stepper motor**: turns in fixed steps; pulse count sets travel and pulse rate sets speed.",
+          "**Feedback sensors** report real position so the controller corrects error (closed loop).",
+          "**Machine vision**: cameras and image analysis. **SLAM**: robot maps surroundings and locates itself.",
+          "**Actuation**: electric servo drives or hydraulic actuators."
+        ]
+      },
+      {
+        "heading": "Uses of robots",
+        "points": [
+          "**Benefits**: repeatability, high throughput, no fatigue, removal of people from hazards.",
+          "**Hazardous work**: hot, contaminated or dangerous tasks supervised remotely.",
+          "**Inspection robots**: pipes, hulls, bridges and turbine blades without human access.",
+          "**Medical**: surgeon-controlled arms, exoskeletons to help recovery, telepresence robots.",
+          "**Warehouse robots**: auto-charge at docks and are monitored remotely."
+        ]
+      },
+      {
+        "heading": "Solar and energy",
+        "points": [
+          "**Photovoltaic cell**: light energy to electrical energy.",
+          "**Solar light**: panel charges a battery (electrical to chemical); at night the battery powers the LED.",
+          "**LDR** resistance rises in dim light, switching the lamp on at dusk.",
+          "**Solar drawbacks**: output varies with daylight so storage is needed. Benefits: quiet, no fuel.",
+          "**EV charging**: panels give DC; an inverter can supply AC; the charger regulates DC to the battery.",
+          "**LED** lighting: low power and long life. **PIR sensors** switch lights for occupancy."
+        ]
+      },
+      {
+        "heading": "Wireless charging",
+        "points": [
+          "**Qi charging**: changing flux from the pad coil induces AC in the device coil; rectified to DC.",
+          "**Benefit**: less connector wear. **Drawback**: misalignment wastes energy."
+        ]
+      },
+      {
+        "heading": "Components",
+        "points": [
+          "**Transformer** steps mains AC down. **Capacitor** smooths rectified voltage.",
+          "**555 timer**: a variable resistor and capacitor set the time interval.",
+          "**Thermistor divider** senses temperature; a **relay** lets a low-voltage circuit switch a motor circuit.",
+          "**IC**: many components on one chip, saving space and connections. Silicon is the usual semiconductor.",
+          "**PCB**: insulating board with conducting tracks; marked positions reduce errors."
+        ]
+      },
+      {
+        "heading": "Circuit symbols",
+        "points": [
+          "**Battery**: long and short parallel lines; the long line is positive.",
+          "**Switch**: terminals with an angled movable contact. **LED**: diode with two arrows pointing outwards.",
+          "**Resistor**: rectangle that limits current. **Bulb**: circle with a cross.",
+          "**Resistor bands**: brown, black, orange = 10 × 1000 = 10 kΩ. **LED**: longer lead is the anode.",
+          "**Crocodile clips** make quick temporary connections without soldering."
+        ]
+      },
+      {
+        "heading": "Soldering",
+        "points": [
+          "Disconnect power, use eye protection, fume extraction and an iron stand.",
+          "Clean pad and lead, heat both together, apply solder to the joint, remove solder then iron, let cool undisturbed.",
+          "A good joint is a neat shiny fillet with no bridges. A heat sink protects delicate parts."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the energy conversion in the form 'X energy to Y energy'.",
+          "Give two distinct advantages when two are asked, and link them to the application.",
+          "Identify components by function: sense, process, output.",
+          "For solar answers, mention both a benefit and the night/daylight limitation."
+        ]
+      }
+    ],
+    "Pneumatics": [
+      {
+        "heading": "Cylinders",
+        "points": [
+          "**Single-acting cylinder**: air drives the piston one way and an internal spring returns it when air is vented.",
+          "**Double-acting cylinder**: air is applied alternately to opposite faces while the other side exhausts, so both strokes are powered.",
+          "**Parts**: piston (converts pressure to force), piston rod (transfers motion), return spring, air ports.",
+          "**Uses**: single-acting for a greenhouse window or box stamp; double-acting for a clamp."
+        ]
+      },
+      {
+        "heading": "Valves",
+        "points": [
+          "**3/2 valve**: three ports, two positions; connects the outlet to supply (1 to 2) or exhaust (2 to 3).",
+          "**Shuttle valve**: either of two inlets feeds the outlet while the other is blocked; pneumatic OR control.",
+          "**Non-return valve**: lets air flow one way only; reverse pressure closes it on its seat.",
+          "**Flow regulator / throttle valve**: adjustable restriction that controls actuator speed. A one-way version gives free flow in reverse."
+        ]
+      },
+      {
+        "heading": "Circuits",
+        "points": [
+          "Single-acting circuit: valve pressed connects air to the cylinder; released vents it and the spring returns.",
+          "Double-acting with two 3/2 valves: one connects supply to one end while the other vents the opposite end; reverse both to retract.",
+          "Always trace the path with port numbers for each state."
+        ]
+      },
+      {
+        "heading": "Compressors and use",
+        "points": [
+          "**Compressor**: supplies compressed air for spray guns, tyre inflation, cylinders and pneumatic tools.",
+          "**Advantages**: strong, fast strokes, simple controls, low maintenance, suited to repeating sequences like vehicle assembly.",
+          "Pneumatics avoids oil leaks, useful near patients or food."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the component exactly: single-acting spring-return, double-acting, 3/2 valve, shuttle valve.",
+          "Describe both the powered stroke and how the return happens.",
+          "Use port numbers when tracing circuits.",
+          "Give a sensible application and say why it fits."
+        ]
+      }
+    ],
+    "Metallurgy & Material Selection": [
+      {
+        "heading": "Blast furnace",
+        "points": [
+          "**Charge**: iron ore (iron), coke (fuel and reducing gas), limestone (flux).",
+          "**Hot blast** enters through **tuyeres** near the base; coke burns to give heat, and carbon monoxide reduces the ore.",
+          "**Hearth**: molten iron collects below, lighter slag floats above, each with its own tap hole.",
+          "**Product**: pig iron, carbon-rich iron that is refined later.",
+          "Sketch: charging bells and hopper, lined shaft, top gas outlet, tuyeres, hearth, slag and iron outlets."
+        ]
+      },
+      {
+        "heading": "Steelmaking",
+        "points": [
+          "**Basic oxygen furnace**: tilting lined vessel; a water-cooled lance blows oxygen onto molten pig iron to burn off excess carbon. Produces steel.",
+          "**Electric arc furnace**: graphite electrodes arc to scrap; lime is added, slag floats, steel is tapped through a spout.",
+          "**Cupola**: vertical furnace remelting pig iron and scrap with coke to make cast iron.",
+          "Tilt the vessel to pour steel into a ladle, leaving slag behind."
+        ]
+      },
+      {
+        "heading": "Classifying metals",
+        "points": [
+          "**Ferrous**: iron-based: steel, cast iron, stainless steel.",
+          "**Non-ferrous**: aluminium, copper, zinc, brass, bronze.",
+          "**Alloy**: a metal combined with one or more other elements to improve properties.",
+          "**Brass**: copper and zinc. **Bronze**: copper and tin. **Soft solder**: tin and lead.",
+          "**Cast iron**: iron with a lot of carbon, high enough to make it brittle but castable."
+        ]
+      },
+      {
+        "heading": "Corrosion protection",
+        "points": [
+          "**Galvanising**: zinc coating acts as a barrier and corrodes first at scratches.",
+          "**Tinplate**: thin steel sheet coated with tin, used for cans.",
+          "**Paint** and **plastic dip coating** keep out water and oxygen.",
+          "**Bright mild steel**: cold-finished low-carbon steel with smooth surface and accurate size."
+        ]
+      },
+      {
+        "heading": "Material selection",
+        "points": [
+          "**High-speed steel** for twist drills: stays hard when heated by cutting.",
+          "**Cast iron** for burners: heat resistant and easily cast.",
+          "**Aluminium alloy** for frames and rims: stiff and light. **Tubular steel**: strong with less mass than solid bar.",
+          "**Rubber** gives grip and flexibility; **vinyl** wipes clean; **nylon** resists wear; **leather** is durable.",
+          "Give each part its own property, e.g. 'steel bucket resists abrasion in soil'."
+        ]
+      },
+      {
+        "heading": "Joints and mechanisms",
+        "points": [
+          "**Temporary joints**: nuts and bolts can be dismantled without damage.",
+          "**Chain and sprockets** (bicycle), **belt and pulleys** (washing machine), **rack and pinion** (sliding gate or drill feed).",
+          "**Bevel gears** change drive direction 90°; **worm and wheel** gives fine adjustment (guitar tuner)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the furnace by its distinguishing feature: tall shaft, electrodes, or oxygen lance.",
+          "Include slag floating above metal in every furnace sketch.",
+          "State ferrous or non-ferrous with the reason: is iron the base metal?",
+          "For material choices give one property per material."
+        ]
+      }
+    ],
+    "Heat Treatment & Material Properties": [
+      {
+        "heading": "Mechanical properties",
+        "points": [
+          "**Hardness**: resistance to indentation, wear and scratching. **Toughness**: energy absorbed before breaking.",
+          "**Brittleness**: fractures with little permanent deformation, e.g. glass.",
+          "**Elasticity**: recovers shape after unloading, e.g. a spring. **Ductility**: stretches permanently without breaking, e.g. wire drawing.",
+          "**Malleability**: compresses permanently into sheet without cracking, e.g. rolling.",
+          "**Tensile strength** = maximum tensile load ÷ original area. **Compressive strength**: resistance to crushing.",
+          "**Conductivity**: ability to carry heat or current. **Melting point**: temperature of change from solid to liquid."
+        ]
+      },
+      {
+        "heading": "Heat treatments",
+        "points": [
+          "**Annealing**: heat then cool very slowly in the furnace, giving soft, ductile, machinable steel.",
+          "**Normalising**: heat above the upper critical temperature, cool in still air, refining grain and removing stress.",
+          "**Hardening**: heat to the hardening range then quench for hard martensite.",
+          "**Tempering**: reheat hardened steel below the critical range (e.g. 250°C) to reduce brittleness.",
+          "**Quenching**: rapid cooling; **carbon content**: % of mass that is carbon, more carbon gives more hardness."
+        ]
+      },
+      {
+        "heading": "Case hardening",
+        "points": [
+          "**Purpose**: hard wear-resistant surface with tough shock-absorbing core, e.g. gears.",
+          "**Carburising**: heat low-carbon steel in a carbon-rich medium at about 950°C so carbon diffuses into the surface.",
+          "Reheat to about 850°C and quench to harden the case."
+        ]
+      },
+      {
+        "heading": "Working metal",
+        "points": [
+          "**Work hardening**: cold working raises hardness and strength but lowers ductility, because dislocations block slip.",
+          "**Reversing it**: recrystallisation annealing.",
+          "**Hot rolling**: large reductions at lower force but scale and poorer accuracy. **Cold rolling**: smooth accurate finish but higher force and work hardening."
+        ]
+      },
+      {
+        "heading": "Material choices",
+        "points": [
+          "**High-carbon steel**: files, screwdriver tips and chisels, hardened and tempered.",
+          "**High-speed steel**: twist drills, stays hard when hot.",
+          "Hardening plus tempering gives wear resistance without chipping.",
+          "Struck end of a chisel stays tough and softer than the cutting edge."
+        ]
+      },
+      {
+        "heading": "Safety",
+        "points": [
+          "Wear **heat-resistant gloves**, goggles and a **face shield**; use tongs.",
+          "Quenching causes steam and hot splashes; keep bystanders away.",
+          "Oil quench: ventilate fumes and keep ignition sources away.",
+          "Grinder: impact-rated goggles with a face shield."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define each property with a short example.",
+          "Distinguish treatments by cooling rate: furnace, air, quench.",
+          "Give two protections for safety questions and what each guards against.",
+          "Mention both the hard case and tough core for case hardening."
+        ]
+      }
+    ],
+    "Welding & Soldering": [
+      {
+        "heading": "Gas welding",
+        "points": [
+          "**Gases**: oxygen and acetylene, each with its own torch valve (separate flow controls).",
+          "**Neutral flame**: equal gases, rounded distinct inner cone, no feather.",
+          "**Oxidising flame**: excess oxygen, short pointed inner cone.",
+          "**Carburising flame**: excess acetylene, feather around the cone; also called reducing.",
+          "**Regulator** reduces cylinder pressure to steady working pressure; the **gauge** shows pressure at its connection.",
+          "**Flashback arrestor** stops flame travelling back along the supply toward the cylinder."
+        ]
+      },
+      {
+        "heading": "Arc welding (MMA)",
+        "points": [
+          "**Manual arc** uses a consumable flux-coated electrode; **gas welding** uses a flame and separate filler.",
+          "**Electrode** supplies filler, the **arc** supplies heat, the **mask** protects eyes and face.",
+          "**Flux coating** forms a shield that limits oxidation.",
+          "**Return clamp** connects the work to the power source, completing the circuit.",
+          "**Insulated holder** grips the electrode and prevents shock.",
+          "Arc for heavy steel gates; gas for thin tubular work."
+        ]
+      },
+      {
+        "heading": "Welding protection",
+        "points": [
+          "**Mask / goggles** with filters protect against radiation and sparks.",
+          "**Leather gloves and apron** guard against spatter and heat.",
+          "**Fume extractor** and **curtain** protect the breathing zone and bystanders.",
+          "Before welding: inspect leads and hoses, secure cylinders, check protective gear."
+        ]
+      },
+      {
+        "heading": "Soft soldering",
+        "points": [
+          "**Soft solder**: traditionally tin and lead, low melting point.",
+          "**Flux** removes oxide and prevents more forming so solder wets the metal.",
+          "**Mechanically clean** surfaces first, by abrasion. **Tinning**: pre-coat surfaces with solder.",
+          "**Sweated joint**: solder flows between close mating faces by capillary action. Copper pipe uses capillary sleeves.",
+          "**Electronics**: electric iron with flux-cored rosin solder, a non-corrosive flux.",
+          "**Safety**: goggles, keep the iron in its stand, remove combustibles."
+        ]
+      },
+      {
+        "heading": "Fasteners",
+        "points": [
+          "**Locknut** resists loosening from vibration. **Spring washer** keeps pressure under a nut. **Wing nut** is hand-tightened.",
+          "**Set screw** with an internal hex drive sits in a counterbore with no projecting head.",
+          "**Thread dies** cut external threads; **M5** means metric thread 5 mm, **Ø5** means plain 5 mm hole.",
+          "**Pop rivets** join thin sheet from one side with no welding heat.",
+          "**Adhesives** join unlike materials and spread stress; ventilate and wear gloves."
+        ]
+      },
+      {
+        "heading": "Jigs and joints",
+        "points": [
+          "**Jigs, G-clamps and welding magnets** hold parts at fixed angle and spacing.",
+          "**Temporary joints** (bolts) allow servicing; **permanent joints** (welding, soldering, adhesive, rivets) do not.",
+          "Acrylic: solvent or adhesive bond. Light aluminium sheet: pop riveting."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Identify flames by cone shape and gas excess.",
+          "Say why each piece of protective equipment is worn.",
+          "For soldering always mention clean surfaces and flux.",
+          "Match joint to material and whether it must come apart."
+        ]
+      }
+    ],
+    "CNC & Centre Lathe": [
+      {
+        "heading": "Lathe parts",
+        "points": [
+          "**Three-jaw chuck**: self-centring, for round stock. **Four-jaw chuck**: independent jaws for square, irregular or off-centre work.",
+          "**Tool post**: holds the cutting tool; a four-way post indexes in quarter turns.",
+          "**Tailstock**: sliding barrel on the axis that holds a drill chuck or a centre to support long work.",
+          "**Fixed steady**: three adjustable fingers support a long slender shaft. **Faceplate**: slotted plate for bolting irregular work.",
+          "**Chuck key** tightens jaws. **Emergency stop** halts motion. **Swarf** is the chips cut off.",
+          "Cast iron beds damp vibration and slide smoothly."
+        ]
+      },
+      {
+        "heading": "Operations",
+        "points": [
+          "**Facing**: flat end perpendicular to the axis. **Parallel turning**: constant diameter, tool moves along the axis.",
+          "**Drilling** (with a centre drill first), **parting off** (narrow tool fed radially to separate work), **knurling**.",
+          "**Knurling**: patterned rollers press ridges into rotating stock, displacing metal for grip (diamond or straight).",
+          "**Centre drill**: makes a short pilot hole and cone to stop a longer drill wandering. **Pilot hole** guides a larger drill."
+        ]
+      },
+      {
+        "heading": "Cutting terms",
+        "points": [
+          "**Spindle speed**: revolutions per minute. **Cutting speed**: surface speed of work past the tool.",
+          "**Feed**: tool advance per revolution. **Depth of cut**: radial thickness removed; diameter drops by twice this.",
+          "**Rake angle**: slope of the chip face, directing chip flow and lowering force.",
+          "**Clearance angle**: relief under the flank so it does not rub the cut surface.",
+          "**Coolant** removes heat, lubricates and reduces tool wear."
+        ]
+      },
+      {
+        "heading": "CNC",
+        "points": [
+          "**CNC**: computer numerical control; a stored program of coordinates drives the machine. Examples: CNC lathe, CNC mill, laser cutter.",
+          "**CAD**: computer-aided design. **CAM**: computer-aided manufacture, turning geometry into machine instructions.",
+          "**G-codes** specify motion modes in the **part program**; **simulation** previews the tool path.",
+          "**Stepper motor** moves in increments for each pulse.",
+          "**X-axis** on a CNC lathe: perpendicular to the spindle, setting diameter.",
+          "**Benefits**: repeatable batches, quick, less labour and operator exposure, easy edits.",
+          "**Laser cutting**: intricate outlines, consistent repeats, quick design changes."
+        ]
+      },
+      {
+        "heading": "Safety",
+        "points": [
+          "Wear eye protection and close-fitting clothing; never remove swarf by hand.",
+          "**Interlocked guard** stops the machine when open; keep the CNC enclosure closed; use emergency stop.",
+          "Use low spindle speed for eccentric work in a four-jaw chuck or faceplate, and counterbalance it.",
+          "Lock the swivel before taper turning. Never leave a laser cutter unattended because material may ignite."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name parts by function: grips, holds the tool, supports the end.",
+          "Distinguish speed (rpm) from feed (advance per revolution).",
+          "Give two benefits of CNC with reasons, such as repeatability and speed.",
+          "For PPE state what each item guards against."
+        ]
+      }
+    ],
+    "Practical Exam": [
+      {
+        "heading": "Format and planning",
+        "points": [
+          "**Practical**: make several parts from clear polycarbonate, brass and aluminium, combine them with prepared parts, and assemble a working mechanism.",
+          "Read the brief to see what is **made on the day** and what arrives **prepared**; both are assessed in the assembly.",
+          "Plan the order of work from the drawings: mark out, cut, drill, file, tap, then assemble and test.",
+          "Every part is checked against the drawing, so work to the dimensions given."
+        ]
+      },
+      {
+        "heading": "Marking out and profiles",
+        "points": [
+          "Set out from a **datum** edge, and measure all features from the same square end.",
+          "Locate **hole centres** first; they control alignment and movement more than the outline does.",
+          "Check radii (R10 corners, R12 heads), chamfers, slots and arcs against the drawing.",
+          "Matching parts such as **left and right** pairs must be identical; compare them back to back.",
+          "Chained dimensions add up, e.g. 7 + 32 + 7 = 46 mm, so confirm the overall length."
+        ]
+      },
+      {
+        "heading": "Holes, slots, threads",
+        "points": [
+          "**Slot width** = twice the end radius, so R6 ends give a 12 mm slot.",
+          "**Ø** is a plain hole; **M5** or **M8** means a tapped metric thread. Don't mix them up.",
+          "**Clearance hole**: lets the screw pass. **Tapped hole**: holds it. **Countersink**: seats a flush head.",
+          "Tap holes in polycarbonate carefully; only some parts need threads."
+        ]
+      },
+      {
+        "heading": "Turned components",
+        "points": [
+          "Check diameters, shoulder lengths, chamfer (1 × 45°) and end threads against the drawing.",
+          "Steps must be **concentric**, or the part wobbles when it turns.",
+          "**Knurl** gives grip on knobs. Pairs of turned parts must match in length and thread."
+        ]
+      },
+      {
+        "heading": "Assembly and function",
+        "points": [
+          "Assemble to match the exploded and sectional views, with paired parts aligned.",
+          "Moving parts must **pivot freely without binding**: a screw retains links without locking them.",
+          "Test full travel, e.g. a knob moving a bolt between two positions.",
+          "Remove burrs, check edges, and apply rust preventive only to finished mild steel parts."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks are split between parts accuracy, assembly, finish and function; function carries about half the assembly marks.",
+          "A neat part that does not work still loses marks, so test movement.",
+          "Check the four groups of marks for each part: layout, holes and slots, length, contour.",
+          "Keep edges smooth and surfaces free of scratches."
+        ]
+      }
+    ],
+    "Q2 – Special Topic": [
+      {
+        "heading": "How the topic works",
+        "points": [
+          "**Special topic**: a different technology theme is set each year; past ones include hydrogen, container shipping, extended reality, AI, hybrid vehicles and semiconductors.",
+          "Questions mix short definitions, diagrams, and discussion of costs, safety, environment and ethics.",
+          "Know the working principle, advantages, drawbacks and impacts of the set topic."
+        ]
+      },
+      {
+        "heading": "Semiconductors",
+        "points": [
+          "**Conductor** (copper) carries current easily; **insulator** (PVC) resists it; **semiconductor** (silicon) has controllable conductivity.",
+          "**Doping**: phosphorus gives extra electrons (n-type); boron creates holes (p-type).",
+          "**Diode**: conducts mainly one way. **Transistor**: a control signal switches or amplifies another current.",
+          "**NPN transistor**: thin p-type base between n-type emitter and collector; small base current controls larger collector current.",
+          "**Advantages**: many functions on a tiny chip and no moving contacts to wear.",
+          "**Environment**: mining precious metals costs energy and land; e-waste is hard to separate, so recycle it."
+        ]
+      },
+      {
+        "heading": "Hydrogen",
+        "points": [
+          "**H₂**: colourless, odourless, very light, highly flammable.",
+          "**Fuel cell**: hydrogen splits into protons and electrons at the anode; protons cross the membrane, electrons go round the load, and at the cathode they join oxygen to make water.",
+          "**Advantages**: only water at point of use; stores surplus renewable electricity.",
+          "**Steam methane reforming**: methane and steam give hydrogen and CO; a shift reaction makes more hydrogen and CO₂. It uses fossil gas and heat.",
+          "**Green hydrogen**: from electrolysis with clean electricity; limited by cost and intermittent power.",
+          "**Storage and safety**: low density needs compression; leaks are not detectable by smell, so use detectors and ventilation."
+        ]
+      },
+      {
+        "heading": "Container shipping",
+        "points": [
+          "**Why use it**: large loads cut cost per unit and standard boxes transfer easily to road and rail.",
+          "**TEU**: twenty-foot equivalent unit; a 40-foot box is 2 TEU.",
+          "**Ship classes**: feeders (regional), Panamax (fits old Panama locks), ULCVs (largest, between hubs).",
+          "**Stability**: wide beam and low centre of gravity; weight at G and buoyancy form a restoring couple.",
+          "**Propulsion**: slow two-stroke diesel drives a large propeller directly. **Rudder** deflects wake to steer.",
+          "**Environment**: oil spills harm seabirds; exhaust gives CO₂ and nitrogen oxides; treat ballast water to stop invasive species."
+        ]
+      },
+      {
+        "heading": "Extended reality",
+        "points": [
+          "**XR**: technologies that replace or augment the real scene. **VR**: tracked headset replaces the view. **AR**: adds information to a real view. **MR**: virtual objects anchored to and interacting with real surroundings.",
+          "**Advantages**: safe rehearsal, testing virtual prototypes, engaging teaching.",
+          "**Uses**: car design, surgery practice, virtual property tours, gaming.",
+          "**Risks**: privacy from room scans and gaze tracking, isolation, cost of headsets, computers and content."
+        ]
+      },
+      {
+        "heading": "AI",
+        "points": [
+          "**AI**: machines performing tasks needing perception or decisions. **Machine learning** learns patterns from data; **deep learning** uses many neural layers.",
+          "**Narrow AI** does one task; **general AI** would transfer across tasks.",
+          "**Reactive** uses present input; **limited memory** uses recent data; theory-of-mind and self-aware systems are not yet achieved.",
+          "**Smart factory uses**: predict failures, forecast demand, camera defect detection. Less downtime and scrap, but worker tracking raises privacy concerns."
+        ]
+      },
+      {
+        "heading": "Hybrid vehicles",
+        "points": [
+          "**Hybrid**: combustion engine plus battery-fed electric motor.",
+          "**Mild**: motor assists but cannot drive alone. **Full**: motor can drive alone. **Plug-in**: larger battery charged from the mains.",
+          "**Parallel hybrid**: both engine and motor drive the wheels mechanically.",
+          "**Regenerative braking**: motor acts as generator, charging the battery from kinetic energy.",
+          "**Pros**: quieter, less fuel in urban stop-start, less brake wear. **Cons**: higher purchase cost, battery impact, specialist servicing."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give two distinct points when two advantages or risks are asked.",
+          "Cover the dimensions: economic, environmental, safety, ethical.",
+          "Define the key term first, then give an example.",
+          "Label flow diagrams such as fuel-cell paths and power paths."
+        ]
+      }
+    ]
+  }
+}

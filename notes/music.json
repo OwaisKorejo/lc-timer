@@ -1,0 +1,65 @@
+{
+  "subject": "Music",
+  "sections": {
+    "Composing – To a Given Dance Rhythm or Metre": [
+      {
+        "heading": "The task",
+        "points": [
+          "You are given an opening (a few bars) and must complete a 16-bar melody in a named dance. Recent papers set a gavotte (2025), a waltz (2024) and a gigue (2023).",
+          "You also choose a suitable instrument and add performance directions.",
+          "Read the question carefully: the dance type decides the metre, rhythm and character."
+        ]
+      },
+      {
+        "heading": "Dance features",
+        "points": [
+          "**Waltz**: triple time (3/4), strong first beat, moderate tempo, graceful flowing line.",
+          "**Gigue**: lively and fast, usually compound time (6/8 or 12/8) with a skipping, dotted feel.",
+          "**Gavotte**: moderate duple or common time, starting on the third beat of the bar with a two-crotchet upbeat.",
+          "Know the time signature of other dances too, such as minuet (3/4), polka (2/4), jig (6/8) and reel (4/4)."
+        ]
+      },
+      {
+        "heading": "Melodic shape",
+        "points": [
+          "Develop the opening idea using **sequence** (repeating at a different pitch) and **repetition**.",
+          "Build phrases of equal length, such as four 4-bar phrases, with a balanced question-and-answer feel.",
+          "Aim for a clear high point, mostly stepwise movement and a few controlled leaps."
+        ]
+      },
+      {
+        "heading": "Rhythm",
+        "points": [
+          "Keep the characteristic dance rhythm consistent throughout.",
+          "Make sure every bar adds up correctly to the time signature.",
+          "Add small variations, but do not drift away from the dance character."
+        ]
+      },
+      {
+        "heading": "Cadences and key",
+        "points": [
+          "End with a clear **cadence**, usually perfect (V–I) in the home key.",
+          "Place a weaker cadence, such as an imperfect cadence on V, at the halfway point.",
+          "Stay mainly in the key of the opening; a brief move to the dominant or relative key is fine."
+        ]
+      },
+      {
+        "heading": "Presentation",
+        "points": [
+          "Choose an instrument and keep every note within its range.",
+          "Mark **tempo**, **dynamics**, **phrasing** and articulation (slurs, staccato) clearly.",
+          "Write neatly with correct stem direction and accidentals, and check the key signature."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "The marking scheme rewards rhythmic consistency, a coherent melodic shape and writing that suits the chosen instrument, not one prescribed tune.",
+          "Retain the dance rhythm, develop the opening idea and finish with a clear cadence.",
+          "Always complete all 16 bars and include phrasing and dynamics.",
+          "Check the range of your instrument before finalising."
+        ]
+      }
+    ]
+  }
+}

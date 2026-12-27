@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { practiceQuestions } from "./practice.mjs";
 
 const read = (name) =>
@@ -10,6 +10,7 @@ const inserts = JSON.parse(
 );
 const catalogue = {};
 mkdirSync("public/practice", { recursive: true });
+mkdirSync("public/notes", { recursive: true });
 
 // The finder and section lists shouldn't download the full question bank.
 for (const [subject, raw] of Map.groupBy(bank, (q) => q.subject)) {
@@ -26,9 +27,19 @@ for (const [subject, raw] of Map.groupBy(bank, (q) => q.subject)) {
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/-$/, "");
   writeFileSync(`public/practice/${file}.json`, JSON.stringify(rows));
+  const notes = existsSync(`notes/${file}.json`)
+    ? JSON.parse(readFileSync(`notes/${file}.json`, "utf8")).sections
+    : {};
+  const noted = [...sections.keys()].filter((name) => notes[name]?.length);
+  if (noted.length)
+    writeFileSync(
+      `public/notes/${file}.json`,
+      JSON.stringify(Object.fromEntries(noted.map((n) => [n, notes[n]]))),
+    );
   catalogue[subject] = {
     file,
     count: rows.length,
+    notes: noted,
     sections: Array.from(sections, ([name, { count, tags }]) => ({
       name,
       count,

@@ -1,0 +1,2020 @@
+{
+  "subject": "Physics",
+  "sections": {
+    "Force, Mass & Momentum": [
+      {
+        "heading": "Newton's laws",
+        "points": [
+          "**First law**: a body stays at rest or moves at constant velocity unless acted on by a resultant external force.",
+          "**Second law**: the rate of change of momentum is proportional to the resultant force and in its direction. For constant mass, F = ma.",
+          "**Third law**: if A exerts a force on B, B exerts an equal and opposite force on A. The two forces act on different bodies.",
+          "Derivation: F ∝ Δp/Δt = m(v − u)/t = ma. The newton is defined so the constant of proportionality is 1."
+        ]
+      },
+      {
+        "heading": "Definitions",
+        "points": [
+          "**Newton**: the force that gives a 1 kg mass an acceleration of 1 m s⁻².",
+          "**Momentum**: mass × velocity, p = mv. Unit: kg m s⁻¹. It is a vector, so it points along the velocity.",
+          "**Inertia**: the reluctance of a body to change its motion. More mass means more inertia, for example an unbelted passenger keeps moving forward in a crash.",
+          "**Hooke's law**: within the limit of proportionality, the restoring force of a spring is proportional to its extension and opposite to it, F = −kx."
+        ]
+      },
+      {
+        "heading": "Conservation of momentum",
+        "points": [
+          "**Principle**: the total momentum of a system is unchanged if no net external force acts on it.",
+          "Choose a positive direction first. Velocities in the opposite direction are negative.",
+          "Equation: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂. If the bodies stick together: m₁u₁ + m₂u₂ = (m₁ + m₂)v.",
+          "Rockets and gas jets work by this: expel gas one way and the craft gains equal momentum the other way. To slow a craft, expel gas forward."
+        ]
+      },
+      {
+        "heading": "Impulse",
+        "points": [
+          "**Impulse**: force × contact time, Ft = mv − mu, the change in momentum.",
+          "Example: a ball of mass 45 g struck by 5300 N for 0.54 ms leaves at 5300 × 0.00054 ÷ 0.045 ≈ 64 m s⁻¹.",
+          "A longer contact time lowers the average force for the same momentum change. Moving the hands with a caught ball, airbags and crumple zones all use this.",
+          "A ball rebounding at the same speed changes velocity by twice its speed, so take care with signs."
+        ]
+      },
+      {
+        "heading": "Mass and weight",
+        "points": [
+          "**Mass**: the amount of matter in a body, in kg. It is the same on Earth and the Moon.",
+          "**Weight**: the gravitational force on a body, in newtons. W = mg, so it changes with local g.",
+          "Example: a 120 kg astronaut weighs 120 × 1.6 = 192 N on the Moon (g = 1.6 m s⁻²) but more on Earth, where g = 9.8 m s⁻²."
+        ]
+      },
+      {
+        "heading": "Forces in problems",
+        "points": [
+          "Resultant force is the vector sum. Equal opposing forces give zero resultant, so zero acceleration and constant velocity.",
+          "Free-body diagrams: a book sliding right has weight down, normal reaction up and friction left. At terminal speed, drag up equals weight down.",
+          "On a slope, the weight component down the slope is mg sin θ. Friction opposes the relative motion of the surfaces.",
+          "Work done by a constant stopping force equals the kinetic energy lost: F × s = ½mv²."
+        ]
+      },
+      {
+        "heading": "Verifying the laws",
+        "points": [
+          "To verify conservation of momentum, use trolleys with light gates or ticker-tape to measure velocities before and after a collision.",
+          "Measure each mass with a balance. Compare total momentum before and after.",
+          "Compensate for friction by tilting the runway slightly so a trolley moves at constant speed when pushed."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "State laws in words, with the key phrases: resultant external force, rate of change of momentum, equal and opposite.",
+          "When asked to derive F = ma, show F ∝ Δp/Δt and mass constant, then m(v − u)/t.",
+          "In momentum problems, state the positive direction and show each momentum with its sign.",
+          "Keep units on every line. Separate mass (kg) from weight (N)."
+        ]
+      }
+    ],
+    "Pressure, Gravity & Moments": [
+      {
+        "heading": "Density and pressure",
+        "points": [
+          "**Density**: mass per unit volume, ρ = m/V. Unit: kg m⁻³.",
+          "**Pressure**: force per unit area, p = F/A. Unit: pascal (Pa), equal to N m⁻². Use the area in contact, so a brick lying on its largest face exerts least pressure.",
+          "Pressure due to a liquid: p = ρgh. Total pressure at depth = ρgh + atmospheric pressure, e.g. 1025 × 9.8 × 30 + 101 000 ≈ 402 000 Pa.",
+          "Atmospheric pressure is measured by a barometer. Demonstration: an inverted card on a full glass of water stays in place because air pressure holds it up."
+        ]
+      },
+      {
+        "heading": "Boyle's law",
+        "points": [
+          "**Boyle's law**: for a fixed mass of gas at constant temperature, pV is constant, so pressure is inversely proportional to volume.",
+          "Use p₁V₁ = p₂V₂, with pressure in the same unit on both sides. Example: a bubble that triples in volume rising to the surface started at three times surface pressure.",
+          "Graphs: p against V is a curve (hyperbola). p against 1/V is a straight line through the origin.",
+          "Experiment: trap air in a tube, change the pressure with a pump, and read pressure from a gauge and volume from the scale. Wait for temperature to settle between readings."
+        ]
+      },
+      {
+        "heading": "Archimedes and flotation",
+        "points": [
+          "**Archimedes' principle**: a body wholly or partly immersed in a fluid experiences an upthrust equal to the weight of fluid it displaces.",
+          "**Law of flotation**: a floating body displaces its own weight of fluid. Upthrust equals weight, so the resultant force is zero.",
+          "Demonstration: weigh a solid on a spring balance, then suspend it in a full overflow can. The weight of the water collected equals the drop in reading.",
+          "A **hydrometer** measures the density of a liquid. It floats higher in a denser liquid. Upthrust of a balloon = weight of air displaced, ρVg."
+        ]
+      },
+      {
+        "heading": "Gravitation",
+        "points": [
+          "**Newton's law of gravitation**: the force between two point masses is proportional to the product of the masses and inversely proportional to the square of the distance between them.",
+          "F = Gm₁m₂/d², where G = 6.67 × 10⁻¹¹ N m² kg⁻². Measure d between centres.",
+          "Surface gravity g = GM/R². Moon g ≈ 1.6 to 1.7 m s⁻², Earth 9.8 m s⁻². Weight changes with g but mass does not.",
+          "Doubling the distance makes the force one quarter. Use distance from the centre of the planet, not height above the surface."
+        ]
+      },
+      {
+        "heading": "Moments",
+        "points": [
+          "**Moment of a force**: force × perpendicular distance from the pivot to the line of action. Unit: N m.",
+          "**Principle of moments**: for a body in equilibrium, the sum of clockwise moments equals the sum of anticlockwise moments about any point.",
+          "Weight of a uniform rod acts at its midpoint. Example: a 330 N rod of length 1.2 m gives 330 × 0.6 about its end.",
+          "A longer spanner gives more moment for the same force. A low centre of gravity gives a restoring moment when a toy is tilted."
+        ]
+      },
+      {
+        "heading": "Equilibrium",
+        "points": [
+          "**Conditions for equilibrium**: the vector sum of forces is zero, and the sum of moments about any point is zero.",
+          "**Centre of gravity**: the point where the whole weight of a body appears to act.",
+          "A body in equilibrium can still rotate at constant angular velocity, because there is no angular acceleration.",
+          "Experiment: balance a metre stick on a pivot with masses and test the principle of moments. Include the stick's own weight at its centre."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Pick the pivot where an unknown force acts, so its moment is zero. Include the weight of the beam itself.",
+          "State laws in full, with conditions: fixed mass and constant temperature for Boyle.",
+          "Convert units first: cm to m, g to kg, kPa to Pa. Add atmospheric pressure for absolute pressure.",
+          "Force diagrams for floating or hanging objects: equal arrows up and down."
+        ]
+      }
+    ],
+    "Simple Harmonic Motion": [
+      {
+        "heading": "Definition",
+        "points": [
+          "**Simple harmonic motion**: motion where the acceleration is proportional to the displacement from a fixed point and always directed towards that point.",
+          "Equation: a = −ω²s. The minus sign shows acceleration is opposite to displacement.",
+          "Examples: a pendulum with small angles, a mass on a spring, a vibrating tuning fork.",
+          "Acceleration is greatest at the ends of the motion, where speed is zero. Speed is greatest at equilibrium, where acceleration is zero."
+        ]
+      },
+      {
+        "heading": "Key quantities",
+        "points": [
+          "**Period** T: time for one full oscillation. Unit: second.",
+          "**Frequency** f = 1/T. Unit: hertz.",
+          "**Amplitude**: the maximum displacement from equilibrium.",
+          "ω = 2πf = 2π/T. Comparing with a = −ω²s lets you read off the period, e.g. a = −π²s gives T = 2 s. Maximum acceleration = ω² × amplitude."
+        ]
+      },
+      {
+        "heading": "Mass on a spring",
+        "points": [
+          "**Hooke's law**: within the limit of proportionality, the restoring force is proportional to the extension and opposite to it, F = −ks.",
+          "At equilibrium the spring force balances the weight: ke = mg. Find the extension e, then the loaded length = natural length + e.",
+          "Measured from equilibrium, ma = −ks, so a = −(k/m)s. This is SHM with ω² = k/m.",
+          "Period T = 2π√(m/k). Example: 150 g on 25 N/m gives T ≈ 0.49 s."
+        ]
+      },
+      {
+        "heading": "Pendulum",
+        "points": [
+          "T = 2π√(l/g). For small angles the period depends on length and g, not on mass or amplitude.",
+          "A pendulum is only approximately SHM, for small swings where sin θ ≈ θ. The restoring force is a component of the weight.",
+          "A pendulum with period 2 s on Earth has length about 0.99 m.",
+          "Speed is greatest at the lowest point. A longer pendulum or smaller g gives a longer period."
+        ]
+      },
+      {
+        "heading": "Pendulum experiment",
+        "points": [
+          "Measure T for several lengths. Plot T² against l to get a straight line through the origin with slope 4π²/g, so g = 4π²/slope.",
+          "Measure length from the suspension point to the centre of the bob.",
+          "Time 20 oscillations and divide to reduce error. Start from an angle under about 10° and time from the centre of the swing.",
+          "Use a small dense bob and a firm clamp."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "State both parts of the SHM definition: proportional to displacement and directed towards the fixed point, and write a = −ω²s.",
+          "Use ω² = k/m or compare with a = −ω²s to get the period. Check the acceleration direction is towards equilibrium.",
+          "For springs, measure displacement from equilibrium and convert mass to kg and length to m.",
+          "Describe how to reduce error: more swings, repeat and average."
+        ]
+      }
+    ],
+    "Temperature & Thermometers": [
+      {
+        "heading": "Heat and temperature",
+        "points": [
+          "**Temperature**: a measure of how hot or cold a body is. It decides the direction of heat flow. SI unit: kelvin (K).",
+          "**Heat**: energy transferred because of a temperature difference. SI unit: joule (J). It flows from hot to cold until thermal equilibrium.",
+          "Heat is transferred by conduction, convection and radiation.",
+          "Conversion: T/K = θ/°C + 273.15 (273 is usually accepted). Both scales have equal-sized steps, so a rise of 80 °C is a rise of 80 K."
+        ]
+      },
+      {
+        "heading": "Thermometric properties",
+        "points": [
+          "**Thermometric property**: a property that varies measurably and reproducibly with temperature.",
+          "Liquid-in-glass (mercury or alcohol): length of the liquid column, from thermal expansion along a narrow tube.",
+          "Resistance thermometer or thermistor: electrical resistance. A thermistor's resistance changes greatly with temperature.",
+          "**Thermocouple**: two dissimilar metals joined, with a measuring junction and a reference junction. The emf depends on the temperature difference."
+        ]
+      },
+      {
+        "heading": "Fixed points and scales",
+        "points": [
+          "Celsius fixed points: melting ice at 0 °C and boiling water at 100 °C, at standard atmospheric pressure.",
+          "Water boils at about 373 K. Absolute zero is 0 K, about −273 °C.",
+          "**Emf**: the energy supplied per unit charge by a source, in volts. A thermocouple's emf is read across its open terminals."
+        ]
+      },
+      {
+        "heading": "Calibration",
+        "points": [
+          "Place the thermometer and a standard thermometer in the same stirred water bath over a heater.",
+          "Record paired readings at several steady temperatures, then plot a calibration curve of the property against temperature.",
+          "Thermocouple: with a linear assumption, θ = 100 × emf ÷ emf at 100 °C. For a thermistor, read the temperature from the curve.",
+          "A standard thermometer is needed because thermometers using different properties can disagree away from the fixed points."
+        ]
+      },
+      {
+        "heading": "Choosing a thermometer",
+        "points": [
+          "**Thermocouple** advantages over mercury: wide range, small size, quick response, and it can give an electrical reading.",
+          "Mercury and alcohol thermometers are simple and cheap, but the range is limited and they respond slowly.",
+          "Good thermometer: sensitive, reproducible readings, fast response, and close to linear."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always name the thermometric property: column length, resistance or emf.",
+          "Define heat as energy in joules and temperature as hotness in kelvin. Do not say temperature is energy.",
+          "Describe calibration with a standard thermometer in a stirred bath, with several readings and a graph.",
+          "Convert to kelvin for gas-law questions and show the 273 added."
+        ]
+      }
+    ],
+    "Work, Energy & Power": [
+      {
+        "heading": "Work",
+        "points": [
+          "**Work**: force × distance moved in the direction of the force, W = Fs. Unit: joule (J).",
+          "1 joule is the work done when a force of 1 N moves its point of application 1 m in the direction of the force.",
+          "If the force is at an angle θ to the motion, W = Fs cos θ.",
+          "Example: pulling a sleigh 150 m with 20 N along the path does 3000 J. Lifting a load does work equal to weight × height."
+        ]
+      },
+      {
+        "heading": "Energy and conservation",
+        "points": [
+          "**Kinetic energy**: energy of motion, ½mv². **Potential energy**: energy of position or state, gravitational mgh.",
+          "**Conservation of energy**: energy cannot be created or destroyed, only changed from one form to another. Total energy of an isolated system is constant.",
+          "Falling object or roller coaster with no friction: mgh lost equals ½mv² gained, so v = √(2gh). A ball thrown up at 15 m s⁻¹ reaches h = v²/2g.",
+          "Crash or drag: kinetic energy becomes heat, sound and deformation. Work done against friction equals the kinetic energy lost."
+        ]
+      },
+      {
+        "heading": "Power and efficiency",
+        "points": [
+          "**Power**: rate of doing work, P = W/t. Unit: watt (W), equal to J s⁻¹.",
+          "Example: a crane lifting 7000 N through 4 m in 20 s has power 1400 W. Energy = Pt, with time in seconds.",
+          "P = Fv for a force moving at constant speed. Electrical power: P = VI = I²R.",
+          "**Efficiency**: useful output ÷ input × 100%. Solar panel output = intensity × area × efficiency."
+        ]
+      },
+      {
+        "heading": "Energy sources",
+        "points": [
+          "**Renewable source**: replenished by nature on a human timescale, e.g. sunlight, wind, moving water, geothermal heat, biomass.",
+          "Drawbacks: wind and solar are intermittent, so storage is needed, e.g. pumped storage using a reservoir. Falling water gives mgh per kg.",
+          "Hydro power from a reservoir = mass per second × g × height.",
+          "Reduce home energy use with attic insulation, double glazing and LED lamps."
+        ]
+      },
+      {
+        "heading": "Energy units and measuring",
+        "points": [
+          "A joulemeter measures energy in joules. A newton balance measures force.",
+          "1 kWh = 3.6 × 10⁶ J. 1 eV = 1.6 × 10⁻¹⁹ J.",
+          "An electron accelerated through 4 kV gains 4 keV = 6.4 × 10⁻¹⁶ J, then ½mv² gives its speed.",
+          "To find your power on stairs: measure mass, vertical height and time. P = mgh/t."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write the formula, substitute with units, then answer. Convert minutes to seconds and grams to kg.",
+          "In energy questions, name the energy form at each position and state any assumption, such as no air resistance.",
+          "Use the energy method for speed from height: v = √(2gh) with g = 9.8 m s⁻².",
+          "State the law of conservation of energy in full, with 'isolated system' or 'cannot be created or destroyed'."
+        ]
+      }
+    ],
+    "Magnets & Magnetic Fields": [
+      {
+        "heading": "Magnetic fields",
+        "points": [
+          "**Magnetic field**: a region where a magnetic pole, or a moving charge or current, experiences a force.",
+          "Field lines leave the north pole and enter the south pole outside the magnet. Closer lines mean a stronger field, and the tangent gives the field direction.",
+          "Like poles repel and unlike poles attract. Iron is a magnetic metal.",
+          "A freely turning magnet or compass points north because the Earth's magnetic field turns it into line with the field."
+        ]
+      },
+      {
+        "heading": "Mapping fields",
+        "points": [
+          "Plotting a bar magnet's field: outline the magnet on paper and mark the compass needle's ends. Move the compass so its tail sits at the previous tip, repeat, then join the points.",
+          "Near a straight wire the field is concentric circles. Place compasses around a vertical wire through card, switch on a low current and mark the needle directions.",
+          "Current out of the page gives anticlockwise circles. Use the right-hand grip rule: thumb along the current, fingers curl in the field direction.",
+          "A solenoid has a field like a bar magnet: parallel lines inside, returning outside from north to south. An iron core strengthens it."
+        ]
+      },
+      {
+        "heading": "Force on a current-carrying wire",
+        "points": [
+          "A current in a magnetic field feels a force perpendicular to both field and current. Use Fleming's left-hand rule for the direction.",
+          "F = BIl for a wire perpendicular to the field. The force depends on B, I and the length in the field, and is zero if the wire is parallel to B.",
+          "**Tesla**: the flux density that exerts a force of 1 N on a 1 m wire carrying 1 A at right angles to the field.",
+          "Demonstration: hang a flexible wire or foil strip between magnet poles on a low-voltage supply with a switch and limiting resistor. It deflects, and reversing the current reverses the force."
+        ]
+      },
+      {
+        "heading": "Moving charges",
+        "points": [
+          "Force on a charge q moving at speed v perpendicular to B: F = Bqv. Derive from F = BIl with I = q/t and l = vt.",
+          "The force is perpendicular to the velocity, so it changes direction but not speed. It causes circular motion.",
+          "Magnetic force provides the centripetal force: Bqv = mv²/r, so r = mv/(Bq).",
+          "Neutral particles such as neutrinos are not deflected."
+        ]
+      },
+      {
+        "heading": "Applications",
+        "points": [
+          "**Electric motor**: opposite forces on opposite sides of a coil make a turning couple. The commutator and brushes keep the coil turning in one direction.",
+          "**Moving-coil loudspeaker**: signal current in a coil in a magnet's field moves a cone to make sound. A galvanometer has a coil, magnet and restoring spring.",
+          "**Ampere**: the steady current that, in two long parallel wires 1 m apart in vacuum, gives a force of 2 × 10⁻⁷ N per metre.",
+          "Electromagnet: a coil on soft iron that can be switched on and off, as in relays."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Practise sketching fields: bar magnet, straight wire (with dot or cross), solenoid and Earth. Add arrows, and keep lines closer at the poles.",
+          "Name the rule and what each finger or thumb shows. Current is conventional, from + to −.",
+          "Use F = BIl or F = Bqv, with B in tesla and lengths in metres. Convert mT to T.",
+          "For demonstrations, mention a low-voltage, current-limited circuit and show that reversing the current reverses the effect."
+        ]
+      }
+    ],
+    "Resistance": [
+      {
+        "heading": "Resistance and Ohm's law",
+        "points": [
+          "**Resistance**: the potential difference across a component divided by the current through it, R = V/I. Unit: ohm (Ω).",
+          "**Ohm's law**: the current through a conductor is proportional to the potential difference across it, if the temperature stays constant.",
+          "A V–I graph for an ohmic conductor is a straight line through the origin.",
+          "Metal resistance rises with temperature because increased lattice vibrations scatter the conducting electrons more."
+        ]
+      },
+      {
+        "heading": "Resistivity",
+        "points": [
+          "**Resistivity**: ρ = RA/L, the resistance of a conductor of unit length and unit cross-section. Unit: Ω m. It depends on the material and temperature, not on size.",
+          "R = ρL/A. Resistance is proportional to length and inversely proportional to cross-sectional area.",
+          "For a round wire A = πd²/4, so doubling the diameter (or radius) gives one quarter of the resistance.",
+          "Use radius in metres: a 0.2 mm radius gives A = π(0.0002)² = 1.26 × 10⁻⁷ m²."
+        ]
+      },
+      {
+        "heading": "Combining resistors",
+        "points": [
+          "Series: R = R₁ + R₂ + … The same current flows through all, and voltage drops add. Derive from V = V₁ + V₂ = I(R₁ + R₂).",
+          "Parallel: 1/R = 1/R₁ + 1/R₂ + … Derive from I = I₁ + I₂ with the same V. Two resistors: R = R₁R₂/(R₁ + R₂). Total is less than the smallest.",
+          "Reduce parallel parts first, then add series. Example: 5 Ω and 7 Ω in parallel give 2.92 Ω.",
+          "Removing a parallel branch raises total resistance and lowers the total current."
+        ]
+      },
+      {
+        "heading": "Non-ohmic devices and power",
+        "points": [
+          "**Filament lamp**: resistance rises as the filament heats, so the V–I graph curves.",
+          "**Thermistor (NTC)**: resistance falls as temperature rises, as more charge carriers are freed. **LDR**: resistance falls in light.",
+          "Heating power: P = VI = I²R = V²/R, and energy = I²Rt. Doubling the current quadruples the heating. A fuse melts when heating from excess current is too great.",
+          "A thermistor in a potential divider gives a voltage that changes with temperature."
+        ]
+      },
+      {
+        "heading": "Measuring resistance",
+        "points": [
+          "To verify Ohm's law, use a variable resistor to vary the current. Read an ammeter in series and a voltmeter in parallel, and plot V against I.",
+          "**Wheatstone bridge**: four resistors in a diamond with a galvanometer across the middle. It is balanced when the galvanometer reads zero, and then P/Q = R/S.",
+          "Metre bridge: at balance the unknown is found from the ratio of the two lengths of wire. An ohmmeter is faster but can be less accurate.",
+          "Measure resistivity: find R of a wire of known length, use a micrometer for diameter, then ρ = RA/L. Keep the current small to avoid heating."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Quote definitions in full, with the condition 'constant temperature' for Ohm's law and 'unit length and unit area' for resistivity.",
+          "Convert units: mm to m, and use radius, not diameter, in πr².",
+          "Show each step reducing a network. Draw circuits with ammeters in series and voltmeters in parallel.",
+          "For P against I² graphs, the slope is the resistance."
+        ]
+      }
+    ],
+    "The Atom, Nucleus & Radioactivity": [
+      {
+        "heading": "Atomic structure and scattering",
+        "points": [
+          "The atom has a tiny dense positive **nucleus** of protons and neutrons, with electrons around it in mostly empty space.",
+          "**Atomic number** Z: number of protons. **Mass number** A: protons plus neutrons. **Isotopes**: same number of protons but different numbers of neutrons.",
+          "Geiger–Marsden (Rutherford): alpha particles hit thin gold foil in a vacuum, and a zinc sulphide screen showed flashes. Most passed straight through, a few were deflected sharply, very few rebounded.",
+          "Conclusion: almost all the mass and all the positive charge are in a tiny nucleus. **Ionisation**: an atom gaining or losing electrons to become an ion."
+        ]
+      },
+      {
+        "heading": "Bohr model and spectra",
+        "points": [
+          "Electrons occupy discrete allowed energy levels. Absorbed energy excites an electron to a higher level.",
+          "When an electron drops from E₂ to E₁ it emits a photon: hf = E₂ − E₁, where h is Planck's constant and f the frequency.",
+          "Only certain level gaps exist, so a line emission spectrum shows only certain frequencies. Produce it by exciting a low-pressure gas in a discharge tube and splitting the light with a grating."
+        ]
+      },
+      {
+        "heading": "Radiation types",
+        "points": [
+          "**Alpha**: a helium nucleus (2 protons, 2 neutrons). Most ionising, stopped by paper, so external alpha is a low risk but dangerous if inside the body.",
+          "**Beta-minus**: a fast electron. Moderately ionising, stopped by a few millimetres of aluminium.",
+          "**Gamma**: a high-energy photon. Weakly ionising, most penetrating, reduced by thick lead or concrete.",
+          "In a magnetic field alpha and beta curve in opposite directions, gamma is undeflected. **Radioactivity**: spontaneous emission of radiation from unstable nuclei."
+        ]
+      },
+      {
+        "heading": "Nuclear equations",
+        "points": [
+          "Alpha decay: mass number falls by 4 and atomic number by 2, e.g. ²²⁴₈₈Ra → ²²⁰₈₆Rn + ⁴₂He.",
+          "Beta-minus decay: a neutron becomes a proton, atomic number rises by 1, mass number is unchanged. An antineutrino is also emitted, e.g. ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + antineutrino.",
+          "Check that mass numbers and atomic numbers balance on both sides. Neutron capture changes only the mass number.",
+          "Energy released = Δm c², where Δm is the mass lost. Convert joules to MeV by dividing by 1.6 × 10⁻¹³."
+        ]
+      },
+      {
+        "heading": "Half-life and activity",
+        "points": [
+          "**Half-life**: the time for half the undecayed nuclei in a sample to decay.",
+          "**Activity** A = λN, the number of decays per second. **Becquerel**: one decay per second. T½ = ln 2/λ ≈ 0.693/λ.",
+          "Decay is random: the chance per second of each nucleus decaying is the same. Count half-lives: after 3 half-lives, one eighth remains.",
+          "Radiocarbon dating: living things take in carbon-14, which then decays. A sample with one quarter of the ratio is two half-lives old."
+        ]
+      },
+      {
+        "heading": "Detecting and safety",
+        "points": [
+          "**Geiger–Müller tube**: radiation ionises the gas and the applied voltage gives a current pulse that is counted.",
+          "A zinc sulphide screen flashes at alpha impacts. A reverse-biased semiconductor junction detects radiation through electron–hole pairs.",
+          "Always measure and subtract the background count.",
+          "Safety: use a safe distance, short exposure time and shielding, and store sources in lead-lined containers."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define half-life with 'nuclei' and 'undecayed', and define becquerel as one decay per second.",
+          "Balance both mass number and atomic number in every equation, and name the daughter nucleus.",
+          "For Rutherford, give apparatus, observation and conclusion in turn.",
+          "For activity, use half-life in seconds to find λ, then A = λN."
+        ]
+      }
+    ],
+    "The Electron": [
+      {
+        "heading": "Electron properties",
+        "points": [
+          "An electron has negative charge of 1.60 × 10⁻¹⁹ C and mass about 9.11 × 10⁻³¹ kg. Both are asked for almost every year.",
+          "**Millikan's oil-drop experiment**: showed charge comes in whole-number multiples of one elementary charge, the electron's charge.",
+          "A stationary oil drop has an upward electric force equal to its downward weight mg.",
+          "Electrons from nuclear decay are called beta (β⁻) particles."
+        ]
+      },
+      {
+        "heading": "Thermionic emission and the cathode ray tube",
+        "points": [
+          "**Thermionic emission**: release of electrons from a heated metal surface, because some gain enough energy to escape.",
+          "In a cathode ray tube a hot cathode emits electrons and a positive anode accelerates them towards a fluorescent screen.",
+          "Sketch in order: heater, cathode, anode, deflection plates, fluorescent screen, all inside an evacuated tube.",
+          "The tube is evacuated so gas molecules do not scatter the beam.",
+          "The beam is deflected by an electric or magnetic field at right angles to it. The screen glows where it hits.",
+          "Application: the cathode ray oscilloscope, which displays voltage against time."
+        ]
+      },
+      {
+        "heading": "Photons and the photoelectric effect",
+        "points": [
+          "A **photon** is a discrete packet of electromagnetic energy, E = hf. Combine with c = fλ to get E = hc/λ.",
+          "**Photoelectric effect**: emission of electrons from a metal surface when radiation of high enough frequency falls on it.",
+          "Einstein: hf = Φ + ½mv². Φ is the work function, the minimum energy to free an electron, and ½mv² is the maximum kinetic energy.",
+          "Higher frequency gives faster electrons. Greater intensity at fixed frequency gives more electrons per second, not faster ones.",
+          "Below the threshold frequency no electrons escape, however bright the light.",
+          "Demonstration: UV on clean zinc on a negatively charged electroscope makes the leaf fall."
+        ]
+      },
+      {
+        "heading": "Photocell and electroscope",
+        "points": [
+          "A photocell is an evacuated transparent tube with a photosensitive cathode facing a collecting anode.",
+          "The vacuum lets emitted electrons reach the anode without gas collisions.",
+          "Number of electrons per second = current ÷ electron charge, as saturation current collects every emitted electron.",
+          "On a negative electroscope the leaf and stem hold excess electrons and repel each other, so the leaf rises."
+        ]
+      },
+      {
+        "heading": "X-rays",
+        "points": [
+          "X-rays are short-wavelength, high-frequency electromagnetic radiation with large energy per photon.",
+          "In an X-ray tube a hot cathode filament emits electrons by thermionic emission. A large p.d. accelerates them to a metal target on the anode.",
+          "Rapid slowing of electrons at the target gives X-rays. Most energy heats the target, so use tungsten and a coolant.",
+          "The shortest wavelength has the greatest photon energy, taking all the electron's energy: eV = hc/λmin.",
+          "Lead shielding reduces exposure to X-rays."
+        ]
+      },
+      {
+        "heading": "Calculations",
+        "points": [
+          "Accelerated electron: eV = ½mv², so v = √(2eV/m) (classical approximation).",
+          "Photon energy: E = hf with h = 6.63 × 10⁻³⁴ J s.",
+          "Convert eV to joules by multiplying by 1.60 × 10⁻¹⁹.",
+          "Maximum kinetic energy = photon energy − work function."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Say one photon releases one electron, and the photon energy must be at least the work function.",
+          "Never say brighter light gives faster electrons.",
+          "Contrast the two emissions: heat supplies the escape energy in thermionic emission, light in photoelectric emission.",
+          "Name both properties with units: charge in coulombs, mass in kilograms."
+        ]
+      }
+    ],
+    "Particle Physics": [
+      {
+        "heading": "Particle classes",
+        "points": [
+          "**Leptons**: fundamental particles that do not feel the strong force, such as electrons and neutrinos. There are three neutrino flavours: electron, muon and tau.",
+          "**Quarks**: fundamental particles that make up hadrons. Up has charge +2e/3 and down has −e/3.",
+          "**Hadrons**: particles made of quarks that feel the strong force. A **baryon** has three quarks, so a proton is uud and a neutron is udd.",
+          "A **meson** is a quark and an antiquark, for example a pion or a kaon."
+        ]
+      },
+      {
+        "heading": "Antimatter",
+        "points": [
+          "**Antiparticle**: same rest mass as its partner but opposite charge. A positron is +e and an antiproton is −e.",
+          "**Antimatter**: matter made of antiparticles. An antiproton is two anti-up and one anti-down quark.",
+          "Dirac predicted antiparticles in 1928 from his relativistic theory of the electron.",
+          "Annihilation: e⁻ + e⁺ → γ + γ. A particle and its antiparticle at rest give two photons with equal energy, so f = mc²/h each.",
+          "Pair production needs a photon with energy at least 2mc², where m is the rest mass of one particle."
+        ]
+      },
+      {
+        "heading": "Fundamental forces",
+        "points": [
+          "**Strong interaction**: binds nucleons in the nucleus, acts over very short range.",
+          "**Weak interaction**: causes beta decay, turning a down quark into an up quark.",
+          "**Electromagnetic interaction**: acts between charged particles.",
+          "**Gravity**: the weakest. Gravity and electromagnetism both follow an inverse-square law."
+        ]
+      },
+      {
+        "heading": "Accelerators and Cockcroft–Walton",
+        "points": [
+          "A particle of charge q accelerated through voltage V gains energy qV. A neutron cannot be accelerated this way because it is uncharged.",
+          "Cockcroft and Walton accelerated protons through a high voltage in an evacuated tube onto a lithium target.",
+          "Reaction: ¹₁H + ⁷₃Li → 2 ⁴₂He. Nucleon number and charge balance on both sides.",
+          "Alpha particles were detected as flashes on a scintillation screen viewed through a microscope.",
+          "Significance: the first artificial nuclear transmutation using accelerated particles, and it verified E = mc².",
+          "Circular accelerators take less space and reach higher energies because particles pass repeatedly through the accelerating regions."
+        ]
+      },
+      {
+        "heading": "Mass–energy",
+        "points": [
+          "Einstein: E = mc², with c = 3.00 × 10⁸ m s⁻¹.",
+          "Find the mass lost: reactant masses minus product masses. Convert u to kg using 1 u = 1.66 × 10⁻²⁷ kg.",
+          "Energy released = mass lost × c². Compare with the measured kinetic energy of the products to check agreement.",
+          "Free neutron decay: n → p + e⁻ + antineutrino. The mass lost gives the energy released."
+        ]
+      },
+      {
+        "heading": "Neutrinos and beta decay",
+        "points": [
+          "Neutrinos are hard to detect because they have no charge, tiny mass and interact only weakly, apart from gravity.",
+          "Pauli proposed the neutrino to account for energy and momentum missing in beta decay. β⁻ decay emits an antineutrino.",
+          "Positron decay: ¹⁸₉F → ¹⁸₈O + e⁺ + neutrino, as a proton becomes a neutron."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Balance mass number and charge in every nuclear equation, and name momentum and energy as also conserved.",
+          "Show mass defect in kg before multiplying by c².",
+          "Name a baryon as three quarks and a meson as quark plus antiquark.",
+          "Give a reason with each answer, such as neutral, so no electric force."
+        ]
+      }
+    ],
+    "Semiconductors": [
+      {
+        "heading": "Semiconductor basics",
+        "points": [
+          "A **semiconductor** has conductivity between that of a conductor and an insulator, e.g. silicon.",
+          "Heating pure silicon frees more charge carriers, so resistance falls.",
+          "Carriers are electrons and **holes**, vacancies that act like positive charge.",
+          "**Intrinsic conduction**: pure material, with equal numbers of electrons and holes. **Extrinsic conduction**: doped material, with a majority carrier type."
+        ]
+      },
+      {
+        "heading": "Doping",
+        "points": [
+          "**Doping**: adding a controlled trace of impurity to raise conductivity.",
+          "**n-type**: dope silicon with a pentavalent donor such as phosphorus. The fifth electron is free to conduct.",
+          "**p-type**: dope silicon with a trivalent acceptor such as boron. The missing bonding electron leaves a hole.",
+          "Both types are electrically neutral overall."
+        ]
+      },
+      {
+        "heading": "The p–n junction",
+        "points": [
+          "At the boundary electrons diffuse n to p and holes p to n, then recombine.",
+          "This leaves a **depletion region** with few mobile carriers, fixed negative ions on the p side and fixed positive ions on the n side.",
+          "The exposed ions set up a field, a potential barrier, that opposes further diffusion.",
+          "**Forward bias** (p to +): the depletion layer narrows and current flows. **Reverse bias**: it widens and only a tiny leakage current flows."
+        ]
+      },
+      {
+        "heading": "Diodes",
+        "points": [
+          "Forward I–V graph for silicon: almost no current up to about 0.6 V, then a steep rise. Put V horizontal and I vertical.",
+          "Always put a series resistor with a forward-biased diode or LED to limit current.",
+          "**Rectification**: converting AC to one-way, pulsating DC. A single diode in series gives half-wave rectification.",
+          "A bridge of four diodes gives full-wave rectification. Add a capacitor across the load to smooth it, as it supplies current between peaks.",
+          "**LED**: light-emitting diode. When forward biased, electrons recombine with holes and release photons.",
+          "A photodiode detects light, usually in reverse bias. An LED emits light."
+        ]
+      },
+      {
+        "heading": "Transistors and logic",
+        "points": [
+          "A **transistor** is a switch or amplifier. A small base current controls a larger collector current.",
+          "A bipolar transistor has three layers, n–p–n or p–n–p, with a thin base between the emitter and collector.",
+          "Inverter (NOT): emitter to ground, base through a resistor to the input, collector through a load resistor to the supply, output at the collector. 0 gives 1 and 1 gives 0.",
+          "A relay lets a small coil current switch a larger isolated load.",
+          "AND truth table: 00→0, 01→0, 10→0, 11→1."
+        ]
+      },
+      {
+        "heading": "Sensors",
+        "points": [
+          "**Thermistor**: its resistance changes strongly with temperature. An NTC type has high resistance when cold and falls steeply on heating.",
+          "Heating frees more electron–hole pairs, which explains the falling resistance. Use: electronic thermometer.",
+          "**LDR**: light-dependent resistor, whose resistance falls as light intensity rises."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give the donor or acceptor with its valence: phosphorus has one extra outer electron, boron one fewer.",
+          "For forward and reverse bias, state what happens to the depletion layer and to the current.",
+          "In depletion layer diagrams, mark fixed ions, not moving carriers.",
+          "Mention the series resistor whenever an LED or diode is forward biased."
+        ]
+      }
+    ],
+    "Electric Circuits": [
+      {
+        "heading": "Basic quantities and Ohm's law",
+        "points": [
+          "**Current**: rate of flow of charge, I = Q/t, in amperes.",
+          "**Potential difference**: energy transferred per unit charge, V = W/Q, in volts.",
+          "**Ohm's law**: at constant temperature, current is proportional to voltage, so V/I stays constant. Its graph is a straight line through the origin.",
+          "An ammeter goes in series and a voltmeter in parallel."
+        ]
+      },
+      {
+        "heading": "Series and parallel",
+        "points": [
+          "Series: same current, voltages add, and resistances add (R = R₁ + R₂).",
+          "Parallel: same voltage, currents add, and 1/R = 1/R₁ + 1/R₂. For two resistors, R = R₁R₂/(R₁ + R₂).",
+          "Derive the parallel rule: V/R = V/R₁ + V/R₂, since branch currents add and V is common.",
+          "Reduce parallel parts first, then find the total current, then work back to the branch currents.",
+          "Household appliances are in parallel so each gets the full 230 V and works independently."
+        ]
+      },
+      {
+        "heading": "Power and energy",
+        "points": [
+          "P = VI = I²R = V²/R, in watts. Joule heating: H = I²Rt.",
+          "Cost = power in kW × time in hours × price per kWh.",
+          "At fixed power I = P/V, so high-voltage transmission lowers current and I²R losses. A step-down transformer then reduces the voltage for homes.",
+          "Efficiency = useful power ÷ input power × 100."
+        ]
+      },
+      {
+        "heading": "Plug wiring and safety",
+        "points": [
+          "Modern plug: brown is live (and fused), blue is neutral, green and yellow is earth.",
+          "**Fuse**: excess current heats and melts its thin link, breaking the circuit. Choose the rating just above normal current, e.g. a 2300 W kettle at 230 V draws 10 A, so use 13 A.",
+          "**Earth wire**: gives fault current a low-resistance path to earth so the protective device disconnects the appliance.",
+          "**MCB** (miniature circuit breaker): trips on overcurrent and can be reset, unlike a fuse.",
+          "**RCD** (residual current device): disconnects when live and neutral currents differ by its rating, e.g. 30 mA, showing leakage. The test button simulates this.",
+          "**Bonding** joins conductive parts to each other. **Earthing** connects them to earth."
+        ]
+      },
+      {
+        "heading": "Mains charger and sensors",
+        "points": [
+          "A mains charger uses a transformer to change voltage, a diode to rectify and a capacitor to smooth the output.",
+          "A thermistor in a circuit: heating an NTC type lowers its resistance, so total resistance falls.",
+          "A rheostat varies current, e.g. the speed of a fan motor.",
+          "Copper is the usual cable conductor because its low resistivity limits heating."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a reason for each safety device: what it detects and how it disconnects.",
+          "Name the colours of all three plug wires and which one is fused.",
+          "Show the reduced parallel resistance, the total current and the branch calculations.",
+          "Keep units consistent: kWh needs kW and hours, joules need watts and seconds."
+        ]
+      }
+    ],
+    "Electromagnetic Induction": [
+      {
+        "heading": "Faraday's law",
+        "points": [
+          "**Electromagnetic induction**: a change in the magnetic flux linked with a circuit induces an emf.",
+          "**Faraday's law**: the magnitude of the induced emf is proportional to the rate of change of magnetic flux linkage.",
+          "Flux linkage is NΦ for N turns, so emf = N × (change in flux per turn) ÷ time. Flux Φ = BA, in weber.",
+          "A steady magnet at rest in a coil induces nothing, because there is no change."
+        ]
+      },
+      {
+        "heading": "Lenz's law and eddy currents",
+        "points": [
+          "**Lenz's law**: the induced current acts in a direction that opposes the change producing it. This follows from conservation of energy.",
+          "Combined: ε = −N × (change in flux per turn) ÷ time.",
+          "A magnet falls or swings more slowly over copper than over glass or plastic, because eddy currents in copper oppose the motion.",
+          "The lost mechanical energy becomes heat in the metal. Insulators cannot carry eddy currents."
+        ]
+      },
+      {
+        "heading": "Demonstrating Faraday's law",
+        "points": [
+          "Connect a coil to a sensitive centre-zero galvanometer and push a magnet in. The needle deflects.",
+          "Repeat faster, and the deflection is larger, since the same flux changes in less time.",
+          "Hold the magnet still and there is no deflection. Withdraw it and the deflection reverses.",
+          "Increase the emf by moving faster, using a stronger magnet or adding more turns."
+        ]
+      },
+      {
+        "heading": "Alternating current",
+        "points": [
+          "**AC**: current that periodically reverses direction, a sinusoid about zero. Steady DC is a horizontal line.",
+          "A generator turns a coil in a field, with slip rings and spring-loaded carbon brushes to link to the outside circuit.",
+          "**rms value**: square the voltages, average over a cycle and take the root. It gives the same heating as DC.",
+          "Vrms = Vpeak/√2. For example a 325 V peak gives about 230 V mains.",
+          "A coil carries less AC current than a resistor of equal resistance, because its self-induced back emf opposes changes in current."
+        ]
+      },
+      {
+        "heading": "Transformers",
+        "points": [
+          "Primary and secondary windings are on a common closed soft-iron core. A transformer works by mutual induction and needs AC, as steady DC gives constant flux and no secondary emf.",
+          "Vs/Vp = Ns/Np. More secondary turns step the voltage up and fewer step it down.",
+          "Loss causes: winding resistance (I²R) and eddy currents in the core. A laminated core and low-resistance windings improve efficiency.",
+          "The grid transmits at high voltage: at fixed power I = P/V, so a lower current means less I²R heating in the cables."
+        ]
+      },
+      {
+        "heading": "Induction coil and induction motor",
+        "points": [
+          "Nicholas Callan of Maynooth invented the induction coil.",
+          "An induction coil makes high-voltage pulses from interrupted low-voltage DC, using many secondary turns. Use: spark ignition coil.",
+          "An induction motor has no brushes or commutator, so less maintenance.",
+          "Demonstration: rotate a magnet above a pivoted aluminium disc, and the disc follows it through eddy currents."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write 'rate of change of flux linkage' in Faraday's law, not just 'change in flux'.",
+          "Write 'opposes the change' in Lenz's law.",
+          "Always say the faster motion changes the flux in less time.",
+          "Divide a peak voltage by √2 to get the rms value."
+        ]
+      }
+    ],
+    "Heat & Heat Transfer": [
+      {
+        "heading": "Heat and temperature",
+        "points": [
+          "**Heat**: energy transferred because of a temperature difference, measured in joules. **Temperature** describes hotness, in kelvin or °C.",
+          "**Specific heat capacity** c: energy needed to raise 1 kg of a substance by 1 K. Q = mcΔθ, with mass in kg.",
+          "**Heat capacity**: energy needed to raise a whole object by 1 K.",
+          "A **thermometric property** changes reproducibly with temperature, e.g. the resistance of platinum.",
+          "A temperature change in °C equals the change in kelvin. Add 273.15 to convert °C to K."
+        ]
+      },
+      {
+        "heading": "Latent heat and changes of state",
+        "points": [
+          "**Specific latent heat** L: energy to change 1 kg of a substance from one state to another at constant temperature. Q = mL.",
+          "Fusion is solid to liquid and vaporisation is liquid to gas. Condensation reverses vaporisation and gives out the latent heat.",
+          "On a heating curve the temperature is flat during melting or boiling, because the energy goes into the change of state.",
+          "Multi-stage problems: add up mcΔθ for each warming stage and mL for each change of state.",
+          "Mixing problems: heat lost by the hot body equals heat gained by the cold body. Include melting ice and the calorimeter."
+        ]
+      },
+      {
+        "heading": "Heat transfer",
+        "points": [
+          "**Conduction**: energy passed along by vibrating particles and free electrons. Metals are good conductors.",
+          "**Convection**: bulk movement of a fluid. Warmer, less dense fluid rises, so a boiler element sits near the bottom.",
+          "**Radiation**: electromagnetic waves, which need no medium and cross a vacuum. Black surfaces absorb well, silvered ones reflect.",
+          "Hollow or air-filled walls insulate well and are light, because trapped air conducts poorly."
+        ]
+      },
+      {
+        "heading": "Heat loss and U-value",
+        "points": [
+          "**U-value**: heat transfer rate per square metre per kelvin of temperature difference, in W m⁻² K⁻¹. Heat loss rate = U × area × temperature difference.",
+          "A lower U-value means less heat escapes. Add wall insulation or use double glazing to lower it.",
+          "In a flat-plate solar collector the plate is blackened to absorb more radiation.",
+          "A vacuum-tube collector stops conduction and convection, and silvered surfaces reduce radiation loss."
+        ]
+      },
+      {
+        "heading": "Heat pumps and refrigeration",
+        "points": [
+          "A heat pump is a closed loop: cold evaporator, compressor, hot condenser, expansion valve, back to the evaporator.",
+          "The refrigerant evaporates inside and absorbs latent heat, so the space cools. It condenses outside and releases heat.",
+          "Work from the compressor lets heat move to the warmer surroundings.",
+          "A good refrigerant has a low boiling point and a high specific latent heat of vaporisation."
+        ]
+      },
+      {
+        "heading": "Experiments and power",
+        "points": [
+          "Specific heat capacity by electrical heating: Pt = mcΔθ. Reduce losses by lagging, using a lid and stirring.",
+          "Use a joulemeter or constant power to supply a known energy. A longer actual heating time means some energy heated the container or escaped.",
+          "Latent heat of fusion of ice: add dried ice to warm water in a lagged calorimeter and use the heat lost by the water.",
+          "Power is energy per second, so a 3 kW kettle supplies 3000 J each second. Time = energy ÷ power."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give the unit and the words 'at constant temperature' when defining latent heat.",
+          "Name sources of error and fixes: heat loss to the surroundings, calorimeter heat gain, thermometer delay.",
+          "Convert grams to kilograms before using c or L.",
+          "State that energy is conserved when equating heat lost and gained."
+        ]
+      }
+    ],
+    "Acceleration": [
+      {
+        "heading": "Definition",
+        "points": [
+          "**Acceleration**: rate of change of velocity, a = (v − u)/t, in m s⁻². It is a vector, and slowing down gives negative acceleration.",
+          "**Acceleration due to gravity** g = 9.8 m s⁻²: the acceleration of a body falling under gravity alone, directed towards Earth even while it moves upwards.",
+          "g is smaller on the Moon, about 1.6 m s⁻²."
+        ]
+      },
+      {
+        "heading": "Equations of motion",
+        "points": [
+          "v = u + at, which comes from a = (v − u)/t.",
+          "s = ut + ½at², and v² = u² + 2as.",
+          "Derive v² = u² + 2as from v − u = at and s = (u + v)t/2, so 2as = v² − u².",
+          "They apply only to constant acceleration in a straight line."
+        ]
+      },
+      {
+        "heading": "Vertical motion",
+        "points": [
+          "Take up as positive, so a = −9.8 m s⁻². Speed falls uniformly by 9.8 m s⁻¹ each second to zero at the top.",
+          "Time to top: set v = 0, t = u/g. Maximum height: h = u²/(2g). Time to return to the start is 2u/g.",
+          "Dropped from rest: s = ½gt², v² = 2gs.",
+          "Example: thrown up at 25 m s⁻¹, it reaches 30.4 m after 2 s and takes 2.55 s to reach the top."
+        ]
+      },
+      {
+        "heading": "Projectiles",
+        "points": [
+          "Horizontal and vertical motions are independent. Resolve the launch speed u into u cosθ horizontally and u sinθ vertically.",
+          "Horizontal: constant velocity, no acceleration. Vertical: acceleration g downwards.",
+          "At the top, vertical velocity is zero. Horizontal distance = u cosθ × total time.",
+          "Drag reduces both the height and the range."
+        ]
+      },
+      {
+        "heading": "Measuring g",
+        "points": [
+          "Hold a steel ball with an electromagnet above a contact pad. Release it to start an electronic timer, and impact stops the timer.",
+          "Measure the drop height s with a metre stick, record the time t, and calculate g = 2s/t².",
+          "Repeat and average. Electronic timing avoids reaction-time error.",
+          "Average acceleration problems: divide the change in velocity by the time, converting km/h to m/s by dividing by 3.6."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "List u, v, a, s, t and mark which is unknown before picking an equation.",
+          "State the positive direction, then keep the sign of g consistent.",
+          "For braking, a = (v² − u²)/2s is negative, and force = ma.",
+          "Give the units, and state the assumption of negligible air resistance."
+        ]
+      }
+    ],
+    "Refraction & Lenses": [
+      {
+        "heading": "Refraction and refractive index",
+        "points": [
+          "**Refraction**: change in direction of a wave on crossing obliquely into a medium where its speed differs.",
+          "Into a denser medium light bends towards the normal and away from it when leaving. Angles are measured from the normal.",
+          "**Snell's law**: n₁ sin i = n₂ sin r. From air, n = sin i / sin r = speed in vacuum ÷ speed in the medium.",
+          "Experiment: trace rays through a glass block, measure i and r, and plot sin i against sin r. The slope is n.",
+          "Apparent depth: a submerged object looks shallower because rays bend away from the normal on leaving water."
+        ]
+      },
+      {
+        "heading": "Total internal reflection",
+        "points": [
+          "**Critical angle** C: the angle of incidence in the denser medium for which the refracted angle is 90°. sin C = 1/n.",
+          "**Total internal reflection**: all light reflects back when travelling from denser to less dense medium at an angle above C.",
+          "Demonstration: aim a ray-box beam radially into a semicircular glass block and increase the incidence at the flat face until the emerging beam vanishes.",
+          "A submerged point lamp lights a circular patch on the surface, of radius depth × tan C."
+        ]
+      },
+      {
+        "heading": "Optical fibres",
+        "points": [
+          "A high-index core is surrounded by lower-index cladding. Light zigzags along the core by repeated total internal reflection.",
+          "Uses: communications and broadband, and medical endoscopes.",
+          "The index from a speed: n = c/v, for example 5500 km in 29 ms gives v = 1.90 × 10⁸ m s⁻¹ and n = 1.58."
+        ]
+      },
+      {
+        "heading": "Lenses and images",
+        "points": [
+          "A **convex (converging) lens** brings parallel rays to the principal focus. A **concave (diverging) lens** spreads them out.",
+          "Draw two rays from the object tip: one straight through the optical centre, and one parallel to the axis that refracts through the far focus.",
+          "Object beyond f: a real, inverted image where the rays meet, which can be shown on a screen.",
+          "Object inside f: the rays diverge, so extend them back to an upright, enlarged virtual image. This is a magnifying glass or an eyepiece.",
+          "A diverging lens always gives a smaller virtual image, so it cannot be a magnifier."
+        ]
+      },
+      {
+        "heading": "Lens formula and power",
+        "points": [
+          "1/f = 1/u + 1/v with real-is-positive, and magnification = v/u. Example: u = 20 cm and f = 15 cm give v = 60 cm.",
+          "**Power** P = 1/f with f in metres, in m⁻¹ (dioptres). Powers of lenses in contact add.",
+          "Experiment for f: use an illuminated object, a lens and a screen. Measure u and v for several positions and average, or plot 1/v against 1/u.",
+          "A converging lens of 15 cm with a diverging lens of 5 cm in contact: 6.67 − 20 = −13.3 m⁻¹."
+        ]
+      },
+      {
+        "heading": "The eye",
+        "points": [
+          "Light enters through the pupil, and the lens focuses it onto the retina, which holds the light-sensitive cells.",
+          "**Accommodation**: the ciliary muscles change the lens shape. A rounder lens has more power for near objects.",
+          "Short sight (myopia): the image forms in front of the retina. Correct with a diverging (concave) lens, which has negative power.",
+          "Long sight: correct with a converging lens. Added power = needed power − eye's power.",
+          "Underwater the cornea has almost no index difference with water, so vision blurs. Goggles keep air against the eye."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw rays with a ruler and arrows, mark the normal, and measure angles from the normal.",
+          "Distinguish real (rays actually meet, inverted) from virtual (back-extended rays, upright).",
+          "For total internal reflection, say light goes from denser to less dense medium at an angle above the critical angle.",
+          "Use metres for power, so 1/f gives m⁻¹."
+        ]
+      }
+    ],
+    "Light": [
+      {
+        "heading": "Colour and additive mixing",
+        "points": [
+          "**Additive primaries**: red, green and blue. In suitable proportions they combine to give white light.",
+          "Red + green = yellow. Secondary colours of light: yellow, cyan (blue + green) and magenta.",
+          "**Complementary colours**: a primary and a secondary that add to give white, such as red and cyan, or blue and yellow.",
+          "A red book reflects red and absorbs green and blue. Under green light only, it looks black or very dark."
+        ]
+      },
+      {
+        "heading": "Dispersion and spectra",
+        "points": [
+          "**Dispersion**: separation of white light into its colours. Each wavelength has a different refractive index, so is bent by a different angle.",
+          "Violet is deviated most and red least in glass. Ways to produce a spectrum: prism, diffraction grating, raindrops.",
+          "Draw a narrow white beam, a triangular prism and a screen, with red least bent and violet most bent.",
+          "A **line spectrum** has bright lines at set wavelengths with gaps. A **continuous spectrum** has no gaps. Spectroscopy identifies elements, such as in stars."
+        ]
+      },
+      {
+        "heading": "Electromagnetic spectrum",
+        "points": [
+          "Order of increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. Wavelength falls as frequency rises, since c = fλ.",
+          "Infrared test: a blackened thermometer just beyond the red end of a spectrum warms compared with a control.",
+          "Ultraviolet test: a fluorescent material glows. Uses include checking banknotes. A CFL coating absorbs UV and emits visible light.",
+          "Light travels as photons, including in optical fibres and microwave signals. The eye detects light at the retina."
+        ]
+      },
+      {
+        "heading": "Refraction and optical fibres",
+        "points": [
+          "Laws of refraction: incident ray, refracted ray and normal are in one plane; n₁ sin i = n₂ sin r.",
+          "**Refractive index**: n = c/v, the speed of light in vacuum divided by the speed in the material. Light is fastest in the lowest-index material.",
+          "**Critical angle**: the angle of incidence in the denser medium that gives refraction at 90°. sin C = n₂/n₁.",
+          "A fibre has a higher-index core inside lower-index cladding. Total internal reflection happens above the critical angle.",
+          "Fibres beat copper for high bandwidth and no electromagnetic pickup. Medical use: endoscopy."
+        ]
+      },
+      {
+        "heading": "Interference, diffraction, polarisation",
+        "points": [
+          "**Interference**: overlapping waves add to give a resultant. Constructive gives bright maxima and destructive gives dark minima.",
+          "**Diffraction**: waves spread beyond an edge or opening. A grating obeys nλ = d sin θ, with d = 1/lines per metre.",
+          "Highest order: n is at most d/λ, because sin θ cannot exceed 1. Take the whole-number part.",
+          "**Plane polarisation**: the electric field oscillates in one fixed transverse direction.",
+          "A laser gives coherent, narrow, collimated light. A lamp gives light with no fixed phase that spreads widely."
+        ]
+      },
+      {
+        "heading": "Photon energy and atoms",
+        "points": [
+          "Photon energy E = hf = hc/λ, with h = 6.63 × 10⁻³⁴ J s. Convert nm to m first.",
+          "An electron falling to a lower energy level emits a photon whose energy equals the level difference.",
+          "Sodium emits yellow light at 589 nm this way. A fluorescent coating is excited by UV and emits visible photons, and some energy becomes heat.",
+          "Lamp efficiency = useful light power ÷ input power × 100."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go to definitions: dispersion, diffraction, interference, refractive index and critical angle. Learn each in one line.",
+          "Name colour pairs correctly: red and cyan are complementary; red and green give yellow.",
+          "For fibre diagrams, label core and cladding and draw a zigzag ray with incidence above the critical angle.",
+          "Convert nm to m and lines per mm to m before calculations. Show each step."
+        ]
+      }
+    ],
+    "Potential Difference & Capacitance": [
+      {
+        "heading": "Potential difference",
+        "points": [
+          "**Potential difference**: work done (energy transferred) per unit charge moved between two points, V = W/Q.",
+          "One volt is one joule per coulomb. Voltmeters are connected in parallel.",
+          "Sources of potential difference include a cell or battery, where chemical reactions separate charge."
+        ]
+      },
+      {
+        "heading": "Capacitance",
+        "points": [
+          "**Capacitance**: charge on one plate per unit potential difference, C = Q/V.",
+          "**Farad**: 1 F = 1 C per volt. Practical sizes are µF, nF and pF.",
+          "A capacitor has two plates separated by an insulator (dielectric). Its symbol is two parallel bars with a lead each.",
+          "Plates carry equal and opposite charges, so the net charge on a capacitor is zero."
+        ]
+      },
+      {
+        "heading": "Charging and the electric field",
+        "points": [
+          "When charged by a battery, electrons leave one plate for the negative terminal side and are drawn off the other plate to the positive terminal. None cross the dielectric.",
+          "In a charging circuit the supply voltage equals the resistor voltage plus the capacitor voltage. Resistor voltage = IR.",
+          "Between parallel plates the field is uniform, shown by equally spaced arrows from + to −, with fringing only at the edges.",
+          "Semolina in oil between charged plates shows the field pattern."
+        ]
+      },
+      {
+        "heading": "Factors affecting capacitance",
+        "points": [
+          "C = εA/d: capacitance rises with overlap area A and permittivity ε, and falls with separation d.",
+          "Experiment: connect parallel plates to a capacitance meter. Change one factor, keeping the others fixed.",
+          "Doubling d halves C. Plot C against 1/d for a straight line through the origin. Plot C against A for a straight line through the origin.",
+          "The gradient of C against 1/d is εA, so A = gradient ÷ ε. Use ε₀ = 8.85 × 10⁻¹² F m⁻¹ for air."
+        ]
+      },
+      {
+        "heading": "Energy stored",
+        "points": [
+          "Energy stored: W = ½QV = ½CV² = Q²/2C. The factor ½ arises because the voltage rises from zero while charging.",
+          "Demonstration: charge a capacitor from a low-voltage supply, disconnect it, then discharge through a small bulb. The bulb flashes.",
+          "Average discharge current I = Q/t. Charge on an electron is 1.6 × 10⁻¹⁹ C, so the number of electrons = Q/e.",
+          "A dielectric of relative permittivity 2 doubles C and doubles the stored energy at constant voltage."
+        ]
+      },
+      {
+        "heading": "Uses",
+        "points": [
+          "Camera flash: stores energy slowly and releases it quickly as a high-power pulse.",
+          "Tuning a radio: the variable capacitor changes the resonant frequency.",
+          "Smoothing: after a rectifying diode, a capacitor supplies the load between peaks, so the output falls gradually and then rises sharply.",
+          "A capacitor stores energy in its electric field and discharges quickly, unlike a battery that uses chemical energy."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go to the definitions of capacitance and potential difference. State C = Q/V and V = W/Q with the meaning of each symbol.",
+          "Convert µF, pF and cm² to SI units before calculating. Use the capacitor voltage, not the supply voltage, when a resistor is in series.",
+          "Describe the energy demonstration in full: charge, disconnect the supply, discharge through a bulb.",
+          "Name an insulating dielectric when asked why a material, such as glass, is suitable."
+        ]
+      }
+    ],
+    "Nuclear Energy": [
+      {
+        "heading": "Fission and chain reaction",
+        "points": [
+          "**Nuclear fission**: a heavy nucleus, such as uranium-235, splits into smaller nuclei, releasing energy and neutrons. In a reactor it is induced by absorbing a neutron, not spontaneous.",
+          "**Chain reaction**: neutrons released by one fission trigger further fissions.",
+          "For a steady reaction, on average one neutron from each fission causes another fission. Below one it dies away and above one it grows.",
+          "**Radioactivity**: spontaneous decay of an unstable nucleus emitting radiation. Fission is a particular splitting of a heavy nucleus."
+        ]
+      },
+      {
+        "heading": "Fusion",
+        "points": [
+          "**Nuclear fusion**: two light nuclei, such as deuterium and tritium, combine into a heavier nucleus, releasing energy.",
+          "It needs extremely high temperature so nuclei have enough kinetic energy to overcome electrical repulsion. The nuclear force acts only over a very short range.",
+          "The challenge is sustaining the high temperature and confinement while getting out more energy than goes in. The Sun's core does this.",
+          "Fusion advantages: abundant deuterium from water, large energy per kilogram, no direct carbon dioxide, and less long-lived waste."
+        ]
+      },
+      {
+        "heading": "Mass and energy",
+        "points": [
+          "Energy is released because the products have less total rest mass. E = Δmc², from Einstein, where c = 3 × 10⁸ m s⁻¹.",
+          "Find Δm in kg, then multiply by c² = 9 × 10¹⁶. For energy in MeV, use 1 eV = 1.6 × 10⁻¹⁹ J.",
+          "Fissions per second = reactor power ÷ energy per fission in joules. Allow for efficiency if given.",
+          "Balance equations: mass numbers and atomic numbers must each match on both sides. U-235 plus a neutron gives two fragments and about three neutrons."
+        ]
+      },
+      {
+        "heading": "Reactor parts",
+        "points": [
+          "**Fuel rods**: uranium, containing fissile U-235.",
+          "**Moderator**: slows fast neutrons by collisions, so they are more likely to cause fission in U-235. Graphite is an example.",
+          "**Control rods**: absorb neutrons to regulate the rate. Cadmium is an example. Pushing them in slows the reaction and withdrawing them speeds it up.",
+          "**Heat exchanger**: the primary coolant passes heat across a wall to separate water, making steam for turbines. This keeps radioactive material away from the turbine.",
+          "**Shielding**: absorbs escaping radiation to protect people."
+        ]
+      },
+      {
+        "heading": "Uses and issues",
+        "points": [
+          "Fission in a nuclear power station heats water to steam, which drives turbines.",
+          "Advantages: large energy per kilogram of fuel and low direct carbon emissions.",
+          "Disadvantages: long-lived radioactive waste needing secure storage, and accident risk."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn short definitions of fission, fusion and chain reaction, and contrast fission and fusion directly.",
+          "Moderator versus control rod is a favourite: the moderator slows neutrons and control rods absorb them.",
+          "Explain why fusion is hard by the repulsion between positive nuclei, which needs very high temperature.",
+          "In calculations convert MeV to J and u to kg, and show each step."
+        ]
+      }
+    ],
+    "Vibration & Sound": [
+      {
+        "heading": "Sound waves",
+        "points": [
+          "Sound is a **longitudinal** mechanical wave: air particles vibrate parallel to the direction of travel. It needs a medium.",
+          "Demonstration: a ringing bell in a bell jar fades as air is pumped out, although the striker still moves. Admitting air restores it.",
+          "v = fλ. Speed in air is about 340 m s⁻¹. Human hearing is about 20 Hz to 20 kHz.",
+          "Two speakers on one signal generator give alternating loud and quiet positions as you walk across. This interference shows sound is a wave."
+        ]
+      },
+      {
+        "heading": "Pitch, loudness, quality",
+        "points": [
+          "**Pitch** depends on frequency. **Loudness** depends on amplitude, so on intensity.",
+          "**Quality (timbre)**: set by which harmonics are present and their relative strengths. This is why a violin and an organ sound different on the same note.",
+          "**Sound intensity**: sound power per unit area, I = P/A, in W m⁻². For a point source in open space, I = P/(4πr²).",
+          "Doubling distance cuts intensity to one quarter. Intensity level is in decibels, 10 log₁₀(I/I₀). Quartering intensity drops the level by about 6 dB."
+        ]
+      },
+      {
+        "heading": "Doppler effect",
+        "points": [
+          "**Doppler effect**: the observed frequency changes because of relative motion of source and observer.",
+          "An approaching source gives a higher pitch, because wavefronts bunch up ahead. A receding source gives a lower pitch, with wavefronts spread out behind.",
+          "Moving source: f' = fv/(v ∓ u). Use minus in the denominator when approaching and plus when receding.",
+          "Applications: police radar, and the changing pitch of a passing siren."
+        ]
+      },
+      {
+        "heading": "Strings and standing waves",
+        "points": [
+          "A string fixed at both ends has a fundamental wavelength 2l, so f = (1/2l)√(T/μ). Frequency rises with the square root of tension, and falls with length and with mass per unit length.",
+          "**Harmonics** of a string are whole-number multiples of the fundamental: f₁, 2f₁, 3f₁. The third harmonic has three loops, with nodes at 0, l/3, 2l/3 and l.",
+          "Pipe open at both ends: antinodes at both ends, all harmonics, fundamental l = λ/2.",
+          "Pipe closed at one end: node at the closed end, antinode at the open end, odd harmonics only. The fundamental is l = λ/4 and the third harmonic is l = 3λ/4."
+        ]
+      },
+      {
+        "heading": "Resonance",
+        "points": [
+          "**Resonance**: a large amplitude response when the driving frequency matches the natural frequency, because the pushes reinforce the vibration.",
+          "Demonstration: two identical tuning forks on sound boxes face each other. Strike one and then damp it, and the other keeps sounding.",
+          "Pendulum demonstration: hang several pendulums from one string. Swinging one makes the pendulum of equal length swing most.",
+          "Resonance tube: hold a sounding fork over a tube in water and vary the air column until a loud sound is heard. For two resonances, λ = 2(l₂ − l₁) and v = fλ."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go to definitions: resonance, Doppler effect, intensity and harmonic. Give them in one clear sentence, as above.",
+          "For a resonance demonstration, say what is struck, what is damped and what is observed.",
+          "Label nodes and antinodes in standing wave sketches. Show the wavelength fraction, such as λ/4 for the closed-pipe fundamental.",
+          "Use the right Doppler sign and put length in metres and frequency in hertz."
+        ]
+      }
+    ],
+    "Static Electricity": [
+      {
+        "heading": "Charge and the coulomb",
+        "points": [
+          "Like charges repel and unlike charges attract. Charge is conserved, and rubbing transfers electrons.",
+          "**Coulomb**: the charge carried by a current of 1 A in 1 s, Q = It.",
+          "Static hazards: electric shocks and sparks that ignite fuel vapour."
+        ]
+      },
+      {
+        "heading": "Gold-leaf electroscope",
+        "points": [
+          "Parts: metal cap, stem and gold leaf, insulated from an earthed metal case. Charge on the stem and leaf repel, so the leaf rises.",
+          "To charge by contact, touch the cap with a charged conductor. Electrons transfer and the leaf diverges.",
+          "To detect charge, bring a rod near the cap. Leaf deflection shows it is charged.",
+          "Earthing a charged electroscope makes the leaf fall."
+        ]
+      },
+      {
+        "heading": "Charging by induction",
+        "points": [
+          "Bring a charged rod near the cap or sphere without touching it. Earth it briefly, remove the earth connection, then withdraw the rod.",
+          "A negative rod repels electrons to earth and leaves the object positive. A positive rod draws electrons up from earth and leaves it negative.",
+          "The order matters: the earth must be disconnected before the rod is removed, or the charge escapes."
+        ]
+      },
+      {
+        "heading": "Coulomb's law and field strength",
+        "points": [
+          "**Coulomb's law**: the force between two point charges is proportional to the product of the charges and inversely proportional to the square of their separation. F = kQ₁Q₂/d², with k ≈ 9 × 10⁹ N m² C⁻².",
+          "**Electric field strength**: force per unit positive test charge, E = F/q, in N C⁻¹. For a point charge E = kQ/d².",
+          "For a charged sphere, measure d from the centre, so add the radius to the distance from the surface.",
+          "Between oppositely charged plates the field is uniform: equal spaced lines from positive to negative. Around a positive point or sphere, lines run radially outward."
+        ]
+      },
+      {
+        "heading": "Field patterns and charge distribution",
+        "points": [
+          "Display a field pattern: semolina grains in oil between electrodes on a high-voltage supply. The grains polarise and line up along the field.",
+          "On a pear-shaped conductor, charge is densest at the pointed end, where the radius of curvature is smallest. A proof plane can sample it.",
+          "Between two equal positive charges the field is zero at the midpoint, because equal fields oppose.",
+          "A conducting enclosure shields its inside from external electric fields."
+        ]
+      },
+      {
+        "heading": "Point discharge and uses",
+        "points": [
+          "**Point discharge**: the intense field at a sharp tip ionises nearby air, and charge leaks away. The ions moving off make an electric wind that bends a candle flame or turns a paper vane.",
+          "Sharp points limit the voltage of a Van de Graaff dome. A comb at the belt uses point discharge to transfer charge.",
+          "Lightning is a discharge from cloud to ground. Lightning conductors use a pointed tip."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "State Coulomb's law and the field definition with the unit. These come up almost every year.",
+          "For induction, list the steps in order: rod near, earth, disconnect earth, withdraw rod. Say which way electrons move.",
+          "Draw field lines with arrows from positive to negative, meeting surfaces at right angles, with no crossing.",
+          "Convert cm to m and µC to C. Put the distance from a sphere's centre in E = kQ/d²."
+        ]
+      }
+    ],
+    "Applied Electricity": [
+      {
+        "heading": "Motors and the force on a current",
+        "points": [
+          "A current-carrying conductor in a magnetic field feels a force. A suspended strip between magnet poles moves, and moves the other way when current reverses.",
+          "**DC motor**: a coil between magnet poles. Opposite forces on its two sides give a turning moment (couple). Electrical energy becomes kinetic energy.",
+          "**Commutator**: a split ring that reverses the coil current every half-turn, so torque keeps the same direction.",
+          "**Brushes**: stationary contacts giving sliding electrical contact with the commutator. Torque rises with field strength, current and number of turns."
+        ]
+      },
+      {
+        "heading": "Moving-coil meters",
+        "points": [
+          "**Moving-coil galvanometer**: a pivoted coil on a soft iron core between curved magnet poles, with a spring and pointer. Current makes the coil turn against the spring.",
+          "Curved pole faces give a radial field, so deflection is proportional to current and the scale is even.",
+          "Ammeter: add a low-resistance shunt in parallel. Voltmeter: add a high-resistance multiplier in series. Ohmmeter: cell and variable resistor in series with the meter.",
+          "Multiplier R = V/I(full scale) − coil resistance. Shunt R = (I(g) × R(g)) ÷ (I(total) − I(g))."
+        ]
+      },
+      {
+        "heading": "Loudspeaker and induction coil",
+        "points": [
+          "**Moving-coil loudspeaker**: a coil attached to a cone sits in a permanent magnet gap. Alternating current makes the coil and cone vibrate, producing sound.",
+          "**Induction coil**: a DC supply with an interrupter feeds a primary coil, and a many-turn secondary shares the iron core.",
+          "Breaking the primary current collapses the flux quickly, inducing a large voltage pulse in the secondary.",
+          "A magnet moving towards a coil connected to a galvanometer deflects it, because flux linking the coil changes."
+        ]
+      },
+      {
+        "heading": "AC, DC and rectification",
+        "points": [
+          "**AC** reverses direction periodically, a sine wave about zero. **DC** keeps one direction, a flat line.",
+          "**Half-wave rectifier**: AC input, one diode, load in series. Output is positive half-sines separated by gaps, as the diode blocks the other half-cycle.",
+          "**Bridge rectifier**: four diodes in a diamond. Both half-cycles pass through the load in the same direction.",
+          "A step-up transformer raises AC voltage, with more secondary turns than primary."
+        ]
+      },
+      {
+        "heading": "Transistors and logic",
+        "points": [
+          "An NPN **transistor** has an n emitter, a thin p base and an n collector, each with a terminal. Currents: I(E) = I(B) + I(C).",
+          "Amplifier: the emitter is earthed, the collector connects through a load resistor to the positive supply, and a bias resistor sets the base current. A small input change gives a larger inverted output.",
+          "NOT gate or inverter: 0 gives 1 and 1 gives 0. AND gate: output is 1 only when both inputs are 1.",
+          "A **photodiode** uses reverse bias and light makes a current. An **LED** uses forward bias and emits light when electrons recombine with holes."
+        ]
+      },
+      {
+        "heading": "Mains safety",
+        "points": [
+          "A three-pin plug has live, neutral and earth wires: brown, blue, and green/yellow. The fuse goes in the live wire.",
+          "**Earth wire**: connects the metal case to ground to prevent shocks.",
+          "**Fuse**: melts when the current is too large. **Circuit breaker**: trips and can be reset. **RCD**: trips if live and neutral currents differ.",
+          "Fuse choice: the rating just above normal current, I = P/V. Electricity cost = kWh × price per kWh."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw clear labelled diagrams, such as moving-coil meter, DC motor and rectifier. Marks go to each correct label.",
+          "Say the commutator reverses current every half-turn, and the shunt is in parallel and the multiplier in series.",
+          "In meter conversions, use total resistance = V/I, then subtract the coil resistance for the multiplier.",
+          "Know the NOT and AND truth tables, and an NPN structure."
+        ]
+      }
+    ],
+    "Current & Charge": [
+      {
+        "heading": "Current and charge",
+        "points": [
+          "**Current**: rate of flow of charge, I = Q/t. Unit: ampere, 1 A = 1 C per second. Q = It, so charge is measured in coulombs.",
+          "**Ampere** (force definition on past papers): the constant current in each of two infinite, thin parallel wires 1 m apart in vacuum that produces a force of 2 × 10⁻⁷ N per metre of length.",
+          "Electron charge is 1.6 × 10⁻¹⁹ C. Number of electrons = Q ÷ 1.6 × 10⁻¹⁹. Convert minutes to seconds first.",
+          "Parallel wires with current in the same direction attract, and in opposite directions repel, because each wire's magnetic field acts on the other's current."
+        ]
+      },
+      {
+        "heading": "Charge carriers",
+        "points": [
+          "Metals: delocalised conduction electrons. The positive ions stay fixed in the lattice.",
+          "Semiconductors: electrons and holes. A hole is a missing valence electron that acts as a mobile positive charge.",
+          "Electrolytes (solutions): positive and negative ions moving in opposite directions, such as Cu²⁺ and SO₄²⁻.",
+          "Gases: ions and free electrons, made by ionisation. An insulator has almost no mobile charge, so passes negligible current."
+        ]
+      },
+      {
+        "heading": "Effects of current",
+        "points": [
+          "Three effects: heating, magnetic and chemical. A filament lamp glows because the current heats it.",
+          "Heating: energy = I²Rt and power P = I²R. Cable heating is why power is transmitted at high voltage and low current.",
+          "Chemical: electrolysis. Mass deposited m = zQ, where z is the electrochemical equivalent.",
+          "Magnetic: a current-carrying wire has a magnetic field, and the force on a current in a field is used in motors."
+        ]
+      },
+      {
+        "heading": "Current–voltage graphs",
+        "points": [
+          "Metal at constant temperature: a straight line through the origin, so resistance is constant.",
+          "Metal whose temperature rises (a filament): the line curves over and becomes less steep, because resistance rises.",
+          "Ionic solution: negligible current up to a threshold voltage, then a rising line. Diluting makes it less steep.",
+          "Ionised gas: current rises then levels off at a saturation plateau, once all ions formed each second are collected."
+        ]
+      },
+      {
+        "heading": "Measuring current",
+        "points": [
+          "An **ammeter** is connected in series and a **voltmeter** in parallel across the component.",
+          "Draw circuit symbols correctly: battery, lamp, switch, circled A and circled V. A voltmeter spans only the two terminals being compared.",
+          "Steady DC against time is a horizontal line. A wire's resistance falls to R/9 if its diameter triples."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go to defining current as rate of flow of charge, with the unit. Say 'rate' and 'charge'.",
+          "Name carriers for each medium: electrons in metals, electrons and holes in semiconductors, ions in solutions and gases.",
+          "For graphs, label axes with I vertical and V horizontal, and say why the shape changes.",
+          "Convert units first: minutes to seconds, mg to kg, mA to A."
+        ]
+      }
+    ],
+    "Speed, Displacement & Velocity": [
+      {
+        "heading": "Definitions",
+        "points": [
+          "**Speed**: distance ÷ time, a scalar. **Velocity**: displacement ÷ time, or rate of change of displacement, a vector with direction.",
+          "**Displacement**: distance in a stated direction from the start. It follows the straight line, not the route taken.",
+          "**Acceleration**: rate of change of velocity, a = (v − u)/t. A negative value means slowing down.",
+          "A **scalar** has magnitude only; a **vector** has magnitude and direction.",
+          "Constant speed around a bend or orbit still means changing velocity, because the direction changes continuously."
+        ]
+      },
+      {
+        "heading": "Equations of motion",
+        "points": [
+          "For constant acceleration: v = u + at, s = ut + ½at² and v² = u² + 2as.",
+          "Under gravity use a = 9.8 m s⁻² downwards. At the top of a vertical throw v = 0, so the rise is u²/(2g).",
+          "Projectile: horizontal velocity stays constant and vertical motion has acceleration g. Time of flight for a return to launch height is 2u sin θ/g.",
+          "Range uses horizontal speed × time = u cos θ × t. At the highest point the velocity is horizontal, but acceleration is still g downwards."
+        ]
+      },
+      {
+        "heading": "Velocity–time graphs",
+        "points": [
+          "Slope of a velocity–time graph is acceleration. A flat line means constant velocity and zero acceleration.",
+          "Area under the graph is distance or displacement. Split it into triangles and rectangles.",
+          "A typical journey graph: straight rise from rest, flat cruising section, straight fall to zero. Join the points and label axes with units.",
+          "Displacement–time: slope is velocity, and a flat section means at rest."
+        ]
+      },
+      {
+        "heading": "Forces and motion",
+        "points": [
+          "On a car at steady speed, weight balances the road reaction and driving force balances resistance.",
+          "Accelerating: forward drive is greater than the backward resistance. Draw weight down, reaction up, drive forward, and resistance back.",
+          "Newton's second law: F = ma. **Friction**: a contact force opposing relative motion or its tendency.",
+          "A vehicle slows once the drive stops because friction and air resistance are no longer balanced."
+        ]
+      },
+      {
+        "heading": "Units and measuring",
+        "points": [
+          "Convert before calculating: km to m (× 1000), minutes to s (× 60), km/h to m/s (÷ 3.6).",
+          "A motion sensor facing a wall records position over time, and its graph shows rest as flat and steady motion as a slope.",
+          "A micrometer screw gauge measures small lengths. Average speed = total distance ÷ total time."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a one-line definition: velocity as rate of change of displacement, acceleration as rate of change of velocity.",
+          "To explain why velocity changes at constant speed, say the direction changes.",
+          "Read slope for acceleration and area for distance. Show the area sum, such as ½ × base × height plus a rectangle.",
+          "Include units and direction in vector answers, and write the equation before substituting."
+        ]
+      }
+    ],
+    "Reflection & Mirrors": [
+      {
+        "heading": "Reflection and its laws",
+        "points": [
+          "**Reflection**: light returns from a surface back into the medium it came from.",
+          "The angle of incidence equals the angle of reflection.",
+          "The incident ray, reflected ray and **normal** all lie in the same plane.",
+          "Measure both angles from the normal, not from the mirror surface.",
+          "Uses: rear-view mirror, periscope (two parallel plane mirrors at 45°)."
+        ]
+      },
+      {
+        "heading": "Plane mirrors",
+        "points": [
+          "The image is virtual, upright, the same size as the object and as far behind the mirror as the object is in front.",
+          "The image is laterally inverted: left and right swap. This is why ambulance lettering is written reversed.",
+          "Use: checking your appearance."
+        ]
+      },
+      {
+        "heading": "Curved mirrors",
+        "points": [
+          "**Concave mirror**: converges parallel rays through the **principal focus** F in front of it. f = R/2, where R is the radius of curvature.",
+          "**Convex mirror**: diverges rays. The image is always virtual, upright and diminished, between pole and F, with a wide field of view.",
+          "Concave uses: shaving and dentist mirrors (object inside F gives an upright, enlarged image), headlamp reflectors, telescopes.",
+          "Convex uses: car door mirrors, shop security mirrors, blind-bend road mirrors."
+        ]
+      },
+      {
+        "heading": "Real and virtual images",
+        "points": [
+          "**Real image**: rays actually meet there. It can be caught on a screen.",
+          "**Virtual image**: only the backward extensions of the rays meet. It cannot be projected.",
+          "Concave mirror, object beyond F: real and inverted. Object between F and 2F gives an image beyond 2F, enlarged.",
+          "Concave mirror, object inside F: virtual, upright and enlarged."
+        ]
+      },
+      {
+        "heading": "Ray diagrams",
+        "points": [
+          "Concave: draw a ray parallel to the axis that reflects through F, and a ray through F that reflects parallel to the axis. The image tip is where they cross.",
+          "Convex: a parallel ray reflects as if from F, and a ray aimed at F reflects parallel. Extend both backwards with dashed lines to find the image.",
+          "A ray through the centre of curvature C reflects straight back along itself.",
+          "Put arrows on all rays and mark the pole, F and C."
+        ]
+      },
+      {
+        "heading": "Mirror formula",
+        "points": [
+          "1/f = 1/u + 1/v, using real-is-positive. A virtual image has negative v and a convex mirror has negative f.",
+          "**Magnification**: m = v/u = image height ÷ object height. It has no units.",
+          "Example: f = 12 cm, u = 20 cm gives v = 30 cm, so a 4 cm object gives a 6 cm inverted image.",
+          "For a real image with known magnification, replace v by m × u in the formula, then solve for u."
+        ]
+      },
+      {
+        "heading": "Experiments",
+        "points": [
+          "Test the laws: trace a ray-box beam on a plane mirror on paper, draw the normal, and measure both angles with a protractor. Repeat for several angles.",
+          "Rough focal length of a concave mirror: focus a distant object on a screen and measure mirror to screen.",
+          "Accurate method: place a lit object beyond F and move a screen for a sharp image. Measure u and v from the pole, then f = uv/(u + v). Repeat and average."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Two correct rays with arrows, drawn with a ruler, earn the diagram marks.",
+          "Describe the image fully: real or virtual, upright or inverted, larger or smaller.",
+          "Show each substitution into 1/f = 1/u + 1/v and give units on distances.",
+          "For uses, name a specific one such as a shaving mirror, car door mirror or rear-view mirror."
+        ]
+      }
+    ],
+    "Waves & Wave Motion": [
+      {
+        "heading": "Wave basics",
+        "points": [
+          "**Transverse wave**: oscillations are perpendicular to the direction of travel, e.g. light and water waves.",
+          "**Longitudinal wave**: oscillations are parallel to the direction of travel, e.g. sound.",
+          "**Amplitude**: the maximum displacement from equilibrium. **Wavelength** λ: distance between successive peaks.",
+          "Frequency f is in Hz, period T = 1/f, and wave speed v = fλ.",
+          "Waves transfer energy without transferring matter."
+        ]
+      },
+      {
+        "heading": "Diffraction and gratings",
+        "points": [
+          "**Diffraction**: waves spread after passing through an opening or around an edge. It is clearest when the gap is similar to the wavelength, which is why sound bends round doorways but light does not.",
+          "A **diffraction grating** is a large number of equally spaced parallel narrow slits.",
+          "Grating equation: d sin θ = nλ, where d = 1/(lines per metre) and n is the order. The path difference between adjacent slits is d sin θ.",
+          "Longer wavelength (red) or more lines per mm gives wider angles. Maximum order is the whole number below d/λ, and the number of images is 2n + 1.",
+          "White light gives a white centre with spectra either side, violet nearest the centre."
+        ]
+      },
+      {
+        "heading": "Interference",
+        "points": [
+          "**Superposition**: displacements add when waves meet. Waves in phase reinforce; waves in opposite phase cancel.",
+          "Complete cancellation needs equal amplitudes and opposite phase. **Coherent** sources have the same frequency and a constant phase difference.",
+          "Young's slits with one colour give alternating bright and dark fringes on a screen, with spacing y = λD/d.",
+          "Two loudspeakers on one signal generator: walking across the room, you hear alternating loud and quiet places. This shows sound is a wave."
+        ]
+      },
+      {
+        "heading": "Polarisation",
+        "points": [
+          "**Plane polarised** wave: vibrations are restricted to one plane containing the direction of travel.",
+          "Only transverse waves can be polarised. Sound cannot.",
+          "Demonstration: view a lamp through two polarising filters and rotate one. The light nearly vanishes when their axes are crossed at 90°, which shows light is transverse."
+        ]
+      },
+      {
+        "heading": "Standing waves",
+        "points": [
+          "**Stationary wave**: a fixed pattern of nodes and antinodes made by two waves of equal frequency and amplitude travelling in opposite directions. There is no net energy flow.",
+          "**Node**: zero displacement. **Antinode**: maximum amplitude. Adjacent nodes are λ/2 apart.",
+          "String fixed at both ends: L = nλ/2, with the fundamental having one antinode. Frequency f = (1/2L)√(T/μ), where μ is mass per unit length.",
+          "Closed pipe: a node at the closed end and antinode at the open end, so L = λ/4 for the fundamental and only odd harmonics occur.",
+          "**Resonance**: a large amplitude when the driving frequency matches a natural frequency, e.g. a tuning fork over an adjustable air column."
+        ]
+      },
+      {
+        "heading": "Doppler effect",
+        "points": [
+          "**Doppler effect**: the observed frequency changes because of relative motion between source and observer.",
+          "Source approaching: f′ = fv/(v − u). Source receding: f′ = fv/(v + u).",
+          "Wavefront sketch: circles centred on successive source positions, bunched ahead of the source and spread out behind it.",
+          "Applications: radar speed checks, ultrasound blood-flow measurement, and the redshift of distant galaxies showing the universe is expanding.",
+          "Demonstrate it by moving a sounding buzzer past a listener. The pitch drops as it passes."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn the exact definitions of diffraction, interference, polarisation, stationary wave and Doppler effect. They recur every year.",
+          "For grating questions, convert lines per mm to d in metres first. For two symmetrical orders, halve the angle between them.",
+          "Draw wavefront and spectrometer diagrams neatly and label them: slit, collimator, grating, telescope, scale.",
+          "Count intervals, not maxima: thirteen maxima span twelve spacings."
+        ]
+      }
+    ],
+    "Experiment Questions: Light": [
+      {
+        "heading": "Refraction of light (Snell's law)",
+        "points": [
+          "Aim: measure the refractive index of glass. Use a ray box, a rectangular glass block on paper and a protractor.",
+          "Trace the block outline and the entering and leaving rays. Join the entry and exit points to give the ray inside the glass.",
+          "Draw the normal at the entry point. Measure i in air and r in glass from the normal, not from the glass face.",
+          "Repeat for about six angles. Plot sin i against sin r and draw a straight line through the origin. The slope is n.",
+          "Law: n = sin i / sin r. A ratio that stays constant supports Snell's law, and a point off the line is an outlier.",
+          "Avoid very small angles because the percentage error in r is large. Lay the block on its broad face for a longer internal trace."
+        ]
+      },
+      {
+        "heading": "Focal length of a convex lens",
+        "points": [
+          "Rough estimate: focus a distant object on a screen and measure lens to screen.",
+          "Set up an illuminated object, lens and screen on a metre rule. Put the object beyond f, move the screen to the sharpest image, then measure u and v from the lens centre.",
+          "Calculate f = uv/(u + v) for each pair and average. Alternatively plot 1/v against 1/u, where the intercept is 1/f.",
+          "Judging the sharpest image is hard because several nearby screen positions look equally sharp. For u less than f the image is virtual and cannot be caught on the screen."
+        ]
+      },
+      {
+        "heading": "Focal length of a concave mirror",
+        "points": [
+          "Estimate f first by focusing a distant object on a screen and measuring screen to pole.",
+          "Place a lit object beyond that estimate so a real image forms. Move the screen, slightly off the axis on the same side, until the image is sharp.",
+          "Measure u and v from the pole. Use 1/f = 1/u + 1/v, e.g. u = 20 cm, v = 61 cm gives f ≈ 15 cm. Repeat for several distances and average.",
+          "Estimating f first tells you the object must be beyond f, otherwise no real image forms."
+        ]
+      },
+      {
+        "heading": "Wavelength with a diffraction grating",
+        "points": [
+          "Set the grating perpendicular to a monochromatic beam (e.g. a laser) with a screen at distance D. Find d = 1/(lines per metre).",
+          "Measure the distance x from the central spot to each order, on both sides. Then θ = tan⁻¹(x/D).",
+          "λ = d sin θ / n. Calculate λ for each order, divide by n, and average. If you measure the gap between opposite orders, halve it first.",
+          "Alternatively use a spectrometer (slit, collimator, grating, rotatable telescope) and subtract the central reading from each angle.",
+          "Shorter wavelength or fewer lines per mm brings the spots closer to the centre. White light gives a white centre with spectra either side, violet nearest."
+        ]
+      },
+      {
+        "heading": "Reducing error",
+        "points": [
+          "Repeat readings at different distances or angles and average.",
+          "Use thin rays and a sharp pencil, and read from the same level.",
+          "Check for an outlier by eye or on the graph, and repeat that measurement.",
+          "A darkened room makes the image or spots easier to see."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward a labelled sketch of the apparatus, what is measured, and how the result is calculated.",
+          "Always show the substitution, e.g. f = uv/(u + v) or λ = d sin θ / n, and give units.",
+          "Say where angles and distances are measured from: the normal, the pole or the lens centre.",
+          "For laser work, give the safety point of never looking directly into the beam."
+        ]
+      }
+    ],
+    "Vectors & Scalars": [
+      {
+        "heading": "Definitions",
+        "points": [
+          "**Scalar**: has magnitude only, e.g. speed, mass, time, energy, temperature.",
+          "**Vector**: has magnitude and direction, e.g. displacement, velocity, acceleration, force, momentum.",
+          "Two cars at equal speed in opposite directions have the same speed but different velocities.",
+          "A vector is drawn as an arrow with length proportional to its size."
+        ]
+      },
+      {
+        "heading": "Adding vectors",
+        "points": [
+          "Place vectors head to tail. The resultant joins the start of the first to the end of the last.",
+          "**Parallelogram law**: for two vectors from a point, the resultant is the diagonal.",
+          "Perpendicular vectors: R = √(a² + b²) and tan θ = b/a. For example, 5 N and 12 N at right angles give 13 N.",
+          "Distance follows the path, but displacement is the straight line from start to finish. A quarter circle of radius 25 m is 39.3 m of distance and 35.4 m of displacement."
+        ]
+      },
+      {
+        "heading": "Resolving vectors",
+        "points": [
+          "A vector F at angle θ to the horizontal has components F cos θ horizontally and F sin θ vertically.",
+          "Sum the components in each direction, then recombine with Pythagoras and tan⁻¹.",
+          "Boat in a current: add the current only to the component along the flow, then combine it with the perpendicular component.",
+          "Wind of 8.2 m/s east and 3.7 m/s north gives √(8.2² + 3.7²) ≈ 9.0 m/s at 24° north of east."
+        ]
+      },
+      {
+        "heading": "Equilibrium and experiment",
+        "points": [
+          "Forces in equilibrium have a vector sum of zero. The object then stays at rest or moves at constant velocity.",
+          "**Equilibrant**: the single force that balances others, equal in size and opposite in direction to their resultant.",
+          "Experiment: pull a ring with three spring balances in one plane until it is stationary. Record each reading and direction.",
+          "Reverse the third force to get the resultant of the other two, and compare it with a scale drawing or calculation."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Definitions are usually all that is needed: a vector has magnitude and direction, a scalar has magnitude only. Give a named example of each.",
+          "Correct classification: force and velocity are vectors, while time and mass are scalars.",
+          "Never add vector magnitudes directly. State direction as an angle from a stated reference line.",
+          "For the three-balance experiment, say the system is in equilibrium and the third force is reversed."
+        ]
+      }
+    ],
+    "Experiment Questions: Electricity": [
+      {
+        "heading": "Meters and circuit set-up",
+        "points": [
+          "An ammeter measures current and is connected in series. A voltmeter measures potential difference and is connected in parallel across the component.",
+          "A variable supply, or a rheostat or potential divider, changes the voltage or current for each reading.",
+          "Basic I–V circuit: supply, ammeter and component in series, with a voltmeter across the component. Draw correct symbols.",
+          "Readings of V and I for a metal wire at constant temperature give a straight line through the origin, so it obeys Ohm's law. R = V/I, the reciprocal of the I–V slope."
+        ]
+      },
+      {
+        "heading": "Filament lamp and diode",
+        "points": [
+          "**Filament lamp**: the I–V curve bends over (flattens) as the filament heats up, because metal resistance rises with temperature. It is not ohmic.",
+          "**Diode, forward bias**: a variable DC supply, a limiting resistor, a milliammeter and the diode in series, with the voltmeter across the diode.",
+          "Forward current is almost zero until the junction voltage (about 0.6 V for silicon) is reached, then rises very steeply. Resistance is not constant, so it is not ohmic.",
+          "Reverse bias: reverse the diode, use a microammeter, and put the voltmeter across the diode and microammeter together. The reverse current is tiny."
+        ]
+      },
+      {
+        "heading": "Resistance and temperature",
+        "points": [
+          "Coil of insulated wire connected to an ohmmeter, immersed with a thermometer in a stirred water bath. Heat gradually and record R at each steady temperature.",
+          "Stirring and waiting ensure the wire and thermometer are at the same temperature. Get 0 °C using melting ice and water.",
+          "A metal's graph of R against temperature is an approximately straight rising line. The slope gives the change in Ω per kelvin and the intercept gives R at 0 °C.",
+          "Thermistor: the same set-up, with an ohmmeter across the thermistor."
+        ]
+      },
+      {
+        "heading": "Resistivity",
+        "points": [
+          "Measure the length between the contacts with a metre rule, straightening the wire without stretching it.",
+          "Measure diameter with a micrometer: check the zero, use the ratchet, and average readings at several places and orientations to check the wire is uniform.",
+          "R = ρl/A with A = π(d/2)². Rearrange to ρ = RA/l.",
+          "For an electrolyte such as copper sulfate, I–V is a straight line. Copper deposits on the cathode and the anode loses copper."
+        ]
+      },
+      {
+        "heading": "Joule's law",
+        "points": [
+          "Aim: show heat produced depends on I². Series circuit: supply, rheostat, ammeter and coil, with the coil in an insulated water or oil calorimeter with a thermometer.",
+          "Keep the mass of liquid and the heating time constant, as the rise Δθ = I²Rt/(mc). Stir, and fit a lid to reduce heat loss.",
+          "Vary the current with the rheostat. Plot temperature rise against I². A straight line through the origin verifies Joule's law.",
+          "The slope is Rt/(mc), so you can find R, or the specific heat capacity c if R is known. Find the liquid mass by weighing the calorimeter empty and filled."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for a correct labelled circuit, what is varied, what is measured and which graph is plotted.",
+          "Choose the graph that gives a straight line: I against V, R against temperature, or temperature rise against I².",
+          "State the quantity found from the slope and show the substitution.",
+          "Identify meters from their position: series means ammeter, parallel means voltmeter, and a variable resistor changes current."
+        ]
+      }
+    ],
+    "Experiment Questions: Mechanics": [
+      {
+        "heading": "Velocity and acceleration of a trolley",
+        "points": [
+          "Light gate: velocity = flag length ÷ interruption time. Measure flag length along the direction of travel with a ruler.",
+          "Ticker tape: with a 50 Hz timer each gap is 0.02 s, so v = s/(0.02N) for N gaps.",
+          "Acceleration: find u and v from two short sections, plus the time t between them. Then a = (v − u)/t.",
+          "A motion sensor can give a velocity–time graph, whose gradient is the acceleration."
+        ]
+      },
+      {
+        "heading": "Newton's second law (a ∝ F)",
+        "points": [
+          "Trolley on a runway pulled by a cord over a pulley with a hanging load. Measure a with light gates or a sensor.",
+          "Transfer masses from the trolley to the hanger so total mass stays fixed while the force changes.",
+          "Plot a against F. A straight line through the origin shows a ∝ F, and the slope is 1/m.",
+          "Tilt the runway slightly to compensate for friction."
+        ]
+      },
+      {
+        "heading": "Conservation of momentum",
+        "points": [
+          "Two riders or trolleys on an air track or level runway. Flags on each pass through light gates before and after the collision.",
+          "Measure each mass with an electronic balance and each velocity as flag length ÷ gate time. Use signs for direction.",
+          "Compare total momentum before and after. In a sticking collision use the combined mass afterwards. Agreement within experimental error verifies conservation.",
+          "Level the track to remove gravity along the track, and use an air cushion to cut friction. Kinetic energy is lost in the sticking collision, which is inelastic."
+        ]
+      },
+      {
+        "heading": "Finding g",
+        "points": [
+          "Free fall: a ball held by an electromagnet drops onto a trapdoor. Release starts an electronic timer and impact stops it, so there is no reaction-time error.",
+          "Measure the drop s from the underside of the ball to the plate. Use a small dense ball to limit air resistance.",
+          "From rest s = ½gt². Plot s against t². The slope is g/2, so g = 2 × slope.",
+          "Pendulum: use a small swing angle, a fine string clamped in a split cork, and a compact heavy bob. Length is from the cork edge to the centre of the bob.",
+          "Time 20 to 25 swings and divide to get T, which cuts the fractional reaction-time error. Plot T² against l. The slope is 4π²/g."
+        ]
+      },
+      {
+        "heading": "Boyle's law",
+        "points": [
+          "**Boyle's law**: for a fixed mass of gas at constant temperature, pV is constant.",
+          "A sealed, graduated syringe or cylinder with a movable piston is connected to a pressure gauge. Move the piston in steps and read p and V together.",
+          "Pause after each compression so the gas returns to room temperature. Use absolute pressure.",
+          "Plot p against 1/V. A straight line through the origin verifies the law, and a point off the line is an outlier."
+        ]
+      },
+      {
+        "heading": "Moments",
+        "points": [
+          "**Principle of moments**: in equilibrium the clockwise moments equal the anticlockwise moments about any point.",
+          "Centre of gravity of a metre stick: balance it horizontally on a narrow pivot and mark the contact point.",
+          "Hang known weights or use spring balances, with forces vertical on a horizontal stick so the marked distances are the lever arms.",
+          "Include the weight of the stick, acting at its centre of gravity."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward a labelled sketch, what is measured, how each quantity is calculated, and the graph with its slope.",
+          "Always choose the graph that is a straight line: T² against l, s against t², p against 1/V, a against F.",
+          "Timing many swings and using electronic timers are the standard answers for reducing timing error.",
+          "Give the precaution: level or tilt the track, wait for temperature to settle, zero the balance, or avoid parallax."
+        ]
+      }
+    ],
+    "Experiment Questions: Heat": [
+      {
+        "heading": "Specific heat capacity (electrical method)",
+        "points": [
+          "**Specific heat capacity**: energy needed to raise 1 kg of a substance by 1 K, in J kg⁻¹ K⁻¹. Q = mcΔθ.",
+          "Lagged copper calorimeter with a known mass of water, a thermometer, a stirrer and an immersion heater on a low-voltage supply through a joulemeter.",
+          "Find the water mass by weighing the cup empty and with water. Read the energy from the joulemeter and the temperature rise from the thermometer.",
+          "Energy = (m_water c_water + m_cup c_cup)Δθ. Subtract the copper's share to find c for water, about 4180 J kg⁻¹ K⁻¹."
+        ]
+      },
+      {
+        "heading": "Latent heat of fusion of ice",
+        "points": [
+          "**Specific latent heat**: energy to change 1 kg of a substance's state with no temperature change.",
+          "Add crushed ice to warm water in an insulated copper calorimeter with a stirrer and thermometer. Weigh the cup before and after, so the mass increase is the ice.",
+          "Crush the ice and blot it dry. Crushing makes it melt faster and be at 0 °C, and blotting removes water that has already melted.",
+          "Energy lost by the water and cup = energy to melt the ice + energy to warm the meltwater from 0 °C to the final temperature.",
+          "Start the water warm so the ice melts quickly, but keep the final temperature near or below room temperature. Example result: about 3.3 × 10⁵ J kg⁻¹."
+        ]
+      },
+      {
+        "heading": "Latent heat of vaporisation of steam",
+        "points": [
+          "Pass steam from a boiler through a steam trap into cool water in an insulated copper calorimeter with a thermometer.",
+          "The **steam trap** removes condensed droplets. Droplets would add mass without releasing latent heat, making the steam mass too large.",
+          "Weigh the cup and water before and after. The increase is the steam mass.",
+          "Heat gained by water and cup = steam latent heat + heat released as the condensate cools from 100 °C to the final temperature. Example result: about 2.3 × 10⁶ J kg⁻¹.",
+          "Start the water below room temperature and finish above it, so early heat gain offsets later heat loss."
+        ]
+      },
+      {
+        "heading": "Reducing errors in calorimetry",
+        "points": [
+          "Insulate the calorimeter with a polystyrene jacket and use a lid to cut conduction, convection and evaporation.",
+          "Stir before each reading so the temperature is uniform.",
+          "Use a thermometer with small heat capacity and 0.1 °C graduations, since the result depends on a small temperature difference.",
+          "Transfer a heated solid quickly. Repeat and average the results."
+        ]
+      },
+      {
+        "heading": "Calibrating a thermometer",
+        "points": [
+          "Place the test thermometer and a standard thermometer together in a stirred water bath, with the bulbs clear of the base. Record paired readings at several stable temperatures.",
+          "Fixed points: melting ice at 0 °C and steam at 100 °C.",
+          "A **thermometric property** changes reproducibly with temperature, e.g. the resistance of a platinum wire or thermistor, measured with an ohmmeter.",
+          "Plot the property against temperature to give a calibration curve, then read unknown temperatures from it. The curve may be non-linear."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Answers need a labelled diagram, the readings taken (masses and temperatures), the energy balance equation and the final calculation.",
+          "Mass of ice or steam comes from the difference between two weighings with the cup and water.",
+          "Temperature intervals in °C and K are equal. Take care to subtract the temperature of the meltwater or condensate warming or cooling.",
+          "State why the ice is crushed and dried, why a steam trap is used, and how heat loss is cut."
+        ]
+      }
+    ],
+    "Experiment Questions: Sound": [
+      {
+        "heading": "Speed of sound by air-column resonance",
+        "points": [
+          "Hold a vibrating tuning fork of known frequency (stamped on it) over a vertical tube dipping into water. Raise or lower the tube to change the air length, with a ruler beside it.",
+          "**Resonance**: the air column gives a loud maximum when its natural frequency matches the fork's frequency.",
+          "Start with a very short column and lengthen it slowly, stopping at the first loud maximum. This is the fundamental, and it avoids an overtone.",
+          "Measure from the water surface to the rim of the tube. Repeat and average."
+        ]
+      },
+      {
+        "heading": "Calculating v",
+        "points": [
+          "Closed tube fundamental: λ = 4(l + e), so v = 4f(l + e). The antinode lies just beyond the open end, so the end correction is e ≈ 0.3 × tube diameter.",
+          "Two successive resonances: λ = 2(L₂ − L₁), so v = 2f(L₂ − L₁). The end correction cancels, so no diameter is needed.",
+          "Graph method: plot l against 1/f. The slope is v/4 (about 85 m/s gives v ≈ 340 m/s). The line misses the origin because of the end correction.",
+          "Or plot f against 1/l, whose slope is v/4. Convert lengths to metres before taking reciprocals."
+        ]
+      },
+      {
+        "heading": "Vibrating strings (sonometer)",
+        "points": [
+          "A string over two movable bridges, with tension from a hanging mass or a newtonmeter, a paper rider at the midpoint and a tuning fork on a bridge.",
+          "Vibrating length l is the distance between the two bridges, which act as nodes. T = Mg for the total hanging mass including the pan.",
+          "Resonance is shown when the paper rider is thrown off. The string vibrates in one loop for the fundamental, with an antinode in the middle.",
+          "Read the frequency from each fork, adjust the bridge or tension until the rider falls, and record l or T."
+        ]
+      },
+      {
+        "heading": "String relationships",
+        "points": [
+          "Fixed tension: f ∝ 1/l. Plot f against 1/l, a straight line through the origin.",
+          "Fixed length: f ∝ √T. Plot f against √T, a straight line through the origin.",
+          "The fundamental is f = (1/2l)√(T/μ), where μ is mass per unit length. Find μ from the slopes.",
+          "Keep the other variable fixed: tension when varying length, and length when varying tension."
+        ]
+      },
+      {
+        "heading": "Accuracy and precautions",
+        "points": [
+          "Adjust the length slowly near the maximum so the loudest point is not missed.",
+          "Repeat readings and average, since the position of loudest sound varies between trials.",
+          "A paper rider makes resonance easier to see than listening for it.",
+          "Use metres in calculations, and write reciprocals to a consistent number of decimal places."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes want a labelled diagram of the apparatus, with the length that is measured clearly marked.",
+          "State how you know resonance occurs: loudest sound, or the rider jumping off.",
+          "Know how the frequency is obtained: read from the fork.",
+          "Quote the formula, such as v = fλ or v = 4f(l + e), with each reading, then the final calculation and units."
+        ]
+      }
+    ],
+    "Circular Motion": [
+      {
+        "heading": "Angular measures",
+        "points": [
+          "**Radian**: the angle at the centre when the arc length equals the radius. 2π rad = 360°.",
+          "**Angular velocity** ω = θ/t in rad s⁻¹. ω = 2π/T = 2πf.",
+          "Linear speed v = rω. Derive it by dividing arc length s = rθ by time.",
+          "Convert rpm to rad s⁻¹ by multiplying by 2π/60. Use the radius, not the diameter."
+        ]
+      },
+      {
+        "heading": "Centripetal acceleration",
+        "points": [
+          "At constant speed, the velocity changes direction continuously, so there is an acceleration towards the centre.",
+          "a = v²/r = rω², directed inward.",
+          "Example: a hammer of radius 2 m with period 0.8 s has ω = 7.85 rad s⁻¹ and a = rω² ≈ 123 m s⁻²."
+        ]
+      },
+      {
+        "heading": "Centripetal force",
+        "points": [
+          "**Centripetal force**: the inward resultant force needed to keep an object moving in a circle, F = mv²/r = mrω².",
+          "It is not an extra force. It is supplied by tension, friction, gravity or a normal force, so name the real force in the situation.",
+          "Release or cut the string and the object moves off in a straight line along the tangent.",
+          "Draw only real forces. For a ball on a wire, draw weight and tension along the wire towards the thrower."
+        ]
+      },
+      {
+        "heading": "Vertical circles and friction",
+        "points": [
+          "At the top of a vertical circle, tension and weight both point inward, so T = mv²/r − mg. Tension is least here.",
+          "At the bottom, tension minus weight supplies the centripetal force, so T = mv²/r + mg, which is the greatest.",
+          "A child on a rotating platform: friction provides the centripetal force, so the limit is f = mrω². With no friction there is no horizontal force and no circular motion."
+        ]
+      },
+      {
+        "heading": "Gravity and orbits",
+        "points": [
+          "For a circular orbit, gravity supplies the centripetal force: GMm/r² = mv². So v = √(GM/r), independent of the satellite's mass.",
+          "Using v = 2πr/T gives T² = 4π²r³/(GM), so T² is proportional to r³. This lets you find a planet's mass from a moon's orbit.",
+          "r is measured from the centre of the Earth, so add the Earth's radius to the altitude.",
+          "A geostationary satellite has a period of 24 hours and orbits above the equator."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the equation first, then substitute. Typical questions ask for v = rω, a = rω² and F = mrω².",
+          "Say that velocity is a vector, so a change in direction means acceleration even at constant speed.",
+          "Do not describe a centrifugal force pulling outwards.",
+          "Check units: convert rpm and km to rad s⁻¹ and m, and use radius, not diameter."
+        ]
+      }
+    ]
+  }
+}

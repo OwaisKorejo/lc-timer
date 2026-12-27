@@ -328,3 +328,42 @@
     padding-right: 44px;
   }
 }
+
+.question-browser {
+  .notes {
+    max-width: 40rem;
+    margin-inline: auto;
+    line-height: 1.65;
+  }
+  .notes h2 {
+    margin-block: 2.25rem 0.5rem;
+    font:
+      500 0.75rem/1.6 var(--font-geist-mono),
+      monospace;
+    letter-spacing: 0.06em;
+    text-transform: lowercase;
+    color: var(--secondary);
+  }
+  .notes ul {
+    display: grid;
+    gap: 0.5rem;
+    padding-left: 1.1rem;
+    list-style: disc;
+  }
+  .notes li::marker {
+    color: var(--secondary);
+  }
+  .notes strong {
+    font-weight: 600;
+  }
+  .note-links {
+    max-width: 40rem;
+    margin-top: 3rem;
+  }
+  .crumbs + h1 + .topic-link {
+    justify-content: center;
+    padding-right: 0;
+    text-decoration: underline;
+    margin-top: -1.25rem;
+  }
+}

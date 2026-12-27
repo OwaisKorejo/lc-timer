@@ -1,0 +1,531 @@
+{
+  "subject": "Latin",
+  "sections": {
+    "Prose Composition": [
+      {
+        "heading": "How it is set",
+        "points": [
+          "**Prose composition**: you turn a short English narrative into Latin. Higher Level gives a connected passage, usually Roman history or a Caesar-style story.",
+          "Ordinary Level gives short separate sentences, each testing one construction, such as a purpose clause or an indirect statement.",
+          "Marks are given phrase by phrase, so a sentence with one error can still earn most of its marks."
+        ]
+      },
+      {
+        "heading": "Result and purpose",
+        "points": [
+          "**Result clause**: tam, adeo, tantus or ita plus ut and a subjunctive. Example: tam fessi erant ut redirent. Negative result uses ut non.",
+          "**Purpose clause**: ut plus subjunctive, or ne for a negative. Example: Romam festinaverunt ut munera spectarent.",
+          "Use a relative clause with the subjunctive for purpose after verbs of choosing or sending, for example electus est qui ascenderet.",
+          "Ad plus a gerund or gerundive can also express purpose: ad frumentum petendum."
+        ]
+      },
+      {
+        "heading": "Reported speech",
+        "points": [
+          "**Indirect statement**: accusative subject plus infinitive after verbs of saying, thinking and reporting. Example: dixerunt se pugnare.",
+          "Use the present infinitive for the same time as the main verb, the perfect for earlier, and the future (-urus esse) for later.",
+          "Use se or suus to refer back to the subject of the main verb, and eum or eius for someone else.",
+          "**Indirect question**: a question word plus the subjunctive. Past time with an earlier action takes the pluperfect, for example cur cucurrissent.",
+          "**Indirect command**: ut plus subjunctive after verbs like impero, hortor and persuadeo. Impero and persuadeo take the dative of the person."
+        ]
+      },
+      {
+        "heading": "Commands and fears",
+        "points": [
+          "**Prohibition**: noli or nolite plus the infinitive. Example: noli in forum ire.",
+          "After verbs of fearing, ne plus subjunctive means that something may happen. Example: timebant ne hostes urbem caperent.",
+          "Iubeo takes an accusative and infinitive: Caesar milites oppugnare iussit.",
+          "Use quam plus a superlative for as quickly as possible: quam celerrime."
+        ]
+      },
+      {
+        "heading": "Time and place",
+        "points": [
+          "**Cum** with the subjunctive describes the circumstances of a past narrative. Use the pluperfect if the action came first.",
+          "Use an **ablative absolute** to compress circumstances, for example armis abiectis or Tito duce.",
+          "Town names need no preposition for motion towards: Romam. Use the locative for being in a place: Romae, Capuae.",
+          "Distance is the accusative: quinque milia passuum. Time when is the ablative: nocte, quarto anno."
+        ]
+      },
+      {
+        "heading": "Conditions",
+        "points": [
+          "**Unreal past condition**: both halves use the pluperfect subjunctive. Example: si statim oppugnavisset, urbem cepisset.",
+          "In a future-looking condition, use the future perfect for the earlier action: si confecerit, divites erimus.",
+          "Verbs that take the dative include resisto, pareo, persuadeo, parco, impero and fidelis."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Read the English twice and find each construction before writing: result, purpose, indirect statement, cum clause.",
+          "Check the sequence of tenses. Past main verb means imperfect or pluperfect subjunctive; present or future main verb means present or perfect.",
+          "Check case endings, especially datives after verbs like resisto, and the correct tense of each infinitive.",
+          "Keep sentences simple and accurate rather than ambitious, and translate every phrase so none is left blank."
+        ]
+      }
+    ],
+    "Prose Comprehension": [
+      {
+        "heading": "What is asked",
+        "points": [
+          "You read a Latin passage, often Livy, Cicero or Pliny the Younger, and answer English questions. Ordinary Level uses shorter narratives such as Caesar or a story from Roman history.",
+          "Questions test who, what, where and why, then grammar and tone. Some ask you to translate a short phrase.",
+          "Answers must come from the Latin, so each mark needs a specific detail."
+        ]
+      },
+      {
+        "heading": "Method",
+        "points": [
+          "Read the questions first, then read the passage and underline the Latin that answers each one.",
+          "Note the number of marks. Two marks usually means two separate points, so give two details.",
+          "Translate the key Latin words accurately, such as virgo, hostis, ducens and tranavit, rather than guessing from the story.",
+          "Do not copy the Latin. Answer in clear English."
+        ]
+      },
+      {
+        "heading": "Grammar clues",
+        "points": [
+          "**Ablative absolute**: a noun and participle in the ablative describe the circumstances, for example cognito consilio meaning after learning the plan.",
+          "**Purpose clause** (ut or ne plus subjunctive) answers why someone acted.",
+          "**Indirect statement** shows what someone said or thought, for example regem esse putabat.",
+          "Ne ... quidem means not even, and haud negates the word it modifies, as in haud procul meaning not far.",
+          "Cum ... tum links two reasons or signs and means both ... and especially."
+        ]
+      },
+      {
+        "heading": "Style and tone",
+        "points": [
+          "For tone questions, name the attitude and support it with two Latin words or phrases. Pliny shows superiority with vilius and pueriliter.",
+          "Repeated words, contrasts and superlatives show emphasis. A superlative such as ignavissimus can be self-mocking.",
+          "Questions about writers' judgement, for example is Pliny's view fair, need a reasoned opinion with evidence from the text."
+        ]
+      },
+      {
+        "heading": "Familiar stories",
+        "points": [
+          "Livy stories include Cloelia escaping the Etruscans, Coriolanus yielding to his mother Veturia and wife Volumnia, and Sophonisba pleading with Massinissa.",
+          "Pliny the Younger's letters cover his uncle's study habits, the stingy dinner host, the boredom of chariot races, his wife Calpurnia and the master Macedo attacked by slaves.",
+          "Other passages include Cicero and Gyges' ring, Caesar captured by pirates and Curio at Utica.",
+          "Ordinary Level stories include Milo of Croton, Tarquin and the oracle at Delphi, Hannibal at the court of Antiochus and Miltiades facing Darius."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a full sentence with names, places and numbers when the Latin supplies them, for example Titus and Arruns or sixty-second Olympiad.",
+          "Match the number of points to the marks and avoid padding.",
+          "Never leave a question blank: translate every Latin word you recognise.",
+          "Check that your answer fits the verb tense and subject in the Latin, for example who is acting and what was already done."
+        ]
+      }
+    ],
+    "Unseen Translation": [
+      {
+        "heading": "What to expect",
+        "points": [
+          "**Unseen translation**: you translate Latin you have not studied into English. Higher Level usually offers a verse passage and a prose passage, with a choice between authors.",
+          "Verse authors seen include Virgil, Ovid, Catullus and Horace. Prose authors include Livy, Cicero, Sallust and Caesar.",
+          "Ordinary Level uses shorter, simpler passages, often Caesar, Ovid or Virgil.",
+          "Marking is by phrase or unit of meaning. Marks are given for what is correct, so always attempt every unit."
+        ]
+      },
+      {
+        "heading": "Method",
+        "points": [
+          "Read the title and any English introduction first, as they give the setting and often key names.",
+          "Find the main verb in each sentence, then its subject, then the objects, before the extra clauses.",
+          "In verse, word order is flexible, so match adjectives and nouns by case, number and gender, not by position.",
+          "Write full, natural English that includes every Latin word, and leave a line space to improve the draft."
+        ]
+      },
+      {
+        "heading": "Key constructions",
+        "points": [
+          "**Ablative absolute**: a noun and participle in the ablative, translated as when or after clauses.",
+          "**Gerundive of obligation**: Carthago delenda est means Carthage must be destroyed. A dative may show the person.",
+          "**Indirect statement**: accusative plus infinitive after verbs of saying or perceiving.",
+          "**Historic present** and **historic infinitive** make the narrative vivid and are translated as English past tenses.",
+          "**Cum clauses** with the subjunctive mean when, since or although. Look at context to decide.",
+          "Deponent verbs such as sequor and loquor are passive in form but active in meaning."
+        ]
+      },
+      {
+        "heading": "Verse features",
+        "points": [
+          "Poets use word order, repetition and delay to build effect, so a verb can come lines after its subject.",
+          "Similes begin with velut, qualis or ut and end with sic or talis. Translate them in full.",
+          "Shortened perfects such as convertere for converterunt and deposuere for deposuerunt are common.",
+          "Poets use plurals for singulars and may leave out parts of esse, which you must supply."
+        ]
+      },
+      {
+        "heading": "Typical passages",
+        "points": [
+          "Virgil passages usually describe battles, funerals, storms and speeches of Aeneas, Turnus or Anchises.",
+          "Ovid passages include the storm at sea, exile in Tomis, Calypso and Ulysses, and heroines writing letters.",
+          "Livy narrates wars with Hannibal and Roman religious ceremonies. Sallust covers Jugurtha and Catiline. Cicero covers Verres and Catiline.",
+          "Caesar narrates campaigns in Gaul and Britain, and the Germans appear often."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Do not leave blanks. A sensible guess in the right grammatical form often earns marks.",
+          "Check each translation against the Latin endings, especially tense, case and number.",
+          "Mind small words such as quidem, tamen, ceterum and nisi. They signal contrast or condition.",
+          "Read your English to check it makes sense as a whole, and revise any phrase that does not."
+        ]
+      }
+    ],
+    "Prescribed Prose": [
+      {
+        "heading": "Set texts",
+        "points": [
+          "Prescribed prose is a selection from **Livy** (Books XXI, XXVI or XXX) or from Cicero's **Pro Lege Manilia**.",
+          "Livy Book XXI covers Hannibal's march from Spain to Italy and the Alps. Book XXVI covers Capua and Scipio's command in Spain. Book XXX covers the African campaign and Zama.",
+          "Pro Lege Manilia is Cicero's speech urging the people to give Pompey command against Mithridates."
+        ]
+      },
+      {
+        "heading": "Questions asked",
+        "points": [
+          "Translation: render a passage into English, usually with attention to grammar.",
+          "Literature questions: assess leadership, narrative technique or Cicero's arguments, using two examples.",
+          "Short notes: explain people, places and institutions such as municipia, aediles, Massilia, the Boii or the equites.",
+          "Higher Level often asks you to judge how convincing or vivid a passage is, with evidence."
+        ]
+      },
+      {
+        "heading": "Livy and Hannibal",
+        "points": [
+          "Hannibal is shown as a strong leader who persuades his men and plans well, such as sending Hanno upstream to cross the Rhône behind the Gauls.",
+          "He is guided by a dream near the Ebro. A divine youth leads him to Italy and tells him not to look back.",
+          "The Volciani refused a Roman alliance because Rome did not save Saguntum.",
+          "The treaty of Lutatius ended the First Punic War. Carthage argued it did not cover Saguntum.",
+          "Livy builds drama through panic at Rome, crowds changing mood and speeches such as Fabius' and Asina's opposing proposals."
+        ]
+      },
+      {
+        "heading": "Capua and Scipio",
+        "points": [
+          "Hannibal marched on Rome to draw the Roman besiegers away from Capua, but Capua fell and he took no revenge on Rome.",
+          "Virrius invited senators to a last dinner and they died by poison before Capua surrendered.",
+          "Scipio, as a young commander in Spain, wins support by speech and by seeming to have divine help. Livy presents him as both capable and carefully self-promoting.",
+          "At Zama, Scipio placed his maniples apart so that elephants could pass through. Livy Book XXX also describes Masinissa being proclaimed king after Syphax was defeated."
+        ]
+      },
+      {
+        "heading": "Cicero's argument",
+        "points": [
+          "Cicero says a perfect general needs four qualities: military knowledge, courage, authority and good fortune.",
+          "He argues that Pompey has all four, citing his youthful service, his campaigns in Spain and the swift defeat of the pirates.",
+          "He appeals to honour and money. Roman allies are attacked and the **equites**, wealthy tax-collecting contractors, risk heavy losses in Asia.",
+          "Mithridates of Pontus ordered the killing of Romans in Asia and threatened Rome's allies and revenue.",
+          "Cicero answers Catulus and Hortensius, who opposed giving so much power to one man, and praises Lucullus to show fairness."
+        ]
+      },
+      {
+        "heading": "Background notes",
+        "points": [
+          "**Municipia**: towns with local government and Roman citizenship.",
+          "**Aediles**: magistrates who looked after markets, grain, public buildings and games.",
+          "**Exordium**: the opening part of a speech, meant to win attention and goodwill.",
+          "Sulla fought Mithridates, won the civil war and became dictator. Sertorius resisted him in Spain until he was assassinated by Perpenna.",
+          "In 63 BC Cicero was consul and exposed Catiline's conspiracy."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "In translation, mark the main verb and look for ablative absolutes, indirect statements and gerundives.",
+          "For literature questions, make a point, give a Latin or story detail and say what it shows.",
+          "Keep notes short and factual: who they were, what they did and why it matters for the text.",
+          "Include both sides when asked to assess, for example Hannibal's skill and his failure to save Capua."
+        ]
+      }
+    ],
+    "Prescribed Verse": [
+      {
+        "heading": "Set texts",
+        "points": [
+          "Prescribed verse is drawn from Virgil's **Aeneid**, Books I, II, VI and IX in the sections seen here.",
+          "Book I covers the storm, Venus, Carthage and the temple pictures. Book II covers the wooden horse and the fall of Troy. Book VI covers the descent to the Underworld. Book IX covers the siege of the Trojan camp and Nisus and Euryalus.",
+          "The poem is written in dactylic hexameters."
+        ]
+      },
+      {
+        "heading": "Questions asked",
+        "points": [
+          "Translation of a passage, with notes on grammar.",
+          "Character questions on Aeneas, Turnus, Nisus, Euryalus, Dido, Venus and Pyrrhus.",
+          "Style questions on similes, imagery, nature, epic conventions and violence, with Latin or story examples.",
+          "Short notes on background figures and gods: Hector, Dido, Ceres, Neptune, Acestes, Minos and Palinurus."
+        ]
+      },
+      {
+        "heading": "Book I",
+        "points": [
+          "Juno asks Aeolus to raise a storm against the Trojan fleet. Neptune stops it and rebukes the winds.",
+          "Aeneas despairs in the storm, wishing he had died at Troy, but afterwards hunts seven deer and encourages his men while hiding his grief.",
+          "Venus, disguised as a huntress, explains Dido's flight from Tyre. Aeneas recognises her as she leaves and complains that she deceived him.",
+          "In the temple at Carthage he weeps at pictures of Troy but takes them as a sign of sympathy.",
+          "Carthage's builders are compared to bees, and Neptune stilling the waves to a statesman calming a crowd."
+        ]
+      },
+      {
+        "heading": "Book II",
+        "points": [
+          "The Trojans debate the horse. Thymoetes wants it inside, Capys wants it destroyed or tested and Laocoon throws his spear into it.",
+          "The serpents kill Laocoon and retreat to Pallas' statue. The Trojans take this as a sign and pull the horse in.",
+          "Cassandra warns them, but by the gods' decree nobody believes her.",
+          "Pyrrhus is compared to a snake that has shed its skin. He kills Polites before his parents and then Priam at the altar.",
+          "Hector appears in a dream, tells Aeneas to flee and entrusts Troy's sacred objects and household gods to him."
+        ]
+      },
+      {
+        "heading": "Book VI",
+        "points": [
+          "Aeneas asks the Sibyl to guide him to the Underworld. He must bury Misenus and find the golden bough.",
+          "At the Styx, Charon ferries the buried and turns away the unburied. Palinurus asks for burial or help to cross.",
+          "He meets Dido, who refuses to answer and returns to Sychaeus.",
+          "Anchises shows him future Roman leaders, which gives meaning to his mission.",
+          "Apollo's doors show Daedalus' work: Androgeos' death, the lots for Athenian children and the labyrinth."
+        ]
+      },
+      {
+        "heading": "Book IX",
+        "points": [
+          "Juno sends Iris to tell Turnus that Aeneas is away. Turnus attacks the camp and tries to burn the ships, which Jupiter turns into sea nymphs.",
+          "Turnus is quick and confident but careless: his men drink and sleep, leaving the camp open to the night raid.",
+          "Nisus and Euryalus volunteer to take word to Aeneas. They slaughter sleeping Rutulians but are caught when Euryalus wears a shining helmet.",
+          "Nisus returns to save his friend and both die. The Rutulians display their heads on spears.",
+          "Euryalus' death is compared to a poppy bowed by rain. This image softens the violence while making the waste of life more painful."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For translation, find each main verb and check the case of each noun. Poetic word order is often shuffled.",
+          "In literature answers, name a character, give a specific event or Latin phrase and explain what it shows about Virgil's ideas.",
+          "Aim for balanced judgements: Aeneas is dutiful but shows grief, and Nisus and Euryalus are loyal but reckless.",
+          "Show you know the context of each extract: who speaks, to whom and what happens next."
+        ]
+      }
+    ],
+    "Grammar & Scansion": [
+      {
+        "heading": "What is tested",
+        "points": [
+          "Higher Level asks you to parse or explain words from the set texts, give principal parts and scan lines of verse.",
+          "Ordinary Level asks for noun forms such as accusative plural of dies, principal parts of common verbs and scansion of hexameter lines.",
+          "Explanations need the case, mood or tense and the reason for it."
+        ]
+      },
+      {
+        "heading": "Nouns and cases",
+        "points": [
+          "First declension ablative singular ends in long ā: familiā. Second: ō, as gladiō. Third: e, as rege, nomine, imagine, consule, colle.",
+          "Accusative singular examples: manum, regem, flumen, diem. Accusative plural: reges, nomina, servos, dies.",
+          "Genitive plural examples: regum, civium, virorum, dierum. Dative plural: diebus, ducibus, hominibus, portibus.",
+          "Dative singular examples: hastae, manui, servo, duci.",
+          "Prepositions govern cases: circa and per take the accusative, while sub with the ablative shows position."
+        ]
+      },
+      {
+        "heading": "Principal parts",
+        "points": [
+          "Learn all four parts: present, infinitive, perfect, supine. Example: video, videre, vidi, visum; fero, ferre, tuli, latum; capio, capere, cepi, captum.",
+          "Deponents have three parts: loquor, loqui, locutus sum; sequor, sequi, secutus sum; proficiscor, proficisci, profectus sum.",
+          "Semi-deponents: gaudeo, gaudere, gavisus sum; soleo, solere, solitus sum.",
+          "Watch perfect stems: gero, gessi, gestum; curro, cucurri, cursum; iungo, iunxi, iunctum; colligo, collegi, collectum."
+        ]
+      },
+      {
+        "heading": "Mood and syntax",
+        "points": [
+          "**Purpose clause**: ut or ne plus subjunctive, for example ageretur or pateret after ne.",
+          "**Result clause**: tam or tanta plus ut and the subjunctive, for example adferret.",
+          "**Indirect question**: subjunctive after a question word or verb of asking, for example ferant or iactemur.",
+          "**Jussive subjunctive**: a command or wish in the subjunctive, for example sit and doceas.",
+          "**Cum clause**: historic cum takes the subjunctive, such as vidissent.",
+          "**Ablative absolute**: noun plus participle, for example praesidio dimisso."
+        ]
+      },
+      {
+        "heading": "Scanning basics",
+        "points": [
+          "A syllable is long if it has a long vowel or diphthong, or a short vowel followed by two consonants. x and z count as two consonants.",
+          "Elide a final vowel or -m before a word starting with a vowel or h.",
+          "Long is marked – and short ⏑. The last syllable of a line is anceps, meaning either quantity: ×.",
+          "Check the stress of the line by marking long syllables first, then fit the pattern."
+        ]
+      },
+      {
+        "heading": "Metres",
+        "points": [
+          "**Dactylic hexameter**: six feet. Each of the first four is a dactyl (– ⏑ ⏑) or spondee (– –). The fifth is nearly always a dactyl and the sixth is – ×.",
+          "**Sapphic hendecasyllable**: – ⏑ – – – ⏑ ⏑ – ⏑ – ×. The central dactyl is the key.",
+          "**Alcaic hendecasyllable**: – – ⏑ – – ‖ – ⏑ ⏑ – ⏑ ×, with a break after the fifth syllable.",
+          "Examples: Sapphic monte decurrens velut amnis imbres, and Alcaic non semper imbres nubibus hispidos."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "When parsing, give word form, case or tense, number and use, such as accusative plural, object of the verb.",
+          "Name the metre first, then mark each syllable. Show elisions and indicate the caesura or break if asked.",
+          "Practise principal parts of the common irregular verbs until you can write them without hesitation.",
+          "Give the reason as well as the label: Sapphic because of the dactyl in the middle, subjunctive because of ut."
+        ]
+      }
+    ],
+    "Roman History": [
+      {
+        "heading": "Scope",
+        "points": [
+          "Roman history in this exam covers the end of the Republic and the **early empire**, from Augustus to Trajan.",
+          "Questions ask for outlines of reigns, assessment of an emperor, and short notes on people and institutions.",
+          "Higher Level expects a judgement supported with evidence. Ordinary Level asks for outlines."
+        ]
+      },
+      {
+        "heading": "Rise of Octavian",
+        "points": [
+          "After Caesar's murder in 44 BC, Octavian, his adopted heir, joined Antony and Lepidus in the second triumvirate and defeated Brutus and Cassius at Philippi.",
+          "Agrippa defeated Sextus Pompeius at Naulochus. Lepidus lost power.",
+          "Antony's alliance with Cleopatra let Octavian portray the war as defence against a foreign queen. Agrippa's fleet won at Actium in 31 BC."
+        ]
+      },
+      {
+        "heading": "Augustus' rule",
+        "points": [
+          "In 27 BC he restored republican forms but kept the provinces with most legions. In 23 BC he took tribunician power and superior provincial command.",
+          "He kept a standing army with regular pay and retirement, built roads and improved provincial government.",
+          "**Social laws**: marriage and parenthood were rewarded, childlessness penalised, adultery made a public crime and temples restored. Julia was exiled under these laws.",
+          "Varus' defeat in AD 9 limited expansion beyond the Rhine."
+        ]
+      },
+      {
+        "heading": "Succession",
+        "points": [
+          "Augustus married Julia to Marcellus, then Agrippa, and adopted their sons Gaius and Lucius. Marcellus died in 23 BC and Agrippa in 12 BC.",
+          "After both sons died, he adopted Tiberius in AD 4 and made him adopt Germanicus.",
+          "Livia, Augustus' wife, was the mother of Tiberius and Drusus, and her influence was through family, not office.",
+          "Succession was by adoption and marriage, not openly hereditary."
+        ]
+      },
+      {
+        "heading": "Julio-Claudians",
+        "points": [
+          "**Tiberius** (AD 14–37): cautious with money and sound in provinces, but treason trials and his retirement to Capri gave Sejanus influence. Sejanus fell in AD 31.",
+          "**Caligula** (37–41): popular at first, then executions, taxes and demands for honours. Praetorian officers murdered him.",
+          "**Claudius** (41–54): proclaimed by the Guard, conquered Britain in AD 43, used freedmen such as Narcissus and Pallas, and developed Ostia. Messalina was killed in 48.",
+          "**Nero** (54–68): guided at first by Seneca and Burrus, then killed Agrippina, performed publicly and blamed Christians for the fire of 64. Revolt ended his reign.",
+          "**Germanicus** quelled the Rhine mutiny and died in Syria in AD 19."
+        ]
+      },
+      {
+        "heading": "Civil war to Flavians",
+        "points": [
+          "**AD 69, year of four emperors**: Galba killed by the Guard, Otho defeated at Bedriacum and died by suicide, Vitellius proclaimed by Rhine legions and killed by Vespasian's supporters.",
+          "**Vespasian** restored discipline and revenue and began the Colosseum.",
+          "**Titus** (79–81) captured Jerusalem, helped after Vesuvius and opened the Colosseum.",
+          "**Domitian** (81–96) strengthened frontiers but his executions alienated senators and he was assassinated.",
+          "**Nerva** (96–98) was chosen by the Senate and adopted Trajan."
+        ]
+      },
+      {
+        "heading": "Trajan",
+        "points": [
+          "Trajan fought two Dacian wars: AD 101–102 against Decebalus and 105–106, ending with capture of Sarmizegetusa and annexation of Dacia.",
+          "He cooperated with the Senate, set up the **alimenta** to support children and built roads, harbours and his forum.",
+          "He marched against Parthia and took Ctesiphon, but eastern gains did not last."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give dates and names, and show cause and effect, for example the Guard's role in the succession.",
+          "For assessment questions, give both achievements and failures, and say which weighs more.",
+          "Treat hostile sources with care: say that stories about Caligula and Nero may be exaggerated.",
+          "For short notes, give who the person was, what they did and why it mattered."
+        ]
+      }
+    ],
+    "Roman Literature & Art": [
+      {
+        "heading": "Authors",
+        "points": [
+          "**Virgil** (70–19 BC): born near Mantua, joined Maecenas' circle, wrote the Eclogues, Georgics and the Aeneid, and died at Brundisium.",
+          "**Horace** (65 BC–): born at Venusia, fought at Philippi, later helped by Maecenas, wrote Satires, Odes and Epistles.",
+          "**Ovid** (43 BC–): born at Sulmo, wrote Amores, Ars Amatoria, Heroides and Metamorphoses. He was banished to Tomis in AD 8 and wrote Tristia.",
+          "**Catullus**: from Verona, served in Bithynia, wrote poems for Lesbia, poem 101 for his brother and the Peleus and Thetis epyllion."
+        ]
+      },
+      {
+        "heading": "Prose writers",
+        "points": [
+          "**Cicero** (106–43 BC): from Arpinum, consul in 63, exposed Catiline, was exiled, wrote the Philippics against Antony and was killed in the proscriptions.",
+          "His works include speeches such as the Catilinarians and Verrines, De Oratore, De Officiis and letters to Atticus.",
+          "**Caesar**: conquered Gaul, fought Pompey, became dictator and was killed in 44 BC. His Gallic War and Civil War use clear third-person prose.",
+          "**Livy**: born at Patavium, died AD 17, wrote Ab Urbe Condita in 142 books."
+        ]
+      },
+      {
+        "heading": "Writing and politics",
+        "points": [
+          "Link each author's life to their work, for example Caesar's commentaries justify his actions.",
+          "Poems may not be literal diaries. Catullus' voice is crafted, and Cicero's letters can differ from his speeches.",
+          "Ovid blamed a poem and an unspecified error for his exile, and the real cause is uncertain.",
+          "When asked for a personal preference, give a reason from a particular work."
+        ]
+      },
+      {
+        "heading": "Engineering",
+        "points": [
+          "**Arch**: wedge-shaped stones carry weight in compression to piers. Used in the Pont du Gard, bridges, aqueducts and the Colosseum.",
+          "Extending an arch forms a **barrel vault**. Crossing two barrel vaults forms a groin vault.",
+          "**Pantheon**: Corinthian porch leads to a rotunda with a coffered concrete dome and an oculus. Its diameter equals its interior height.",
+          "Roman roads and bridges such as Alcántara joined provinces for troops, messages and trade."
+        ]
+      },
+      {
+        "heading": "Public buildings",
+        "points": [
+          "**Colosseum**: oval arena with vaulted passages, three arcaded levels and underground chambers. Many entrances moved crowds quickly. It held about 50,000.",
+          "**Theatre**: semicircular cavea, orchestra, raised stage and scaenae frons, as at Marcellus and Orange.",
+          "**Basilica**: covered hall with nave, aisles and an apse, used for law and business.",
+          "**Baths**: palaestra, warm, hot and cold rooms and hypocaust heating. Caracalla's baths were also a social centre."
+        ]
+      },
+      {
+        "heading": "Temples and relief",
+        "points": [
+          "**Roman temple**: high podium, frontal stairs, deep porch and cella. The Maison Carrée at Nîmes and the Temple of Portunus are examples.",
+          "The Temple of Hercules Victor is circular, ringed by Corinthian columns.",
+          "**Trajan's Column**: continuous spiral relief of the Dacian wars with marching, building camps and battles. It is valuable evidence but also propaganda.",
+          "**Ara Pacis**: procession with imperial family and children shows continuity. **Arch of Titus**: reliefs show spoils from Jerusalem."
+        ]
+      },
+      {
+        "heading": "Painting and mosaic",
+        "points": [
+          "**Fresco**: pigments painted on damp lime plaster. Four styles: imitation masonry, painted vistas, delicate panels, fantastic architecture with myth panels.",
+          "Examples: Villa of the Mysteries, Garden of Livia, bread-distribution scene, the Nuceria riot in AD 59 and the Trojan horse.",
+          "**Mosaic**: small tesserae set in mortar (opus tessellatum). Opus vermiculatum uses finer pieces for detail.",
+          "Examples: the Alexander Mosaic in the House of the Faun, Cave Canem and the Unswept Floor."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For a photograph, identify the work first, then describe it using correct terms.",
+          "Use evidence from the image or a named example for every claim, and say what it shows about Roman life, power or religion.",
+          "In life-and-works answers, include dates, titles and a link between the life and the writing.",
+          "For art as evidence, mention both what it reveals and how it was selected, as official monuments promote the emperor."
+        ]
+      }
+    ]
+  }
+}

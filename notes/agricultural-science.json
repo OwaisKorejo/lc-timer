@@ -1,0 +1,1450 @@
+{
+  "subject": "Agricultural Science",
+  "sections": {
+    "Crop Production": [
+      {
+        "heading": "Cereals and varieties",
+        "points": [
+          "**Barley**: spring barley is sown in March or April and harvested in September, with a target of 6–8 t/ha. Winter barley is sown in October, harvested in July and yields about 8 t/ha.",
+          "Spring wheat targets about 7–9 t/ha. Oats have a loose panicle, barley has long awns and wheat has a compact ear.",
+          "Choose a variety to fit your aims: earlier maturity and stronger disease resistance can cut fungicide use even if yield is a little lower.",
+          "**Certified seed**: seed of known purity and germination (at least 85%) with fewer weeds. Saved grain may carry wild oats or germinate poorly.",
+          "Malting barley needs less nitrogen and careful handling to protect grain viability. Feed barley is less demanding."
+        ]
+      },
+      {
+        "heading": "Soil and establishment",
+        "points": [
+          "Barley suits a fertile, well-drained loam with a crumb structure. Drainage keeps oxygen available to young roots.",
+          "**Crop establishment**: seedlings are growing independently and no longer rely on seed reserves.",
+          "% establishment = plants per m² ÷ seeds sown per m² × 100. Count at several random sites to compare crops fairly.",
+          "**Direct drilling**: seed is sown into uncultivated ground, such as stubble. It preserves soil structure and reduces erosion.",
+          "**Tramlines**: unsown parallel strips that guide sprayers and spreaders and prevent crushing the crop.",
+          "Sow when soil is warm enough for germination. Delay sowing if soil is colder than the successful range."
+        ]
+      },
+      {
+        "heading": "Growth stages",
+        "points": [
+          "**Germination**: the seed coat splits and the radicle emerges first, then the shoot.",
+          "**Tillering**: new shoots from basal buds. Light grazing or topping and suitable nitrogen promote it.",
+          "**Elongation**: stem internodes lengthen and the ear develops flowers. Ripening hardens and dries the grain.",
+          "**Annual** crops, such as barley, complete their life cycle in one year.",
+          "**Nitrogen** promotes leafy growth and is needed for proteins and chlorophyll. CAN acts faster than urea because it already supplies nitrate."
+        ]
+      },
+      {
+        "heading": "Weeds and pests",
+        "points": [
+          "**Integrated weed management**: use crop rotation, cover crops, cleaning machinery and selective herbicides only where needed.",
+          "**Pre-emergence control**: kill weeds before they appear above the soil surface.",
+          "A **selective herbicide** kills broad-leaved weeds in cereals but spares the crop. Drift and non-target damage are risks, so follow label safety rules.",
+          "Weed seeds spread by wind (dandelion) and by animals (burdock burrs).",
+          "**Biological control**: use natural enemies such as ladybirds on aphids or dock beetles on docks to cut chemical use.",
+          "**Indirect crop protection**: rotation, resistant varieties and early harvest reduce damage without killing the pest directly.",
+          "Leatherjackets (larvae of the crane fly) feed on roots and stems. Wireworms (larvae of the click beetle) bore into tubers and seeds."
+        ]
+      },
+      {
+        "heading": "Rotation and companions",
+        "points": [
+          "**Crop rotation**: growing different crops in a planned sequence. It breaks pest and disease cycles and improves nitrogen when legumes are included.",
+          "**Undersowing**: sowing a second crop beneath the first, such as clover, which adds fixed nitrogen and competes with weeds.",
+          "**Rhizobia** in clover nodules fix atmospheric nitrogen. Peas and beans are other legumes.",
+          "**Agroforestry**: trees grown with crops or livestock, giving shelter and extra timber income.",
+          "**Powdery mildew** is a fungal disease of barley."
+        ]
+      },
+      {
+        "heading": "Potatoes",
+        "points": [
+          "Suited to deep, stone-free, well-drained sandy loam. Prepare by removing stones, ploughing deeper than 20 cm, harrowing and ridging.",
+          "Plant sprouted seed tubers about 10 cm deep, 20–35 cm apart, in drills about 75 cm apart.",
+          "**Earthing up** excludes light to stop greening and suppresses weeds.",
+          "Varieties by maturity: Home Guard (first early), British Queen (second early), Rooster (maincrop).",
+          "Store potatoes cool and dark to slow sprouting."
+        ]
+      },
+      {
+        "heading": "Other crops and forestry",
+        "points": [
+          "**Fodder beet**: soil test, plough, fine seedbed, precision sowing and weed control. A yield of about 70 t/ha fresh roots is a target.",
+          "Estimate yield by weighing roots from sample 1 m² quadrats and multiplying the mean kg by 10 to get t/ha.",
+          "**Sitka spruce** is the main fast-growing commercial forestry species in Ireland.",
+          "**Thinning** removes diseased trees, reduces competition and improves access. Close planting gives straight trees with fewer side branches.",
+          "Roll barley for cattle to crack the grain coat so digestion can reach the starch. Dry grain to safe moisture and store it rodent-proof."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For comparisons, state the figure and the reason, such as 9 days earlier and stronger resistance.",
+          "In investigations, keep all conditions equal except the one variable, replicate, and say what you measure.",
+          "Give two or three specific methods when asked for weed or pest control, and mention safety and environmental effects.",
+          "Learn the standard figures: sowing and harvest months, yield targets and planting depths."
+        ]
+      }
+    ],
+    "Pigs": [
+      {
+        "heading": "Breeds and breeding",
+        "points": [
+          "**Landrace**: long, lean, prolific, good milking sows with drooping ears. **Large White**: fast growth, efficient feed use, erect ears.",
+          "Crossbred sows (Large White × Landrace) give **hybrid vigour** and better litters. Criss-cross breeding keeps hybrid vigour and limits inbreeding.",
+          "Tamworth and British Saddleback are hardy breeds suited to outdoor systems.",
+          "A **gilt** is a female that has not had a litter. After her first farrowing she is a **sow**. Select gilts with good health, sound legs and feet, and fourteen functional teats.",
+          "Desirable traits are large litters and a low feed conversion ratio."
+        ]
+      },
+      {
+        "heading": "Reproduction figures",
+        "points": [
+          "Gestation is about 114 days (three months, three weeks, three days).",
+          "Typical litter is about 9–12 born, and piglet birth weight is about 1.2–1.3 kg. A good target is 23–29 weaned per sow per year.",
+          "Pigs reach about 85 kg at slaughter. Sheep gestation is about 150 days, with a 4 kg lamb.",
+          "Boar contact helps show oestrus in sows. Two services in one heat improve the chance of conception.",
+          "After weaning, the sow goes to the dry sow house."
+        ]
+      },
+      {
+        "heading": "Housing",
+        "points": [
+          "**Farrowing crate**: limits the sow's movement to reduce crushing, while piglets can still suckle.",
+          "A **creep area** is a warm refuge for piglets. Small piglets lose heat quickly, so it is kept warmer than the sow's pen.",
+          "**Farrowing house** is about 20°C. **Fattening house** gives feed and growing space for finishing pigs.",
+          "Good insulation and ventilation control temperature and remove stale air and gases that irritate the lungs.",
+          "**Lower critical temperature**: below this a pig uses feed energy for warmth, so feed conversion worsens.",
+          "Check old slats can bear heavier animals before using them for other stock."
+        ]
+      },
+      {
+        "heading": "Nutrition",
+        "points": [
+          "Pigs have a simple stomach and are not ruminants. They need concentrated feeds and little fibre, and grass cellulose is poorly used.",
+          "**Feed conversion ratio** = kg feed eaten ÷ kg liveweight gain. 30 kg for a 10 kg gain is 3:1.",
+          "Soya adds protein and **lysine**, an essential amino acid scarce in cereals. Rice bran adds energy and fibre.",
+          "Older pigs need less concentrated protein. Too little protein and too much energy give fatty carcasses.",
+          "Grind grain for pigs more finely than the rolled grain given to cattle.",
+          "**Dental formula** of an adult pig is 2 × (I 3/3, C 1/1, P 4/4, M 3/3) = 44 teeth."
+        ]
+      },
+      {
+        "heading": "Piglet care",
+        "points": [
+          "Give piglets **colostrum** early for antibodies, and a warm creep area.",
+          "Piglets get iron to prevent **anaemia**. Sow's milk has too little iron for fast haemoglobin production.",
+          "Vitamin D deficiency causes rickets, especially indoors.",
+          "Piglets stay in the breeding unit until about 32 kg, then move to finishing."
+        ]
+      },
+      {
+        "heading": "Sow management",
+        "points": [
+          "**Late pregnancy**: clean dry housing, adjusted feeding, wash her and move to the clean farrowing unit about a week before birth.",
+          "**After birth**: protect the litter from crushing, check suckling, give plenty of water and increase the ration with litter size.",
+          "**Dry sows**: group housing, controlled feed according to body condition and fresh water.",
+          "Finishing pigs: group similar sizes, give a balanced finisher ration and keep pens clean."
+        ]
+      },
+      {
+        "heading": "Production systems",
+        "points": [
+          "**Integrated unit**: breeding, rearing and finishing on one farm. It reduces transport stress and the risk of bringing in disease.",
+          "**Breeding unit**: sows and young pigs. **Finishing unit**: takes pigs to slaughter weight.",
+          "Temperature affects growth: cold pigs waste energy on heat and overheated pigs eat less. Diet quality and health also influence feed conversion."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Link each housing feature to its function, such as crate to crushing and creep to warmth.",
+          "Show the formula when calculating feed conversion ratio.",
+          "Distinguish pigs from ruminants: single stomach versus rumen.",
+          "Give a reason with each management point, such as iron to prevent anaemia."
+        ]
+      }
+    ],
+    "Genetics": [
+      {
+        "heading": "Key terms",
+        "points": [
+          "**Gene**: a stretch of DNA on a chromosome. **Allele**: a variant of a gene.",
+          "**Genotype**: the genetic makeup. **Phenotype**: the observable traits, shaped by genes and environment such as diet.",
+          "**Dominant** allele shows in the heterozygote. **Recessive** allele shows only with two copies.",
+          "**Homozygous**: two identical alleles (YY or yy). **Heterozygous**: different alleles (Yy).",
+          "**Independent assortment**: alleles of one gene pair enter gametes independently of another pair.",
+          "**Polyploidy**: more than two chromosome sets, for example bread wheat with six. A **tetraploid** has four."
+        ]
+      },
+      {
+        "heading": "Monohybrid crosses",
+        "points": [
+          "Write parent genotypes, gametes, then a grid. Example: YY × yy gives all Yy in F₁, all yellow.",
+          "Heterozygote × heterozygote (Pp × Pp) gives genotypes 1 PP : 2 Pp : 1 pp and phenotypes 3 dominant : 1 recessive.",
+          "Heterozygote × homozygous recessive (Yy × yy) gives 1 : 1.",
+          "A 3:1 ratio, such as 42 green to 13 albino maize, suggests Gg × Gg.",
+          "A polled ram (PP) crossed with a horned ewe (pp) gives all polled Pp lambs.",
+          "A black bull BB × red cow bb gives all Bb, black, so black is dominant."
+        ]
+      },
+      {
+        "heading": "Dihybrid crosses",
+        "points": [
+          "Each parent such as WwFf makes four gametes: WF, Wf, wF, wf. A 16-box grid follows.",
+          "Two heterozygous parents give a phenotype ratio of 9 : 3 : 3 : 1.",
+          "Multiply independent probabilities. Example: hairless (¾) × spiral (¼) = 3/16.",
+          "Test cross RrSs × rrss gives four equal phenotypes, each ¼, including new combinations."
+        ]
+      },
+      {
+        "heading": "Cell division",
+        "points": [
+          "**Mitosis**: makes two identical cells for growth and repair. Stages: prophase, metaphase, anaphase, telophase.",
+          "Prophase: chromosomes condense and a spindle forms. Metaphase: chromosomes line up at the equator. Anaphase: chromatids move to opposite poles. Telophase: two nuclei form.",
+          "**Meiosis**: two divisions giving four haploid cells (gametes) from a diploid cell.",
+          "**Crossing-over**: homologous chromosomes swap segments in meiosis (prophase I), giving new allele combinations.",
+          "Plant cell labels: cell wall outside the membrane, nucleus holds chromosomes, chloroplast contains chlorophyll, vacuole holds sap."
+        ]
+      },
+      {
+        "heading": "Breeding methods",
+        "points": [
+          "**Selective breeding**: choose parents with desired traits. Dairy targets include milk volume and protein, and cereal targets include yield and disease resistance.",
+          "**Hybrid vigour**: crossbred offspring outperform the parental average, for example crossbred pigs.",
+          "**Controlled plant cross**: remove anthers of the recipient, transfer donor pollen to the stigma and cover the flower.",
+          "**Micropropagation**: produces genetically identical plants from small pieces of tissue, as in seed potatoes.",
+          "**Genomic selection** and DNA matching use DNA information to estimate breeding merit or trace animals.",
+          "A **freemartin** is an infertile female twin born alongside a bull calf."
+        ]
+      },
+      {
+        "heading": "Livestock traits",
+        "points": [
+          "Aberdeen Angus is naturally polled (hornless) as polling is dominant.",
+          "Select parents with sound feet and good yield to raise these traits across generations.",
+          "In fruit flies: short generation time, many offspring, easily seen traits and low upkeep make them ideal for genetics."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always show parents, gametes, grid and ratio. Define the letters used first.",
+          "Use capital letters for dominant alleles and lowercase for recessive, with the same letter for each gene.",
+          "Draw mitosis stages clearly: label chromosomes, spindle and equator.",
+          "State the expected ratio and then compare it with the observed figures."
+        ]
+      }
+    ],
+    "Animal Production": [
+      {
+        "heading": "Breeds and selection",
+        "points": [
+          "Breeds to recognise: Aberdeen Angus (black, polled), Hereford (white face), Charolais (cream, muscular), Limousin (golden red), Simmental (pale face, good muscling), Holstein Friesian (dairy) and Jersey (small dairy).",
+          "Landrace is a pig breed with drooping ears. Suffolk and Texel are sheep breeds.",
+          "**Pedigree herd**: pure breed animals with recorded ancestry.",
+          "**Performance testing** compares the animal's own results with peers. **Progeny testing** compares his offspring with those of other sires.",
+          "**Inbreeding** raises the risk of inherited defects because relatives share the same harmful recessive alleles.",
+          "**Irish Moiled** cattle are naturally hornless, which avoids dehorning."
+        ]
+      },
+      {
+        "heading": "Breeding management",
+        "points": [
+          "**Artificial insemination**: gives access to high-merit sires and avoids keeping a dangerous bull. Heat detection can be difficult.",
+          "**Natural service**: the bull mates directly with the cow.",
+          "**Synchronisation**: hormone programmes bring females into heat together so mating is concentrated. **Sexed semen** helps produce replacement heifers.",
+          "A cow comes into heat every 21 days. Pregnancy age counts from conception, not calving.",
+          "**Condition score** (1–5) assesses fat cover. Aim for 2.5–3 at mating. Overfat cows have difficult calvings.",
+          "Castrating male stock reduces aggression and prevents unwanted mating."
+        ]
+      },
+      {
+        "heading": "Calf rearing",
+        "points": [
+          "**Colostrum**: the first milk with antibodies. Give about 10% of bodyweight (4 litres for a 40 kg calf) as soon as possible, because absorption falls with time.",
+          "Colostrum quality is tested by IgG: above 50 mg/ml is good and below 30 mg/ml is poor.",
+          "Provide clean dry bedding, consistent milk feeding, clean water and starter concentrate before weaning. Roughage from about a week helps rumen development.",
+          "Suckled calves gain faster (about 1.2 kg/day) than artificially reared ones (about 0.8 kg/day).",
+          "Calf houses need a high roof for ventilation, draught-proof lower partitions and daylight."
+        ]
+      },
+      {
+        "heading": "Nutrition and feeding",
+        "points": [
+          "**Maintenance ration** keeps weight steady. **Production ration** adds for gain, milk or pregnancy.",
+          "Protein (such as soya) supplies amino acids for growth. Fibre promotes cud chewing and saliva that buffers the rumen.",
+          "Magnesium helps cows regulate calcium. **Milk fever** is low blood calcium around calving causing weakness.",
+          "**Feed conversion ratio** = feed eaten ÷ liveweight gain. A smaller ratio is more efficient.",
+          "Wilted beet tops are safer than fresh ones, which risk scour.",
+          "Carcass return = carcass weight × price per kg. Heavier carcasses earn more at the same price."
+        ]
+      },
+      {
+        "heading": "Housing and handling",
+        "points": [
+          "Good sheds have ventilation to remove damp air, adequate lying space and safe flooring.",
+          "Group animals by size to reduce bullying, and give about 4 m² per bull.",
+          "**Slatted floors** save bedding and cleaning labour. Crowded feeding areas and slippery floors cut growth and risk injury.",
+          "**Handling facilities** restrain cattle for inspection. A curved race follows cattle's natural circling movement.",
+          "An **isolation pen** keeps a sick animal apart. Infrared lamps give local heat for newborns."
+        ]
+      },
+      {
+        "heading": "Traceability and markets",
+        "points": [
+          "Tags and movement records allow each animal to be traced, which supports export quality and audited assurance schemes.",
+          "Exports give markets beyond Ireland and support farm income.",
+          "**Teagasc** is a reliable source of research-based advice.",
+          "Direct payments can exceed family farm income on cattle rearing farms, which depend on them far more than dairy farms.",
+          "Bovine TB is a notifiable disease."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show working for calculations, such as total concentrate = animals × kg per day × days.",
+          "Identify breeds by their key feature, and give one trait that suits the purpose.",
+          "Give a reason with every management point, such as warmth to prevent chilling.",
+          "Label reproductive tract sketches clearly: two uterine horns, uterine body, cervix, vagina and vulva."
+        ]
+      }
+    ],
+    "Dairy Cattle": [
+      {
+        "heading": "Breeds and selection",
+        "points": [
+          "**Holstein Friesian**: high milk volume and generally quiet. **Jersey**: smaller, milk rich in fat and protein (high butterfat).",
+          "**Hereford** is a beef breed, not a dairy breed.",
+          "**EBI** (economic breeding index) combines production (milk, fat, protein) and fertility (calving interval, survival).",
+          "**Progeny testing** judges a sire by his daughters' records. **Genotyping** reads DNA markers to predict merit early.",
+          "**Sexed semen** gives more replacement heifers from top cows and fewer unwanted bull calves. Beef sires on surplus dairy cows give calves better suited to finishing.",
+          "A good replacement heifer is quiet and healthy with sound feet, a broad pelvis, four well-spaced teats and a glossy coat."
+        ]
+      },
+      {
+        "heading": "Lactation cycle",
+        "points": [
+          "Lactation is about 305 days, with a dry period of about 60 days before calving, giving a 365-day calving interval. Pregnancy lasts about 280–283 days, and heat lasts 18–24 hours.",
+          "The dry period lets udder tissue repair and the calf develop.",
+          "**Negative energy balance**: milk demand rises faster than feed intake in early lactation, so the cow draws on body reserves.",
+          "Reduce the deficit with digestible forage and balanced concentrates. Maize silage gives starch-rich energy.",
+          "Milk yield keeps rising for several weeks after calving to a peak. Older cows may be culled for lower yield, fertility and more disease.",
+          "**Oxytocin** causes milk let-down. Calf suckling is a trigger."
+        ]
+      },
+      {
+        "heading": "Body condition",
+        "points": [
+          "**Body condition score** (1 thin to 5 fat) assesses fat reserves by looking at and feeling the backbone and loin.",
+          "Targets: about 3.0–3.5 at calving and 2.5–3.0 at mating.",
+          "Overfat cows calve with difficulty. Thin cows at mating cycle irregularly and conceive poorly.",
+          "Spring calving herds time births to spring grass growth and use grazed grass, silage and concentrates.",
+          "Calcined magnesite in spring helps prevent grass tetany."
+        ]
+      },
+      {
+        "heading": "Milk composition and payment",
+        "points": [
+          "Fresh milk is about 87.5% water and 12.5% solids: roughly 3.8% fat, 3.2% protein, 4.7% lactose and 0.8% minerals.",
+          "Evening milk is richer in fat and protein than morning milk because of the shorter interval between milkings.",
+          "Processors pay for fat and protein separately and deduct a processing charge per litre. Show each calculation: kg × price.",
+          "Raise milk solids by selecting sires with positive fat and protein merit and feeding digestible leafy pasture with enough fibre.",
+          "Transition milk after calving has more energy and protein than mature milk."
+        ]
+      },
+      {
+        "heading": "Milk quality and hygiene",
+        "points": [
+          "**Milk recording**: records each cow's yield and fat and protein. It helps select breeders and flags high cell counts.",
+          "**Somatic cell count** (SCC) signals udder inflammation. **Total bacterial count** (TBC) signals contamination. The **CMT** test forms a gel when cell counts are high.",
+          "Hygiene steps: clean and dry teats, clean hands, wash clusters and milk lines, service equipment and chill milk quickly to about 4°C to slow souring.",
+          "Sediment filter tests show dirt, and infrared analysis estimates fat percentage.",
+          "Grass-fed butter is more yellow from beta-carotene, with richer flavour and more omega-3."
+        ]
+      },
+      {
+        "heading": "Markets and sustainability",
+        "points": [
+          "Ending milk quotas allowed Irish dairy output to expand.",
+          "Dairy exports include butter, cheese and infant food. Read the graph units carefully, such as tonnes rather than euro.",
+          "A **niche market** serves a specialised need. **Artisan** food is made with traditional skills and quality ingredients.",
+          "Sustainability supports Ireland's grass-fed reputation. Measures include low-emission slurry spreading, heat recovery from milk cooling and solar power.",
+          "A guaranteed calf buyer makes income predictable."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "State the target numbers such as 305 days lactation and 60-day dry period.",
+          "Show units and working in milk payment calculations.",
+          "Explain why: link each feature to its function, such as cleaning teats to remove dirt.",
+          "Distinguish similar terms, such as SCC for udder health versus TBC for bacteria."
+        ]
+      }
+    ],
+    "Animal Diseases": [
+      {
+        "heading": "Key terms",
+        "points": [
+          "**Parasite**: lives on or in a host and gains at the host's expense. **Endoparasite** lives inside, **ectoparasite** on the surface.",
+          "**Zoonotic** diseases can pass from animals to people. **Notifiable** diseases must be reported to the authorities, such as foot and mouth disease and bovine TB.",
+          "**Active immunity**: the animal makes its own antibodies after infection or vaccination. **Passive immunity**: antibodies come from elsewhere, such as colostrum.",
+          "Vaccination gives immune memory, so the response is faster next time.",
+          "**Biosecurity**: measures that keep disease off the farm."
+        ]
+      },
+      {
+        "heading": "Liver fluke",
+        "points": [
+          "**Liver fluke** is a flatworm (not a nematode) causing fasciolosis, costing Ireland over €90 million a year.",
+          "Cycle: adult in bile ducts, eggs in dung, miracidium in water, snail, sporocyst, redia, cercaria, cyst on grass, grazing animal.",
+          "The **mud snail** is the intermediate host. Sheep are a primary host.",
+          "Wet, waterlogged ground favours the snail, so fluke is rarer on well-drained pasture.",
+          "Control: drain or fence off wet areas, use veterinary testing and targeted treatment."
+        ]
+      },
+      {
+        "heading": "Other parasites",
+        "points": [
+          "**Hoose** is caused by lungworms. Calves have little immunity. Treat with a vet-advised dose and rotate grazing.",
+          "**Barber's pole worm** lives in the abomasum of sheep. Rising cases may relate to milder weather. Non-chemical control includes quarantining arrivals and grazing clean pasture.",
+          "**Faecal egg count** (eggs per gram) shows egg shedding, targets treatment and checks whether dosing worked.",
+          "**Ringworm** is a fungus, not a worm. **Redwater fever** is spread by ticks and shows as red urine.",
+          "**Orf** in sheep causes sores around the mouth.",
+          "Ladybirds are a biological control for aphids on barley."
+        ]
+      },
+      {
+        "heading": "Mineral deficiencies",
+        "points": [
+          "**Milk fever**: low blood calcium at calving. The cow staggers and may be unable to stand, because muscles need calcium.",
+          "**Grass tetany**: magnesium deficiency, linked to fast spring grass.",
+          "**Swayback** in lambs: copper deficiency affecting the nervous system.",
+          "**Anaemia** in piglets: iron deficiency. Signs are pale skin and fast breathing. Treat with injectable iron under veterinary direction."
+        ]
+      },
+      {
+        "heading": "Cattle and sheep health",
+        "points": [
+          "**Mastitis** prevention: clean bedding, clean dry teats, serviced milking equipment and teat dip. Discard milk after treatment because of antibiotic residues.",
+          "**Lameness**: causes include sole ulcers on hard floors and foot rot in wet, dirty conditions. Regular hoof checks and trimming help. It cuts feed intake and milk yield.",
+          "**Frothy bloat**: gas trapped in foam in the rumen, often from clover-rich pasture.",
+          "**Viral pneumonia** in calves: severe coughing. Reduce risk with draught-free ventilation and avoiding overcrowding.",
+          "Sheep welfare: check feet, remove soiled wool to prevent flystrike and scan to count lambs.",
+          "Carcass lung and liver scores on beef records show pneumonia and fluke damage."
+        ]
+      },
+      {
+        "heading": "Pig diseases",
+        "points": [
+          "**Erysipelas** and **atrophic rhinitis** are bacterial. Erysipelas gives red skin patches and rhinitis distorts the snout.",
+          "Pig biosecurity: limit visitors and quarantine new animals.",
+          "**Foot and mouth disease** is caused by a virus and is notifiable. Footrot is not."
+        ]
+      },
+      {
+        "heading": "Biosecurity",
+        "points": [
+          "Isolate sick animals and buy from known suppliers with health records.",
+          "Quarantine arrivals and restrict visitors to avoid contaminated footwear spreading infection.",
+          "Clean and disinfect shared vehicles and equipment, because tyres and surfaces carry disease.",
+          "Monitor somatic cell counts to find udder disease early."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For life cycles, name every stage in order and mark the intermediate host.",
+          "Match each disease to its cause: virus, bacterium, fungus, parasite or mineral deficiency.",
+          "Link a sign to its reason, such as low haemoglobin giving pale skin.",
+          "For cost questions, divide the annual cost by herd size."
+        ]
+      }
+    ],
+    "Sheep": [
+      {
+        "heading": "Terms and breeds",
+        "points": [
+          "**Hogget**: a sheep between one and two years old. **Draft or cast ewe**: a ewe culled from the breeding flock and sold.",
+          "**Terminal sire**: a ram used to produce lambs for slaughter, not replacements. **Suffolk** has a black head and legs with good meat conformation. **Texel** has a broad white face and a muscular lean carcass.",
+          "**Scottish Blackface** is a hardy hill breed. Border Leicester and Jacob are also tested. Landrace is a pig breed.",
+          "**Prolific** means producing many offspring. Choose crossbred lowland ewes for hybrid vigour, prolificacy and milk.",
+          "Wool is insulating, flexible and absorbent."
+        ]
+      },
+      {
+        "heading": "Breeding cycle",
+        "points": [
+          "Before mating: check ram fertility and numbers, ewes' teeth, feet and body condition.",
+          "**Flushing**: better feeding before mating raises ovulation and conception.",
+          "**Raddling**: coloured marker on the ram's chest marks served ewes and shows service dates.",
+          "Cull persistently infertile ewes because they eat feed without producing lambs.",
+          "Choose replacement ewe lambs with sound feet, correct teeth and good genetic merit. Separate unwanted ram lambs from breeding females.",
+          "Ultrasound scanning shows litter size, so ewes can be grouped and fed by number of lambs."
+        ]
+      },
+      {
+        "heading": "Pregnancy feeding",
+        "points": [
+          "**Steaming up**: gradually increase concentrates in the last 6–8 weeks as foetal growth squeezes space for bulky feed.",
+          "Ration ingredients: rolled barley for starch energy, beet pulp for digestible fibre, soya for protein and minerals to avoid milk fever.",
+          "**Pregnancy toxaemia** (twin lamb disease) comes from too little energy for multiple foetuses.",
+          "**Pine** is a cobalt deficiency. **Swayback** is a copper deficiency. Milk fever is low calcium.",
+          "**Maintenance diet** meets basic needs only, with no surplus for production."
+        ]
+      },
+      {
+        "heading": "Lambing and lamb care",
+        "points": [
+          "House ewes before lambing, often 4–8 weeks earlier, in dry, ventilated, draught-free pens with water and trough space.",
+          "Supervise births, check each lamb gets **colostrum** promptly and keep weak lambs warm.",
+          "Keep ewe and lamb together on dry bedding and watch for chilling or failure to suck.",
+          "Maternal behaviour scores show how protective a ewe is. Poor mothers need close monitoring.",
+          "Lamb jackets cut cold stress and save energy.",
+          "Lambs finish at about 40–45 kg. Daily gain = (final weight − birth weight) ÷ days."
+        ]
+      },
+      {
+        "heading": "Routine husbandry",
+        "points": [
+          "**Tail docking**: shortening the tail reduces soiling and flystrike.",
+          "**Shearing** in summer prevents overheating. **Dipping** controls external parasites such as sheep scab.",
+          "**Footbath** with a disinfectant such as zinc sulphate helps control footrot.",
+          "Ventilation removes moisture and cuts respiratory illness. Headlocks restrain sheep safely and control feeding.",
+          "Wrapped silage bales suit small flocks because only a small amount is opened at a time, limiting waste."
+        ]
+      },
+      {
+        "heading": "Systems and economics",
+        "points": [
+          "**Hill or mountain** flocks use rough grazing at low stocking rates, lamb later and rear more singles. **Lowland** flocks use improved pasture, higher stocking, earlier lambing and more twins.",
+          "Hill farms choose hardy breeds. Lowland farms use prolific crossbreds.",
+          "Sheep dairy: Ireland has a long grass season and land unsuited to cattle. Sheep milk has more solids (about 84% water against 87–88% in cow milk).",
+          "**Artisan** describes how goods are made. **Niche market** describes a specialised group of buyers.",
+          "Scheme payments count only eligible animals, such as breeding ewes × rate per ewe."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Link each management step to its reason, such as dry pens for less chilling.",
+          "Learn the timeline: flushing, mating, scanning, steaming up, lambing, weaning.",
+          "In calculations, use only the animals that qualify and subtract the starting weight.",
+          "Identify breeds by distinguishing features such as head colour and ear shape."
+        ]
+      }
+    ],
+    "Beef Cattle": [
+      {
+        "heading": "Breeds and selection",
+        "points": [
+          "**Continental breeds**: Charolais, Limousin, Belgian Blue, Simmental and Blonde d'Aquitaine, with heavy muscling. **British breeds**: Hereford, Aberdeen Angus and Shorthorn.",
+          "Aberdeen Angus is solid black and eases calving. Hereford has a white face. Shorthorn can be roan. Simmental is dual purpose, giving milk and beef.",
+          "**Performance testing** compares a bull's own growth and feed conversion with similar bulls under the same conditions. **Progeny testing** compares his offspring.",
+          "Replacement suckler heifers need fertility, calving ease and good milk potential. Check feet, teeth, udder, condition and health.",
+          "Crossbred suckler cows gain hybrid vigour and better milk."
+        ]
+      },
+      {
+        "heading": "Systems",
+        "points": [
+          "**Calf-to-beef**: calves bought young from dairy farms, fed colostrum, milk replacer and starter in clean ventilated pens. Wean at about 90 kg.",
+          "**Suckler**: the calf stays with its dam and suckles, with a weaning target of about 300 kg and 1.2 kg/day gain.",
+          "A **suckler calf** feeds directly from its dam. A **steer or bullock** is a castrated male.",
+          "Birth weight of a suckled beef calf is about 40–50 kg. Turnout weight of weanlings is about 270–320 kg.",
+          "**Bull beef** gains faster (about 1.4–1.6 kg/day), is leaner and needs more concentrate and secure handling. Heifers fatten earlier and are calmer."
+        ]
+      },
+      {
+        "heading": "Growth and nutrition",
+        "points": [
+          "**Daily gain** = (final weight − start weight) ÷ days. Convert weeks to days first.",
+          "**Compensatory growth**: after a restricted winter, cattle gain unusually fast on spring grass, which improves feed efficiency.",
+          "Winter weanlings get silage of about 70–75% digestibility with concentrates as needed. Finishing needs more energy.",
+          "Roles: protein builds muscle, vitamin D helps calcium uptake and water carries nutrients. Magnesium deficiency causes grass tetany.",
+          "Clover raises protein supply and intake. Grass-fed beef tends to have more omega-3 and conjugated linoleic acid.",
+          "Suckler cows need more feed for the foetus, milk and body condition."
+        ]
+      },
+      {
+        "heading": "Feed efficiency",
+        "points": [
+          "**Feed conversion ratio** = kg feed ÷ kg gain. A lower number is more efficient, such as Charolais 8.4 versus Holstein 9.8.",
+          "Feed needs depend on age, liveweight, temperature and wind chill.",
+          "Weighing tracks growth and forecasts sale dates. Taking longer to finish adds feed cost and emissions per kg of beef.",
+          "Summer grazing is cheaper than winter finishing, which needs housing, silage and more concentrates.",
+          "Weaning stress can reduce intake and slow gain. Solid food develops the rumen."
+        ]
+      },
+      {
+        "heading": "Housing and safety",
+        "points": [
+          "Good sheds have slatted floors, a high roof for ventilation and generous feeding space.",
+          "Bedding allowance is about 4 m² per finishing bull, so 40 bulls need 160 m². Weanlings need about 1.4 m² of floor and 7 m³ of air space.",
+          "Weanlings need dry bedding, draught-free ventilation, clean water and feed access.",
+          "Safety: use a cattle crush for weighing, have an escape route and fit a guard on power take-off shafts.",
+          "Health: vet-guided worm control and vaccination."
+        ]
+      },
+      {
+        "heading": "Carcase and payment",
+        "points": [
+          "**Conformation** is carcase shape and muscle distribution. It is not fat cover.",
+          "**Marbling** is fat within the muscle fibres.",
+          "Payment = carcass weight × (base price + bonuses). Convert cents per kg to euro, for example 415 c = €4.15.",
+          "**Traceability** and origin labels allow recalls and informed consumer choice.",
+          "**Irish Moiled** beef has distinctive flavour suited to artisan marketing."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "State units and show working for gains, bedding area and payments.",
+          "Compare systems on housing, feed and targets using numbers.",
+          "Give a reason for every management step.",
+          "For graphs, plot age on the horizontal axis and weight vertically in proportion."
+        ]
+      }
+    ],
+    "Grassland": [
+      {
+        "heading": "Grass species and swards",
+        "points": [
+          "**Perennial ryegrass**: high yield, digestible and persistent, with good regrowth after grazing. Others include Italian ryegrass (fast bulk), timothy, cocksfoot.",
+          "Grass features: jointed stems with nodes, basal tillers and flowers in spikelets.",
+          "**Multispecies swards** add white clover, red clover, plantain and chicory for feed quality, nitrogen supply and drought tolerance. Diverse roots feed more soil organisms.",
+          "Mix varieties with different heading dates so the whole pasture does not become stemmy at once.",
+          "A desirable grazing grass is palatable, digestible, high yielding and persistent."
+        ]
+      },
+      {
+        "heading": "Clover and nitrogen",
+        "points": [
+          "**White clover** root nodules hold **Rhizobium** bacteria, which fix atmospheric nitrogen in symbiosis with the plant. This cuts purchased nitrogen.",
+          "A typical target is about 20% clover in a mixed sward.",
+          "To stop grass crowding out clover, limit nitrogen fertiliser and avoid tall grass canopies that shade it.",
+          "Clover struggles below about pH 5.8 because nodule formation is reduced.",
+          "Red clover with Italian ryegrass suits a short silage ley: bulk plus protein."
+        ]
+      },
+      {
+        "heading": "Grazing management",
+        "points": [
+          "**Rotational grazing**: divide the pasture into paddocks with water and roadways. Short grazing of one to two days gives the best regrowth.",
+          "**Strip grazing**: move a temporary electric fence forward daily and use a back fence. It gives fresh feed and less waste but costs labour and can damage wet soil.",
+          "**Stocking rate** uses **livestock units**: one LU is a mature cow of about 550 kg. A sheep is about 0.15 LU.",
+          "**Pasture measurement**: available cover = (height − 4 cm residual) × 250 kg DM/ha per cm. At 10 cm that is 1,500 kg DM/ha.",
+          "Top stems to encourage tillering and keep digestibility high. Clean pasture helps protect young calves from parasites.",
+          "**Selective grazers** choose some plants over others. Conservation grazing uses them to reduce competing vegetation."
+        ]
+      },
+      {
+        "heading": "Digestibility and growth",
+        "points": [
+          "**Dry matter digestibility** (DMD) is the percentage of dry matter the animal can digest. Young leafy grass has high DMD.",
+          "After heading, DMD falls by about 0.5 percentage points a day as stems become fibrous.",
+          "Extend digestibility by rotation, topping, suitable nitrogen and late-heading varieties.",
+          "Silage at 75% DMD gives better gains than 70% (0.83 against 0.66 kg/day in the example).",
+          "Newly calved cows need silage of 76% DMD or more, while dry cows in good condition manage below 67%."
+        ]
+      },
+      {
+        "heading": "Silage",
+        "points": [
+          "**Silage** is grass preserved by acid. **Lactobacillus** bacteria turn sugars into **lactic acid**, lowering pH and stopping spoilage. Butyric acid is the unwanted type.",
+          "Good silage needs sugar. Harvest after a sunny afternoon, since cloudy weather gives low sugar and recent nitrogen gives high nitrate.",
+          "Seal the pit and repair torn plastic to keep out air, otherwise it heats and spoils.",
+          "**Dry matter %** = dry mass ÷ fresh mass × 100. Dry to constant mass, reweigh and average repeats.",
+          "**Crude protein** = % nitrogen (Kjeldahl) × 6.25.",
+          "Supplement silage with concentrates when DMD or protein falls short, such as 67% DMD and 12% protein."
+        ]
+      },
+      {
+        "heading": "Hay and fodder crops",
+        "points": [
+          "**Hay** relies on low moisture. Mow in sunny, dry, breezy weather, turn, rake, bale at about 18% moisture and store dry with ventilation to avoid mould and heating.",
+          "Silage is faster and less weather dependent than hay. Round bales suit small fields and need no pit.",
+          "**Kale** and fodder roots can be strip grazed in the field or carried to housed animals.",
+          "Plot yield charts with equal time steps on the horizontal axis."
+        ]
+      },
+      {
+        "heading": "Reseeding and weeds",
+        "points": [
+          "Reseeding raises yield, digestibility and the length of the grazing season.",
+          "Conventional method: plough, harrow to a fine tilth, sow and roll so seed contacts moist soil.",
+          "Test soil first and lime if needed. **Nitrogen** feeds shoots, **phosphorus** builds roots and **potassium** helps water regulation and stress tolerance.",
+          "To test seed batches, set up equal plots with the same soil, water and nutrients and record germination and height.",
+          "Choose varieties for soil and use, with advice from Teagasc or the recommended list.",
+          "Common grassland weeds: daisy, dock, buttercup (Ranunculaceae) and thistle.",
+          "Dig out docks including the taproot. Dock beetles and selective spraying are alternatives.",
+          "Establish mixed swards in spring and remove weeds selectively to protect herbs."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For silage questions name the acid, the bacteria and the pH direction: lactic acid, Lactobacillus, pH falls.",
+          "Show cover and dry matter calculations step by step with units.",
+          "Give a reason for each choice of species, such as ryegrass for digestibility and clover for nitrogen.",
+          "In experiments keep every variable equal except the one you test."
+        ]
+      }
+    ],
+    "Soil Science": [
+      {
+        "heading": "Composition and health",
+        "points": [
+          "A good soil is about half solids (mineral and organic), a quarter water and a quarter air. Roots need oxygen, water and support.",
+          "**Soil organic matter**: plant and animal remains in various stages of decay. It holds water and nutrients.",
+          "**Humus** binds particles into crumbs, boosts earthworms and has high cation exchange capacity.",
+          "Measure organic matter by loss on ignition: (mass lost ÷ original dry mass) × 100. Dry first so water is not counted.",
+          "Peat has very high organic matter, such as 61% in the example.",
+          "Remedies: manure to restore organic matter, cover crops, straw incorporation and keeping stock off saturated ground to stop poaching.",
+          "Compaction limits rooting and yield. Loss of organic matter reduces nutrient storage.",
+          "Shelter and drainage influence land use."
+        ]
+      },
+      {
+        "heading": "Texture and structure",
+        "points": [
+          "**Sand**: large pores, fast drainage. **Clay**: tiny pores, slow drainage and holds water tightly. **Loam**: balance of drainage, air, water and nutrients.",
+          "Drainage order: sand, loam, clay.",
+          "**Texture by feel**: gritty is sand, sticky and ring-forming is clay. **Sedimentation**: shake soil in water; sand settles first, then silt and clay. % = layer depth ÷ total depth × 100.",
+          "**Compaction** from heavy machinery and trampling collapses pores, restricting roots. Avoid wet-soil traffic and use wide tyres.",
+          "**Available water** = field capacity − wilting point. Clay has a higher wilting point than sand.",
+          "**Capillarity**: water rises through small connected pores. Moderate compaction can increase rise."
+        ]
+      },
+      {
+        "heading": "Soil pH and nutrients",
+        "points": [
+          "Acidity increases with rainfall, leaching, crop removal and ammonium fertilisers. Lime (calcium carbonate) raises pH.",
+          "Liming supplies calcium, which aids clay flocculation.",
+          "White clover and many crops need pH near 6–6.9. Nitrous oxide emissions fall as pH rises to near neutral.",
+          "**Cation exchange**: negatively charged clay and humus hold nutrient cations like calcium and potassium.",
+          "Indices rate nutrients from 1 (very low) to 4 (high). A field with low pH and low P and K is a poor choice for reseeding."
+        ]
+      },
+      {
+        "heading": "Soil testing",
+        "points": [
+          "**Sampling**: take at least 20 cores of equal depth in a W pattern, avoiding gates, troughs and atypical patches. Mix into a composite.",
+          "**pH test**: mix soil with distilled water, let settle and use a calibrated probe.",
+          "Nitrate shows with diphenylamine. Phosphate shows with acidified ammonium molybdate.",
+          "A **nutrient management plan** matches fertiliser to each field's needs.",
+          "Soil moisture % = (fresh − dry mass) ÷ fresh mass × 100. A refractometer measures sugar in plant juice."
+        ]
+      },
+      {
+        "heading": "Soil life",
+        "points": [
+          "**Earthworms** burrow to improve drainage and aeration, and casts improve aggregation and fertility. Tillage injures them and removes food.",
+          "Estimate population: count in sample quadrats, scale to 1 m² and multiply by total area. Worms cluster near dung.",
+          "The **soil microbiome** includes bacteria and fungi that decompose matter and recycle nutrients.",
+          "Biologically active soil releases nutrients, retains water, suppresses pests and reduces nutrient loss to rivers.",
+          "Wormery: layers of sand and soil with leaf litter on top, showing mixed material and burrows.",
+          "Leatherjackets are crane fly larvae."
+        ]
+      },
+      {
+        "heading": "Rocks and formation",
+        "points": [
+          "**Igneous** (granite, basalt) forms from cooled magma or lava. **Sedimentary** (sandstone, limestone) forms from sediment. **Metamorphic** (marble) is altered by heat and pressure.",
+          "**Weathering** breaks rock down in place, including freeze–thaw. Erosion involves transport.",
+          "Test for limestone: dilute acid fizzes and the gas turns limewater milky (carbon dioxide).",
+          "Soil-forming factors include parent rock, climate and rainfall, relief and living organisms.",
+          "Aspect is the direction a slope faces. Topography is the shape of the land."
+        ]
+      },
+      {
+        "heading": "Soil profiles",
+        "points": [
+          "**Brown earth**: A dark humus-rich topsoil, B browner subsoil, C weathered parent material. Drains freely.",
+          "**Podzol**: O organic litter, A leached layer, B accumulation layer with an **iron pan**, then C. The pan impedes drainage and roots, so subsoiling or deep ploughing helps.",
+          "**Gley**: caused by heavy rainfall, impermeable subsoil and a high water table. Poor oxygen gives blue-grey colours with rusty mottles.",
+          "**Peat** forms where waterlogging excludes oxygen and slows decay. Raised bogs are in the midlands (Offaly) and blanket bogs in the west (Mayo).",
+          "Infiltration test: identical cylinders pushed in equally, same volume of water, time its disappearance."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw labelled profiles with horizons in order: A, B, C for brown earth.",
+          "Describe experiments with equal conditions, replicates and what you measure.",
+          "Link each soil property to its effect on plants, such as pore size to drainage.",
+          "Show working for percentage calculations."
+        ]
+      }
+    ],
+    "Animal Physiology: Digestive System": [
+      {
+        "heading": "Ruminant stomach",
+        "points": [
+          "A **ruminant** (cattle, sheep) chews cud and has a four-compartment stomach: rumen, reticulum, omasum and abomasum.",
+          "**Rumen**: the large fermentation chamber where microbes digest **cellulose**, make B vitamins and microbial protein. pH is about 7, buffered by saliva.",
+          "**Reticulum**: returns cud to the mouth for chewing, which increases surface area for microbes.",
+          "**Omasum**: absorbs water. **Abomasum**: the true glandular stomach with acid (about pH 2), pepsin and enzymes that digest protein.",
+          "Rumen microbes give fatty acids from fibre for energy. Chewing cud and fermenting let ruminants live on grass."
+        ]
+      },
+      {
+        "heading": "Young ruminants",
+        "points": [
+          "A newborn calf's abomasum is dominant. The **oesophageal groove** sends milk past the small rumen straight to the abomasum.",
+          "Solid food develops the rumen: hay stimulates muscle growth and concentrates support microbes. The rumen then dominates.",
+          "Newborns should first receive **colostrum**, which supplies antibodies.",
+          "Prepare grain by rolling or lightly crushing to break the husk without making fine meal, so microbes can reach the starch.",
+          "**Frothy bloat**: foam traps gas, swelling the left flank. Treat urgently with an antifoaming agent and prevent it by giving roughage and introducing lush pasture gradually."
+        ]
+      },
+      {
+        "heading": "Monogastric digestion",
+        "points": [
+          "Pigs are **monogastric** with one stomach, and cannot digest much fibre. They need concentrated feeds.",
+          "Pig tract: mouth, oesophagus, stomach, small intestine, large intestine, rectum, anus. The liver and pancreas feed into the small intestine.",
+          "**Bile** (liver, stored in the gall bladder) emulsifies fat into droplets. **Pancreatic juice** has enzymes.",
+          "**Amylase** digests starch to sugars. **Lipase** digests fats to fatty acids and glycerol.",
+          "Absorption is mainly in the small intestine, where villi give a large surface with capillaries. Glucose travels via the hepatic portal vein to the liver, which stores it as glycogen."
+        ]
+      },
+      {
+        "heading": "Poultry digestion",
+        "points": [
+          "Fowl tract: beak, oesophagus, crop, proventriculus, gizzard, small intestine, large intestine, cloaca.",
+          "**Crop** stores food temporarily. **Proventriculus** secretes digestive juice. **Gizzard** is a muscular organ that grinds food with grit.",
+          "Birds have no chewing teeth, so free-range birds swallow grit for the gizzard."
+        ]
+      },
+      {
+        "heading": "Teeth",
+        "points": [
+          "**Incisors** cut. **Canines** are between incisors and cheek teeth. **Premolars and molars** crush and grind.",
+          "**Sheep** per side (upper/lower): I 0/3, C 0/1, P 3/3, M 3/3 = 32. There is a dental pad instead of upper incisors, and the lower canine resembles an incisor.",
+          "**Pig** per side: I 3/3, C 1/1, P 4/4, M 3/3 = 44.",
+          "Molar section: crown above the gum, two roots, enamel, dentine and a pulp cavity with nerves and vessels.",
+          "A **herbivore** eats plants."
+        ]
+      },
+      {
+        "heading": "pH and enzymes",
+        "points": [
+          "pH measures acidity: below 7 acid, above 7 alkaline. Rumen is about 7, abomasum about 2, sour milk about 4–5.",
+          "Enzyme test: starch plus amylase against starch plus water at equal temperature. Test with iodine. Blue-black means starch remains and yellow-brown means it was digested.",
+          "Seaweed or feed additives should be tested on grass-fed animals and meat checked for residues.",
+          "Gut microbes help digest feed and supply some nutrients."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Label stomach diagrams in order and give one function for each chamber.",
+          "Contrast ruminants and monogastrics on stomach number, cud chewing and fibre digestion.",
+          "Know the dental formulas and say which teeth are missing in sheep.",
+          "Give a reason with each function, such as chewing cud increases surface area."
+        ]
+      }
+    ],
+    "Innovation and Biotechnology in Agriculture": [
+      {
+        "heading": "Precision farming",
+        "points": [
+          "**GPS-guided spreaders** avoid overlaps and apply only what each zone needs, saving inputs and reducing nutrient loss to water.",
+          "**Pre-emergence hoeing** removes weeds mechanically before the crop emerges. Solar robots such as FarmDroid cut fossil fuel and herbicide use.",
+          "**Moisture sensors** show when irrigation is needed.",
+          "**One-pass drills** combine operations, so fewer tractor trips reduce diesel emissions.",
+          "**Tracks** spread weight and cut soil compaction."
+        ]
+      },
+      {
+        "heading": "Livestock technology",
+        "points": [
+          "**Rumen sensors** track pH, and a falling pH warns of acidosis (around 6.5 is a target).",
+          "**Tail and activity sensors**: tail movement signals calving, and increased walking signals heat (oestrus, 18–24 hours).",
+          "**Udder sensors** flag mastitis early and record solids for individual cows.",
+          "**Robotic milking** saves labour and allows frequent milking, but costs a lot to install and maintain.",
+          "**Virtual fencing** (GPS collars) saves labour and can exclude streams, but collars may fail or lose power.",
+          "Ventilation fans improve air quality. Ammonia, hydrogen sulphide and carbon dioxide can build up in sheds."
+        ]
+      },
+      {
+        "heading": "Machinery",
+        "points": [
+          "**Plough**: inverts soil. **Roller**: firms the seedbed. **Disc harrow** and **power harrow**: break clods and make a fine seedbed. **Subsoiler**: relieves deep compaction.",
+          "**Seed drill**: sows in rows. **Sprayer** (boom): applies herbicide. **Combine harvester**: cuts, threshes and separates grain from straw.",
+          "**Mower**: cuts grass. **Tedder**: spreads grass to dry. **Baler** and **bale wrapper**: compact and wrap silage bales airtight.",
+          "**Slurry tanker**: spreads liquid manure. **Muck spreader**: farmyard manure. **Fertiliser spreader**: granules.",
+          "**Shear grab**: takes silage from the pit. **Bale grabber**: lifts bales. **Creep feeder**: lets lambs reach meal.",
+          "**Zero grazer**: cuts fresh grass for housed stock. Cut grass can deteriorate and reduce intake.",
+          "**Elevator digger** lifts potatoes. **Plate cooler** cools milk."
+        ]
+      },
+      {
+        "heading": "Safety and limits",
+        "points": [
+          "Guard the PTO shaft to prevent entanglement. Keep bystanders away from mowers.",
+          "Large machinery on small fields has poor manoeuvrability.",
+          "Equipment cost and servicing are drawbacks of automation."
+        ]
+      },
+      {
+        "heading": "Farm layout",
+        "points": [
+          "Labour-saving: buildings grouped together, silage near housing, central yard, roadways to paddocks and automatic scrapers.",
+          "Slatted tanks go under passages behind cubicles where slurry is deposited.",
+          "Include an isolation area for sick cows and a footbath for cleaning and disinfecting footwear.",
+          "Environmental: roof lights for daylight, rainwater harvesting and native hedges."
+        ]
+      },
+      {
+        "heading": "Biotechnology",
+        "points": [
+          "**Fermentation**: yeast converts sugars to ethanol and carbon dioxide. Gas raises bread dough and ethanol is the alcohol in drinks.",
+          "**Genome editing** makes deliberate changes to DNA.",
+          "Livestock equipment: a stomach tube delivers colostrum to a weak lamb, and a fostering crate restrains a ewe."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Identify machines by their working parts: tines, discs, drum, boom, header.",
+          "State one use and, when asked, a safety precaution.",
+          "For technology questions give a benefit, a drawback and the reason, usually saved labour versus cost.",
+          "Name an environmental benefit by linking to less fuel, fertiliser or herbicide."
+        ]
+      }
+    ],
+    "Fertilisers, Pollution, Environment & Cycles": [
+      {
+        "heading": "Nitrogen cycle",
+        "points": [
+          "**Fixation**: Rhizobium in clover nodules turns atmospheric N₂ into ammonium forms.",
+          "**Nitrification**: Nitrosomonas turns ammonia into nitrite, then Nitrobacter turns nitrite into nitrate, which plants take up.",
+          "Plants make protein, animals eat plants, and wastes and dead matter are broken down by decomposers back to ammonium.",
+          "**Denitrification** reduces nitrate to nitrogen gas, which returns to the air and removes nitrogen from the soil.",
+          "Crops need nitrogen for amino acids and protein. Excess causes lodging, delayed ripening and nitrate loss to water."
+        ]
+      },
+      {
+        "heading": "Carbon cycle",
+        "points": [
+          "Air CO₂ enters plants by photosynthesis, passes to animals by feeding, and returns to air by respiration of both.",
+          "Dead matter is broken down by decomposition, releasing CO₂. Burning fossil fuels also releases CO₂.",
+          "Tillage speeds loss of soil carbon, while permanent grassland keeps adding roots and litter.",
+          "Woodland stores carbon. Renewable energy avoids combustion emissions.",
+          "Other farm carbon sources: diesel use and breakdown of organic-rich soil."
+        ]
+      },
+      {
+        "heading": "Fertilisers and manures",
+        "points": [
+          "**Urea** is rich in nitrogen (about 46%). **Protected urea** cut nitrate leaching from 250 to 50 mg/L (80%) in the example. **Sulphate of ammonia** adds sulphur and acidifies alkaline soils.",
+          "**Top dressing**: applying fertiliser to a growing crop. **Split dressing**: dividing the dose across dates. **Broadcasting**: scattering over the ground.",
+          "**Slurry**: liquid urine and faeces, acts faster and is stored in a tank. **Farmyard manure**: includes straw, has more organic matter, releases nutrients slowly and is stored in a dungstead.",
+          "Slurry composition varies with animal type and age, diet, dilution by water and storage time.",
+          "Organic manure supplies nutrients and improves soil structure.",
+          "Use a trailing shoe or spread on cool, misty spring days to cut ammonia loss. Never enter a slurry pit because the gases can be lethal."
+        ]
+      },
+      {
+        "heading": "Water pollution",
+        "points": [
+          "Runoff carrying fertiliser nutrients causes **eutrophication**: algal blooms, especially in warm summer rivers with low flow.",
+          "**BOD** measures dissolved oxygen used by organisms breaking down organic matter. More waste means higher BOD.",
+          "Protect water with vegetated buffers, sloped roadways, fencing cattle out, spreading slurry away from streams and containing silage effluent and dairy washings.",
+          "Wilt grass before ensiling to reduce effluent.",
+          "Other routes: nitrate leaching and direct fouling by livestock."
+        ]
+      },
+      {
+        "heading": "Climate and emissions",
+        "points": [
+          "Agriculture was the biggest source of Irish emissions at 34% in 2018, then transport at 20%.",
+          "Main gases: **methane** from cattle digestion and **nitrous oxide** from fertilised soil.",
+          "Reduce emissions: improve forage digestibility, low-emission slurry spreading, clover instead of fertiliser, extended grazing and protected urea.",
+          "Measure emissions first to find the main sources and set a baseline.",
+          "Warming impacts: drought, heat stress in livestock and new pests."
+        ]
+      },
+      {
+        "heading": "Biodiversity",
+        "points": [
+          "**Biodiversity**: the variety of living organisms in a habitat.",
+          "Boost it with native hedges (shelter, corridors, soil protection), unsprayed margins, wildflowers and nesting boxes. Delay hedge trimming until September to protect nesting birds.",
+          "**Interdependence**: bees pollinate crops for nectar, and clover feeds root bacteria that fix nitrogen. **Symbiosis** is a close lasting association of different species.",
+          "**Pollination** allows fertilisation and cross-pollination, which increases genetic diversity.",
+          "Keep peatlands wet to protect stored carbon and habitat. Rare breeds preserve locally adapted genes. Conservation grazing prevents one plant dominating."
+        ]
+      },
+      {
+        "heading": "Sustainable systems",
+        "points": [
+          "**Organic farming**: no synthetic nitrogen, nutrients recycled biologically, rotations for pests. It earns premium prices and helps wildlife.",
+          "Cut pesticides by rotation and cut antibiotics through better ventilation.",
+          "Broad insecticides harm pollinators and bird food, while flower margins feed insects.",
+          "Energy: insulation, LEDs and solar panels.",
+          "Nitrogen accounting: add the sources, compare with the target ceiling and check the reduction, such as 5% less than 6,992 kg."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the bacteria on each arrow of the nitrogen cycle and the process type.",
+          "Give both benefit and risk when discussing fertiliser or slurry.",
+          "Link measures to the pollutant they stop, such as buffer strips to runoff.",
+          "Show working in nitrogen balance calculations and state the conclusion clearly."
+        ]
+      }
+    ],
+    "Animal Physiology: Reproductive Systems": [
+      {
+        "heading": "Gestation and cycles",
+        "points": [
+          "**Cattle**: gestation about 283 days (280–288), heat cycle 21 days, standing heat 18–24 hours, calf about 40 kg.",
+          "**Sheep**: gestation about 147 days (145–150), lamb about 4 kg. **Pig**: about 114 days (3 months, 3 weeks, 3 days), cycle 21 days, piglet about 1.3 kg.",
+          "Calving interval target is 365 days, leaving about 90 days after calving for conception (365 − 275 or 283).",
+          "Sheep are **seasonal polyoestrous**: repeated heats in autumn triggered by shortening days (melatonin signal).",
+          "Pregnancy scanning finds empty females and estimates delivery dates."
+        ]
+      },
+      {
+        "heading": "Female anatomy",
+        "points": [
+          "Cow tract: vulva, vagina, cervix, uterine body, two uterine horns, oviducts and ovaries.",
+          "**Ovary**: produces eggs and releases them at ovulation.",
+          "Insemination semen is deposited at the uterine body just beyond the cervix.",
+          "A calf's sex depends on the sperm: X gives a female (XX).",
+          "Gametes are produced by meiosis."
+        ]
+      },
+      {
+        "heading": "Hormones",
+        "points": [
+          "**FSH** stimulates follicle growth in the ovary.",
+          "**Oestrogen** promotes signs of heat. **Progesterone** maintains the uterine lining and pregnancy.",
+          "**Testosterone** promotes male secondary sexual characteristics.",
+          "**Oxytocin** causes milk let-down.",
+          "Progesterone sponges in ewes suppress heat and, when removed together, synchronise ewes. This makes lambing compact."
+        ]
+      },
+      {
+        "heading": "Heat and AI",
+        "points": [
+          "Heat detection aids: tail paint rubs off when cows are mounted.",
+          "**Artificial insemination** gives wider sire choice and no dangerous bull. Drawbacks are accurate heat detection and trained operators.",
+          "Progeny testing compares many daughters of different sires under similar conditions.",
+          "Bull fertility: check sperm abnormalities and motility. Use a crush with a headgate when handling.",
+          "Missed heats and poor condition reduce fertility."
+        ]
+      },
+      {
+        "heading": "Herd fertility",
+        "points": [
+          "Reproductive efficiency = calves weaned ÷ cows mated × 100.",
+          "Mean calving interval = sum of intervals ÷ number of intervals. Five calvings give four intervals.",
+          "Cull cows with rising intervals and many services.",
+          "For compact calving, aim for condition score 3 at mating, record heats and refer non-cycling cows to the vet.",
+          "A target of 0.95 calves per cow needs good conception and calf survival."
+        ]
+      },
+      {
+        "heading": "Calving and lambing",
+        "points": [
+          "Normal calf presentation is front feet first with the head resting on them.",
+          "Prepare a clean bedded pen, colostrum supply and supervision. Check breathing and give early colostrum.",
+          "A cow or heifer with twins needs extra nutrition and close supervision.",
+          "Lambing kit: stomach tube, heat lamp and lambing ropes. A fostering crate helps a ewe accept another lamb.",
+          "Sows move to a clean, washed farrowing pen about a week before farrowing at about 20°C."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn the gestation figures for cow, ewe and sow, and the 21-day cycle.",
+          "Show calculation steps for calving intervals and efficiency.",
+          "Label the reproductive tract in order from vagina to ovary.",
+          "Give a reason for each practice, such as colostrum for antibodies."
+        ]
+      }
+    ],
+    "Plant Physiology": [
+      {
+        "heading": "Photosynthesis",
+        "points": [
+          "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, in light with chlorophyll. Carbon from air becomes sugars.",
+          "**Stomata** admit carbon dioxide. **Chloroplasts** contain chlorophyll that absorbs light.",
+          "**Palisade** cells near the top of the leaf have many chloroplasts to catch strong light. A broad thin blade shortens diffusion paths.",
+          "Boost crop photosynthesis by fixing nitrogen deficiency (chlorophyll), spacing rows to avoid shading and choosing varieties with larger leaf area. More CO₂ in a greenhouse can raise yield.",
+          "Daytime photosynthesis raises sugar in grass, helping silage fermentation."
+        ]
+      },
+      {
+        "heading": "Water and transport",
+        "points": [
+          "**Root hairs** absorb water by osmosis, and ions by **active transport**, which uses energy to move ions against a gradient.",
+          "**Xylem** carries water and minerals up. **Phloem** carries sugars (translocation) from sources to sinks.",
+          "**Transpiration**: water vapour lost mainly through stomata. It pulls water up the xylem. Wind and humidity affect it.",
+          "Path of water: soil, root hair, xylem, leaf, evaporation, out through stomata.",
+          "**Osmosis** is net water movement across a partially permeable membrane. **Diffusion** is net movement down a concentration gradient.",
+          "Sugar beet stores sucrose in its taproot, moved there by the phloem."
+        ]
+      },
+      {
+        "heading": "Plant structure",
+        "points": [
+          "**Dicot stem**: epidermis, cortex, ring of vascular bundles (phloem outside, cambium, xylem inside) and central pith. Monocot bundles are scattered with no cambium.",
+          "**Dicot root**: central xylem in a star shape with phloem between the arms.",
+          "**Monocots**, such as barley, have parallel veins and one cotyledon. **Dicots**, such as pea, have net veins and two cotyledons.",
+          "**Epidermis** protects. **Cellulose** forms the cell wall and calcium helps bind walls together.",
+          "Rhizome (underground horizontal stem, scutch grass), runner (surface stem, white clover), tuber (swollen stem, potato) and bulb (fleshy leaf bases, onion) are storage or spreading organs.",
+          "Ferns have fronds and rhizomes and make spores. Pines have needles and cones."
+        ]
+      },
+      {
+        "heading": "Flowers and pollination",
+        "points": [
+          "Male parts are stamens (anther and filament) and female parts are the stigma, style and ovary.",
+          "**Wind-pollinated** flowers, such as grasses, have exposed hanging anthers, light pollen, feathery stigmas and no showy petals.",
+          "Insect-pollinated flowers attract insects. Apple (Rosaceae) has five petals and oilseed rape (Cruciferae) has four petals in a cross.",
+          "**Vegetative reproduction** forms new plants without seed.",
+          "**Annuals** complete their life cycle in one season. **Biennials** store food in year one, then flower and die in year two."
+        ]
+      },
+      {
+        "heading": "Seeds and germination",
+        "points": [
+          "Germination needs **water**, **oxygen** and suitable **warmth**. Seeds respire to release energy from stored food before they can photosynthesise.",
+          "Germinating peas release heat: a live-pea flask warms while the boiled control stays cool.",
+          "Cereal grain from outside in: pericarp and testa, aleurone layer, starchy endosperm and embryo with plumule (shoot) and radicle (root).",
+          "**Epigeal**: cotyledons rise above ground. **Hypogeal**: cotyledons stay below.",
+          "**Phototropism**: shoots grow towards light, shown by lighting seedlings from one side versus all sides."
+        ]
+      },
+      {
+        "heading": "Minerals and growth",
+        "points": [
+          "Nitrogen builds amino acids, proteins and chlorophyll. Deficiency gives yellow leaves and stunting.",
+          "Magnesium is part of chlorophyll. Calcium comes from agricultural lime (calcium carbonate).",
+          "Trace element deficiency can come from poor parent rock, crop removal or too much lime raising pH, which reduces availability (such as manganese).",
+          "Roots can partner with fungi in **mutualistic symbiosis**: the fungus gets sugars and the plant gets minerals.",
+          "**Vegetative growth** is leafy. **Reproductive growth** has stems elongating and flowers forming.",
+          "Count plants in quadrats and scale to the area (two hectares = 20,000 m²). Sow extra seed to allow for germination failure.",
+          "Pruning removes shoot tips, reducing apical dominance so side buds grow and the hedge thickens."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw labelled sections in the correct order and say what each tissue does.",
+          "Contrast pairs clearly: transpiration versus translocation, xylem versus phloem, monocot versus dicot.",
+          "Link every plant feature to its function.",
+          "Use experiments with a control, such as boiled peas."
+        ]
+      }
+    ],
+    "Scientific Practices, Experiments & Investigations": [
+      {
+        "heading": "Designing investigations",
+        "points": [
+          "**Independent variable**: what you change. **Dependent variable**: what you measure. **Controlled variables**: what you keep the same.",
+          "Use a control, replicate the test, and average the results to reduce random error.",
+          "State a testable **hypothesis** that predicts a measurable outcome.",
+          "Fair test example: equal sample mass, identical funnels and equal water volume when comparing soils.",
+          "Safety: gloves for compost, no water near electrics and following product labels."
+        ]
+      },
+      {
+        "heading": "Data and errors",
+        "points": [
+          "**Qualitative** data describe attributes such as colour. **Quantitative** data are measured numbers such as counts or percentages. Quantitative data can be measured accurately.",
+          "A **systematic error** biases every reading, such as a balance that does not read zero. Calibrate equipment.",
+          "Mean germination = sum of results ÷ number of trials. Repeats limit random variation.",
+          "Read graphs to find the best conditions, such as germination peaking near 25°C.",
+          "Choose a chart that allows direct comparison of categories."
+        ]
+      },
+      {
+        "heading": "Grassland and ecology surveys",
+        "points": [
+          "**Quadrat survey**: place a square quadrat randomly at least ten times, identify species with a key and record each occurrence.",
+          "% frequency = quadrats with the species ÷ quadrats × 100. Dock in four of ten gives 40%.",
+          "**Line transect** records species along a line. Tools: quadrat, pooter (small insects), sweep net and soil thermometer.",
+          "Typical plants: nettle, dock, white clover, perennial ryegrass, ragwort, thistle.",
+          "Encourage diversity with less fertiliser and lighter rotational grazing."
+        ]
+      },
+      {
+        "heading": "Germination and plant trials",
+        "points": [
+          "**Percentage germination** = germinated ÷ tested × 100. Use 100 seeds on moist medium, count after about two weeks and average repeats.",
+          "Germination peaks at an optimum temperature then falls. Keep seed number, water and depth constant.",
+          "Sowing depth: too deep and reserves run out, too shallow and seeds dry out.",
+          "Mineral deficiency test: compare seedlings with complete nutrients and one missing a nutrient, such as magnesium, which causes yellowing.",
+          "Photosynthesis needs CO₂: destarch plants, give one a CO₂ absorber and test leaves for starch.",
+          "Potometer: time a bubble in a capillary and calculate bore area × distance ÷ time.",
+          "Onion slide: peel, stain with iodine, lower the coverslip at an angle."
+        ]
+      },
+      {
+        "heading": "Soil and fertiliser trials",
+        "points": [
+          "Fertiliser trials vary the source or rate and measure grass dry matter, worm numbers and nutrients.",
+          "% dry matter = dry mass ÷ fresh mass × 100. Weigh, dry to constant mass, cool and reweigh.",
+          "Cation exchange test: pass potassium chloride through soil and test the filtrate with ammonium oxalate. A white precipitate means calcium was displaced.",
+          "Calcium makes clay settle faster. Capillary rise is greater in finer pores.",
+          "Yield per hectare: weigh crop from random 1 m² plots and multiply the mean by 10,000 for kg/ha."
+        ]
+      },
+      {
+        "heading": "Animal and food tests",
+        "points": [
+          "**Benedict's or Fehling's** solution gives an orange to brick-red precipitate with reducing sugars such as glucose when heated. **Iodine** tests for starch. **Biuret** tests for protein (violet).",
+          "Milk solids: dry milk to constant mass, % solids = residue ÷ milk × 100. Milk checks include antibiotic screening and fat percentage.",
+          "Silage quality: yellow-green colour, firm texture and sharp acidic smell. A higher leaf-to-stem ratio means better digestibility.",
+          "Rolled versus whole grain: feed matched animals equal amounts and compare undigested grain in dung.",
+          "**Calorimetry**: energy = water mass × 4.18 × temperature rise ÷ feed mass. Heat loss makes the result low.",
+          "Calf study: use equal groups and measure weight gain, with IgG in colostrum as the quality measure."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Describe a method as numbered steps: set up, control, measure, repeat and calculate.",
+          "Draw labelled diagrams for quadrats, tubes and apparatus.",
+          "Name the variables and the control whenever you describe an investigation.",
+          "Explain why: replicates reduce chance error and a control shows changes unrelated to treatment."
+        ]
+      }
+    ],
+    "Energy & Catch Crops": [
+      {
+        "heading": "Catch crops",
+        "points": [
+          "**Catch crop**: a short-duration crop grown between two main crops, using land that would otherwise be idle.",
+          "Examples: stubble turnips, fodder rape and kale. A sample rotation is winter barley, autumn fodder rape, then spring oats.",
+          "A **nurse crop** (spring barley) grows alongside establishing grass to protect it. It differs from a catch crop, which fills a gap.",
+          "Produce stubble turnips by lightly cultivating after an early cereal harvest, drilling into a fine seedbed, rolling and grazing in autumn or winter."
+        ]
+      },
+      {
+        "heading": "Benefits",
+        "points": [
+          "Extra winter forage reduces purchased feed costs.",
+          "Roots and leaves capture residual nitrate, reducing nutrient leaching after harvest.",
+          "Cover protects soil from rain and erosion and suppresses weeds.",
+          "Residues add organic matter. Decomposers form humus, which improves water retention.",
+          "Feed by strip grazing in the field or by cutting and bringing the crop to housed stock (zero grazing)."
+        ]
+      },
+      {
+        "heading": "Kale",
+        "points": [
+          "Kale grows as a catch crop and provides forage between main crops.",
+          "Early stages: germination (roots and cotyledons emerge), then vegetative growth (true leaves expand).",
+          "**Flea beetles** chew small holes in emerging leaves, reducing leaf area and establishment."
+        ]
+      },
+      {
+        "heading": "Energy crops",
+        "points": [
+          "**Miscanthus** is a perennial energy crop. Rhizomes are machine-planted 5–10 cm deep in spring on a cultivated seedbed.",
+          "It regrows from underground rhizomes each year, so there is no annual establishment and few annual inputs are needed.",
+          "It gives renewable fuel."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define a catch crop clearly: short crop between main crops.",
+          "Give three benefits: forage, less leaching and soil protection.",
+          "Name specific crops and timing, such as after an early cereal harvest.",
+          "Link each benefit to a reason, such as roots take up nitrate before rain leaches it."
+        ]
+      }
+    ],
+    "Classification of Organisms": [
+      {
+        "heading": "Plant classification",
+        "points": [
+          "**Angiosperms** are flowering plants. They have flowers, produce seeds and enclose them in fruit. Clover is an angiosperm.",
+          "**Monocots** (barley): one seed leaf, parallel veins and fibrous roots. **Dicots** (dock, pea): two seed leaves, net veins and a taproot.",
+          "**Annual** (barley) completes the cycle in one year. **Biennial** (carrot) takes two years.",
+          "Ferns reproduce by spores and pines by cones."
+        ]
+      },
+      {
+        "heading": "Plant families",
+        "points": [
+          "**Poaceae (Gramineae)**: grasses such as crested dogstail, with jointed stems and spikelets.",
+          "**Fabaceae**: legumes such as clover and peas, with seeds in pods.",
+          "**Compositae (Asteraceae)**: daisy, with a head of many florets. Dandelion is not a grass.",
+          "**Cruciferae**: four petals in a cross, such as oilseed rape and broccoli.",
+          "**Ranunculaceae**: buttercup. **Solanaceae**: potato and tomato."
+        ]
+      },
+      {
+        "heading": "Plants to identify",
+        "points": [
+          "Weeds: shepherd's purse (heart-shaped pods), chickweed (small white flowers), charlock (yellow flowers), cleavers (hooked stems), buttercup, thistle, dock and ragwort.",
+          "Ragwort is poisonous to livestock, even in conserved forage.",
+          "Crops: maize (cobs), wheat (ears), oats (loose panicle), oilseed rape (yellow flowers) and chicory (blue flower heads).",
+          "Ribwort plantain is a grassland herb."
+        ]
+      },
+      {
+        "heading": "Animal phyla",
+        "points": [
+          "**Annelida**: earthworm (segmented). **Arthropoda**: insects, with jointed legs. **Platyhelminthes**: liver fluke (flatworm). **Nematoda**: roundworm.",
+          "**Mollusca**: snails and slugs, with a muscular foot. Slugs damage potato tubers. The mud snail hosts liver fluke.",
+          "**Chordata**: sheep. **Protozoa**: single-celled, such as Babesia.",
+          "**Mammals** have hair, sweat glands and mammary glands for milk.",
+          "**Zoonoses** are diseases passing from animals to humans. **Zoospores** are motile reproductive cells."
+        ]
+      },
+      {
+        "heading": "Insects",
+        "points": [
+          "Insect features: chitin exoskeleton, head, thorax and abdomen, three pairs of jointed legs, antennae and compound eyes.",
+          "**Complete metamorphosis**: egg, larva (caterpillar), pupa (chrysalis), adult. The cabbage white caterpillar chews leaves while the adult sucks nectar.",
+          "Benefits: bees pollinate flowers. Harms: blowfly maggots cause flystrike, and fleas are parasites.",
+          "Adult and larva of crane fly and click beetle: larvae (leatherjackets and wireworms) damage crops."
+        ]
+      },
+      {
+        "heading": "Fungi and microbes",
+        "points": [
+          "**Fungi** are heterotrophic: they obtain food from other organisms or their remains. They reproduce by spores.",
+          "**Rhizopus** has a stolon, rhizoids and upright sporangiophores ending in sporangia with spores.",
+          "Potato late blight is caused by Phytophthora infestans, a fungus-like water mould.",
+          "Useful bacteria: root-nodule bacteria fix nitrogen and rumen bacteria digest fibre.",
+          "Bacterial livestock diseases include bovine TB and blackleg. Redwater is caused by a protozoan."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Identify by a single clear feature, such as hooked stems or a coiled shell.",
+          "Learn the phylum for each farm animal and parasite.",
+          "Give the agricultural effect of each organism, whether benefit or harm.",
+          "For life cycles, label every stage in order."
+        ]
+      }
+    ],
+    "Animal Physiology": [
+      {
+        "heading": "Heart and blood",
+        "points": [
+          "**Right side**: body blood enters the right atrium, then the right ventricle pumps it to the lungs. **Left side**: lung blood enters the left atrium, then the thick-walled left ventricle pumps it to the body via the aorta.",
+          "The **septum** separates oxygen-rich and oxygen-poor blood. The **vena cava** returns blood to the heart.",
+          "**Plasma** is the liquid part. **Red cells** carry oxygen (haemoglobin). **White cells** defend against infection. **Platelets** help clotting.",
+          "The heart lies in the thorax between the lungs, in front of the diaphragm.",
+          "Blood gains oxygen in the lungs and carries carbon dioxide back to them."
+        ]
+      },
+      {
+        "heading": "Breathing",
+        "points": [
+          "Air path: trachea, bronchi, bronchioles, alveoli. The **diaphragm** divides chest from abdomen.",
+          "**Alveoli** are tiny thin-walled air sacs where oxygen enters blood and carbon dioxide leaves.",
+          "**Aerobic respiration** uses oxygen and gives CO₂, water and lots of ATP. **Anaerobic** respiration in muscle gives lactate and little ATP.",
+          "Lungworm: larvae pass in dung, cattle eat them on grass, and they move to the lungs. Vaccination helps control it."
+        ]
+      },
+      {
+        "heading": "Urinary system",
+        "points": [
+          "**Kidney** removes nitrogenous wastes and forms urine. The **nephron** filters blood and reabsorbs useful substances. Bowman's capsule is in the cortex.",
+          "Urine path: kidney, ureter, bladder (storage), urethra, outside.",
+          "Red urine after grazing may signal redwater fever: Babesia destroys red cells and haemoglobin enters urine."
+        ]
+      },
+      {
+        "heading": "Endocrine system",
+        "points": [
+          "**Hormones** travel in blood and are generally slower than nerve impulses.",
+          "**Thyroid** (neck, by the trachea) makes thyroxine for metabolic rate. **Adrenals** (above the kidneys) make adrenaline for stress. **Pituitary** is at the base of the brain.",
+          "**Testosterone** drives male characteristics and muscle development. The testes are in the scrotum, which keeps them cooler.",
+          "Cervix: the neck of the uterus, which dilates at birth."
+        ]
+      },
+      {
+        "heading": "Digestive and skeletal parts",
+        "points": [
+          "**Liver**: makes bile, stores glycogen and detoxifies. **Villi** in the small intestine absorb nutrients. The **duodenum** is the first part of the small intestine.",
+          "A weaned calf digests forage better because its rumen has developed with microbes.",
+          "**Skeleton**: support, protection and movement. Calcium and vitamin D build bone. Humerus is in the upper foreleg and femur in the thigh.",
+          "Cow teeth: incisors cut against a dental pad and molars grind. Tooth section: enamel, dentine and pulp, set in the jawbone.",
+          "**Adipose tissue** under the skin insulates and stores energy."
+        ]
+      },
+      {
+        "heading": "Brain and classification",
+        "points": [
+          "**Cerebrum** is the large upper brain. **Cerebellum** is at the back below it.",
+          "Birds belong to Chordata and the hen provides eggs.",
+          "**Incomplete metamorphosis**: egg, nymph, adult with moulting and no pupa, as in a dragonfly.",
+          "Flushing ewes improves body condition and raises ovulation, so twins are more likely."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Label diagrams from the animal's own left and right.",
+          "Give a function with each organ location.",
+          "Trace blood flow in order, naming the chambers and vessels.",
+          "Compare nervous and hormonal control on speed and route."
+        ]
+      }
+    ],
+    "Health & Safety": [
+      {
+        "heading": "Slurry safety",
+        "points": [
+          "Microbes in oxygen-poor slurry release **hydrogen sulphide** (toxic) and **methane** (flammable), which collect in confined spaces.",
+          "**Agitation** can release a sudden lethal gas burst. Keep people and livestock out of the shed during and after agitation, because smell is not a reliable warning.",
+          "Secure tank openings to prevent falls and keep PTO guards in place.",
+          "FYM is stored in a dungstead and slurry in a tank. FYM has more straw and less water."
+        ]
+      },
+      {
+        "heading": "Chemicals and PPE",
+        "points": [
+          "A **selective herbicide** kills particular weeds and spares the crop.",
+          "Wear label-approved chemical-resistant gloves and goggles against skin and eye exposure.",
+          "Avoid spraying in windy weather to prevent drift and keep away from watercourses to prevent pollution.",
+          "Warning symbols: exclamation mark means harmful or irritant, flame over a circle means an oxidiser that increases fire risk, and a health hazard symbol means serious harm.",
+          "Lock the medicine cabinet to stop children being poisoned."
+        ]
+      },
+      {
+        "heading": "Livestock handling",
+        "points": [
+          "Use a handling race and safe lifting technique when handling sheep.",
+          "After calving, the cow can be protective, so keep a clear escape route behind a secure barrier.",
+          "Secure pen gates and keep non-slip surfaces for housed cattle.",
+          "Avoid contact with ringworm lesions and wear gloves, because ringworm spreads to people.",
+          "Signs warn of a dangerous bull and ban play on the farm."
+        ]
+      },
+      {
+        "heading": "Machinery and hazards",
+        "points": [
+          "Stop spreader moving parts before approaching them, and use eye protection when loading fertiliser.",
+          "A tractor sign warns of moving machinery. An electrical sign warns of shock, so keep clear of live equipment and power lines.",
+          "Silage pits risk effluent polluting water and workers falling from the pit wall.",
+          "On steep ground near water, use trained operators with suitable equipment and keep a setback from the waterway.",
+          "Farm equipment includes a castration tool and calving aids."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give two precautions with a reason each, such as gloves against skin contact.",
+          "Name the gas (hydrogen sulphide) and the danger (sudden fatal exposure) for slurry.",
+          "Separate operator protection from environmental protection when asked for two kinds of risk.",
+          "Know what common warning symbols mean."
+        ]
+      }
+    ]
+  }
+}

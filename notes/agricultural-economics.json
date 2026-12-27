@@ -1,0 +1,193 @@
+{
+  "subject": "Agricultural Economics",
+  "sections": {
+    "Part 1 – Short Questions": [
+      {
+        "heading": "Core concepts",
+        "points": [
+          "**Scarcity**: resources are limited but wants are unlimited, so choices must be made. Economics is a social science about allocating scarce resources.",
+          "**Opportunity cost**: the value of the next best alternative given up. Compare the extra cost of a choice with the costs it avoids.",
+          "**Factors of production**: land, labour, capital and management. **Capital** means human-made resources used repeatedly, such as a tractor or milking parlour.",
+          "**Intermediate input**: a purchased good used up in production, such as feed or fertiliser. Unlike equipment, it gives no services in later years.",
+          "**Primary sector**: industries taking raw materials directly from nature, such as farming, forestry and fishing."
+        ]
+      },
+      {
+        "heading": "Demand, supply and elasticity",
+        "points": [
+          "**Demand shifts** when tastes, income or related prices change. A change in the good's own price causes movement along the curve.",
+          "**Supply increases** when input costs fall, technology improves or weather is favourable. Supply falls when costs rise.",
+          "If demand and supply both rise, quantity rises but price may rise, fall or stay the same. If both fall, quantity falls and price is uncertain.",
+          "**Complements**: a rise in the price of X cuts purchases of Y. **Substitutes**: a rise in X's price raises demand for Y.",
+          "**Price elasticity of demand** = % change in quantity ÷ % change in price. Example: −1.5 × −10% = +15% sales.",
+          "**Income elasticity**: positive for normal goods, negative for **inferior goods** such as cheap meat cuts. Food overall is income inelastic (Engel's law).",
+          "Overall food demand is price inelastic because people need to eat even when prices rise.",
+          "A perfectly competitive farm faces a horizontal demand curve with infinite elasticity. It is a **price taker**."
+        ]
+      },
+      {
+        "heading": "Costs and profit",
+        "points": [
+          "**Profit maximisation**: produce where marginal revenue equals marginal cost. If MR is below MC, cut output.",
+          "**Average fixed cost** falls as output rises because the same fixed cost is spread over more units.",
+          "**Gross capital formation** is investment before depreciation. **Net capital formation** = gross − depreciation.",
+          "**Depreciation** spreads an asset's cost over its life. Methods include straight line and reducing balance.",
+          "**Capitalised value** of a constant income R at interest rate r is R ÷ r.",
+          "Farm viability test: the farm covers family labour at agricultural wage rates and earns a 5% return on non-land assets."
+        ]
+      },
+      {
+        "heading": "Farm finance and accounts",
+        "points": [
+          "**Balance sheet**: a snapshot of assets, liabilities and net worth on one date. An income account covers a period.",
+          "Borrowing capacity = annual surplus ÷ repayment per €1,000 × €1,000. Surplus is income less family living costs.",
+          "**Partial budgeting** compares only the receipts and costs changed by a small decision, such as a herd expansion.",
+          "Farm risk: insurance covers accidental loss, but price falls from changed tastes and technological obsolescence cannot be insured.",
+          "**Third-party insurance** covers harm to others. **Comprehensive** also covers damage to your own vehicle.",
+          "Five-year income averaging for tax smooths out good and bad years so a single strong year does not hit higher tax bands."
+        ]
+      },
+      {
+        "heading": "Index numbers and prices",
+        "points": [
+          "**Terms of trade** = output price index ÷ input price index × 100. A rise from 110 to 121 is a 10% gain: (121 − 110) ÷ 110.",
+          "**Real price change** ≈ (1 + price rise) ÷ (1 + inflation) − 1. Milk up 2% with inflation 3% is a fall of about 1%.",
+          "A **simple index** tracks one item. A **composite index** weights a basket of items by importance.",
+          "The **Consumer Price Index** prices a basket weighted by household spending and compares it with a base period of 100.",
+          "**Nominal GDP** uses current prices. **Real GDP** removes price changes and shows true output growth.",
+          "Too-rapid growth can cause inflation and asset price bubbles."
+        ]
+      },
+      {
+        "heading": "Irish agriculture facts",
+        "points": [
+          "Agri-food exports were about €12bn in 2015. **Food Wise 2025** targeted €19bn.",
+          "Dairy farms have the highest family farm income, sheep the lowest and tillage in between. Cattle farms are the most numerous.",
+          "Direct payments can exceed 100% of family farm income on cattle-rearing farms because market income is negative.",
+          "The average age of Irish farmers is high (about 57 in the 2014 survey), and many holders have outside work.",
+          "Beef exports depend heavily on the UK, which concentrates market risk. Small units miss economies of scale.",
+          "Marketing is harder because farms are scattered, supply is seasonal and produce is bulky or perishable.",
+          "As an economy develops, farming's share of food chain value falls as input suppliers and processors add value."
+        ]
+      },
+      {
+        "heading": "EU, CAP and organisations",
+        "points": [
+          "**European Commission** proposes EU laws. The **Council** (national ministers) and Parliament decide whether they pass.",
+          "**CAP cross compliance**: direct payments depend on good land condition and meeting welfare and environmental rules.",
+          "Direct supports include the Basic Payment Scheme and the Young Farmers' Payment. They pay income rather than fix prices.",
+          "**Milk quotas** limited efficient producers' expansion and made entry costly for new entrants.",
+          "Brexit threats: trade barriers and a weaker sterling make Irish exports dearer in the UK.",
+          "**Teagasc**: state body for agricultural research, advice and training.",
+          "**IFA**: voluntary body that represents and lobbies for farmers.",
+          "**Macra**: supports young farmers with training such as farm walks."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show your working for calculations such as elasticity, terms of trade and borrowing capacity. Marks go for the method.",
+          "For 'identify two' questions, give two clearly separate points and add a short reason.",
+          "Percentage change in an index is not the point change. Divide by the starting value.",
+          "For true/false items, read each statement fully. Watch for balance sheet (a date) versus income account (a period).",
+          "Link examples to Irish farming, such as dairy, beef or barley."
+        ]
+      }
+    ],
+    "Part 2 – Long Questions": [
+      {
+        "heading": "Demand, supply and elasticity",
+        "points": [
+          "A **shift in demand** moves the whole curve right (increase) or left (decrease). Compare quantities at the same price to tell which.",
+          "A change in own price causes **movement along** the curve. Only a shift changes purchases at a fixed price.",
+          "A supply fall shifts the curve left: less is offered at each price.",
+          "Horizontal demand has infinite elasticity. Vertical demand has zero elasticity.",
+          "Linked markets: a rise in barley returns draws land from competing crops such as oilseed rape. Rape supply shifts left and its price rises.",
+          "Total agricultural land supply is highly inelastic because little extra land can be reclaimed.",
+          "**Arc PED** uses midpoint percentages. Elastic means above 1 in size, inelastic means below 1.",
+          "**Income elasticity (midpoint)**: % change in quantity ÷ % change in income, using the average of start and end values."
+        ]
+      },
+      {
+        "heading": "Production and efficiency",
+        "points": [
+          "**Total product** curve: plot output against variable input. It rises then flattens.",
+          "**Diminishing returns**: with other inputs fixed, extra units of a variable input add less and less output.",
+          "**Marginal revenue product** = marginal physical product × marginal revenue. Hire extra labour while MRP exceeds the wage.",
+          "**MC** = change in total cost between units. **AC** = total cost ÷ output.",
+          "Break-even: TC = fixed cost + variable cost per unit × Q, and TR = price × Q. Break-even is where TR = TC.",
+          "**Productivity**: output per unit of input.",
+          "**Technical efficiency**: maximum output from given resources. If one method uses more of one input but less of another, technical efficiency cannot rank them.",
+          "To improve worker efficiency, give training and suitable equipment."
+        ]
+      },
+      {
+        "heading": "Budgets and cash flow",
+        "points": [
+          "**Partial budget**: list extra revenue and costs saved on one side, extra costs and revenue lost on the other. Include only changes.",
+          "Include opportunity costs such as lost sales or rent surrendered.",
+          "**Cash flow budget**: closing cash = opening cash + receipts − payments. One quarter's closing balance is the next quarter's opening balance.",
+          "Borrowing capacity: surplus ÷ repayment rate per €1,000. Compare it with the repayments needed on the loan.",
+          "Before diversifying, check demand, planning permission and staff skills."
+        ]
+      },
+      {
+        "heading": "Balance sheets and ratios",
+        "points": [
+          "**Fixed assets**: land, buildings, machinery and breeding stock. **Current assets**: cash, debtors and trading stock held for sale.",
+          "**Net worth** = total assets − total liabilities (current plus long-term).",
+          "**Current ratio** = current assets ÷ current liabilities. **Acid test** = (current assets − stock) ÷ current liabilities.",
+          "A 1:1 acid test means quick assets only just cover short-term debts, with no cushion.",
+          "**Debt/equity** and **debt/assets** measure **solvency**. Lower is safer.",
+          "To improve resilience, match repayments to seasonal receipts and consider selling idle machinery and using contractors if cheaper."
+        ]
+      },
+      {
+        "heading": "Agricultural accounts",
+        "points": [
+          "**Output at producer prices**: quantity sold by the sector × farm-gate price.",
+          "**Intermediate consumption**: inputs used up, such as feed, seed, fertiliser, fuel and contracting.",
+          "Inputs divide into farm-produced (seed, forage), specialist external (fertiliser, tractors) and general external (fuel, transport).",
+          "Operating surplus rises only if output gains exceed higher costs and lower support.",
+          "**Family farm income** includes direct payments.",
+          "A **price-cost squeeze** occurs when input prices rise faster than output prices, so each unit sold buys fewer inputs."
+        ]
+      },
+      {
+        "heading": "Policy and CAP",
+        "points": [
+          "Reasons for intervention: unstable incomes from weather and prices, secure food supply and rewarding environmental benefits.",
+          "CAP gives income support through the **Basic Payment**, **Greening** and **Protein Aid**, and rural development funds such as LEADER and REPS.",
+          "**Subsidiarity** in the 2018 CAP proposals: EU sets shared goals and national plans decide how to meet them.",
+          "Dairy quota abolition lets efficient farms expand but risks debt and lower milk prices if EU supply rises.",
+          "Milk and other commodity prices converged with world prices after EU price support fell and decoupled payments began.",
+          "Forestry gains: timber revenue and a use for poor land, supported by planting grants."
+        ]
+      },
+      {
+        "heading": "Land, labour and trade",
+        "points": [
+          "Opportunities beyond the EU: new consumers and diversified risk. Challenges: freight costs and exchange rate risk.",
+          "A stronger dollar can raise Irish exports to the US and reduce imports from the US.",
+          "Irish dairy advantages: mild climate, grass-based feeding and a green reputation.",
+          "Agriculture is about a third of Irish emissions. Expansion risks higher emissions and nutrient runoff into water.",
+          "**Land prices** rise with fertility and high output prices and fall when credit is expensive.",
+          "**Leasing** avoids a big loan and is flexible, but leases may restrict use and may not be renewed.",
+          "Farm hiring rises with output prices and falls with wages or more family labour.",
+          "More women in farm work widens the labour pool. Rural childcare subsidies can help."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Label diagram axes, curves and equilibrium points. Say whether curves shift or points move along a curve.",
+          "Show every step in budgets and ratios, and write the units (€, %, ratio).",
+          "In partial budgets, include only changes. Saved costs go on the benefit side.",
+          "Explain, do not just state. Marks go for the reason after each point.",
+          "Use Irish examples such as dairy, barley, beef and Teagasc.",
+          "In calculations, check your answer is sensible, such as correct signs and a ratio near 1 when expected."
+        ]
+      }
+    ]
+  }
+}

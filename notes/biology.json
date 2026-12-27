@@ -1,0 +1,1740 @@
+{
+  "subject": "Biology",
+  "sections": {
+    "Bacteria": [
+      {
+        "heading": "Structure",
+        "points": [
+          "Bacteria are **prokaryotes** in the kingdom **Monera**: no membrane-bound nucleus or organelles.",
+          "**Cell wall**: rigid layer outside the membrane that gives shape and support.",
+          "**Cell membrane**: controls what enters and leaves the cell.",
+          "**Chromosome**: a single loop of DNA lying free in the cytoplasm.",
+          "**Plasmid**: small extra ring of DNA in the cytoplasm. Often carries antibiotic-resistance genes.",
+          "**Capsule**: slimy layer outside the wall that protects the cell.",
+          "**Flagellum**: whip-like tail that rotates to move the cell.",
+          "**Ribosomes**: make proteins. **Cytoplasm**: site of metabolic reactions."
+        ]
+      },
+      {
+        "heading": "Shapes",
+        "points": [
+          "**Cocci**: spherical (round). **Bacilli**: rod-shaped. **Spirilla**: spiral (twisted).",
+          "A labelled diagram usually shows a rod with wall, membrane, cytoplasm, ribosomes and a DNA loop."
+        ]
+      },
+      {
+        "heading": "Reproduction and endospores",
+        "points": [
+          "**Binary fission**: asexual reproduction. The chromosome copies, the copies separate and the cell splits into two daughter cells.",
+          "**Asexual reproduction**: one parent produces offspring without gamete fusion.",
+          "In ideal conditions bacteria divide very quickly, so populations grow fast and mutations spread fast.",
+          "**Endospore**: a dormant, resistant survival form made in adverse conditions such as food shortage. It germinates into an active cell when conditions improve.",
+          "An endospore protects genetic material. It is not a way of increasing cell numbers."
+        ]
+      },
+      {
+        "heading": "Nutrition",
+        "points": [
+          "**Autotrophs** make their own food: **photosynthetic** (e.g. cyanobacteria, using light) or **chemosynthetic** (e.g. Nitrosomonas, using energy from chemical oxidation).",
+          "**Heterotrophs** take in organic food made by other organisms.",
+          "**Saprophyte**: feeds on dead organic matter. **Parasite**: feeds on a living host and harms it."
+        ]
+      },
+      {
+        "heading": "Growth and its limits",
+        "points": [
+          "Factors affecting growth: temperature, pH, oxygen, water and nutrients. Temperature and pH act through enzyme activity.",
+          "**Lag phase**: little change in numbers while cells adjust to their surroundings.",
+          "**Log phase**: rapid binary fission with plentiful resources gives exponential growth.",
+          "**Decline phase**: food and oxygen run short and toxic wastes build up, so deaths exceed new cells."
+        ]
+      },
+      {
+        "heading": "Uses and harm",
+        "points": [
+          "**Beneficial**: yoghurt (Lactobacillus makes lactic acid from milk), cheese, decay and recycling, insulin by genetic engineering.",
+          "**Harmful**: disease (e.g. Salmonella food poisoning) and food spoilage.",
+          "**Pathogen**: a disease-causing agent. **Pathogenic**: capable of causing disease.",
+          "**Bioprocessing**: using cells or enzymes to make useful products, in a **bioreactor**."
+        ]
+      },
+      {
+        "heading": "Antibiotics and resistance",
+        "points": [
+          "**Antibiotic**: a substance made by a microorganism that kills or inhibits other microbes, e.g. penicillin from a fungus.",
+          "Antibiotics act against bacteria, not viruses.",
+          "Unnecessary use removes susceptible bacteria, so resistant survivors reproduce and resistance becomes more common (natural selection)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "In a labelled diagram, draw the wall outside the membrane and show a DNA loop with no nuclear membrane.",
+          "**Asepsis**: freedom from pathogens. **Sterility**: no viable microorganisms at all.",
+          "For graph questions, name the phase and give the reason in terms of division and deaths.",
+          "Give a named example (Salmonella, Lactobacillus) when asked for harmful or useful bacteria."
+        ]
+      }
+    ],
+    "Characteristics of Life": [
+      {
+        "heading": "Characteristics of life",
+        "points": [
+          "Living things show **movement**, **reproduction**, **sensitivity**, **growth**, **respiration**, **excretion** and **nutrition** (MRS GREN).",
+          "**Metabolism**: all the chemical reactions in an organism, both building up (**anabolic**) and breaking down molecules.",
+          "**Excretion**: removing metabolic waste. **Egestion**: removing undigested food. Do not confuse them.",
+          "**Autotrophs** make their own food. **Heterotrophs** take in organic food made by others."
+        ]
+      },
+      {
+        "heading": "Five kingdoms",
+        "points": [
+          "**Monera**: bacteria, prokaryotes with no membrane-bound nucleus. Examples: cholera bacterium, Lactobacillus.",
+          "**Protista**: mostly single-celled eukaryotes such as Amoeba. Amoeba engulfs prey with pseudopodia and has a contractile vacuole in fresh water.",
+          "**Fungi**: cell walls (containing chitin), no chloroplasts, feed on organic matter. Examples: Rhizopus, mushroom (made of hyphae).",
+          "**Plants** have chloroplasts and cell walls. **Animals** are multicellular eukaryotes with no cell wall."
+        ]
+      },
+      {
+        "heading": "Algae",
+        "points": [
+          "**Spirogyra**: filamentous freshwater alga with haploid nuclei and a large vacuole.",
+          "**Fucus**: seaweed with a holdfast (anchors to rock), stipe (stalk), fronds and air bladders.",
+          "Air bladders give buoyancy, holding fronds nearer the light for photosynthesis. The Fucus plant body is diploid."
+        ]
+      },
+      {
+        "heading": "Animal phyla",
+        "points": [
+          "**Arthropoda**: jointed limbs and a hard external skeleton (exoskeleton). Examples: insects, spiders.",
+          "**Annelida**: segmented body (earthworm). **Chordata**: backbone or notochord (rabbit, humans).",
+          "**Mollusca**: muscular foot and mantle (snail). **Platyhelminthes**: flat body (liver fluke). **Echinoderms**: spiny skin and tube feet (starfish).",
+          "Insects have three pairs of legs and three body regions. Spiders (arachnids) have four pairs of legs and two regions."
+        ]
+      },
+      {
+        "heading": "Insect structure",
+        "points": [
+          "Head: **antennae** detect smells and other stimuli, plus compound eyes and mouthparts.",
+          "**Thorax** bears three pairs of jointed legs and the wings. **Abdomen** is segmented.",
+          "**Spiracles**: openings along the body that let air in and out of the tracheal system for gas exchange."
+        ]
+      },
+      {
+        "heading": "Insect life cycles",
+        "points": [
+          "**Ecdysis**: shedding the rigid exoskeleton. Larvae moult to grow. Adults have reached final size.",
+          "**Metamorphosis**: a change in body form during development.",
+          "**Complete metamorphosis** (butterfly, bee): egg, larva, pupa, adult. The larva feeds and grows, the adult reproduces.",
+          "A **vector** carries a pathogen between hosts, e.g. the Anopheles mosquito spreads malaria. Bees pollinate crops."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Classification answers need a named feature that justifies the group, e.g. jointed legs for Arthropoda.",
+          "For insect diagrams, draw three body regions and label antenna, thorax, abdomen, spiracle and three pairs of legs.",
+          "When describing a life cycle, name the organism and give every stage in order, including ecdysis and metamorphosis."
+        ]
+      }
+    ],
+    "Photosynthesis": [
+      {
+        "heading": "Overview",
+        "points": [
+          "**Photosynthesis**: plants use light energy to make carbohydrate from carbon dioxide and water. It is **anabolic** and plants are **autotrophic**.",
+          "Equation: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light, chlorophyll). Each side balances: 6 C, 12 H, 18 O.",
+          "Occurs in **chloroplasts**. **Chlorophyll** sits in the thylakoid membranes (grana).",
+          "Several pigments are present so a wider range of wavelengths is absorbed."
+        ]
+      },
+      {
+        "heading": "Light stage (light-dependent)",
+        "points": [
+          "Chlorophyll absorbs light, which excites its electrons. Photolysis and electron flow happen at the thylakoid membranes.",
+          "**Pathway 1 (cyclic)**: excited electrons pass along carriers and return to chlorophyll. Energy released makes ATP from ADP and phosphate.",
+          "**Pathway 2 (non-cyclic)**: electrons reduce NADP⁺ (with a proton) to NADPH. ATP is also made.",
+          "**Photolysis**: light splits water, 2H₂O → O₂ + 4H⁺ + 4e⁻. The electrons replace those lost by chlorophyll. Oxygen comes from water.",
+          "Products of the light stage: ATP and NADPH. Oxygen may leave the leaf through stomata."
+        ]
+      },
+      {
+        "heading": "Dark stage (light-independent)",
+        "points": [
+          "Also called the **Calvin cycle**. It does not directly absorb light but depends on ATP and NADPH from the light stage.",
+          "CO₂ is fixed to an acceptor, then reduced to carbohydrate. ATP gives energy, NADPH gives electrons and hydrogen. Some product regenerates the acceptor.",
+          "ADP, phosphate and NADP⁺ return to the light stage to be reused.",
+          "Takes place in the stroma and is enzyme-controlled, so temperature matters: cold slows it, heat denatures enzymes.",
+          "Carbohydrate is used in respiration or stored as starch."
+        ]
+      },
+      {
+        "heading": "Limiting factors and greenhouses",
+        "points": [
+          "A **limiting factor** is the one in shortest supply, holding back the rate. Light, CO₂ and temperature are the main ones.",
+          "Greenhouse fixes: supplementary lighting, raise CO₂ concentration, warm towards the optimum.",
+          "Warming below the optimum speeds enzyme-catalysed carbon fixation."
+        ]
+      },
+      {
+        "heading": "Leaf and gas exchange",
+        "points": [
+          "**Stomata** admit CO₂ and let O₂ out. **Guard cells** change the opening by turgor.",
+          "The **palisade layer** near the upper surface has the most chloroplasts and captures most light.",
+          "Atmospheric CO₂ comes from sources such as respiration and combustion."
+        ]
+      },
+      {
+        "heading": "Experiments and absorption",
+        "points": [
+          "Test a leaf for **starch** with iodine (blue-black result). Destarch the plant first.",
+          "**Elodea** gives visible oxygen bubbles in water, so bubble count shows the rate.",
+          "Chlorophyll a absorbs most strongly in violet and chlorophyll b in blue. Green and yellow are mostly reflected or transmitted, so leaves look green."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give the balanced equation with conditions, and name chloroplast as the site.",
+          "Say which stage makes what: light stage gives ATP, NADPH and oxygen. Dark stage fixes CO₂ into carbohydrate.",
+          "For pathways, state where the electrons end up: back to chlorophyll (cyclic) or to NADP⁺ (non-cyclic, with water replacing them).",
+          "Name the limiting factor and give a reason for any greenhouse improvement."
+        ]
+      }
+    ],
+    "Respiration": [
+      {
+        "heading": "Metabolism and ATP",
+        "points": [
+          "**Cellular respiration**: release of energy from food in cells, some of it captured in ATP.",
+          "**Metabolism**: all the chemical reactions in a cell. **Anabolic** reactions build larger molecules. **Catabolic** reactions break them down.",
+          "**ATP** (adenosine triphosphate): adenine, ribose and three phosphates. Made from ADP + phosphate using energy from respiration.",
+          "ATP gives small, immediately usable amounts of energy and is easily regenerated. Used in active transport and protein synthesis."
+        ]
+      },
+      {
+        "heading": "Aerobic respiration",
+        "points": [
+          "Equation: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy. Each side balances: 6 C, 12 H, 18 O.",
+          "**Stage 1: glycolysis** in the cytosol. One 6-carbon glucose splits into two 3-carbon **pyruvate**, giving NADH and a net gain of 2 ATP. No oxygen needed.",
+          "**Stage 2** in the **mitochondrion**: needs oxygen and gives far more ATP.",
+          "**NAD⁺** accepts electrons and a proton to become NADH, which carries electrons to the transport chain."
+        ]
+      },
+      {
+        "heading": "Stage 2 in detail",
+        "points": [
+          "Pyruvate loses one carbon as CO₂ and the two-carbon remainder joins coenzyme A as **acetyl-CoA**.",
+          "Acetyl-CoA enters the **Krebs cycle**: CO₂ is released and NADH and ATP are formed.",
+          "NADH delivers electrons to the **electron transport chain**. Energy released drives ATP formation from ADP and phosphate.",
+          "**Oxygen** is the final electron acceptor and combines with electrons and H⁺ to form water."
+        ]
+      },
+      {
+        "heading": "Anaerobic respiration",
+        "points": [
+          "Happens in the cytosol when oxygen is short, e.g. intense exercise. Only glycolysis runs, so the ATP yield is small (net 2 per glucose).",
+          "In muscle, pyruvate becomes **lactate** (lactic acid). It regenerates NAD⁺ and can be oxidised for energy in recovery.",
+          "In yeast (fermentation), pyruvate becomes **ethanol** and CO₂."
+        ]
+      },
+      {
+        "heading": "Enzymes and glucose stores",
+        "points": [
+          "Respiratory enzyme rate depends on temperature and pH. Rate rises to an optimum, then falls steeply as the enzyme denatures.",
+          "**Glycogen** is the human glucose store, mainly in the liver, providing a ready reserve."
+        ]
+      },
+      {
+        "heading": "Related lab tests",
+        "points": [
+          "**Limewater** turns cloudy with CO₂. Sodium or potassium hydroxide absorbs CO₂ in a respirometer.",
+          "Alkaline pyrogallol absorbs oxygen from a gas mixture.",
+          "Bicarbonate indicator shows CO₂ change, e.g. at the compensation point where photosynthesis equals respiration."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Respiration is not breathing. Breathing is gas exchange.",
+          "Give the location of each stage: glycolysis in cytosol, Krebs cycle and electron transport in the mitochondrion.",
+          "Name the carbon products at each step: pyruvate, then acetyl-CoA and CO₂.",
+          "When comparing yields, say aerobic gives much more ATP because glucose is fully oxidised."
+        ]
+      }
+    ],
+    "Excretion & Thermoregulation": [
+      {
+        "heading": "Excretion",
+        "points": [
+          "**Excretion**: removal of waste produced by metabolism. It differs from egestion, the removal of undigested food.",
+          "Main excretory products: CO₂ (lungs), urea and excess water (kidneys), sweat containing water, salts and some urea (skin).",
+          "**Urea** is made in the liver from excess amino acids.",
+          "**Homeostasis**: regulating internal conditions within narrow limits so enzymes and cells work well."
+        ]
+      },
+      {
+        "heading": "Urinary system and kidney",
+        "points": [
+          "Blood reaches the kidney by the **renal artery**, a branch of the aorta. Urine leaves by the **ureter**, is stored in the **bladder** and exits by the **urethra**.",
+          "Kidney section: outer **cortex** (filtration), inner **medulla** (pyramids) and central **pelvis** leading to the ureter.",
+          "The **nephron** is the functional unit: Bowman's capsule around the glomerulus, proximal tubule, loop of Henle, distal tubule, collecting duct.",
+          "**Ultrafiltration**: high pressure in the glomerulus forces water and small solutes into the capsule. Blood cells and large plasma proteins stay in the blood.",
+          "**Reabsorption**: useful substances return to the blood, mostly in the proximal tubule, and water and salts in the loop of Henle.",
+          "Renal failure can be treated by **dialysis**, which removes wastes and excess fluid."
+        ]
+      },
+      {
+        "heading": "ADH and water balance",
+        "points": [
+          "A rise in blood solute concentration (water shortage) stimulates the hypothalamus, which makes **ADH**. The posterior pituitary releases it.",
+          "ADH makes the collecting duct wall more permeable to water. More water returns to the blood, so less, more concentrated urine is produced.",
+          "When blood volume or solute concentration returns to normal, ADH falls: negative feedback."
+        ]
+      },
+      {
+        "heading": "Skin and temperature control",
+        "points": [
+          "Skin structures: hair in a follicle, sweat gland with duct and pore, sebaceous gland, arterioles, erector muscle.",
+          "**Endotherm**: generates its own body heat and keeps a fairly constant temperature (rabbit, dog). **Ectotherm**: temperature follows the surroundings (lizard, frog).",
+          "Body temperature is controlled by the **hypothalamus**."
+        ]
+      },
+      {
+        "heading": "When too hot or too cold",
+        "points": [
+          "Too hot: **sweating** (evaporating water takes heat from the skin) and **vasodilation** of skin arterioles so more blood loses heat.",
+          "Too cold: **vasoconstriction** of skin arterioles, reducing blood flow near the surface and heat loss.",
+          "Too cold: **shivering** generates heat. **Piloerection** raises hairs, trapping an insulating layer of still air."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define excretion and always say it is metabolic waste, not undigested food.",
+          "For ADH questions, state the target (collecting duct), the effect (more water reabsorbed) and the result (less urine).",
+          "Use the exact terms vasoconstriction, vasodilation and piloerection, and explain the heat effect of each.",
+          "Know the labelled nephron with its blood supply, and the route of urine out of the body."
+        ]
+      }
+    ],
+    "Experiment Questions": [
+      {
+        "heading": "Scientific method and fair tests",
+        "points": [
+          "A **hypothesis** is a proposed, testable explanation of an observation. Evidence can support or contradict it.",
+          "Change one **independent variable**, measure the **dependent variable** and keep all other factors **constant**. Include a **control**.",
+          "**Replicates** and a mean improve reliability and expose inconsistent results.",
+          "**Qualitative** results record presence or absence. **Quantitative** results give numbers.",
+          "State safety precautions, e.g. goggles for hot water baths, gloves for IAA."
+        ]
+      },
+      {
+        "heading": "Food tests",
+        "points": [
+          "**Starch**: add iodine solution. Brown changes to blue-black.",
+          "**Reducing sugar**: add Benedict's solution and warm in a hot water bath. Blue changes to orange or brick-red precipitate.",
+          "**Protein**: Biuret reagent turns violet.",
+          "**Lipid**: brown paper leaves a translucent spot. Sudan III also tests for fat."
+        ]
+      },
+      {
+        "heading": "Enzyme and plant experiments",
+        "points": [
+          "**Enzyme**: a biological catalyst. **Denaturation**: loss of shape and activity, caused by high temperature or extreme pH.",
+          "Amylase investigation: mix equal volumes of amylase, starch and buffer of set pH at a set temperature. Test drops with iodine at timed intervals. Faster loss of blue-black means higher activity.",
+          "**Osmosis** demonstration: potato tissue in different solutions. Water moves from higher to lower water potential across a selectively permeable membrane.",
+          "**IAA** (auxin) investigation: equal seedlings, equal volumes of different IAA concentrations plus a water control, same light and temperature. Compare mean root growth.",
+          "**Photosynthesis** with Elodea: change light intensity only, keep CO₂ and temperature constant (water bath). Count bubbles or measure oxygen volume per minute."
+        ]
+      },
+      {
+        "heading": "Microscopy",
+        "points": [
+          "Stained onion slide: peel thin epidermis, lay flat in water or stain (iodine) and lower a coverslip at an angle to avoid air bubbles.",
+          "Total magnification = eyepiece × objective, e.g. ×10 × ×40 = ×400.",
+          "Actual size = image size ÷ magnification. For example 2 cm at ×400 is 0.005 cm = 50 µm.",
+          "Change to high power by centring the image first, then fine-focus only. A stain such as methylene blue improves contrast."
+        ]
+      },
+      {
+        "heading": "DNA extraction",
+        "points": [
+          "**Detergent** breaks down membranes to release DNA.",
+          "**Salt** helps the DNA clump together by reducing repulsion between strands.",
+          "**Heat** (gentle) denatures DNA-degrading enzymes. **Ice-cold ethanol** precipitates the DNA so it becomes visible."
+        ]
+      },
+      {
+        "heading": "Ecology fieldwork",
+        "points": [
+          "A **quadrat** is placed using random coordinates to avoid bias. Use an identification key to name species.",
+          "**Qualitative** survey records which species are present. **Quantitative** survey records amounts.",
+          "**Frequency** = sites where a species occurs ÷ total sites × 100. Daisy in 4 of 5 sites is 80%."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "In a plan, name the equipment, the volumes, times and temperatures, and what you will measure.",
+          "Always include a control, say what is kept constant and give one safety precaution.",
+          "Give the colour change for every test, from start to positive result.",
+          "Explain why a control or repeat is needed in one clear sentence."
+        ]
+      }
+    ],
+    "Food & Food Tests": [
+      {
+        "heading": "Why organisms need food",
+        "points": [
+          "Food supplies **energy** (released by respiration) and raw materials for growth and repair.",
+          "**Autotrophs** (e.g. grass) make their own food. **Heterotrophs** take in organic food. **Omnivores** eat plant and animal material.",
+          "A **balanced diet** has each nutrient in the right proportions. Variety alone does not guarantee this."
+        ]
+      },
+      {
+        "heading": "Carbohydrates",
+        "points": [
+          "Contain carbon, hydrogen and oxygen. General formula Cₓ(H₂O)ᵧ.",
+          "**Monosaccharide**: simplest unit, e.g. glucose C₆H₁₂O₆. **Polysaccharide**: many linked monosaccharides.",
+          "**Starch**: plant storage polysaccharide. **Cellulose**: structural polysaccharide in plant cell walls.",
+          "Deoxyribose is the sugar in DNA."
+        ]
+      },
+      {
+        "heading": "Lipids",
+        "points": [
+          "Contain carbon, hydrogen and oxygen. A **triglyceride** is one glycerol joined to three fatty acids.",
+          "A **phospholipid** has two fatty acids and a phosphate group, and forms the membrane bilayer.",
+          "**Fats** are solid and **oils** liquid at room temperature.",
+          "Uses: long-term energy storage, insulation and membranes. **Lipase** digests fat to fatty acids and glycerol.",
+          "Fat-soluble vitamins: A, D, E and K. Lack of vitamin D can cause rickets."
+        ]
+      },
+      {
+        "heading": "Proteins, vitamins and minerals",
+        "points": [
+          "Proteins contain carbon, hydrogen, oxygen and nitrogen, and sometimes sulfur. They are built from amino acids joined by peptide bonds (about 20 common types).",
+          "Protein roles: growth and repair, enzymes, and structure, e.g. collagen in tendons and keratin in hair.",
+          "**Water-soluble** vitamins: vitamin C and the B group. Fat-soluble: A, D, E, K.",
+          "**Trace element**: needed in very small amounts but still essential, e.g. iron for haemoglobin. Magnesium is part of chlorophyll."
+        ]
+      },
+      {
+        "heading": "Food tests",
+        "points": [
+          "**Starch**: iodine solution, brown changes to blue-black.",
+          "**Reducing sugar**: Benedict's solution, warmed in a water bath, blue changes to brick-red.",
+          "**Protein**: Biuret reagent, blue changes to violet.",
+          "**Lipid**: brown paper leaves a translucent spot that stays after drying. Sudan III also tests for fat."
+        ]
+      },
+      {
+        "heading": "Metabolism terms",
+        "points": [
+          "**Catabolic** reactions break molecules down, e.g. digestion and respiration. **Anabolic** reactions build up, e.g. photosynthesis.",
+          "Protein digestion ends in amino acids. Carbohydrate digestion gives monosaccharides."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always give the reagent name, the starting colour and the positive colour for each test.",
+          "Know the elements in each nutrient group, and that carbohydrate and lipid contain only C, H and O.",
+          "Give a named example for every term, such as iron for trace element and vitamin D for fat-soluble vitamin."
+        ]
+      }
+    ],
+    "Cell Structure": [
+      {
+        "heading": "Cell types",
+        "points": [
+          "The **cell** is the basic unit of life.",
+          "**Eukaryotic** cells have a membrane-bound nucleus and membrane-bound organelles (animals, plants, fungi, protists).",
+          "**Prokaryotic** cells (bacteria) have no membrane-bound nucleus or organelles. Their DNA lies in the cytoplasm.",
+          "Viruses are acellular and need host cells to replicate."
+        ]
+      },
+      {
+        "heading": "Organelles and functions",
+        "points": [
+          "**Nucleus**: holds chromosomes (DNA with genes) and controls the cell.",
+          "**Mitochondria**: aerobic respiration, making ATP. Mature human red blood cells lack them. Plant cells also have mitochondria.",
+          "**Ribosomes**: assemble amino acids into protein using instructions from mRNA.",
+          "**Cell membrane**: phospholipid bilayer with embedded protein. It is selectively permeable and regulates what enters and leaves."
+        ]
+      },
+      {
+        "heading": "Plant cells",
+        "points": [
+          "A **cellulose cell wall** supports and protects the cell. It is rigid and resists stretching, which helps keep the cell turgid.",
+          "**Chloroplasts** carry out photosynthesis. A large **vacuole** contains water and sap.",
+          "**Turgor**: pressure of the cell contents against the wall. It supports leaves and soft stems and prevents wilting.",
+          "Animal cells have no cell wall or chloroplasts. Fungal cell walls contain chitin."
+        ]
+      },
+      {
+        "heading": "Levels of organisation",
+        "points": [
+          "**Tissue**: a group of similar cells working together for a common function. Examples: muscle, nervous, blood (animal); xylem (plant).",
+          "**Organ**: different tissues working together for a function. Examples: heart, leaf.",
+          "Order: cell, tissue, organ, system, organism. Tissues are made of cells, not organs.",
+          "Adaptation: muscle fibres contain contractile filaments, and neurons have long axons to carry impulses."
+        ]
+      },
+      {
+        "heading": "Microscopy and tissue culture",
+        "points": [
+          "Total magnification = eyepiece × objective, e.g. ×10 × ×40 = ×400.",
+          "A **stain** increases contrast because many cell parts are almost transparent.",
+          "An **electron microscope** uses electrons and resolves much finer detail than a light microscope, such as mitochondrial inner folds.",
+          "**Tissue culture**: growing cells or tissue outside the organism (in vitro) in nutrient medium. It needs sterile equipment and a suitable temperature, typically 37 °C for human cells."
+        ]
+      },
+      {
+        "heading": "Cell division links",
+        "points": [
+          "**Mitosis** gives two genetically identical nuclei and is used for growth, e.g. skin. **Meiosis** halves the chromosome number.",
+          "A chromosome carries genes. Spindle fibres separate chromatids.",
+          "**Cancer** is a failure of the normal controls on cell division."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give the function with every organelle name.",
+          "Prokaryote and eukaryote answers should mention the nuclear membrane.",
+          "Multiply, do not add, the lens magnifications.",
+          "In diagrams, draw the wall outside the membrane and label chloroplast, vacuole and nucleus for a plant cell."
+        ]
+      }
+    ],
+    "Cell Division": [
+      {
+        "heading": "Cell cycle and interphase",
+        "points": [
+          "**Interphase**: the long period between divisions. The cell grows, makes proteins, replicates organelles such as mitochondria, and copies its DNA (S phase).",
+          "After replication each chromosome has two **chromatids** joined at a **centromere**.",
+          "Cycle: interphase, then cell division (mitosis and cytokinesis), then interphase in the daughter cells.",
+          "**Diploid** (2n): two sets of chromosomes, one from each parent. **Haploid** (n): one set."
+        ]
+      },
+      {
+        "heading": "Mitosis: stages",
+        "points": [
+          "**Prophase**: chromosomes condense and become visible; the nuclear envelope breaks down and the spindle forms.",
+          "**Metaphase**: chromosomes line up at the equator, attached to spindle fibres at their centromeres.",
+          "**Anaphase**: sister chromatids separate and spindle fibres pull them to opposite poles.",
+          "**Telophase**: nuclear envelopes re-form around the two groups of chromosomes.",
+          "Drawing 2n = 4: four doubled chromosomes at metaphase; four daughter chromosomes at each pole in anaphase. Label chromosome, centromere, spindle fibre."
+        ]
+      },
+      {
+        "heading": "Cytokinesis and roles of mitosis",
+        "points": [
+          "**Cytokinesis**: division of the cytoplasm. Animal cells pinch in at a **cleavage furrow**.",
+          "Plant cells build a **cell plate** outwards from the centre, because the rigid wall stops pinching.",
+          "Mitosis gives two genetically identical diploid cells, with no variation.",
+          "Roles: growth, repair (such as replacing skin cells) and asexual reproduction in unicellular eukaryotes.",
+          "Mature human red blood cells cannot divide because they have no nucleus; sperm are made by meiosis, not mitosis."
+        ]
+      },
+      {
+        "heading": "Meiosis",
+        "points": [
+          "Starts from a diploid nucleus and gives **four** genetically different haploid nuclei, after one DNA replication and two divisions.",
+          "Occurs in ovaries and testes to make gametes, so sperm are formed by meiosis.",
+          "Homologous chromosomes separate, halving the chromosome number so fertilisation restores it.",
+          "**Crossing over** and **independent assortment** produce variation.",
+          "A zygote divides by mitosis, not meiosis."
+        ]
+      },
+      {
+        "heading": "Cancer",
+        "points": [
+          "**Cancer**: uncontrolled division of abnormal cells, caused by loss of control of the cell cycle.",
+          "Risk factors: tobacco smoke and excess UV radiation, which damage DNA."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always state the chromosome number: mitosis keeps it (two diploid cells), meiosis halves it (four haploid cells).",
+          "For stages, give what chromosomes do and where they are; anaphase is separation to poles, metaphase is alignment at the equator.",
+          "Sketches: count chromosomes carefully and label chromosome, centromere, spindle fibre and poles.",
+          "Compare animal and plant cytokinesis: cleavage furrow versus cell plate.",
+          "Name the light microscope for viewing dividing cells."
+        ]
+      }
+    ],
+    "Viruses": [
+      {
+        "heading": "Structure",
+        "points": [
+          "A **virus** is nucleic acid (DNA or RNA) enclosed in a protein coat, the **capsid**.",
+          "Capsid shape varies (spherical, rod and others) and is used to distinguish viruses.",
+          "Viruses have no cytoplasm, no ribosomes and no independent metabolism, so they are not cells.",
+          "Sketch: an outer protein coat labelled, with a coil inside labelled nucleic acid."
+        ]
+      },
+      {
+        "heading": "Living or not?",
+        "points": [
+          "Viruses are hard to classify as living: they have genetic material but no cell structure and no independent metabolism.",
+          "They reproduce only inside host cells, so they are **obligate parasites**.",
+          "They cannot multiply on nutrient agar alone; living cells are needed.",
+          "They fit no conventional kingdom because they are non-cellular."
+        ]
+      },
+      {
+        "heading": "Reproduction",
+        "points": [
+          "The virus attaches to a suitable host cell and its genetic material enters.",
+          "Host machinery copies the viral genome and makes viral proteins.",
+          "New viral particles assemble and are released from the cell.",
+          "A mature human red blood cell is a poor host: it has no nucleus or ribosomes."
+        ]
+      },
+      {
+        "heading": "Examples and uses",
+        "points": [
+          "Human diseases: influenza, measles, chickenpox, polio, HIV and Zika (spread by mosquitoes, linked to microcephaly).",
+          "Other hosts: tobacco mosaic virus in plants; myxomatosis in rabbits.",
+          "Spread by respiratory droplets, direct contact or infected blood; Zika is prevented by repellent and covering skin.",
+          "Uses: **bacteriophages** attack bacteria, modified viruses carry genes in gene therapy, and viral antigens are used in vaccines."
+        ]
+      },
+      {
+        "heading": "Control and immunity",
+        "points": [
+          "**Antibiotics** do not work on viruses because viruses lack the bacterial targets such as cell walls.",
+          "A **vaccine** presents an antigen safely, giving active immunity with antibodies and memory cells.",
+          "Active immunity: the body makes its own antibodies. Passive: ready-made antibodies are supplied.",
+          "Compared with bacteria, viruses lack cytoplasm and ribosomes and cannot divide by binary fission."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give two reasons viruses are hard to class as living: no cells or independent metabolism, and reproduction only in a host.",
+          "Name two components (protein and nucleic acid) and say DNA or RNA.",
+          "Describe replication in order: attach, genetic material enters, host makes components, assemble, release.",
+          "Learn two named viral diseases, a plant virus and one beneficial use."
+        ]
+      }
+    ],
+    "Movement Through Cell Membranes": [
+      {
+        "heading": "Membranes",
+        "points": [
+          "**Selectively permeable**: some substances cross a membrane while others cannot, decided by the lipid layer and transport proteins.",
+          "Examples: cell surface membrane, vacuole membrane and inner mitochondrial membrane.",
+          "The fluid mosaic model describes a phospholipid bilayer with embedded proteins."
+        ]
+      },
+      {
+        "heading": "Diffusion",
+        "points": [
+          "**Diffusion**: net movement of particles from higher to lower concentration, down a gradient.",
+          "It is **passive**: it needs no ATP because random motion gives a net movement down the gradient.",
+          "Example: oxygen moves from the alveoli into the blood capillaries.",
+          "Osmosis refers only to water; oxygen moves by diffusion."
+        ]
+      },
+      {
+        "heading": "Osmosis",
+        "points": [
+          "**Osmosis**: net movement of water through a selectively permeable membrane from higher to lower water concentration (water potential).",
+          "It is a special case of diffusion and is also passive.",
+          "A turgid cell has a full vacuole pressing the contents against the wall; the wall stops bursting.",
+          "In concentrated solution a plant cell loses water and the membrane pulls from the wall: **plasmolysis**.",
+          "An animal cell has no wall, so a red blood cell can burst in dilute solution. Amoeba removes excess water with a **contractile vacuole**."
+        ]
+      },
+      {
+        "heading": "Applications and practical work",
+        "points": [
+          "Salt or sugar preserves food (such as jam) because water leaves microbes by osmosis, stopping growth.",
+          "Demonstration: Visking tubing or a thistle funnel with sugar solution in water; the level rises as water enters.",
+          "Potato practical: mass falls in strong solutions and rises in weak ones; where the graph shows no change, the solution matches the cell contents.",
+          "To restore plasmolysed cells, place them in distilled water.",
+          "Apply a coverslip slowly from one edge to avoid air bubbles."
+        ]
+      },
+      {
+        "heading": "Active transport",
+        "points": [
+          "**Active transport**: movement against a concentration gradient using ATP and carrier proteins.",
+          "Example: root hairs take up minerals from soil."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define osmosis fully: water, selectively permeable membrane, higher to lower water concentration.",
+          "State why diffusion and osmosis are passive: no energy or ATP needed.",
+          "Draw plasmolysis with the wall unchanged and the membrane and vacuole shrunken, all labelled.",
+          "Explain mass changes in potato experiments in terms of water movement."
+        ]
+      }
+    ],
+    "Fungi": [
+      {
+        "heading": "Features",
+        "points": [
+          "Fungi are **eukaryotes** and **heterotrophs**: they lack chlorophyll and absorb food from outside.",
+          "Cell walls contain **chitin**, not cellulose as in plants.",
+          "Moulds have thread-like **hyphae**; yeast is single-celled.",
+          "Examples: yeast, Rhizopus (bread mould), field and button mushrooms."
+        ]
+      },
+      {
+        "heading": "Nutrition",
+        "points": [
+          "**Saprophytic**: feeds on dead organic matter by secreting digestive enzymes and absorbing the soluble products (external digestion).",
+          "**Parasitic**: takes nutrients from a living host and harms it.",
+          "Saprophytes decompose remains and recycle minerals, so nutrients return to ecosystems.",
+          "Rhizoids anchor Rhizopus and also absorb food."
+        ]
+      },
+      {
+        "heading": "Rhizopus structure",
+        "points": [
+          "**Stolon**: horizontal hypha that spreads the fungus across the surface.",
+          "**Rhizoids**: grow down into the food to anchor and absorb.",
+          "**Sporangiophore**: upright stalk holding the **sporangium**, which produces **spores** for dispersal.",
+          "Sketch order: stolon, rhizoids below, sporangiophore, sporangium with spores."
+        ]
+      },
+      {
+        "heading": "Reproduction",
+        "points": [
+          "**Yeast** reproduces asexually by **budding**: a bud forms by mitosis, then detaches or stays in a colony.",
+          "Asexual reproduction needs one parent, gives identical offspring and no mate, but little variation.",
+          "Rhizopus reproduces asexually by spores made in sporangia.",
+          "Sexually, opposite mating types form gametangia that fuse into a resistant **zygospore**, favoured in drought or poor conditions.",
+          "Meiosis accompanies zygospore germination."
+        ]
+      },
+      {
+        "heading": "Importance",
+        "points": [
+          "Useful: baker's yeast raises dough through fermentation (ethanol and carbon dioxide), and button mushrooms are food.",
+          "Harmful: wheat rust damages crops, death cap mushrooms are poisonous and moulds spoil bread.",
+          "Identify mushrooms with an expert key, never by tasting."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Label Rhizopus exactly: stolon, rhizoid, sporangiophore, sporangium, spore.",
+          "Say saprophytic heterotroph and explain external digestion.",
+          "Contrast budding (outgrowth on the parent) with spores (made in a sporangium and dispersed).",
+          "Name yeast's kingdom as Fungi and say single-celled with a nucleus."
+        ]
+      }
+    ],
+    "Ecology": [
+      {
+        "heading": "Key terms",
+        "points": [
+          "**Ecosystem**: organisms interacting with each other and their environment. **Biosphere**: all regions of Earth where life occurs.",
+          "**Niche**: the functional role of an organism in its ecosystem, not just where it lives; **habitat** is where it lives.",
+          "**Flora**: plants of a region. **Fauna**: animals of a region.",
+          "**Abiotic factor**: non-living influence such as temperature. **Biotic**: living. **Edaphic**: soil factors such as pH and moisture."
+        ]
+      },
+      {
+        "heading": "Feeding and energy",
+        "points": [
+          "**Producers** make their own organic food by photosynthesis; primary consumers eat producers; secondary consumers eat primary consumers.",
+          "**Trophic level**: a feeding position in a food chain. Producers are the first level.",
+          "Only about 10% of energy passes to the next level, so food chains have few levels.",
+          "**Decomposers**, such as fungi, feed saprophytically and return nutrients to the soil."
+        ]
+      },
+      {
+        "heading": "Nutrient cycles",
+        "points": [
+          "Carbon: photosynthesis fixes CO₂ into sugars passed to consumers; respiration, decomposition and combustion return CO₂.",
+          "Nitrogen: fixation changes N₂ into usable compounds; decomposition releases ammonium; nitrification gives nitrite then nitrate; denitrification returns N₂.",
+          "Nitrogen is needed to make proteins (amino acids).",
+          "Recycling returns finite supplies so they can be reused."
+        ]
+      },
+      {
+        "heading": "Relationships and populations",
+        "points": [
+          "**Competition**: struggle for a scarce resource; it can be within a species or between species, such as grasses and clover for light.",
+          "**Predator-prey** graphs show cycles, with predator peaks lagging behind prey peaks.",
+          "**Parasitism**: one species feeds on a living host and harms it.",
+          "Competition reduces when stages use different foods, such as caterpillars chewing leaves and butterflies sucking nectar."
+        ]
+      },
+      {
+        "heading": "Sampling",
+        "points": [
+          "Quadrats at random coordinates avoid bias. Frequency = quadrats with the species ÷ total quadrats × 100.",
+          "**Mark-recapture**: population = first marked sample × second sample ÷ marked in second sample (180 × 150 ÷ 40 = 675).",
+          "Assumptions: marks harmless and not lost, animals mix fully, population closed."
+        ]
+      },
+      {
+        "heading": "Human impact",
+        "points": [
+          "**Pollution**: a harmful addition to the environment. Fertiliser or slurry runoff causes algal blooms, then oxygen depletion as they decay.",
+          "Waste problems: leachate pollutes water, odours and litter. Incineration cuts landfill but can release harmful emissions.",
+          "**Conservation**: protecting and managing populations and habitats, such as large-mesh nets to let young fish escape.",
+          "Human population size is influenced by birth rate, disease, food supply and sanitation."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define terms exactly: niche, competition, pollution, trophic level, abiotic factor.",
+          "Describe each stage of the nitrogen cycle by name, with what changes into what.",
+          "In sampling answers, state random placement, the formula and repeat counts.",
+          "Link cause to effect step by step, for example nitrate runoff, algal bloom, oxygen loss, fish deaths."
+        ]
+      }
+    ],
+    "Eye & Ear": [
+      {
+        "heading": "Eye structure",
+        "points": [
+          "**Cornea**: transparent and curved; refracts light into the eye. **Lens**: transparent, changes curvature to fine-focus light on the retina.",
+          "**Iris**: muscles change pupil size to control the light entering. The pupil narrows in bright light and widens in dim light.",
+          "**Retina**: back of the eye; contains **rods** (dim light, no colour) and **cones** (colour, bright light) that generate nerve signals.",
+          "**Optic nerve**: carries impulses from the retina to the brain; damage causes blindness.",
+          "**Vitreous humour** keeps the eye's shape; **choroid** lies between retina and sclera; **conjunctiva** protects and lubricates the front of the eye."
+        ]
+      },
+      {
+        "heading": "Seeing and sight defects",
+        "points": [
+          "Light path: cornea, pupil, lens, retina, then the optic nerve to the brain.",
+          "**Short sight**: distant objects blurred because light focuses in front of the retina. Corrected by a concave (diverging) lens.",
+          "Two eyes with overlapping views give depth perception, helpful to predators judging distance."
+        ]
+      },
+      {
+        "heading": "Ear structure",
+        "points": [
+          "**Outer ear**: the **pinna** collects sound and the canal leads to the **eardrum**, which vibrates.",
+          "**Middle ear**: three bones (hammer, anvil, stirrup) pass on and amplify vibrations.",
+          "**Eustachian tube**: joins the middle ear to the throat and equalises air pressure across the eardrum.",
+          "**Inner ear**: the spiral **cochlea** has hair cells that turn vibration into nerve signals, sent along the **auditory nerve** to the brain."
+        ]
+      },
+      {
+        "heading": "Balance and other senses",
+        "points": [
+          "**Semicircular canals** detect head rotation for balance; there are three, in three planes.",
+          "Retina and cochlea are both receptors turning light or vibration into nerve signals.",
+          "Other sense organs: nose (smell), tongue (taste), skin (touch).",
+          "Protect hearing with ear defenders around loud noise."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn to label eye and ear diagrams and give one function for each part.",
+          "Trace light and sound in order, ending with the nerve to the brain.",
+          "Explain short sight: focus falls in front of the retina, corrected by a diverging lens.",
+          "Distinguish rods (dim light) from cones (colour) and say the iris controls pupil size."
+        ]
+      }
+    ],
+    "Blood & Circulatory System": [
+      {
+        "heading": "Blood",
+        "points": [
+          "**Plasma**: liquid part of blood; carries food, oxygen, carbon dioxide, urea and hormones.",
+          "**Red cells**: biconcave, flexible, no nucleus. **Haemoglobin** carries oxygen. Made in red bone marrow; broken down in the spleen.",
+          "**White cells**: phagocytes engulf microbes; B lymphocytes become antibody-producing plasma cells; cytotoxic T cells destroy infected cells.",
+          "**Platelets** help clot blood by plugging damaged vessels.",
+          "Blood groups A, B, AB, O differ in red cell antigens; the **Rhesus factor** decides positive or negative. Groups must match for transfusion."
+        ]
+      },
+      {
+        "heading": "Vessels",
+        "points": [
+          "**Arteries**: thick muscular walls, narrow lumen, high pressure, carry blood away from the heart.",
+          "**Veins**: thinner walls, wider lumen, valves, carry blood back to the heart.",
+          "**Capillaries**: wall one cell thick for short diffusion distance. Blood flows arteriole, capillary, venule.",
+          "Pressure falls along the route. Blood pressure is the force on vessel walls; the pulse is arterial expansion and recoil with each beat."
+        ]
+      },
+      {
+        "heading": "Heart",
+        "points": [
+          "Two atria above two ventricles; the **septum** separates right and left so oxygenated and deoxygenated blood do not mix.",
+          "Path: vena cava, right atrium, tricuspid valve, right ventricle, pulmonary artery to lungs; pulmonary veins, left atrium, bicuspid valve, left ventricle, aorta.",
+          "The left ventricle wall is thickest because it pumps around the body at higher pressure.",
+          "Valves stop backflow; their closing makes the heart sounds. **Coronary arteries** supply heart muscle.",
+          "The **SA node** (pacemaker) in the right atrial wall starts each beat. Contraction is **systole**, relaxation **diastole**."
+        ]
+      },
+      {
+        "heading": "Circulation and lymph",
+        "points": [
+          "**Pulmonary circulation**: heart to lungs and back. **Systemic circulation**: heart to body and back.",
+          "Pulmonary veins carry oxygen-rich blood; the hepatic portal vein carries absorbed nutrients from gut to liver.",
+          "**Lymph** is tissue fluid collected by lymph vessels; it has no red cells.",
+          "Lymphatic system returns tissue fluid to blood, carries absorbed fats and fights infection; nodes filter lymph. Organs include the spleen and thymus."
+        ]
+      },
+      {
+        "heading": "Heart health",
+        "points": [
+          "Exercise raises heart rate because muscles need more oxygen.",
+          "Excess salt raises blood pressure; smoking and poor diet raise heart risk.",
+          "Blocked coronary arteries starve heart muscle of oxygen and can cause a heart attack."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Trace blood through the heart in order, naming each valve and vessel.",
+          "Explain why the left ventricle is thicker, in terms of pressure and distance.",
+          "Compare artery, vein and capillary by wall thickness, lumen and valves.",
+          "Know that lymph lacks red cells and lymphocytes are made in bone marrow."
+        ]
+      }
+    ],
+    "Digestive System": [
+      {
+        "heading": "Digestion and the gut",
+        "points": [
+          "**Digestion**: breaking large food molecules into small soluble ones that can cross the gut lining. **Egestion**: removal of undigested material.",
+          "**Mechanical** digestion (chewing) fragments food; **chemical** digestion uses enzymes to split molecules.",
+          "Food path: mouth, oesophagus, stomach, duodenum, rest of small intestine, colon, rectum, anus. Liver and pancreas are glands, not part of the tube.",
+          "**Peristalsis**: waves of muscle contraction behind the food and relaxation ahead push it along."
+        ]
+      },
+      {
+        "heading": "Enzymes and secretions",
+        "points": [
+          "**Salivary amylase**: starch to sugar in the mouth at about pH 7.",
+          "**Pepsin** (made as pepsinogen) digests protein to amino acids in the stomach; hydrochloric acid gives the acid pH.",
+          "**Pancreatic lipase** digests fats to fatty acids and glycerol in the duodenum at about pH 8; pancreatic juice also has amylase.",
+          "**Bile** is made in the liver, stored in the gall bladder and emulsifies fat, giving lipase more surface area. Bicarbonate neutralises stomach acid."
+        ]
+      },
+      {
+        "heading": "Absorption",
+        "points": [
+          "The small intestine has many **villi**; they increase surface area, and each has a thin lining and a blood capillary network.",
+          "Each villus has a **lacteal** that takes up absorbed fats into lymph.",
+          "Glucose and amino acids enter blood and go via the **hepatic portal vein** to the liver.",
+          "The large intestine absorbs water; undigested waste passes on to be egested."
+        ]
+      },
+      {
+        "heading": "Liver, pancreas and gut bacteria",
+        "points": [
+          "Liver: makes bile, stores glycogen and receives absorbed nutrients first.",
+          "Pancreas: releases digestive enzymes and also insulin, which lowers blood glucose.",
+          "Gut bacteria live in a beneficial (symbiotic) relationship: they make vitamins such as vitamin K and compete with pathogens.",
+          "IBS symptoms include pain and constipation; too much water absorption hardens stools."
+        ]
+      },
+      {
+        "heading": "Teeth",
+        "points": [
+          "Adult dental formula: I 2/2, C 1/1, PM 2/2, M 3/3 per side, giving 32 teeth.",
+          "Incisors cut, canines grip and tear, premolars and molars grind.",
+          "Meat eaters such as dogs have large pointed canines."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For each enzyme give source, site, substrate, product and pH.",
+          "Draw a villus with blood capillary and lacteal and explain the adaptations.",
+          "Define peristalsis fully: contraction behind, relaxation ahead.",
+          "Learn the gut diagram order and which glands empty into the duodenum (liver via bile, pancreas)."
+        ]
+      }
+    ],
+    "Hormonal / Endocrine System": [
+      {
+        "heading": "Hormones and glands",
+        "points": [
+          "**Hormone**: a chemical messenger made by an endocrine gland, carried in the blood to target cells with matching receptors.",
+          "**Endocrine gland**: ductless; it releases hormones straight into the blood. An **exocrine gland** uses a duct.",
+          "The **pancreas** does both: insulin into blood (endocrine) and digestive enzymes down a duct (exocrine).",
+          "**Feedback**: a hormone level influences its own further secretion, usually by negative feedback."
+        ]
+      },
+      {
+        "heading": "Gland locations and hormones",
+        "points": [
+          "**Pituitary**: beneath the brain; releases growth hormone and TSH.",
+          "**Thyroid**: front of the neck, below the larynx; **thyroxine** regulates metabolic rate.",
+          "**Adrenals**: one above each kidney; **adrenaline** prepares the body for fight or flight (faster heart rate).",
+          "**Pancreas**: abdomen behind the stomach; **insulin** from the islets of Langerhans lowers blood glucose.",
+          "**Ovaries** (pelvis): oestrogen, progesterone. **Testes** (scrotum): testosterone for sperm production and male development."
+        ]
+      },
+      {
+        "heading": "Insulin and diabetes",
+        "points": [
+          "Insulin makes the liver and muscles turn glucose into glycogen and take it up, lowering blood glucose.",
+          "Too little insulin gives **diabetes mellitus**: high blood glucose, excessive thirst and urination, tiredness.",
+          "**Type 1**: the pancreas makes too little insulin; treated with insulin replacement.",
+          "**Type 2**: cells respond poorly to insulin (insulin resistance); managed by diet and regular exercise.",
+          "Too much insulin can lower blood glucose too far, causing shakiness."
+        ]
+      },
+      {
+        "heading": "Feedback and thyroxine",
+        "points": [
+          "**Negative feedback**: the response opposes the original change and restores normal levels.",
+          "High thyroxine suppresses pituitary TSH, so the thyroid is stimulated less and thyroxine falls.",
+          "Low thyroxine can cause persistent tiredness; excess can cause weight loss. Deficiency is treated with replacement hormone."
+        ]
+      },
+      {
+        "heading": "Hormones versus nerves",
+        "points": [
+          "Hormonal responses usually start more slowly and last longer than nervous ones.",
+          "Hormones travel in blood; nerve impulses are electrical and travel along neurons.",
+          "**Hormone supplements**: insulin for type 1 diabetes, hormonal contraception, hormone replacement therapy."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn definitions word for word: hormone, endocrine gland, endocrine secretion (ductless, straight into blood).",
+          "For labelling questions, give the gland name plus its hormone and one function.",
+          "Pancreas as endocrine and exocrine is a repeat question; name insulin and the duct for digestive enzymes.",
+          "Give two differences when contrasting hormones and nerves: speed and duration."
+        ]
+      }
+    ],
+    "Nervous System": [
+      {
+        "heading": "Organisation and protection",
+        "points": [
+          "**CNS**: brain and spinal cord. **PNS**: nerves and ganglia outside them, linking the CNS to the body.",
+          "The brain is protected by the skull and **meninges**; the spinal cord by vertebrae, meninges and **cerebrospinal fluid**.",
+          "Spinal cord cross-section: outer **white matter** (myelinated axons), inner butterfly-shaped **grey matter** (cell bodies).",
+          "**Homeostasis**: keeping internal conditions relatively stable."
+        ]
+      },
+      {
+        "heading": "Neurons",
+        "points": [
+          "Parts: **dendrites** (receive signals), **cell body** with nucleus, **axon** (carries impulse away), myelin from **Schwann cells**, terminals.",
+          "Impulse direction: dendrites → cell body → axon → terminals.",
+          "**Sensory neurons** carry impulses from receptors to the CNS; **motor neurons** carry them to effectors; **relay neurons** link them in the CNS.",
+          "Myelin insulates the axon and speeds conduction."
+        ]
+      },
+      {
+        "heading": "Synapse",
+        "points": [
+          "**Synapse**: the junction between two neurons, with a gap called the synaptic cleft.",
+          "The impulse triggers release of **neurotransmitter** from vesicles; it diffuses across the cleft and binds receptors on the next neuron.",
+          "Neurotransmitter is then broken down or taken back up, which ends the signal."
+        ]
+      },
+      {
+        "heading": "Reflex action",
+        "points": [
+          "**Reflex action**: a rapid, automatic response to a stimulus, with no conscious decision.",
+          "Pathway: receptor → sensory neuron → relay neuron (in spinal cord) → motor neuron → effector (muscle or gland).",
+          "Advantage: fast protection from injury, for example withdrawing a hand from heat or blinking.",
+          "Nervous responses are faster and shorter-lasting than hormonal ones."
+        ]
+      },
+      {
+        "heading": "Brain regions and disorders",
+        "points": [
+          "**Cerebrum**: memory, speech and voluntary movement. **Cerebellum** (lower back of brain): coordination and balance.",
+          "**Medulla oblongata**: controls involuntary actions such as breathing.",
+          "**Parkinson's disease**: loss of dopamine-producing neurons affects movement; treated with levodopa, which the brain converts to dopamine.",
+          "**Alzheimer's disease**: degenerative (function gets progressively worse); memory loss is a symptom; protein plaques in the brain are a suspected cause."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write the reflex arc in the correct order and name each neuron type.",
+          "Label diagrams precisely: neuron parts, brain regions (cerebrum, cerebellum, medulla), spinal cord layers.",
+          "For synapse questions give three steps: release, diffusion and binding, then removal.",
+          "For a disorder, name it, give a cause and a treatment."
+        ]
+      }
+    ],
+    "Musculoskeletal System": [
+      {
+        "heading": "Skeleton",
+        "points": [
+          "Functions: **support**, **protection**, **movement**, blood cell production (red marrow) and mineral storage.",
+          "**Axial skeleton**: skull, spine, rib cage. **Appendicular skeleton**: limbs plus the **pectoral** and **pelvic girdles**.",
+          "Vertebrae: cervical (7), thoracic (12, rib-bearing), lumbar. Intervertebral discs of fibrocartilage cushion and allow slight movement.",
+          "Limb bones: scapula, humerus, ulna, femur; **carpals** (wrist) and **tarsals** (ankle)."
+        ]
+      },
+      {
+        "heading": "Long bone structure",
+        "points": [
+          "Ends are the **epiphyses** (spongy bone); the shaft is the **diaphysis** (compact bone around a hollow medullary cavity).",
+          "Spongy bone gives strength with low weight; compact bone is dense and supports loads.",
+          "**Red marrow** (spongy bone) makes blood cells; **yellow marrow** (medullary cavity) stores fat.",
+          "**Osteoblasts** build new bone; **osteoclasts** break it down. Calcium and weight-bearing exercise help bone renewal."
+        ]
+      },
+      {
+        "heading": "Joints",
+        "points": [
+          "**Synovial** (freely movable): hinge at elbow and knee, ball-and-socket at hip and shoulder, pivot between atlas and axis.",
+          "**Immovable**: skull sutures. **Slightly movable**: between vertebrae.",
+          "**Ligament**: joins bone to bone. **Cartilage**: smooth covering that reduces friction and absorbs shock. **Synovial fluid**: lubricant.",
+          "**Tendon**: joins muscle to bone and transmits the pull of contraction."
+        ]
+      },
+      {
+        "heading": "Muscles",
+        "points": [
+          "Muscles can only pull, so they work in **antagonistic pairs**: muscles producing opposite movements at a joint.",
+          "Bending the elbow: biceps contracts, triceps relaxes. Straightening: triceps contracts, biceps relaxes.",
+          "Muscle contraction uses energy from ATP."
+        ]
+      },
+      {
+        "heading": "Disorders",
+        "points": [
+          "**Osteoporosis**: loss of bone density that raises fracture risk; low oestrogen after menopause contributes; treated with bisphosphonates and weight-bearing exercise.",
+          "**Osteoarthritis**: cartilage at joint ends wears away, causing painful movement; past joint injury can contribute; physiotherapy helps manage it."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Never swap tendons (muscle to bone) and ligaments (bone to bone); this is asked most years.",
+          "When describing arm movement, state which muscle contracts and which relaxes.",
+          "Label synovial joint and long bone diagrams: cartilage, synovial fluid, ligament, spongy bone, compact bone, medullary cavity.",
+          "For a disorder give name, cause and treatment."
+        ]
+      }
+    ],
+    "Immune System": [
+      {
+        "heading": "General defences",
+        "points": [
+          "**Pathogen**: a disease-causing organism. **Immunity**: the ability to resist disease.",
+          "**Skin**: intact skin is a physical barrier; the outer layer is dead and keratin-filled; melanin absorbs UV; clots and scabs seal breaks.",
+          "**Mucus and cilia** in the airways trap particles and sweep them towards the throat; **stomach acid** kills swallowed microbes.",
+          "**Phagocytes** such as neutrophils and monocytes engulf foreign material in a non-specific response."
+        ]
+      },
+      {
+        "heading": "Specific immune response",
+        "points": [
+          "**Antigen**: a surface marker that triggers an immune response. **Antibody**: a protein that binds one specific antigen.",
+          "**B lymphocytes** develop into antibody-secreting **plasma cells** and **memory cells**. Lymphocytes originate in red bone marrow.",
+          "**Helper T cells** activate other immune cells; **killer (cytotoxic) T cells** destroy infected cells; **memory T cells** respond quickly on re-exposure.",
+          "Immune organs: **thymus** (T cells mature), **spleen** and **lymph nodes**."
+        ]
+      },
+      {
+        "heading": "Active and passive immunity",
+        "points": [
+          "**Active**: the body makes its own antibodies and memory cells, after infection or vaccination. It lasts longer.",
+          "**Passive**: ready-made antibodies are received, for example by injection. It gives immediate but temporary protection and no memory.",
+          "A second exposure gives a faster, higher antibody response because memory cells already exist."
+        ]
+      },
+      {
+        "heading": "Vaccination and antibiotics",
+        "points": [
+          "**Vaccine**: a safe preparation presenting an antigen so the body forms antibodies and memory cells without suffering the disease.",
+          "**Antibiotics** kill or stop bacteria; they do not work on viruses such as flu, measles or COVID-19.",
+          "**Antibiotic resistance**: bacteria no longer controlled by an antibiotic; misuse and overuse contribute.",
+          "Unvaccinated people lack immune memory and are vulnerable in outbreaks."
+        ]
+      },
+      {
+        "heading": "Lymph and blood cells",
+        "points": [
+          "**Lymph** is the second circulating fluid; its vessels, like veins, have valves to prevent backflow.",
+          "Red cells are biconcave with no nucleus; white cells have a nucleus and varied shapes.",
+          "Viruses have a protein coat enclosing nucleic acid; examples are influenza and measles."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define pathogen, immunity, antigen, antibody and vaccine in one precise line each.",
+          "Contrast antigen and antibody, and antibody and antibiotic; both pairs are asked repeatedly.",
+          "Give the role of each T cell type: helper, killer, memory.",
+          "Name two general defences and two immune organs when asked for lists."
+        ]
+      }
+    ],
+    "Plant Transport": [
+      {
+        "heading": "Vascular tissue",
+        "points": [
+          "**Vascular tissue** is xylem and phloem; in a root it forms a central cylinder, with cortex (ground tissue) around it and a dermal layer outside.",
+          "**Xylem**: carries water and dissolved minerals upwards from roots to leaves, and gives mechanical support.",
+          "Xylem vessels are dead, hollow and continuous with open ends and **lignified** walls (spiral thickening, pits), so water flows freely and walls resist collapse.",
+          "**Phloem**: carries sugars (sucrose) from sources to sinks. It has **sieve tubes** with perforated end plates and **companion cells**.",
+          "A dicot stem has bundles in a ring; a monocot stem has bundles scattered."
+        ]
+      },
+      {
+        "heading": "Water uptake",
+        "points": [
+          "Water enters **root hairs** by **osmosis**, moving down a water potential gradient, then crosses the cortex to the xylem.",
+          "The root hair zone (differentiation zone) is where most water is absorbed; the root tip meristem divides by mitosis.",
+          "Root hair sap has a higher solute concentration than the soil water."
+        ]
+      },
+      {
+        "heading": "Cohesion–tension theory",
+        "points": [
+          "Proposed by Irish scientists **Dixon and Joly**.",
+          "**Transpiration**: evaporation of water from leaves through stomata creates tension that pulls water up the xylem.",
+          "**Cohesion**: hydrogen bonds hold water molecules together in an unbroken column. **Adhesion**: water clings to xylem walls.",
+          "Gravity opposes upward movement; the pull from the leaves overcomes it."
+        ]
+      },
+      {
+        "heading": "Stomata and transpiration",
+        "points": [
+          "**Guard cells** change shape with turgor to open and close stomata.",
+          "Transpiration peaks in bright, warm conditions; water uptake rises and falls with it.",
+          "Reducing loss: close stomata, waxy **cuticle**, fewer stomata, most stomata on the leaf underside.",
+          "Excessive transpiration causes **wilting**, when cells lose turgor."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw xylem as a long hollow tube with thick lignified walls and pits, and label it.",
+          "Name Dixon and Joly and use the words transpiration, cohesion, tension and adhesion.",
+          "Give two structural contrasts between xylem (lignified, open ends) and phloem (sieve plates, companion cells).",
+          "For stomata data questions, fewer stomata per mm² means less transpiration."
+        ]
+      }
+    ],
+    "Plant Reproduction": [
+      {
+        "heading": "Flower structure",
+        "points": [
+          "**Sepals** protect the bud; **petals** attract pollinators; the **receptacle** holds the flower.",
+          "**Stamen** (male): **anther** produces pollen, **filament** supports it.",
+          "**Carpel** (female): **stigma** receives pollen, **style**, **ovary** containing **ovules**.",
+          "Fertilisation takes place in the ovule, in the embryo sac; the ovule becomes the seed and the ovary becomes the fruit."
+        ]
+      },
+      {
+        "heading": "Pollination",
+        "points": [
+          "**Pollination**: transfer of pollen from anther to stigma.",
+          "**Self-pollination**: within one plant. **Cross-pollination**: between different plants of the same species; it promotes variation.",
+          "**Insect-pollinated**: bright petals, sticky pollen. **Wind-pollinated**: small petals, projecting anthers with light pollen, large feathery stigmas.",
+          "Hay fever is an allergic response to pollen."
+        ]
+      },
+      {
+        "heading": "Seeds and dispersal",
+        "points": [
+          "Seed parts: **testa** (protective coat), **radicle** (embryonic root), **plumule** (embryonic shoot), **cotyledon** (seed leaf, can store food).",
+          "Monocots usually store food in endosperm; dicots in cotyledons. Monocots have parallel veins and scattered bundles; dicots have netted veins and ringed bundles.",
+          "**Dispersal**: movement of seeds away from the parent, reducing competition and colonising new sites. Agents: wind (sycamore), animals (blackberry, hooked fruits), explosive pods (pea).",
+          "**Dormancy**: a resting period of low metabolism that delays germination until conditions suit, allowing survival of harsh seasons."
+        ]
+      },
+      {
+        "heading": "Germination",
+        "points": [
+          "**Germination**: growth of the seed embryo into a new plant.",
+          "Needs water, oxygen and a suitable temperature; enzymes digest stored food and respiration releases energy until leaves can photosynthesise."
+        ]
+      },
+      {
+        "heading": "Vegetative propagation",
+        "points": [
+          "**Vegetative propagation**: asexual production of new plants from vegetative parts, with one parent and no fertilisation.",
+          "Offspring are genetically identical clones by mitosis; advantage: desirable traits kept. Disadvantage: little variation, shared disease susceptibility.",
+          "Natural examples: strawberry runners, potato stem tubers, onion bulbs and Bryophyllum leaf plantlets. Artificial: cuttings, layering, grafting."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn clean definitions: pollination, germination, dispersal, dormancy, vegetative propagation.",
+          "In flower diagrams, state what each part does: anther makes pollen, stigma receives it, ovary becomes fruit.",
+          "Link dispersal to reduced competition for light, water and minerals.",
+          "Compare sexual and vegetative reproduction in terms of variation and number of parents."
+        ]
+      }
+    ],
+    "Genetics, DNA & Evolution": [
+      {
+        "heading": "DNA and RNA",
+        "points": [
+          "**Nucleotide**: a phosphate and a nitrogenous base each attached to a **deoxyribose** sugar (the sugar is in the middle).",
+          "**DNA** is a double helix of two strands; bases pair A–T and C–G. The base is the part that varies.",
+          "**RNA** is usually single-stranded, has ribose and uses **uracil** instead of thymine.",
+          "**Chromosomes** are made of DNA and protein. A **karyotype** shows chromosomes; three copies of chromosome 21 means Down syndrome."
+        ]
+      },
+      {
+        "heading": "Protein synthesis",
+        "points": [
+          "**Transcription**: in the nucleus, RNA polymerase copies one DNA strand into mRNA, which leaves through a nuclear pore. DNA ACG gives RNA UGC.",
+          "**Translation**: at a **ribosome**, tRNA anticodons pair with mRNA codons and bring amino acids, joined by peptide bonds.",
+          "**Codon**: three consecutive mRNA bases coding for one amino acid or a stop signal.",
+          "Three RNA types: **messenger**, **ribosomal** and **transfer**. The chain then folds into its functional three-dimensional shape."
+        ]
+      },
+      {
+        "heading": "Inheritance",
+        "points": [
+          "**Allele**: a version of a gene. **Heterozygous**: two different alleles (Rr). **Diploid**: two chromosome sets; **haploid**: one.",
+          "Each gamete receives one allele; Bb × bb gives half Bb and half bb.",
+          "**Independent assortment**: genes on separate chromosomes sort independently; RrYy makes RY, Ry, rY and ry gametes.",
+          "**Cystic fibrosis** is recessive: two carriers (Nn × Nn) have a 25% chance of an affected child (nn).",
+          "**X-linked recessive** (haemophilia, red-green colour blindness): carrier woman XᴺXⁿ, affected man XⁿY. Sons get their X from the mother and Y from the father."
+        ]
+      },
+      {
+        "heading": "Mutation and variation",
+        "points": [
+          "**Mutation**: a change in genetic material; **gene mutations** change one gene, **chromosome mutations** change structure or number.",
+          "**Mutagens** include UV radiation and X-rays. A new mutant allele is initially rare.",
+          "Sources of variation: mutation and sexual reproduction (meiosis reshuffles alleles).",
+          "**Variation**: differences among individuals of a species."
+        ]
+      },
+      {
+        "heading": "Genetic engineering and DNA profiling",
+        "points": [
+          "**Genetic engineering**: deliberate alteration of an organism's DNA, such as inserting a gene so a cell makes a new protein.",
+          "Steps: isolation of the gene, cutting with **restriction enzymes**, joining with **ligase**, insertion into a **vector** such as a plasmid.",
+          "**DNA profiling**: restriction enzymes cut DNA into fragments, and **electrophoresis** separates them by length into a band pattern."
+        ]
+      },
+      {
+        "heading": "Evolution",
+        "points": [
+          "**Evolution**: change in the inherited characteristics of a population over generations. Individuals develop; populations evolve.",
+          "**Natural selection** was proposed by Darwin and Wallace: offspring compete for scarce resources and better-adapted individuals survive and reproduce.",
+          "A **species** is a group that can interbreed and produce fertile offspring."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show a full cross: parent genotypes, gametes, offspring genotypes, then the ratio or percentage.",
+          "Practise RNA complements: A to U, T to A, C to G, G to C.",
+          "Define allele, mutation, variation, evolution and genetic engineering exactly.",
+          "Use correct sex-linked notation, for example XᴺXⁿ and XⁿY."
+        ]
+      }
+    ],
+    "The Study of an Ecosystem": [
+      {
+        "heading": "Key terms",
+        "points": [
+          "**Ecosystem**: living organisms and their non-living surroundings interacting. **Habitat**: where an organism lives. **Niche**: the functional role of a species in its ecosystem.",
+          "**Biotic** factors are living (flora, fauna, grazing); **abiotic** factors are non-living (temperature, light, soil pH, moisture).",
+          "**Quantitative survey**: measures numbers or abundance. **Qualitative survey**: records which species are present.",
+          "Example habitat: grassland, with daisy, clover and ryegrass, and rabbit, earthworm and grasshopper."
+        ]
+      },
+      {
+        "heading": "Plant survey with a quadrat",
+        "points": [
+          "A **quadrat** is a frame marking a known area. Mark a grid, pick random coordinates and place the quadrat at each; repeat many times.",
+          "**Percentage frequency** = quadrats containing the species ÷ total quadrats × 100.",
+          "**Population estimate**: mean count per quadrat ÷ quadrat area, multiplied by the field area.",
+          "Random sampling avoids bias. Results go in a table of counts and a mean, or a bar chart of species against mean count.",
+          "A quadrat suits plants but not most animals, which move, or large plants such as oak trees."
+        ]
+      },
+      {
+        "heading": "Collecting animals",
+        "points": [
+          "**Pitfall trap**: a covered cup in the ground catching crawling animals. **Sweep net**: swept through grass or water.",
+          "**Pooter**: suction collection of small insects from leaves. **Tullgren funnel**: extracts litter animals that move away from heat and light.",
+          "**Cryptozoic trap**: provides cover for small invertebrates. **Mammal trap**: for small mammals.",
+          "Identify specimens with a **dichotomous key** using visible features, then release them where found."
+        ]
+      },
+      {
+        "heading": "Capture–recapture",
+        "points": [
+          "Capture, count and harmlessly mark a first sample, then release it.",
+          "After mixing, take a second sample and count the marked animals.",
+          "**Population** = first count × second count ÷ marked recaptures.",
+          "Assumes the marked animals mix randomly and the population is stable."
+        ]
+      },
+      {
+        "heading": "Abiotic factors and errors",
+        "points": [
+          "Measure air temperature with a thermometer, soil pH with a pH meter and light with a light meter.",
+          "Sources of error: too few quadrats missing patchy plants, confusing similar species, non-random placement.",
+          "Hazards and care: wet or slippery ground; avoid damaging the habitat, take no litter and return organisms."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the ecosystem, then describe the method in order: random positions, repeated samples, count and record, calculate.",
+          "State why you sample randomly: to avoid bias and give each position an equal chance.",
+          "Give the right formula for percentage frequency and capture–recapture, and show your working.",
+          "Say which gear collects which animals (pitfall for crawlers, sweep net for grass, pooter for small insects)."
+        ]
+      }
+    ],
+    "Human Reproduction": [
+      {
+        "heading": "Male system",
+        "points": [
+          "**Testes** make **sperm** (by meiosis) and testosterone. They hang in the scrotum, slightly cooler than body temperature, which suits sperm production.",
+          "Sperm are stored in the **epididymis**, then travel along the **sperm duct** to the **urethra**, which runs through the **penis**.",
+          "**Seminal vesicles** and the **prostate** add fluid to the sperm to form semen.",
+          "**Sperm** structure: head holds the nucleus (paternal DNA); midpiece has many mitochondria making ATP; tail propels the cell.",
+          "**Testosterone**: male sex hormone that controls male secondary sexual characteristics."
+        ]
+      },
+      {
+        "heading": "Female system",
+        "points": [
+          "**Ovaries** produce and release eggs. Each **oviduct** (Fallopian tube) leads from near an ovary to the **uterus**.",
+          "**Fertilisation**: fusion of two gametes to form a **zygote**. It usually happens in the oviduct and restores the diploid number.",
+          "The **uterus** is lined by the **endometrium** and is where the embryo develops. The **cervix** is its narrow lower neck, opening into the **vagina**.",
+          "Infertility can have causes such as blocked oviducts or failure to ovulate. Treatments include hormone therapy to stimulate ovulation and **IVF**."
+        ]
+      },
+      {
+        "heading": "Menstrual cycle",
+        "points": [
+          "Typical 28-day cycle: the lining sheds on about days 1–5 and **ovulation** occurs around day 14.",
+          "**FSH** (from the anterior pituitary) stimulates follicle growth. A mid-cycle **LH** surge triggers ovulation.",
+          "**Oestrogen** rebuilds the endometrium after menstruation. **Progesterone** maintains it after ovulation, ready for implantation.",
+          "If there is no fertilisation, hormone levels fall and the lining is shed.",
+          "**Contraception**: prevention of pregnancy. Examples: condom (barrier), contraceptive pill (hormonal), copper intrauterine device."
+        ]
+      },
+      {
+        "heading": "Early development",
+        "points": [
+          "Order: **zygote** → **morula** (solid ball of cells) → **blastocyst** (hollow ball), formed by repeated mitosis. The morula forms in the oviduct.",
+          "**Implantation**: the blastocyst embeds in the endometrium. Progesterone stays high so the lining is kept rather than shed.",
+          "Three embryonic **germ layers**: ectoderm (outer, e.g. nervous tissue), mesoderm (middle, e.g. bone, muscle), endoderm (inner, e.g. gut lining).",
+          "The **amnion** is a membrane forming a sac of **amniotic fluid** around the embryo, which cushions it against shocks."
+        ]
+      },
+      {
+        "heading": "Pregnancy, birth and lactation",
+        "points": [
+          "The **placenta** forms from embryonic chorionic tissue and the maternal endometrium. It supplies oxygen and nutrients and removes carbon dioxide and wastes.",
+          "Pregnancy lasts about 40 weeks from the last menstrual period.",
+          "**Birth** has three stages: contractions dilate the cervix; the baby passes through the vagina; the placenta is expelled.",
+          "**Oxytocin** stimulates the womb's muscular contractions. Progesterone falls at delivery.",
+          "**Prolactin** stimulates milk production. **Colostrum** and breast milk give suitable nutrients and antibodies (passive immunity)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Be ready to label the male and female systems: vagina, uterus, endometrium, ovary, oviduct, cervix; testis, epididymis, sperm duct, urethra, seminal vesicle.",
+          "Learn the sequence of hormone roles: FSH → follicle growth, LH → ovulation, oestrogen → rebuild lining, progesterone → maintain lining.",
+          "Give a function with each structure, and name the stages in the right order (zygote, morula, blastocyst).",
+          "Define terms exactly: fertilisation, implantation, contraception."
+        ]
+      }
+    ],
+    "Plant Responses": [
+      {
+        "heading": "Tropisms",
+        "points": [
+          "**Tropism**: directional growth in response to a stimulus, towards (positive) or away from (negative) it.",
+          "**Phototropism**: response to light. Shoots are positively phototropic, so leaves get more light for photosynthesis.",
+          "**Geotropism**: response to gravity. The primary root is positively geotropic, anchoring the plant and reaching water.",
+          "**Hydrotropism**: response to water; roots grow towards moisture. **Thigmotropism**: response to touch, such as a tendril curling round a support."
+        ]
+      },
+      {
+        "heading": "Growth regulators",
+        "points": [
+          "**Plant growth regulator**: a chemical that influences plant growth, made in growing regions such as the shoot tip (**meristems**).",
+          "**Meristem**: region of actively dividing cells (mitosis), e.g. at root and shoot tips.",
+          "**Auxin** promotes cell elongation in the zone just behind the shoot tip. Its effect depends on concentration and tissue.",
+          "**Abscisic acid** and **ethene** are inhibitors. Abscisic acid maintains dormancy and delays germination; ethene promotes fruit ripening."
+        ]
+      },
+      {
+        "heading": "How a shoot bends to light",
+        "points": [
+          "Light from one side makes auxin from the tip accumulate on the shaded side.",
+          "Shaded cells elongate more, so the shoot curves towards the light.",
+          "Roots are more sensitive to auxin than shoots: a concentration that promotes shoot growth can inhibit root growth, and very high levels inhibit both.",
+          "Auxins and animal hormones are alike: both are chemical messengers that act away from where they are made."
+        ]
+      },
+      {
+        "heading": "Uses and defences",
+        "points": [
+          "Horticultural uses of growth regulators: rooting powder for cuttings, selective weedkillers, seedless fruit, controlling fruit ripening.",
+          "**Apical dominance**: auxin from the leading shoot suppresses lateral buds.",
+          "Defences in adverse conditions: thorns deter grazing, bitter chemicals, waxy cuticle and leaf fall limit water loss, deep roots reach water in drought.",
+          "**Homeostasis**: maintaining stable internal conditions so enzymes work. Guard cells around **stomata** and **lenticels** in bark allow gas exchange."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define tropism and each named tropism as growth in response to a stimulus, naming the stimulus.",
+          "Always give the benefit: leaves capture more light, roots anchor and reach water.",
+          "Explain bending in steps: auxin on the shaded side, greater elongation there, shoot bends towards light.",
+          "Give two horticultural uses when asked, such as rooting powder and weedkiller."
+        ]
+      }
+    ],
+    "Breathing System": [
+      {
+        "heading": "Structure",
+        "points": [
+          "Air path: larynx → **trachea** → two **bronchi** (one per lung) → **bronchioles** → **alveoli**.",
+          "The trachea has **cartilage rings** that hold it open and stop it collapsing. The **epiglottis** covers the airway when swallowing.",
+          "The lungs lie in the **thorax**, protected by the ribs, with the **diaphragm** (skeletal muscle) forming the floor below them.",
+          "Labelled sketch: trachea splitting into two bronchi, one into each lung, then bronchioles ending in alveoli, with the diaphragm below."
+        ]
+      },
+      {
+        "heading": "Gas exchange",
+        "points": [
+          "**Alveoli**: air sacs where oxygen and carbon dioxide diffuse between air and blood.",
+          "Adaptations: walls one cell thick (short diffusion distance), large total surface area, dense capillary network keeping a steep concentration gradient.",
+          "Oxygen diffuses into the red blood cells; carbon dioxide diffuses out. Lungs also excrete water vapour.",
+          "The pulmonary artery is unusual: it carries CO₂-rich, oxygen-poor blood from the heart to the lungs."
+        ]
+      },
+      {
+        "heading": "Inhalation and exhalation",
+        "points": [
+          "**Inhalation**: diaphragm contracts and flattens; external intercostals contract, lifting ribs up and out. Chest volume rises, pressure falls below atmospheric and air enters.",
+          "**Exhalation (quiet)**: muscles relax, ribs move down and in, diaphragm rises. Volume falls, pressure rises and air leaves.",
+          "Forced exhalation also uses internal intercostal muscles pulling the ribs down.",
+          "**Tidal volume**: the volume of air in one normal resting breath."
+        ]
+      },
+      {
+        "heading": "Control of breathing",
+        "points": [
+          "Raised blood CO₂ lowers pH. Chemoreceptors detect this and the **medulla** (respiratory centre) makes breathing faster and deeper.",
+          "Exercise raises breathing rate because muscles need more oxygen and release more CO₂. Rate stays high briefly afterwards to repay oxygen debt.",
+          "Method: count breaths per minute at rest, after exercise, and again after recovery.",
+          "Exhaled air is warmer and moister than inhaled air."
+        ]
+      },
+      {
+        "heading": "Disorders",
+        "points": [
+          "**Asthma**: airways narrow, restricting airflow. Triggers include dust, pollen. Treated with a bronchodilator inhaler that relaxes airway muscle.",
+          "**Lung cancer** and chronic bronchitis can be caused by smoking; carcinogens in tobacco smoke damage lung cells.",
+          "Prevention: avoid smoking and second-hand smoke. Lung cancer may be treated by surgery to remove a localised tumour."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Explain inhalation in order: muscles contract, ribs up and out, volume rises, pressure falls, air enters.",
+          "Use the three alveolar features: thin wall, large surface area, rich blood supply.",
+          "Name a disorder with a cause or trigger and a treatment.",
+          "Learn the label sets: larynx, trachea, bronchus, bronchiole, alveolus, diaphragm, intercostal muscle."
+        ]
+      }
+    ],
+    "The Scientific Method": [
+      {
+        "heading": "Steps of an investigation",
+        "points": [
+          "Observe, form a **hypothesis**, design and carry out an experiment, record results, repeat, analyse the data, draw a conclusion, then publish.",
+          "**Hypothesis**: a testable proposed explanation of an observation. It is not proven, and it usually comes before the results.",
+          "**Theory**: an explanation supported by substantial evidence and repeated testing. It is not a guess or a disproved hypothesis.",
+          "**Data**: recorded measurements or observations. They can be quantitative (numbers) or qualitative (e.g. a colour change)."
+        ]
+      },
+      {
+        "heading": "Experimental design",
+        "points": [
+          "A **variable** is a factor that can change. The independent variable is changed deliberately; other (controlled) variables are kept constant.",
+          "A **control**: a comparison set-up without the treatment, giving a baseline so the treatment's effect can be isolated.",
+          "**Replicates**: independent repeats under the same conditions. They show variability and reduce the effect of unusual results.",
+          "Use a large sample, plan the design in advance and put safety first."
+        ]
+      },
+      {
+        "heading": "Reducing bias",
+        "points": [
+          "Select participants **randomly** to avoid selection bias, not just friends or volunteers.",
+          "**Single-blind**: the participant does not know whether they have the treatment or placebo.",
+          "**Double-blind**: neither participant nor investigator knows who received which. This limits expectation effects.",
+          "Example control: in a herbicide test, grow comparable weeds in identical conditions without herbicide."
+        ]
+      },
+      {
+        "heading": "Limitations and publication",
+        "points": [
+          "Limitations: human error or bias, small or unrepresentative samples, and limits of instruments or technology.",
+          "Findings are published in a **scientific journal** so other scientists can review, check and try to reproduce them.",
+          "Dry weight (mass after drying at about 100 °C) measures biomass without changing water content."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn short definitions: hypothesis, theory, control, variable, data, replicate, double-blind.",
+          "For improving a trial, suggest a larger random sample, a control, repeats and standardised conditions.",
+          "True/false items often test that a hypothesis is not proven, theories are supported by evidence and data need not be numbers."
+        ]
+      }
+    ],
+    "Cell Metabolism & Enzymes": [
+      {
+        "heading": "Metabolism",
+        "points": [
+          "**Metabolism**: all the chemical reactions in a living cell or organism, both building up and breaking down.",
+          "**Anabolic**: builds larger molecules and uses energy, e.g. protein synthesis, photosynthesis, making ATP from ADP.",
+          "**Catabolic**: breaks molecules down and releases energy, e.g. respiration, digestion of starch.",
+          "**NAD** (nicotinamide adenine dinucleotide) carries electrons and hydrogen ions in respiration."
+        ]
+      },
+      {
+        "heading": "Enzyme action",
+        "points": [
+          "**Enzyme**: a biological catalyst, a folded protein made on ribosomes. It speeds reactions without being used up.",
+          "The **substrate** binds to the **active site**, which adjusts around it (**induced fit**). The enzyme–substrate complex forms, products leave and the enzyme can be reused.",
+          "Enzymes lower the activation energy so reactions run at body temperature.",
+          "**Specificity**: the active site's shape and chemistry fit only a particular substrate or narrow group."
+        ]
+      },
+      {
+        "heading": "Factors affecting enzymes",
+        "points": [
+          "**Temperature**: rate rises to an optimum (about 37 °C in humans), then falls as the enzyme **denatures**.",
+          "**pH**: each enzyme has its own optimum, e.g. pepsin in the stomach about pH 2, salivary amylase about pH 7.",
+          "**Denaturation**: the 3D shape is lost, the active site no longer fits the substrate and activity is lost. Extreme heat or pH can cause it.",
+          "Examples: amylase (starch → maltose), lipase (fat → fatty acids and glycerol), protease (protein → peptides)."
+        ]
+      },
+      {
+        "heading": "Immobilised enzymes",
+        "points": [
+          "**Immobilised enzyme**: fixed to a support or trapped in an inert material such as calcium alginate beads.",
+          "Advantages: reusable, easily separated from the product, so a purer product.",
+          "A **bioreactor** is a vessel where enzymes or cells make products under controlled conditions.",
+          "Example: immobilised lactase splits lactose into glucose and galactose to make low-lactose milk."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Describe enzyme action in order: substrate binds, active site adjusts, complex forms, products leave, enzyme reused.",
+          "Explain denaturation by shape change of the active site, not by 'killing' the enzyme.",
+          "For a temperature investigation: amylase and starch in a water bath, iodine test for time to no blue-black, keep pH and volumes constant, repeat.",
+          "Classify reactions as anabolic or catabolic by whether molecules are built or split."
+        ]
+      }
+    ],
+    "Plant Structure": [
+      {
+        "heading": "Plant organs and tissue systems",
+        "points": [
+          "The **root system** is below ground; the **shoot system** (stem and leaves) is above.",
+          "**Dermal tissue**: the outer covering, giving protection.",
+          "**Ground tissue**: fills the interior (cortex, pith), storing food such as starch.",
+          "**Vascular tissue**: transport. **Xylem** carries water and minerals up from the roots; **phloem** carries sugars made in photosynthesis.",
+          "**Meristem**: tissue of actively dividing cells (mitosis) at root and shoot tips, giving growth."
+        ]
+      },
+      {
+        "heading": "Roots",
+        "points": [
+          "Roots anchor the plant, absorb water and minerals and may store food, e.g. the carrot taproot.",
+          "**Root hairs** are extensions of epidermal cells that increase the surface area for absorption.",
+          "In a dicot root, the vascular tissue is central (xylem as arms with phloem between them). The first root from a seed is the **radicle**."
+        ]
+      },
+      {
+        "heading": "Stems",
+        "points": [
+          "Stems support the leaves and link them to the roots through the vascular bundles.",
+          "A dicot stem has a **ring** of separate vascular bundles; a monocot stem has bundles **scattered**.",
+          "**Lenticels** are openings in the bark that allow gas exchange.",
+          "**Phloem** has living sieve tubes with sieve plates and companion cells. **Xylem** vessels are hollow, thick-walled and open-ended."
+        ]
+      },
+      {
+        "heading": "Leaves",
+        "points": [
+          "Layers from the top: cuticle, upper epidermis, **palisade** layer (most chloroplasts, most photosynthesis), **spongy mesophyll** with air spaces and veins, lower epidermis.",
+          "**Stomata** (each bordered by two guard cells) let CO₂, oxygen and water vapour pass. Evaporation of water from the leaf is **transpiration**.",
+          "Adaptations: broad flat blade to catch light, thin to shorten gas diffusion distance."
+        ]
+      },
+      {
+        "heading": "Monocots and dicots",
+        "points": [
+          "**Monocotyledon**: one seed leaf (cotyledon), parallel leaf veins, scattered stem bundles. Examples: grass, wheat, maize.",
+          "**Dicotyledon**: two cotyledons, net (branching) leaf veins, ring of stem bundles. Examples: rose, bean."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Practise drawing and labelling a leaf section and dicot stem and root sections, showing dermal, ground and vascular tissue.",
+          "To identify a section: root hairs or central vascular tissue means root; separate bundles across the section means stem.",
+          "Always pair each tissue with its function."
+        ]
+      }
+    ],
+    "Protista": [
+      {
+        "heading": "Features of Protista",
+        "points": [
+          "**Protista** are a kingdom of mostly single-celled **eukaryotes**, with a membrane-bound nucleus.",
+          "They typically live in fresh water such as ponds, where prey is plentiful.",
+          "Unlike a bacterium, an **Amoeba** has a true nucleus. Unlike a plant cell, it has no cellulose cell wall, so it can change shape."
+        ]
+      },
+      {
+        "heading": "Amoeba structure",
+        "points": [
+          "**Nucleus**: controls the cell.",
+          "**Pseudopodium** (false foot): a temporary extension of cytoplasm used for movement and for engulfing food.",
+          "**Food vacuole**: where ingested food is digested.",
+          "**Contractile vacuole**: expels excess water that enters by osmosis, so the cell does not burst."
+        ]
+      },
+      {
+        "heading": "Importance and safety",
+        "points": [
+          "Photosynthetic protists (algae such as Chlorella) are producers at the base of aquatic food chains.",
+          "Some protists cause disease, such as the malaria parasite Plasmodium.",
+          "**Asepsis**: absence of pathogens. **Sterility**: absence of all viable microorganisms.",
+          "School microbial waste goes to trained staff for autoclaving and approved disposal, never into ordinary rubbish."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn to label an Amoeba: nucleus, pseudopodium, contractile vacuole, food vacuole, cytoplasm.",
+          "Give the function of each part, e.g. contractile vacuole removes excess water by osmosis.",
+          "Contrast Amoeba with a bacterium: membrane-bound nucleus, no cell wall."
+        ]
+      }
+    ]
+  }
+}

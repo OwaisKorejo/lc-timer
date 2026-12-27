@@ -1,0 +1,295 @@
+{
+  "subject": "Physics & Chemistry",
+  "sections": {
+    "Section B: Chemistry — Short Questions": [
+      {
+        "heading": "Atoms and periodicity",
+        "points": [
+          "**Atomic number**: number of protons. **Mass number**: protons + neutrons. Ions change electrons only: Ca²⁺ has 20 protons and 18 electrons.",
+          "**Isotopes**: atoms with the same atomic number but different neutron numbers.",
+          "**Relative atomic mass**: abundance-weighted mean mass, relative to ¹/₁₂ of a carbon-12 atom. Multiply each mass by its percentage and add.",
+          "**First ionisation energy**: minimum energy to remove one electron from each atom in a mole of gaseous ground-state atoms, giving singly positive ions.",
+          "**Trends**: electronegativity and ionisation energy fall down a group (bigger radius, more shielding) and rise across a period.",
+          "**Flame tests**: sodium yellow, potassium lilac. Light is emitted as excited electrons drop to lower levels."
+        ]
+      },
+      {
+        "heading": "Bonding and shape",
+        "points": [
+          "**Ionic**: metal gives electrons to non-metal; solids conduct only when molten or dissolved, as ions must be free to move.",
+          "**Metallic**: positive ions in a sea of **delocalised electrons**; explains conduction, malleability and ductility.",
+          "**Shapes**: BeH₂ linear, BF₃ trigonal planar, H₂S and H₂O bent, NH₃ trigonal pyramidal (about 107°), CH₄ tetrahedral.",
+          "**Polarity**: a molecule is polar only if bond dipoles do not cancel. H₂S and water are polar; BeH₂ and BF₃ are not.",
+          "**Intermolecular forces**: hydrogen bonding in ice, ethanoic acid and water-soluble acids; London dispersion forces in nonpolar CO₂ and methane.",
+          "**Allotropes**: different structural forms of one element. Graphite conducts because delocalised electrons move along its sheets."
+        ]
+      },
+      {
+        "heading": "Formulae and the mole",
+        "points": [
+          "Balance charges for formulae: copper(I) oxide Cu₂O, manganese(IV) oxide MnO₂, iron(II) sulfate FeSO₄, Mg(OH)₂.",
+          "Moles = mass ÷ molar mass; molecules = moles × 6.02 × 10²³. Convert mg to g first.",
+          "**Percentage composition**: (mass of element in formula ÷ formula mass) × 100.",
+          "**Empirical formula**: divide each mass by its atomic mass, then divide by the smallest to get the ratio.",
+          "**Dilution**: c₁V₁ = c₂V₂. **Molarity**: moles per litre of final solution.",
+          "Balancing: count each atom type on both sides, e.g. 2Na + 2H₂O → 2NaOH + H₂."
+        ]
+      },
+      {
+        "heading": "Reactions and energy",
+        "points": [
+          "**Oxidation**: loss of electrons (or gain of oxygen). **Reduction**: gain of electrons (or loss of oxygen). The more reactive metal is the stronger electron donor: Na > Zn > Fe > Cu > Ag.",
+          "Metals below hydrogen (Cu, Ag) do not react with dilute HCl.",
+          "**Electrolysis**: current drives a chemical change; reduction at the cathode, oxidation at the anode. Water gives H₂:O₂ in a 2:1 volume ratio.",
+          "**Acid–base**: oxides of non-metals (SO₂, CO₂) are acidic; Na₂O is basic; Al₂O₃ is amphoteric. SO₂ and NO₂ cause acid rain.",
+          "**pH** = −log₁₀[H⁺]; [H⁺] = 10⁻ᵖᴴ. **Conjugate pairs** differ by one proton.",
+          "**Exothermic**: releases heat (ΔH negative). **Endothermic**: absorbs heat (ΔH positive). A **catalyst** gives a lower activation energy route and is not used up."
+        ]
+      },
+      {
+        "heading": "Organic basics",
+        "points": [
+          "**Homologous series**: alcohols (–OH), aldehydes (–CHO), ketones (C=O between carbons), carboxylic acids (–COOH), esters.",
+          "C₄H₁₀ has two isomers: butane and 2-methylpropane. Draw every bond if asked for full structures.",
+          "Methane + chlorine under UV light gives substitution (radical mechanism). Combustion gives CO₂ and H₂O.",
+          "Bromine water decolourised in the dark means the hydrocarbon is unsaturated (C=C), by addition.",
+          "Acidified permanganate stays purple with a ketone (propanone) but is decolourised by oxidisable compounds such as alcohols and aldehydes.",
+          "Ethanoic acid dissolves well in water because its carboxyl group hydrogen-bonds with water."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show working with units; marks are given for the method, e.g. the formula mass line in a % composition.",
+          "Definitions need every key word: 'gaseous', 'ground-state', 'one mole', 'minimum'.",
+          "For 'give two reasons/properties', give exactly two distinct points.",
+          "Use state symbols and charges correctly; write formulae with subscripts and check balance.",
+          "Link explanations to particles: 'ions free to move', 'weak dispersion forces', 'dipoles cancel'."
+        ]
+      }
+    ],
+    "Section A: Physics — Short Questions": [
+      {
+        "heading": "Mechanics",
+        "points": [
+          "**Vector**: has magnitude and direction (displacement, velocity, force). **Scalar**: magnitude only (mass, energy, time, speed).",
+          "v = u + at; s = ut + ½at²; v² = u² + 2as. Acceleration is the gradient of a velocity–time graph.",
+          "F = ma; weight W = mg (g = 9.8 m/s² on Earth). Mass is unchanged on another planet; weight changes with local g.",
+          "**Newton's third law**: forces between two bodies are equal and opposite and act on different bodies.",
+          "**Momentum** p = mv. It is conserved when no net external force acts: m₁u₁ + m₂u₂ = (m₁ + m₂)v for sticking collisions.",
+          "**Work** W = Fs; **kinetic energy** ½mv²; **power** = work ÷ time. 1 joule = 1 N moved 1 m along the force."
+        ]
+      },
+      {
+        "heading": "Gases and heat",
+        "points": [
+          "**Boyle's law**: pV constant at fixed mass and temperature. **Charles's law**: V ∝ T (in kelvin) at fixed pressure.",
+          "Ideal gas: pV = nRT with R = 8.31 J/(mol K); SI volumes in m³ and T in kelvin. T(K) = θ(°C) + 273.15.",
+          "Ideal-gas assumptions: elastic collisions, no forces between particles except in collisions. Real gases behave ideally at high temperature and low pressure.",
+          "**Triple point of water**: 273.16 K, where ice, water and steam coexist.",
+          "Constant-volume gas thermometers use pressure. Interpolation: θ = 100 × (R − R₀) ÷ (R₁₀₀ − R₀).",
+          "**Brownian motion**: random zigzag motion of small suspended particles caused by uneven molecular impacts."
+        ]
+      },
+      {
+        "heading": "Waves and light",
+        "points": [
+          "**Transverse**: vibration perpendicular to travel. **Longitudinal**: vibration parallel to travel (sound).",
+          "**Snell's law**: n₁ sin i = n₂ sin r. Frequency stays the same when waves enter a new medium or pass a gap.",
+          "A prism disperses light because refractive index depends on wavelength.",
+          "**Real image**: rays actually meet, can be on a screen. **Virtual image**: only backward extensions meet.",
+          "Plane mirror image is upright and virtual. A concave mirror gives a magnified upright virtual image if the object is inside F; a convex mirror gives a smaller upright virtual image.",
+          "**Destructive interference**: waves of equal amplitude 180° out of phase cancel. Wave speed c = fλ."
+        ]
+      },
+      {
+        "heading": "Electricity and magnetism",
+        "points": [
+          "V = IR; P = VI = I²R; energy (kWh) = power (kW) × time (h). Voltage = work per unit charge.",
+          "Series: R = R₁ + R₂ + …; parallel: 1/R = 1/R₁ + 1/R₂ + … (four 9 Ω in parallel = 2.25 Ω).",
+          "**Capacitance** C = Q/V. Parallel capacitors add; in series 1/C adds.",
+          "**Coulomb's law**: F ∝ 1/r²; doubling the distance gives one quarter of the force.",
+          "**Electromagnetic induction**: changing magnetic flux linkage induces an emf. Transformer: V₁/V₂ = N₁/N₂. High voltage transmission lowers current and heat loss.",
+          "A **fuse** melts when current is too high. A galvanometer becomes a voltmeter with a large resistor in series; the coil turns because a current in a magnetic field feels a force."
+        ]
+      },
+      {
+        "heading": "Modern physics",
+        "points": [
+          "**Photon energy** E = hf, with h = 6.626 × 10⁻³⁴ J s, and c = fλ. Order by increasing wavelength: gamma, blue, infrared, radio.",
+          "**Photoelectric effect**: electrons are emitted if photon energy is at least the work function.",
+          "**Alpha**: 2 protons + 2 neutrons. **Beta-minus**: a neutron becomes a proton, an electron and an antineutrino. Alpha lowers Z by 2 and A by 4; beta raises Z by 1.",
+          "**Half-life**: time for half the nuclei to decay. Work backwards by doubling for each half-life.",
+          "**Mass–energy**: E = mc², with c = 3 × 10⁸ m/s.",
+          "Gravity: F = GMm/r², G = 6.67 × 10⁻¹¹ N m² kg⁻²."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write the formula, substitute with units, then give the answer with units and a sensible number of figures.",
+          "Definitions need the key phrase: 'per unit charge', 'fixed mass at constant temperature', 'net external force'.",
+          "Convert units first (minutes to hours, mg to g, °C to K, cm³ to m³).",
+          "For ray diagrams use a ruler, draw arrows, use dashed lines for virtual rays and label F, C and the image.",
+          "Short answers often ask 'why'; give a one-line reason, e.g. crumple zones increase the stopping time so the force falls."
+        ]
+      }
+    ],
+    "Section A: Physics — Long Questions": [
+      {
+        "heading": "Motion and forces",
+        "points": [
+          "**Newton's first law**: a body keeps constant velocity (or stays at rest) unless a net force acts. F = ma; 1 newton gives 1 kg an acceleration of 1 m/s².",
+          "**Free fall**: with no drag all objects have acceleration g, since mass cancels in ma = mg.",
+          "**Gravitation**: F = Gm₁m₂/r²; g = GM/R². Moon and Earth differ in M and R.",
+          "**Momentum**: p = mv. Force is the rate of change of momentum, F = (mv − mu)/t. Sticking collision: v = (m₁u₁ + m₂u₂)/(m₁ + m₂).",
+          "In a collision both bodies feel equal and opposite forces; the lighter one accelerates more (a ∝ 1/m).",
+          "**Crumple zones** lengthen the collision time, so the average force Δp/Δt is smaller."
+        ]
+      },
+      {
+        "heading": "Energy and measuring g",
+        "points": [
+          "**Conservation of energy**: energy changes form but is never created or destroyed. Potential energy mgh, kinetic ½mv².",
+          "Method for energy problems: find speed with v = u + at, then K = ½mv²; for a drop add mgh.",
+          "A longer ramp needs a smaller force for the same lifting work.",
+          "**Pendulum for g**: fixed clamp, light string, dense bob, metre rule for length l to bob centre, stopwatch for period T. g = 4π²l/T².",
+          "Plotting l against T² gives a straight line through the origin; use the slope to find g.",
+          "Time many swings to reduce error and use small angles."
+        ]
+      },
+      {
+        "heading": "Light and optics",
+        "points": [
+          "**Snell's law** experiment: ray box and glass block on paper, mark rays, draw the normal, measure i and r with a protractor, show sin i against sin r is a straight line.",
+          "**Critical angle**: n = 1/sin c. Total internal reflection needs light going from denser to less dense medium above c. Speed v = c/n, so it increases in air.",
+          "**Lenses**: object inside F of a convex lens gives an enlarged virtual upright image. In a telescope A is the objective and B the eyepiece. Normal adjustment puts the final image at infinity.",
+          "**Photon energy** E = hf = hc/λ. Zinc electroscope: UV discharges it by photoemission, visible light does not.",
+          "**Double slit**: diffraction at each slit then interference shows wave behaviour. Monochromatic light has one frequency.",
+          "The electromagnetic spectrum orders waves by wavelength or frequency; infrared is below visible, X-rays above ultraviolet."
+        ]
+      },
+      {
+        "heading": "Electricity",
+        "points": [
+          "**Ohm's law**: at constant temperature current is proportional to voltage. R = V/I. Current is charge per second (1 A = 1 C/s).",
+          "Circuit: ammeter in series, voltmeter across the component. A graph of I against V is a straight line through the origin.",
+          "**Heating**: E = VIt = I²Rt. In series resistors share the voltage; in parallel each gets the full voltage and more energy is dissipated.",
+          "P = VI: 2500 W at 230 V is about 10.9 A. Combine with P = I²R to find current from power and resistance.",
+          "**Capacitance** C = Q/V; **electric field**: region where a charge feels a force. Field lines leave positive charges.",
+          "AC reverses direction; DC flows one way. Copper conducts by electrons. Current effects: heating and magnetic."
+        ]
+      },
+      {
+        "heading": "Induction and magnetism",
+        "points": [
+          "**Electromagnetic induction**: changing flux linkage induces an emf. Demonstrate by moving a magnet in and out of a coil connected to a galvanometer.",
+          "**Transformer**: V₁/V₂ = N₁/N₂ and ideal V₁I₁ = V₂I₂. Soft iron core; lamination reduces eddy currents.",
+          "**Dynamo**: rotating coil, carbon brushes, commutator (split ring for DC). Faster rotation gives larger emf.",
+          "**Field around a wire**: concentric circles; right-hand grip rule with thumb along current.",
+          "A current in a magnetic field feels a force (strip jumping, balance reading changes). Third law gives equal and opposite force on the magnet.",
+          "Step-up transformer has more turns on the secondary and higher output voltage."
+        ]
+      },
+      {
+        "heading": "Nuclear and quantum",
+        "points": [
+          "**Fission**: heavy nucleus splits and releases neutrons, which can cause a **chain reaction**; used in reactors for heat and electricity.",
+          "**Fusion**: light nuclei combine at very high temperature to overcome electrostatic repulsion. Lost mass appears as energy E = Δmc².",
+          "Balance nuclear equations: total A and Z must match on both sides.",
+          "**Radioisotope**: unstable isotope that decays spontaneously. **Half-life**: time for half to decay.",
+          "**Photon**: quantum of electromagnetic energy. Photoemission needs hf ≥ work function.",
+          "1 u = 1.66 × 10⁻²⁷ kg; use it to turn mass loss in u into kg."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Long questions have several parts and give marks for definitions, labelled diagrams, calculations and reasoning; attempt every part.",
+          "Always state the law or definition fully, with conditions such as 'constant temperature' or 'no external force'.",
+          "For apparatus sketches, label every part (pivot, string, bob, stopwatch, metre rule, ray box) and say what you measure.",
+          "For graph questions label axes with units, plot points accurately, and draw a best-fit line.",
+          "Show every calculation step and unit; follow-on marks are given for correct use of an earlier wrong value."
+        ]
+      }
+    ],
+    "Section B: Chemistry — Long Questions": [
+      {
+        "heading": "Atomic structure",
+        "points": [
+          "**Energy levels**: allowed, fixed electron energies. A photon emitted in a jump has hf = E_upper − E_lower. Larger gaps give higher frequency and shorter wavelength.",
+          "**Atomic orbital**: region around the nucleus with high probability of finding an electron. Quantum numbers (n, l, m, s): 3s is (3,0,0,±½).",
+          "Fill 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p. Vanadium: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d³. Bromine ends 3d¹⁰ 4p⁵. Nitrogen has 2p with three singly filled p orbitals.",
+          "**Transition metal**: forms at least one ion with a partly filled d subshell. Zinc is not one, as Zn²⁺ has full 3d.",
+          "**Isotopes**: same atomic number, different neutron numbers.",
+          "**Flame tests**: use a clean damp splint in the blue part of the flame; separate splints avoid masking."
+        ]
+      },
+      {
+        "heading": "Periodicity and bonding",
+        "points": [
+          "**Periodic table**: elements ordered by atomic number; groups have the same outer-shell electrons, periods the same number of shells.",
+          "**Electronegativity**: relative ability of a bonded atom to attract shared electrons. A difference of about 0.9 (N–F) gives a polar covalent bond.",
+          "Radius increases down groups and decreases across periods. Sodium is reactive because it easily loses its outer electron to reach a neon configuration.",
+          "**Ionic** compounds melt high due to strong lattice attractions; methane boils low (weak dispersion forces); diamond is a giant covalent lattice that water cannot dissolve.",
+          "**Metallic**: positive cores and delocalised electrons give conduction. Diamond is a giant covalent crystal.",
+          "**Shapes**: H₂S bent (two lone pairs), BeH₂ linear (180°), H₂O bent, NH₃ pyramidal. Dot-and-cross for NaCl: Na gives one electron to Cl; each ion has six neighbours in a cubic lattice."
+        ]
+      },
+      {
+        "heading": "Volumetric analysis",
+        "points": [
+          "**Standard solution**: concentration known accurately. **Neutralisation**: acid + base → salt + water.",
+          "Volumetric flask: transfer quantitatively, rinse in, fill to the mark at eye level, stopper and mix.",
+          "Burette: rinse with deionised water then the solution it will hold, fill using a funnel, fill the jet, remove the funnel, read the bottom of the meniscus.",
+          "Take the mean of accurate titres; exclude the rough trial. Use n = c × V, then the mole ratio from the equation.",
+          "Indicator choice follows the equivalence point: weak acid with strong base ends alkaline, so use an indicator changing at about pH 8–10 (phenolphthalein).",
+          "c (mol/L) × molar mass = g/L. Example: 0.00250 mol in 12.25 cm³ gives 0.204 M."
+        ]
+      },
+      {
+        "heading": "Acids, pH and redox",
+        "points": [
+          "**Brønsted–Lowry acid**: proton donor. A **strong acid** donates protons essentially completely. pH = −log₁₀[H⁺]; 0.5 M HCl has pH 0.30.",
+          "A weak acid curve starts at a higher pH than a strong acid of the same concentration, as it releases fewer H⁺.",
+          "**Oxidation**: loss of electrons; **reduction**: gain. Reducing agents donate electrons. Series: K > Zn > Fe > Cu.",
+          "**Sacrificial protection**: zinc oxidises before iron, protecting it from corrosion.",
+          "**Faraday's first law**: mass deposited ∝ charge passed. Fuel cell: O₂ + 4H⁺ + 4e⁻ → 2H₂O.",
+          "In a zinc–silver cell electrons flow from zinc to silver."
+        ]
+      },
+      {
+        "heading": "Energetics",
+        "points": [
+          "**Standard heat of formation**: enthalpy change when one mole of a compound forms from its elements in standard states.",
+          "**Heat of combustion**: enthalpy change when one mole burns completely in oxygen.",
+          "**Hess's law**: total enthalpy change is the same by any route. Use it with formation or combustion data.",
+          "Heat absorbed = moles × ΔH. Dissolving NaNO₃ (+20.5 kJ/mol) absorbs heat so the solution cools.",
+          "**Catalysis**: lowers the activation energy; the catalyst is not consumed (MnO₂ with hydrogen peroxide).",
+          "Oxygen relights a glowing splint; CO₂ turns limewater milky."
+        ]
+      },
+      {
+        "heading": "Organic chemistry",
+        "points": [
+          "**Hydrocarbon**: contains only C and H. Alkenes (CₙH₂ₙ) have a C=C bond; they decolourise bromine by addition.",
+          "Ethanol dehydrates to ethene: C₂H₅OH → C₂H₄ + H₂O. Ethene + H₂ → ethane. Ethene hydration gives ethanol.",
+          "Oxidation sequence: ethanol → ethanal → ethanoic acid, using acidified permanganate.",
+          "**Esterification**: ethanol + ethanoic acid with sulfuric acid catalyst gives ethyl ethanoate + water.",
+          "**Substitution** of methane: CH₄ → CH₃Cl → CH₂Cl₂ → CHCl₃ → CCl₄, each step swaps an H for Cl.",
+          "**Functional group**: atom or group responsible for the characteristic reactions. Boiling points: ethene lowest, ethanoic acid highest (hydrogen-bonded pairs)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn definitions word for word: first ionisation energy, electronegativity, atomic orbital, heat of formation, standardised solution.",
+          "For calculations show moles, the ratio from the balanced equation, then concentration with units.",
+          "When explaining properties name the particles and the forces overcome (melting, boiling, dissolving).",
+          "Method answers are marked in steps: rinse, fill, remove air or funnel, read at eye level.",
+          "Check that formulae and equations balance in atoms and charge; marks go for state, charge and products."
+        ]
+      }
+    ]
+  }
+}

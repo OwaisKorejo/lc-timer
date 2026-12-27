@@ -1,0 +1,1223 @@
+{
+  "subject": "Mathematics",
+  "sections": {
+    "Algebra": [
+      {
+        "heading": "Quadratics",
+        "points": [
+          "**Formula**: x = (−b ± √(b² − 4ac)) / 2a solves any ax² + bx + c = 0.",
+          "**Discriminant**: b² − 4ac > 0 gives two real roots, = 0 gives one repeated root, < 0 gives no real roots. Set it to zero for 'unique root' questions.",
+          "**Sum and product**: roots add to −b/a and multiply to c/a.",
+          "**Completing the square**: write as a(x + p)² + q. The vertex is (−p, q), a minimum if a > 0 and a maximum if a < 0.",
+          "A square is never negative, so (2x + 3)² + 7 is at least 7 and has no real roots."
+        ]
+      },
+      {
+        "heading": "Simultaneous equations",
+        "points": [
+          "Eliminate one variable by multiplying equations, then add or subtract, and back-substitute.",
+          "For three unknowns, eliminate the same variable from two pairs of equations, then solve the resulting two equations.",
+          "With one linear and one quadratic equation, **substitute** the linear into the quadratic and solve, then pair each x with its own y.",
+          "Always check your solutions in both original equations."
+        ]
+      },
+      {
+        "heading": "Inequalities and absolute value",
+        "points": [
+          "Solve like an equation, but **reverse the sign** when multiplying or dividing by a negative.",
+          "For quadratic inequalities, find the roots, sketch the curve and read off where it is above or below the x-axis.",
+          "**Absolute value**: |x − a| < b means a − b < x < a + b. If |x + p| = 5, then x + p = 5 or x + p = −5.",
+          "Round whole-number answers sensibly, for example the first whole value that makes a strict inequality true."
+        ]
+      },
+      {
+        "heading": "Polynomials and the binomial theorem",
+        "points": [
+          "**Remainder theorem**: the remainder when f(x) is divided by (x − a) is f(a).",
+          "**Factor theorem**: (x − a) is a factor exactly when f(a) = 0. Use it to find an unknown coefficient.",
+          "Find a root by trial using factors of the constant term (try 1 and −1 first), then divide to factorise the rest.",
+          "If you know the roots, write f(x) = k(x − r₁)(x − r₂)(x − r₃) and use a given point such as f(0) to find k.",
+          "**Binomial theorem**: (a + b)ⁿ = Σ nCr aⁿ⁻ʳ bʳ. The general term is nCr aⁿ⁻ʳ bʳ, with r starting at 0."
+        ]
+      },
+      {
+        "heading": "Rearranging and substituting",
+        "points": [
+          "Undo operations in reverse order: reverse addition and subtraction before multiplication and division.",
+          "To remove a square root, isolate it and square both sides.",
+          "To make a variable the subject when it appears in fractions, combine fractions first, then cross-multiply.",
+          "For a hidden quadratic such as 3^(2m+1) = 35 − 8(3^m), substitute x = 3^m, solve, and reject any non-positive value of x."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show every line of working; early steps score even if the final answer is wrong.",
+          "Check for **extraneous roots** after squaring, and reject answers that break the context, such as negative time.",
+          "Word problems: define your variables and write the equation before solving.",
+          "Quote the final answer in the units asked, rounded as the question states."
+        ]
+      }
+    ],
+    "Induction": [
+      {
+        "heading": "Method",
+        "points": [
+          "**Step 1 (Base case)**: show the statement is true for the first value, usually n = 1 but sometimes n = 4 or n = 7.",
+          "**Step 2 (Assumption)**: assume it is true for n = k.",
+          "**Step 3 (Inductive step)**: use the assumption to show it is true for n = k + 1.",
+          "**Step 4 (Conclusion)**: state that it is true for all n from the base case onward, by induction."
+        ]
+      },
+      {
+        "heading": "Sum formulas",
+        "points": [
+          "Add the (k + 1)th term to the formula for k, then factorise to match the formula at k + 1.",
+          "Know: 1 + 2 + … + n = n(n + 1)/2 and 1² + 2² + … + n² = n(n + 1)(2n + 1)/6.",
+          "Geometric sums work the same way: Sₖ₊₁ = Sₖ + the next term, for example a(1 − rᵏ)/(1 − r) + arᵏ.",
+          "Check the base case on both sides of the formula, not just one."
+        ]
+      },
+      {
+        "heading": "Divisibility",
+        "points": [
+          "Write the assumption as an expression equal to a multiple of the divisor, for example 8ᵏ − 1 = 7m.",
+          "Rewrite the k + 1 case so it contains the assumed expression plus a multiple of the divisor, for example 8ᵏ⁺¹ − 1 = 8(8ᵏ − 1) + 7 = 7(8m + 1).",
+          "Another form: 2^(3k−1) + 3 = 7M gives the next value as 8(7M − 3) + 3 = 7(8M − 3).",
+          "End with a clear line saying the result is a multiple of the divisor."
+        ]
+      },
+      {
+        "heading": "Inequalities",
+        "points": [
+          "Start from the k + 1 case and use the assumption to bound it below, for example (k + 1)! > (k + 1)3ᵏ.",
+          "Then show the bound is at least the target, using the condition on k, for example 3 × 3ᵏ = 3ᵏ⁺¹ because k + 1 > 3.",
+          "Check the base case at the stated start, for example 7! = 5040 > 3⁷ = 2187 for n ≥ 7."
+        ]
+      },
+      {
+        "heading": "Other results proved by induction",
+        "points": [
+          "**de Moivre**: (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ. Multiply by cos θ + i sin θ and use the addition formulas.",
+          "**Power rule**: assume the derivative of xᵏ is kxᵏ⁻¹, then use the product rule on x · xᵏ.",
+          "Sequences given by a rule can also be proved by induction, using the recurrence for the k + 1 term."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks are given for the base case, the assumption, the inductive step and the conclusion, so write all four.",
+          "Write the assumption clearly: 'Assume true for n = k'.",
+          "Do not start by assuming what you want to prove at n = k + 1; work towards it from the k case.",
+          "Do not leave out the final conclusion sentence."
+        ]
+      }
+    ],
+    "Sequences & Series": [
+      {
+        "heading": "Arithmetic sequences and series",
+        "points": [
+          "**Arithmetic sequence**: constant difference d, with Tₙ = a + (n − 1)d.",
+          "**Sum**: Sₙ = n/2 [2a + (n − 1)d] or Sₙ = n/2 (a + l), where l is the last term.",
+          "Any term: Tₙ = Sₙ − Sₙ₋₁. Three terms p, q, r are arithmetic when 2q = p + r.",
+          "To find a and d from two given terms, write two equations using Tₙ and solve them simultaneously."
+        ]
+      },
+      {
+        "heading": "Geometric sequences and series",
+        "points": [
+          "**Geometric sequence**: constant ratio r, with Tₙ = a rⁿ⁻¹. Find r by dividing a term by the one before it.",
+          "**Sum**: Sₙ = a(1 − rⁿ)/(1 − r) = a(rⁿ − 1)/(r − 1).",
+          "**Sum to infinity**: S∞ = a/(1 − r), valid only when |r| < 1.",
+          "Repeated percentage change, such as 90% of the previous swing or 60% retained each day, is geometric with r = 0.9 or 0.6."
+        ]
+      },
+      {
+        "heading": "Finding a general term",
+        "points": [
+          "For a pattern, compare the differences (arithmetic) or ratios (geometric) between consecutive terms.",
+          "**Quadratic pattern**: second difference is constant, and Tₙ = an² + bn + c with a = half the second difference.",
+          "Substitute known terms, such as T(1) = 1, to find the unknown constants.",
+          "To find the first n that gives a total above a target, form an equation or inequality in n and solve it, then round up to a whole number."
+        ]
+      },
+      {
+        "heading": "Recurring decimals and limits",
+        "points": [
+          "Write a recurring decimal as a geometric series: 0.363636… = 0.36 + 0.0036 + … has a = 0.36 and r = 0.01.",
+          "Then use S∞ = a/(1 − r) and add any whole-number part, for example 4.3636… = 4 + 4/11 = 48/11.",
+          "As n grows without bound, terms such as 1/n and (1/3)ⁿ tend to zero."
+        ]
+      },
+      {
+        "heading": "Proving and using sequence rules",
+        "points": [
+          "To show terms are arithmetic, show Tₙ₊₁ − Tₙ does not depend on n. For logarithms, use ln(aⁿ) = n ln a.",
+          "To show a recurrence formula is true for all n, use induction.",
+          "A recurrence such as Gₙ₊₂ = Gₙ₊₁ + Gₙ builds each term from the previous ones, so list terms step by step.",
+          "For telescoping sums, write each term as a difference so the middle terms cancel, for example 1/(r − 1) − 1/(r + 1)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Say whether the situation is arithmetic or geometric and why, using the common difference or ratio.",
+          "State |r| < 1 before using the infinite sum.",
+          "Count terms carefully: the nth term follows n − 1 steps from the first.",
+          "Show the substitution into the formula, then evaluate; marks are given for the correct formula and values."
+        ]
+      }
+    ],
+    "Functions": [
+      {
+        "heading": "Basics",
+        "points": [
+          "**Function**: each input gives exactly one output; the vertical line test checks this.",
+          "**Domain**: allowed inputs. **Range**: outputs produced.",
+          "**Composite**: f(g(x)) means apply g first, then f. Use the first output as the next input.",
+          "Evaluate by substituting the whole input in brackets, for example f(−3) for f(x) = 3 − 2x gives 3 − 2(−3) = 9."
+        ]
+      },
+      {
+        "heading": "Types of graph",
+        "points": [
+          "**Linear**: y = mx + c. **Quadratic**: a parabola, opening up if a > 0, with its axis of symmetry halfway between the roots.",
+          "**Cubic**: can have up to two turning points. Find them by solving the derivative equal to zero.",
+          "**Exponential**: y = a·bˣ passes through (0, a). With b > 1 it grows, with 0 < b < 1 it decays.",
+          "Find roots where y = 0 and the y-intercept where x = 0. To solve f(x) = g(x) or f(x) > g(x) from a graph, read the points where the graphs meet."
+        ]
+      },
+      {
+        "heading": "Transformations",
+        "points": [
+          "f(x) + k moves the graph up k; f(x + k) moves it left k, so the point (u, h(u)) moves to (u − k, h(u)).",
+          "−f(x) reflects in the x-axis; f(−x) reflects in the y-axis.",
+          "a f(x) stretches vertically; f(ax) stretches horizontally."
+        ]
+      },
+      {
+        "heading": "Inverse functions and logs",
+        "points": [
+          "Swap x and y, then solve for y to get f⁻¹(x).",
+          "The graph of f⁻¹ is the reflection of f in the line y = x, so the coordinates of each point swap.",
+          "**ln** is the inverse of eˣ. Use it to solve for time in models such as 15(0.6)ᵗ = 1, giving t = ln(1/15) ÷ ln(0.6)."
+        ]
+      },
+      {
+        "heading": "Using functions as models",
+        "points": [
+          "At t = 0, an exponential model Ae^(kt) + c equals A + c, so use the starting value to find the constants.",
+          "A constant added to a decaying exponential is the value it settles at, such as room temperature.",
+          "For a quadratic model, the maximum or minimum is at the vertex, or where the derivative is zero.",
+          "The derivative is the rate of change: say what it means in context, with units, such as litres per day."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Label axes, intercepts and turning points when asked to sketch; use a table of values and plot carefully.",
+          "Read values from graphs carefully and show the lines you use; give estimates to a sensible accuracy.",
+          "Substitute fully before rounding and keep the units given in the question.",
+          "Quadratic inequalities: sketch, find the roots, then state the interval where the curve is above or below the axis."
+        ]
+      }
+    ],
+    "Integration": [
+      {
+        "heading": "Rules",
+        "points": [
+          "∫xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1. Rewrite roots and fractions as powers first, for example 1/x² = x⁻².",
+          "∫eˣ dx = eˣ + C and ∫1/x dx = ln|x| + C.",
+          "∫sin x dx = −cos x + C and ∫cos x dx = sin x + C.",
+          "For an inner function ax, divide by a: ∫cos(6x) dx = sin(6x)/6 + C and ∫e^(5x) dx = e^(5x)/5 + C.",
+          "Integrate term by term; constants can be taken outside."
+        ]
+      },
+      {
+        "heading": "Finding the constant",
+        "points": [
+          "Integrate to get the general function with + C, then substitute a given point to find C.",
+          "Example: if g″(x) = 30x − 18 and the slope at x = −1 is −2, integrate once, use the slope to find C, then integrate again with a point on the curve.",
+          "Always give the final function in full with the constant found."
+        ]
+      },
+      {
+        "heading": "Definite integrals and area",
+        "points": [
+          "∫ₐᵇ f(x) dx = F(b) − F(a); no constant needed.",
+          "**Area under a curve** is the definite integral; area below the x-axis counts negative, so split at roots and add the positive sizes.",
+          "**Area between curves**: ∫ (top − bottom) dx between the intersection points. Find the intersections by setting the functions equal.",
+          "If the region is symmetric, you can double the area on one side."
+        ]
+      },
+      {
+        "heading": "Average value and numerical area",
+        "points": [
+          "**Average value** of f on [a, b]: (1/(b − a)) ∫ₐᵇ f(x) dx. Examples include mean speed and mean height.",
+          "**Trapezoidal rule**: area ≈ h/2 [first + last + 2(sum of the rest)], where h is the strip width.",
+          "Percentage error = (exact − estimate) ÷ exact × 100, using the exact value as the base.",
+          "Integrating an area A(x) of a cross-section along the length gives a volume."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Do not forget + C in indefinite integrals.",
+          "Write the integral with limits before evaluating, and show F(b) − F(a).",
+          "Sketch the region to decide which function is on top.",
+          "For exact answers, leave logs and powers of e unrounded unless told to round."
+        ]
+      }
+    ],
+    "Differentiation": [
+      {
+        "heading": "Rules",
+        "points": [
+          "**Power rule**: d/dx (xⁿ) = nxⁿ⁻¹. Rewrite roots and reciprocals as powers first.",
+          "**Product rule**: d/dx(uv) = u dv/dx + v du/dx.",
+          "**Quotient rule**: d/dx(u/v) = (v du/dx − u dv/dx)/v².",
+          "**Chain rule**: dy/dx = dy/du × du/dx. For example d/dx[ln(t²)] = 2t/t² = 2/t."
+        ]
+      },
+      {
+        "heading": "Standard derivatives",
+        "points": [
+          "d/dx(eˣ) = eˣ and d/dx(ln x) = 1/x.",
+          "d/dx(sin x) = cos x and d/dx(cos x) = −sin x.",
+          "With an inner function, multiply by its derivative: d/dx(e^(kx)) = ke^(kx) and d/dx(sin 3x) = 3 cos 3x."
+        ]
+      },
+      {
+        "heading": "Tangents and rates of change",
+        "points": [
+          "**Slope of tangent** at x = a is f′(a). Use y − y₁ = m(x − x₁); the normal slope is −1/f′(a).",
+          "The derivative is a rate of change: a positive value means increasing, negative means decreasing. State the units, such as cm³ per second.",
+          "**Velocity** = ds/dt and **acceleration** = dv/dt.",
+          "**Related rates**: link the rates with the chain rule, for example dV/dt = dV/dx × dx/dt."
+        ]
+      },
+      {
+        "heading": "Turning points and optimisation",
+        "points": [
+          "**Turning points**: f′(x) = 0. Then f″ > 0 is a minimum and f″ < 0 is a maximum; an inflection point is where f″ changes sign.",
+          "**Optimisation**: form a function of one variable, differentiate, set to 0, and justify max or min.",
+          "For the greatest or least value on an interval, also compare the values at the endpoints.",
+          "A local minimum only compares nearby values and need not be the lowest point of the whole graph."
+        ]
+      },
+      {
+        "heading": "From first principles",
+        "points": [
+          "f′(x) = lim (h → 0) [f(x + h) − f(x)]/h.",
+          "Expand f(x + h), subtract f(x), cancel the h, then let h → 0.",
+          "Write the limit statement at the start and the final step; both carry marks."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give the answer in context with units for rate and optimisation problems.",
+          "Show that your turning point is a maximum or minimum using the second derivative or a sign change.",
+          "Do not forget the inner derivative when using the chain rule.",
+          "Reading derivative graphs: the derivative is zero at turning points, negative where the graph falls, positive where it rises."
+        ]
+      }
+    ],
+    "Financial Maths": [
+      {
+        "heading": "Compound growth and depreciation",
+        "points": [
+          "**Formula**: F = P(1 + i)ᵗ where i is the rate per period and t the number of periods.",
+          "Equivalent rates: (1 + i)ⁿ = 1 + annual rate, so a monthly rate is i = (1 + r)^(1/12) − 1. For 8.4% a year this is about 0.67% a month.",
+          "**Depreciation** uses a factor below 1: losing 18% a year means multiplying by 0.82 each year.",
+          "Do successive percentage changes one at a time, applying the second to the new value, for example 240,000 × 1.08 × 1.09."
+        ]
+      },
+      {
+        "heading": "Annuities and loans",
+        "points": [
+          "An **annuity** is a series of equal payments; each payment grows by (1 + i) for every period it stays invested, giving a geometric series.",
+          "Deposits at the start of each year: the first term is A(1 + i) and the sum is A(1 + i)((1 + i)ⁿ − 1)/i.",
+          "**Present value**: P = F/(1 + i)ᵗ. A loan equals the sum of the present values of its repayments.",
+          "Loan repayment: A = Pi(1 + i)ᵗ ÷ [(1 + i)ᵗ − 1]. Total interest = total repaid − amount borrowed."
+        ]
+      },
+      {
+        "heading": "Tax, wages and income",
+        "points": [
+          "**Gross pay** is before deductions. Overtime and commission are paid only on the hours or sales that qualify, at the higher rate.",
+          "**Gross tax** is rate × income in each band. **Tax due** = gross tax − tax credits; **net pay** = gross pay − tax due.",
+          "**USC** is charged in bands, each at its own rate on the slice of income inside it. Add the band widths to find where the top band starts.",
+          "To find the rise needed for a net gain, divide by the share kept: net €80 at 40% tax needs 80 ÷ 0.60 extra."
+        ]
+      },
+      {
+        "heading": "Prices, VAT and currency",
+        "points": [
+          "**VAT**: multiply by 1.23 (or 1.135) to add it; to remove it, divide by 1.23. The VAT inside a price is 23/123 of it.",
+          "**Discount**: 15% off means multiply by 0.85. Percentage discount = saving ÷ original price × 100.",
+          "**Currency**: if €1 buys £0.85, divide pounds by 0.85 to get euro and multiply euro by 0.85 to get pounds.",
+          "**Value for money**: find the price per unit (per bag, per 100 g, per block) for each option and compare."
+        ]
+      },
+      {
+        "heading": "Profit and percentage error",
+        "points": [
+          "**Profit** = selling price − cost. **Mark-up** is profit as a percentage of cost; **margin** is profit as a percentage of selling price.",
+          "Percentage profit is usually profit ÷ cost × 100, but some questions divide by income, so read the wording.",
+          "Percentage error = |estimate − actual| ÷ actual × 100.",
+          "Read meter bills as units used = new reading − old reading, then multiply by the unit rate."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Convert annual rates to the period rate first, and match the number of periods to the rate.",
+          "Draw a timeline of payments to organise the sum, noting whether payments are at the start or end of each period.",
+          "Round only at the end and give euro answers to two decimal places.",
+          "Check which amount the percentage applies to: the original, the new value or the selling price."
+        ]
+      }
+    ],
+    "Arithmetic": [
+      {
+        "heading": "Percentages",
+        "points": [
+          "**Percentage change** = change ÷ original × 100. A 15% fall means multiply by 0.85.",
+          "**Reverse percentages**: divide by the multiplier, for example ÷ 1.125 after a 12.5% rise.",
+          "**Profit margin** = profit ÷ selling price × 100; **mark-up** = profit ÷ cost × 100. Check which base the question uses.",
+          "For VAT included in a price at 23%, divide by 1.23 to find the net price."
+        ]
+      },
+      {
+        "heading": "Ratio and proportion",
+        "points": [
+          "**Direct proportion**: y = kx; **inverse proportion**: y = k/x. For work problems, find the total person-days, then divide by the number of workers.",
+          "Share in a ratio by adding the parts, dividing to find one part, then multiplying.",
+          "For a ratio 15 : 4 : 1 of a 25 g ring, gold is 15/20 of 25 g.",
+          "A weighted average cannot be less than the smallest input value."
+        ]
+      },
+      {
+        "heading": "Speed, distance and time",
+        "points": [
+          "**Speed** = distance ÷ time; time = distance ÷ speed. Convert minutes to hours before multiplying or dividing.",
+          "For a journey in stages, find each time with its own speed, then add.",
+          "To catch up, divide the head start by the difference in speeds.",
+          "Time of day: add the duration including stops, and adjust time zones last."
+        ]
+      },
+      {
+        "heading": "Units, measures and estimation",
+        "points": [
+          "Convert units before calculating: 1 m³ = 1000 litres, 10 mm = 1 cm, and a map scale such as 5 km per cm multiplies the measured length.",
+          "Circle: area = πr², circumference = 2πr. Volume of a cuboid = length × width × height.",
+          "Round only at the end; round half-way and above up. Estimate by rounding each number first to check your answer is sensible.",
+          "**Standard form**: a × 10ⁿ with 1 ≤ a < 10. **Significant figures** start at the first non-zero digit."
+        ]
+      },
+      {
+        "heading": "Accuracy and error",
+        "points": [
+          "**Error** = |approximation − exact|; **percentage error** = error ÷ exact × 100. Use the true value as the base.",
+          "Follow the order of operations: brackets, indices, multiplication and division, then addition and subtraction.",
+          "Indices: write both sides with the same base, then equate the exponents, for example 2^(x + 3) = 2^(2x)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Check the answer is reasonable by estimating.",
+          "Show your calculation steps, not just the calculator result.",
+          "Include correct units and the rounding asked for.",
+          "Read what the question asks for, such as the amount lost rather than the amount remaining."
+        ]
+      }
+    ],
+    "Indices and Logs": [
+      {
+        "heading": "Index laws",
+        "points": [
+          "aᵐ × aⁿ = aᵐ⁺ⁿ and aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ. Nested powers multiply, division subtracts.",
+          "a⁰ = 1, a⁻ⁿ = 1/aⁿ and a^(1/n) = ⁿ√a, the positive root.",
+          "Write numbers as powers of a common base: 64 = 4³, 1/16 = 4⁻², 8 = 2³, 27 = 3³, 125 = 5³.",
+          "Fractional powers: a^(m/n) = (ⁿ√a)ᵐ, e.g. 9^(3/2) = 27."
+        ]
+      },
+      {
+        "heading": "Log laws",
+        "points": [
+          "**Definition**: logₐ x = y means aʸ = x. So log₆ m is the power to which 6 must be raised to get m.",
+          "log(xy) = log x + log y; log(x/y) = log x − log y; log(xⁿ) = n log x.",
+          "logₐ a = 1 and logₐ 1 = 0. If the base is greater than 1 and m > base, then logₐ m > 1.",
+          "**Change of base**: logₐ x = ln x / ln a, so 1/logₐ b = log_b a.",
+          "Expressing in terms of given logs: with logₐ 2 = p and logₐ 3 = q, logₐ(8/3) = 3p − q."
+        ]
+      },
+      {
+        "heading": "Solving index equations",
+        "points": [
+          "Same base on both sides: equate the indices, e.g. 2^(x²) = 8^(2x+9) gives x² = 6x + 27.",
+          "Unknown in the power with different bases: take logs of both sides and bring the power down, e.g. 2^x = 20 gives x = ln 20 / ln 2.",
+          "Disguised quadratics: let u = 3ˣ or 2ʸ. Solve for u, then reject u ≤ 0 because a power of a positive base is positive.",
+          "Make the answer exact if asked, e.g. k = 2/log₃ 4, or give decimals to the stated accuracy."
+        ]
+      },
+      {
+        "heading": "Solving log equations",
+        "points": [
+          "Combine logs into a single log, or write the equation as a power, then solve: log₂(x + 6) − log₂(x + 2) = 1 means (x + 6)/(x + 2) = 2.",
+          "Convert different bases to one base first: 2 log₉ x = log₃ x.",
+          "Check every answer in the original equation: arguments of logs must be positive.",
+          "To isolate an exponent in A = B(t + 1)ᶜ, take logs: c = log(A/B) / log(t + 1)."
+        ]
+      },
+      {
+        "heading": "Applications",
+        "points": [
+          "**Exponential models** such as e^(−kt) (carbon-14 decay, air pressure with altitude): substitute to evaluate, take ln to find the unknown t or h.",
+          "To reverse a power, use the reciprocal index: if y = a(x − b)ᶜ then x = b + (y/a)^(1/c).",
+          "Half-life style questions: set the expression equal to ½ and take ln, e.g. h = ln 2 / 0.1244."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always check log solutions: discard any value that makes a log argument zero or negative (e.g. x = −2 rejected).",
+          "Show the step where you equate indices or combine logs. Marks go for the method.",
+          "Do not round inside a calculation; round only the final answer to the places asked.",
+          "ln is log base e and obeys the same laws as any other log."
+        ]
+      }
+    ],
+    "Geometry": [
+      {
+        "heading": "Angles, lines and polygons",
+        "points": [
+          "Angles on a straight line sum to 180°, around a point 360°, and in a triangle 180°.",
+          "**Vertically opposite** angles are equal. Alternate and corresponding angles are equal when lines are parallel.",
+          "In a parallelogram, opposite angles are equal and neighbouring angles add to 180°.",
+          "Regular polygon: split into central isosceles triangles. A pentagon has central angle 72°, base angles 54°, so interior angle 108°.",
+          "**Euler's formula** for solids: corners − edges + faces = 2 (cube: 8 − 12 + 6)."
+        ]
+      },
+      {
+        "heading": "Triangles, congruence and similarity",
+        "points": [
+          "**Congruence**: SSS, SAS, ASA, RHS. State which pair of sides lies between which angles and give a reason for each equality.",
+          "**Similar** triangles have equal angles (AA is enough) and sides in the same ratio. Congruent triangles are always similar, but similar ones need not be congruent.",
+          "**Pythagoras**: a² + b² = c² in a right-angled triangle. Use it for heights of pyramids, diagonals and slant lengths.",
+          "**Enlargement** with scale factor k: lengths multiply by k and areas by k². Measure distances from the centre of enlargement."
+        ]
+      },
+      {
+        "heading": "Circle theorems",
+        "points": [
+          "Angle at the centre is twice the angle at the circumference on the same arc.",
+          "Angle in a semicircle is 90°, so a diameter subtends a right angle.",
+          "Angles on the same arc (same segment) are equal.",
+          "A tangent is perpendicular to the radius at the point of contact.",
+          "Opposite angles of a cyclic quadrilateral add to 180°.",
+          "Intersecting secants: EA · EB = EC · ED, proved with similar triangles."
+        ]
+      },
+      {
+        "heading": "Using geometry in problems",
+        "points": [
+          "Chord problems: the line from the centre to a chord's midpoint is perpendicular to it, giving a right triangle with the radius.",
+          "Arc length = (θ/360) × 2πr; sector area = (θ/360) × πr².",
+          "Scale drawings: find one scale factor and apply it to all lengths, e.g. 90 m ÷ 14 cm.",
+          "Cosine rule for triangles with two sides and the included angle: a² = b² + c² − 2bc cos A.",
+          "Transformations: g(x) − 2 shifts down 2; g(x + 3) shifts left 3; h(0.8x) stretches horizontally."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a reason beside every angle or side you state, such as \"alternate angles\" or \"angle in a semicircle\".",
+          "Mark equal angles, sides and right angles on your diagram.",
+          "In similar triangles, match corresponding vertices before writing ratios.",
+          "Show construction arcs and keep them visible. Constructions are marked on the method as well as the result.",
+          "Reject impossible solutions, such as a negative length, and say why."
+        ]
+      }
+    ],
+    "Complex Numbers": [
+      {
+        "heading": "Basics and arithmetic",
+        "points": [
+          "**i** satisfies i² = −1; a complex number is z = a + bi. Multiplying by i turns a + bi into −b + ai, a quarter turn anticlockwise.",
+          "**Conjugate**: z̄ = a − bi; z z̄ = a² + b². Conjugation reverses only the sign of the imaginary part and distributes over sums and products.",
+          "**Modulus**: |z| = √(a² + b²). To divide, multiply top and bottom by the conjugate of the denominator, e.g. (2 + 3i)/(4 − 5i) = (−7 + 22i)/41.",
+          "Square root of a complex number: set (a + bi)² equal to it, equate real and imaginary parts, and use a² + b² = modulus."
+        ]
+      },
+      {
+        "heading": "Argand diagram",
+        "points": [
+          "Plot z = a + bi at the point (a, b): real part along the horizontal axis, imaginary part up the vertical axis.",
+          "The conjugate is the reflection in the real axis. Multiplying by a real k scales the point from the origin, so −2z is twice as far away on the opposite side.",
+          "**Argument** θ: the angle from the positive real axis. Sketch the point first to get the correct quadrant, e.g. 2 − 2√3 i has modulus 4 and argument 5π/3.",
+          "Multiplying complex numbers multiplies moduli and adds arguments."
+        ]
+      },
+      {
+        "heading": "Polar form and De Moivre",
+        "points": [
+          "**Polar form**: z = r(cos θ + i sin θ), with r the modulus.",
+          "**De Moivre**: [r(cos θ + i sin θ)]ⁿ = rⁿ(cos nθ + i sin nθ). Raise the modulus to the power and multiply the argument by n.",
+          "Example: (1 − i√3)⁹ has modulus 2⁹ = 512 and argument −3π, so it equals −512. Reduce the angle to a standard one before reading off cos and sin.",
+          "**nth roots**: take r^(1/n) and arguments (θ + 2πk)/n for k = 0, 1, …, n − 1. The roots are equally spaced around a circle.",
+          "Fifth roots of unity: cos(2πk/5) + i sin(2πk/5), k = 0, …, 4."
+        ]
+      },
+      {
+        "heading": "Equations and proofs",
+        "points": [
+          "Roots of a polynomial with real coefficients come in conjugate pairs. Given 1 − 2i is a root, 1 + 2i is too, so (z − 1)² + 4 is a factor.",
+          "For a quadratic, use sum of roots = −b/a and product = c/a. If 3 + 2i is a root, then p = −6 and q = 13.",
+          "Solve quadratics with negative discriminant by completing the square: z² + 12z + 261 = 0 gives z = −6 ± 15i.",
+          "Equate real and imaginary parts to find unknowns, and substitute a root to check it.",
+          "Proofs: use de Moivre to derive identities such as cos 2θ = cos²θ − sin²θ and sin 3θ = 3 sin θ − 4 sin³θ by equating real or imaginary parts. Proving de Moivre uses induction and the addition formulas."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Sketch the point to put the argument in the correct quadrant. Reduce angles such as 600° before using them.",
+          "Give the answer in the form asked: a + bi, surd form, or polar. Exact surds are expected, not decimals.",
+          "Use de Moivre when a question says so, and show the modulus and argument you used.",
+          "Check roots by substitution, and give all n roots when asked to solve zⁿ = w."
+        ]
+      }
+    ],
+    "Area & Volume": [
+      {
+        "heading": "Area and perimeter",
+        "points": [
+          "Triangle: ½ × base × height, or ½ab sin C using two sides and the included angle (12 and 20 cm at 58° gives about 102 cm²).",
+          "Trapezium: ½(a + b)h. Parallelogram: base × height. Circle: πr², circumference 2πr.",
+          "Sector: (θ/360) × πr²; arc length (θ/360) × 2πr. Segment = sector − triangle.",
+          "Regular polygon: join the centre to the vertices to make equal triangles, e.g. hexagon area = 6 × ½x² sin 60°.",
+          "Composite shapes: split into standard parts, then add or subtract. Perimeter includes only the outer edges, such as a semicircle arc πx on a window."
+        ]
+      },
+      {
+        "heading": "Volume and surface area",
+        "points": [
+          "Cylinder: V = πr²h; curved area 2πrh. Cone: V = ⅓πr²h; curved area πrl, where l is the slant height. Sphere: V = 4/3 πr³; area 4πr².",
+          "Hemisphere volume is 2/3 πr³. Prism: V = cross-section area × length.",
+          "Find the slant height or height with Pythagoras, l² = r² + h².",
+          "Solids packed in solids: a cylinder fitting inside a sphere gives R² = (half-height)² + r². Two cones inside a cylinder leave the volume of a sphere (4/3 πR³).",
+          "Displacement: volume added = base area × rise in water level."
+        ]
+      },
+      {
+        "heading": "Nets and frustums",
+        "points": [
+          "A cone's net is a sector. Its radius is the slant height, and its arc length equals the circumference of the base, 2πr.",
+          "Sector angle = 360° × r/l, e.g. r = 1.3 and l = 1.53 gives about 306°.",
+          "Frustum: extend it to a full cone, use similar triangles to find the missing slant length, then subtract the small cone's curved area.",
+          "A box net is a strip of four faces with a rectangle above and below. Scale each length by the drawing scale first.",
+          "Open box from a square: cutting corners of side x from a square of side 10 gives base 10 − 2x and height x."
+        ]
+      },
+      {
+        "heading": "Approximating irregular areas",
+        "points": [
+          "**Trapezoidal rule**: area ≈ (h/2)[first + last + 2(all the middle heights)], with equal strip width h.",
+          "**Simpson's rule**: area ≈ (h/3)[first + last + 4(odd-position heights) + 2(even-position heights)]. It needs an even number of strips.",
+          "Read heights from the grid and multiply by the scale (e.g. 5 mm per square) before substituting.",
+          "Trapezoids on a curve that bends outward underestimate the area, so compare with the exact value to find the error.",
+          "Percentage error = (error ÷ actual value) × 100."
+        ]
+      },
+      {
+        "heading": "Optimisation and rates",
+        "points": [
+          "Write the quantity (volume or area) as a function of one variable, set the derivative to zero, and justify a maximum with the second derivative or sign change.",
+          "Check endpoints of the allowed interval. For a cone with r² = 20h − h², V = π(20h² − h³)/3 has its maximum at h = 40/3.",
+          "Related rates: differentiate V with respect to time, with consistent units (cm, not m)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Most formulas are in the formula booklet, so practise choosing and using them rather than memorising.",
+          "Check units. Convert to the same unit first, and remember that volume units are cubed.",
+          "Use exact values (such as 972π) when asked, and round only at the end.",
+          "Show each step of a composite calculation: part areas, then the total."
+        ]
+      }
+    ],
+    "Trigonometry": [
+      {
+        "heading": "Triangles and the rules",
+        "points": [
+          "**SOH CAH TOA**: sin = opp/hyp, cos = adj/hyp, tan = opp/adj. Use tan for heights and distances from angles of elevation, e.g. height = distance × tan θ.",
+          "**Sine rule**: a/sin A = b/sin B = c/sin C. Use it with two angles and a side. Find the third angle first (180° minus the other two).",
+          "**Cosine rule**: a² = b² + c² − 2bc cos A, or cos A = (b² + c² − a²)/(2bc) to find an angle. Use it with SSS or SAS.",
+          "**Area** = ½ab sin C using two sides and the included angle.",
+          "3D problems: pick the right-angled triangle in the vertical plane, then use Pythagoras for horizontal distances."
+        ]
+      },
+      {
+        "heading": "Exact values and identities",
+        "points": [
+          "sin 30° = ½, cos 60° = ½, sin 45° = cos 45° = 1/√2, sin 60° = √3/2, cos 30° = √3/2, tan 45° = 1, tan 60° = √3.",
+          "sin² A + cos² A = 1 and tan A = sin A / cos A.",
+          "**Compound angle**: sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B; tan(A − B) = (tan A − tan B)/(1 + tan A tan B).",
+          "**Double angle**: put B = A to get cos 2A = cos² A − sin² A. Use compound angles for exact values like sin 75° = (√6 + √2)/4.",
+          "Proofs often use sin(90° − A) = cos A, or tan(−B) = −tan B."
+        ]
+      },
+      {
+        "heading": "Radians, sectors and the unit circle",
+        "points": [
+          "π radians = 180°. Arc length l = rθ; sector area ½r²θ (θ in radians).",
+          "On the unit circle the point at angle θ is (cos θ, sin θ), e.g. 135° gives (−1/√2, 1/√2).",
+          "Tangent to a circle is perpendicular to the radius, giving right triangles for belts, pulleys and wheels (tangent length = √(d² − (R − r)²)).",
+          "Always use radian mode when the angle is in terms of π, such as cos(πt/26)."
+        ]
+      },
+      {
+        "heading": "Trig equations and graphs",
+        "points": [
+          "Find the principal value, then use the **CAST** diagram or symmetry for other solutions: sin A = ½ gives 30° and 150° (then ±360°).",
+          "Factor, never divide by a trig expression: sin t = sin 2t becomes sin t(1 − 2 cos t) = 0, giving 0°, 60°, 180°, 300°, 360°.",
+          "For sin 2x or tan(B + 150°), list every value of the whole angle in the stretched interval before dividing or subtracting.",
+          "tan has period 180°. sin and cos have period 360° (2π).",
+          "**Model** a + b cos(ct): midpoint a, amplitude b, period 2π/c, range [a − b, a + b]. Use it for tides, lungs and daylight."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Check your calculator is in degrees or radians as the question requires.",
+          "Draw and label the triangle for elevation and bearing problems, and mark the right angles.",
+          "Give all solutions in the stated interval and check each one.",
+          "Keep exact surds when asked, and round only at the end.",
+          "For a sketch of a trig graph, label the quarter-period points, maximum and minimum."
+        ]
+      }
+    ],
+    "Geometry – Proofs & Constructions": [
+      {
+        "heading": "Proof structure",
+        "points": [
+          "State what is **given** and what you must **prove**, with a labelled diagram.",
+          "Give a reason for every step, such as \"alternate angles\", \"vertically opposite\" or \"RHS\".",
+          "Finish with a conclusion that matches the statement to be proved.",
+          "**Converse**: swapping the hypothesis and conclusion. It can be false, so a counterexample disproves it (equal angles do not make them vertically opposite)."
+        ]
+      },
+      {
+        "heading": "Proofs that recur",
+        "points": [
+          "Angles in a triangle add to 180°: draw a line through a vertex parallel to the opposite side and use alternate angles. The exterior angle then equals the sum of the two opposite interior angles.",
+          "Opposite sides of a parallelogram are equal: draw a diagonal and use ASA on the two triangles.",
+          "The longer side of a triangle faces the greater angle, and any two sides together exceed the third.",
+          "Tangent and radius: tangent ⟂ radius at the point of contact. From it, tangents from an external point give congruent triangles by RHS.",
+          "Angle at the centre is twice the angle at the circumference. Angle between a tangent and a chord equals the angle in the alternate segment (draw a diameter)."
+        ]
+      },
+      {
+        "heading": "Parallels, similarity and chords",
+        "points": [
+          "Three parallels cutting equal intercepts on one transversal cut equal intercepts on every transversal: draw a parallel through a point and use ASA, then opposite sides of parallelograms.",
+          "If XY ∥ BC in triangle ABC then AX/XB = AY/YC. Corresponding sides of similar triangles are proportional.",
+          "Intersecting chords: AK × KB = CK × KD. Secants from an external point: KA × KB = KC × KD. Both use similar triangles (AA) and cross-multiplication.",
+          "Similarities preserve angles. The cosine rule with every side multiplied by k shows this, since k² cancels."
+        ]
+      },
+      {
+        "heading": "Constructions",
+        "points": [
+          "**Perpendicular bisector**: equal arcs, with radius more than half the length, from both ends. Join the two intersections. This also gives the midpoint.",
+          "**Angle bisector**: an arc cuts both arms; equal arcs from those points meet inside; join to the vertex.",
+          "**Circumcentre**: where perpendicular bisectors meet, equidistant from the vertices. **Incentre**: where angle bisectors meet, equidistant from the sides. **Centroid**: where medians meet. **Orthocentre**: where altitudes meet.",
+          "60° needs no protractor: arcs of radius BC from B and C meet at A, so ABC is equilateral. Bisecting gives 30° and 15°.",
+          "Tangent at a point on a circle: perpendicular to the radius there. Construct a parallelogram or triangle from given sides and angle, with the right arcs or rays."
+        ]
+      },
+      {
+        "heading": "Contradiction and algebraic proofs",
+        "points": [
+          "Proof by contradiction: assume the opposite and reach an impossibility. For √2: assume p/q in lowest terms, then p² = 2q² makes p even, so q is even too.",
+          "Cosine rule proof: place A at the origin, B at (c, 0) and C at (b cos A, b sin A), then expand BC² and use sin² A + cos² A = 1.",
+          "cos(A − B) = cos A cos B + sin A sin B comes from the distance between two points on the unit circle.",
+          "Factor theorem: if f(k) = 0 then x − k is a factor, since f(x) = f(x) − f(k) factorises."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Leave every construction arc visible and label the points. Arcs earn the marks.",
+          "Use a sharp pencil and compass, and keep the same radius where equal arcs are needed.",
+          "Name triangles with matching vertex order when claiming congruence or similarity.",
+          "Quote the theorem or axiom by name, and do not assume the result you are proving."
+        ]
+      }
+    ],
+    "Co-ordinate Geometry of the Line": [
+      {
+        "heading": "Basic formulas",
+        "points": [
+          "**Distance**: √((x₂ − x₁)² + (y₂ − y₁)²). **Midpoint**: ((x₁ + x₂)/2, (y₁ + y₂)/2).",
+          "**Slope**: m = (y₂ − y₁)/(x₂ − x₁); on roads, gradient = rise ÷ horizontal run, not the sloping length.",
+          "**Line through a point**: y − y₁ = m(x − x₁). Clear fractions to get integer coefficients in the form ax + by + c = 0.",
+          "**Section formula**: a point dividing A to B internally in the ratio m:n is A + m/(m+n) × (B − A). To plot a line, find its two intercepts.",
+          "A point lies on a line if its coordinates satisfy the equation. Use this to find an unknown such as p in (p, 5)."
+        ]
+      },
+      {
+        "heading": "Parallel, perpendicular and angles",
+        "points": [
+          "Parallel lines have equal slopes. Perpendicular lines have slopes with product −1 (negative reciprocals).",
+          "Test perpendicularity by multiplying the slopes. Slopes 3/2 and −3/2 give −9/4, so the lines are not perpendicular.",
+          "**Angle between lines**: tan θ = |(m₁ − m₂)/(1 + m₁m₂)|. To find a slope at a given angle to a line, solve this equation for m.",
+          "**Perpendicular bisector** of AB: passes through the midpoint with slope the negative reciprocal of AB's slope.",
+          "Collinear points give equal slopes between pairs."
+        ]
+      },
+      {
+        "heading": "Distance from a line and areas",
+        "points": [
+          "**Perpendicular distance** from (x₁, y₁) to ax + by + c = 0: |ax₁ + by₁ + c| / √(a² + b²). Write the line in this form first.",
+          "Nearest point on a line: draw the perpendicular through the point and solve the two equations together.",
+          "**Area of a triangle** with a vertex at the origin: ½|x₁y₂ − x₂y₁|. For other vertices, translate one vertex to the origin first.",
+          "Triangle with the axes: area = ½ × x-intercept × y-intercept. Use this to find k in 4x − 5y + k = 0 or to find lines of a given slope enclosing a given area.",
+          "If one side is horizontal or vertical, use ½ × base × height."
+        ]
+      },
+      {
+        "heading": "Intersections, regions and transformations",
+        "points": [
+          "Intersection of two lines: solve the equations simultaneously by substitution or elimination.",
+          "A triangle bounded by the axes and a line is described by three inequalities, e.g. x ≥ 0, y ≥ 0, x + 2y ≤ 4. Test the origin to choose the correct side.",
+          "Transformation like (x, y) ↦ (x + y, x − 2y): apply the rule to every point; images of parallel lines stay parallel.",
+          "Line of best fit by eye: draw a straight line through the middle of the data. For a line through two points, find the slope first, then the intercept."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Sketch the points. It catches sign errors and shows which region or vertex you need.",
+          "Give lines in the form asked, usually ax + by + c = 0 with integer coefficients.",
+          "Show the slope calculation and the formula you substitute into.",
+          "Check a final answer by substituting it back into both lines or conditions."
+        ]
+      }
+    ],
+    "Statistics": [
+      {
+        "heading": "Averages and spread",
+        "points": [
+          "**Mean** = total ÷ number. For grouped data, use class midpoints × frequency. **Median** is the middle value, or the average of the two middle values for an even number of items. **Mode** is the most frequent value.",
+          "Only the mean changes if the largest value is made bigger. The median is not affected by outliers.",
+          "**Range** = highest − lowest. **Interquartile range** = Q₃ − Q₁, where Q₁ and Q₃ are the medians of the lower and upper halves.",
+          "**Standard deviation** (population): σ = √(Σ(x − μ)²/N). Find the mean first, then average the squared deviations.",
+          "Missing-value questions: set up the mean or median as an equation and solve, e.g. (x + 18)/2 = 17.5."
+        ]
+      },
+      {
+        "heading": "Displaying data",
+        "points": [
+          "**Pie chart** angle = (frequency ÷ total) × 360°. The angles must sum to 360°.",
+          "**Stem-and-leaf plot**: include a key such as \"1 | 3 means 13\" and list every value, including repeats.",
+          "**Histogram** with equal class widths: touching bars with heights equal to frequencies. Bar chart: separate bars on a common scale starting at zero.",
+          "Two-way tables: subtotals must agree across rows and columns. Percentage = part ÷ whole × 100."
+        ]
+      },
+      {
+        "heading": "Normal distribution",
+        "points": [
+          "The **normal curve** is symmetric about the mean μ: about 68% of values lie within 1σ, 95% within 2σ and 99.7% within 3σ.",
+          "**z-score**: z = (x − μ)/σ. Use the tables for the area to the left, and 1 − that area for the upper tail.",
+          "To compare or transfer between two normal distributions, convert to z, find the percentile, then convert back with x = μ + zσ.",
+          "Axis ticks on a normal diagram are one standard deviation apart."
+        ]
+      },
+      {
+        "heading": "Sampling and inference",
+        "points": [
+          "**Margin of error** ≈ 1/√n (as a proportion) for a sample of size n. Use it to estimate n, e.g. 4.5% gives n ≈ 494.",
+          "**95% confidence interval** for a mean: x̄ ± 1.96 σ/√n. For a proportion: p̂ ± 1.96 √(p̂(1 − p̂)/n). Use the standard error, not the spread of individuals.",
+          "**Hypothesis test**: z = (x̄ − μ)/(s/√n). For a two-sided test the p-value is 2(1 − Φ(z)); reject the null at the 5% level if p < 0.05.",
+          "**Stratified sampling** splits the population into groups and samples each in proportion. A random sample avoids bias.",
+          "Large random samples give approximately normal sample means, even if the population is not normal."
+        ]
+      },
+      {
+        "heading": "Correlation and regression",
+        "points": [
+          "**Correlation coefficient** r lies between −1 and 1. Judge strength and direction: about ±0.8 is strong with scatter, ±0.25 weak, near ±1 almost perfect.",
+          "Correlation does not prove one thing causes the other.",
+          "**Line of best fit** by eye: a straight line through the middle of the points with points on both sides, passing through any given point. Do not join the points.",
+          "Interpolation (inside the data) is more reliable than extrapolation (far outside it).",
+          "**Independence**: events are independent if P(A given B) = P(A). Compare the two probabilities from a table."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the formula and substitution. Pearson's r and standard deviation tasks are marked on method.",
+          "Interpret answers in context, using the units and phrases such as \"the mean is higher so…\".",
+          "Label axes and give a key and scale on every diagram. Say whether data are discrete or continuous when asked.",
+          "Compare changes in actual counts rather than shares when judging trends, and criticise selective starting years."
+        ]
+      }
+    ],
+    "Probability": [
+      {
+        "heading": "Basics",
+        "points": [
+          "**Probability** = favourable outcomes / total outcomes, for equally likely outcomes; it lies between 0 and 1.",
+          "**Complement**: P(not A) = 1 − P(A). Use it for \"at least one\" questions: 1 − P(none).",
+          "**Addition rule**: P(A ∪ B) = P(A) + P(B) − P(A ∩ B). For mutually exclusive events the overlap is 0.",
+          "List a **sample space** as a grid or table; order matters, so (1, 2) and (2, 1) are different outcomes."
+        ]
+      },
+      {
+        "heading": "Independence and conditional probability",
+        "points": [
+          "**Independent** events: P(A ∩ B) = P(A) × P(B). To test independence, check this equality holds.",
+          "**Conditional probability**: P(A | B) = P(A ∩ B) / P(B). The denominator is restricted to the given outcome.",
+          "Without replacement, the second chance changes: for example 5/24 then 4/23. Both orders count when order is not specified, so double.",
+          "**Geometric-type** question: first success on trial n = (1 − p)ⁿ⁻¹ × p."
+        ]
+      },
+      {
+        "heading": "Tree diagrams",
+        "points": [
+          "Branches from each node must add to 1. Multiply along a path, add the paths that give the outcome.",
+          "**Total probability**: add the joint probabilities of every path ending in the event, such as 0.0663 + 0.0728.",
+          "Reverse a tree with conditional probability: P(disease | positive) = positive-with-disease path / all positive paths.",
+          "Branches may depend on the previous result, as in a game where the chance of returning depends on winning or losing."
+        ]
+      },
+      {
+        "heading": "Binomial and expected value",
+        "points": [
+          "**Binomial**: P(exactly r successes in n independent trials) = nCr × pʳ × (1 − p)ⁿ⁻ʳ.",
+          "\"At least two\" means 1 − P(0) − P(1). \"At most two\" means P(0) + P(1) + P(2).",
+          "If one named person must succeed, choose the others only. If the last trial must be the third success, choose the earlier successes from n − 1.",
+          "**Expected value**: E = Σ x P(x). Weight each outcome by its probability.",
+          "A **fair game** has expected payout equal to the entry cost. For expected cost, compare options and choose the smaller."
+        ]
+      },
+      {
+        "heading": "Normal distribution",
+        "points": [
+          "Standardise with z = (x − mean) / standard deviation, then read the normal table.",
+          "Upper tail: P(Z > z) = 1 − P(Z < z).",
+          "For a percentile, find z from the table (90th percentile ≈ 1.28), then x = mean + z × standard deviation."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Multiply probabilities for \"and\" along a path, add for \"or\" across exclusive paths.",
+          "Write the formula with numbers substituted, then the answer; round only at the end, as asked (decimal places or percent).",
+          "Show the complement step when using \"at least\".",
+          "State clearly with or without replacement, and label tree branches with their probabilities."
+        ]
+      }
+    ],
+    "Counting": [
+      {
+        "heading": "Basic principle",
+        "points": [
+          "**Fundamental principle of counting**: if one task has m ways and another n ways, doing both gives m × n ways.",
+          "**Factorial**: n! = n(n − 1)…1. So n different objects can be arranged in a row in n! ways, e.g. 8! = 40,320.",
+          "With repetition allowed, each position has the same number of choices: six-digit strings give 10⁶; five lights in three colours give 3⁵ = 243.",
+          "List outcomes systematically (a row for each first choice) so none are missed."
+        ]
+      },
+      {
+        "heading": "Permutations and combinations",
+        "points": [
+          "**Permutation** (order matters): nPr = n!/(n − r)!, e.g. 5 × 4 × 3 for three of five.",
+          "**Combination** (order does not matter): nCr = n!/(r!(n − r)!). Use it for committees, teams and selections.",
+          "nCr = nC(n − r). So C(20, 10) = 184,756 and choosing 5 of 6 equals choosing the one left out.",
+          "Mixed groups: multiply the separate selections, e.g. 2 of 6 juniors and 2 of 5 seniors = C(6,2) × C(5,2) = 150."
+        ]
+      },
+      {
+        "heading": "Restrictions",
+        "points": [
+          "A person who must be included: fix them, then choose the rest from the remaining people, e.g. C(10, 3) from 11 for a four-person committee.",
+          "A person excluded: remove them from the pool before choosing.",
+          "Two people side by side: treat them as one block, arrange, then multiply by 2 for the order inside the block (240 seatings of six).",
+          "\"At least one\" or \"includes a vowel\": total minus the selections with none.",
+          "Restricted first or last digits: fix those places, then count the free places, e.g. five-digit codes starting with 2 and ending odd give 1 × 10 × 10 × 10 × 5."
+        ]
+      },
+      {
+        "heading": "Counting and probability",
+        "points": [
+          "Probability = favourable selections / all selections, counting both with combinations.",
+          "Three from six boys and five girls all girls: C(5,3)/C(11,3) = 10/165 = 2/33.",
+          "Lottery-style: match exactly k of five winners = C(5,k) × C(30, 5 − k); add the exclusive cases for \"at least\".",
+          "Points on parallel lines: shapes need chosen points on each line, e.g. quadrilaterals use two from each: C(4,2) × C(3,2) = 18."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Decide first whether order matters, and whether repeats are allowed.",
+          "Write the calculation in factorial or nCr form, then the number.",
+          "For proofs such as 3C(n,3) = nC(n − 1,2), expand both sides with factorials or give a clear counting argument.",
+          "Split into cases and add them; use complements to avoid long case lists."
+        ]
+      }
+    ],
+    "Number Systems": [
+      {
+        "heading": "Number sets",
+        "points": [
+          "**N** natural numbers 1, 2, 3 …; **Z** integers; **Q** rationals (fractions a/b with b ≠ 0); **R** reals.",
+          "**Irrational** numbers such as √2 and π cannot be written as a/b with integers. √4 = 2 and 3.14 = 157/50 are rational.",
+          "To classify a list, convert first: sin 30° = ½ is rational, 2⅔ is rational, −0.5 is rational but not an integer.",
+          "**Prime**: exactly two positive factors (so 1 is not prime). Primes up to 10 are 2, 3, 5, 7."
+        ]
+      },
+      {
+        "heading": "Factors, multiples and primes",
+        "points": [
+          "**Prime factorisation**: divide repeatedly, e.g. 140 = 2² × 5 × 7 and 8640 = 2⁶ × 3³ × 5.",
+          "**HCF** is the largest common factor; **LCM** the smallest common multiple. Use the LCM for \"when do they coincide\" problems, e.g. 40 and 50 minutes give 200.",
+          "Factors of 12 come in pairs: (1, 12), (2, 6), (3, 4). Ordered pairs with xy = 12 list both orders.",
+          "**Number of divisors**: for p^a × q^b it is (a + 1)(b + 1). So 3⁷ has 8 and 2¹⁰ × 3¹² has 11 × 13 = 143."
+        ]
+      },
+      {
+        "heading": "Surds",
+        "points": [
+          "√(ab) = √a × √b. Simplify by taking out square factors, e.g. √32 = 4√2.",
+          "**Surd** equations: collect like surds, e.g. 6x = 12√2 gives x = 2√2.",
+          "Difference of squares removes cross terms: (√x − 2/√x)(√x + 2/√x) = x − 4/x.",
+          "**Construct √3**: make an equilateral triangle of side 2, then the altitude is √(2² − 1²) = √3.",
+          "To show √3 is irrational, assume √3 = a/b in lowest terms and reach a contradiction."
+        ]
+      },
+      {
+        "heading": "Scientific notation",
+        "points": [
+          "**Scientific notation**: a × 10ⁿ with 1 ≤ a < 10, e.g. 58,000 = 5.8 × 10⁴ and 0.0085 = 8.5 × 10⁻³.",
+          "When multiplying or dividing, multiply or divide the numbers and add or subtract the powers of ten.",
+          "Convert units first: one light year uses seconds, so 365 × 24 × 60² seconds times the speed.",
+          "Billion means 10⁹: 165 billion = 1.65 × 10¹¹."
+        ]
+      },
+      {
+        "heading": "Venn diagrams and probability",
+        "points": [
+          "**Union** ∪ means either; **intersection** ∩ means both; A′ is the complement.",
+          "|A ∪ B| = |A| + |B| − |A ∩ B|: subtract the overlap, which is counted twice.",
+          "Fill a Venn diagram from the intersection outwards, then find \"neither\" as total minus the union.",
+          "**Independent** if P(A ∩ B) = P(A) × P(B); check by multiplying the separate probabilities."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show prime factor division or the Venn totals rather than just the answer.",
+          "Leave exact answers as surds or fractions unless told to round.",
+          "For \"to the nearest\" or significant-figure rounding, use the unrounded calculator value first.",
+          "Place numbers on a number line by converting to decimals, using √2 ≈ 1.414 and π ≈ 3.142."
+        ]
+      }
+    ],
+    "Co-ordinate Geometry of the Circle": [
+      {
+        "heading": "Equations of a circle",
+        "points": [
+          "**Centre (h, k), radius r**: (x − h)² + (y − k)² = r². Read the centre with the signs flipped: (x + 2)² + (y − 5)² gives centre (−2, 5).",
+          "**Centre origin**: x² + y² = r².",
+          "**General form**: x² + y² + 2gx + 2fy + c = 0 has centre (−g, −f) and radius √(g² + f² − c).",
+          "Or complete the square on x and y, then the right side is r². For example x² + y² + 4x − 10y − 52 = 0 gives (x + 2)² + (y − 5)² = 81, radius 9."
+        ]
+      },
+      {
+        "heading": "Finding a circle",
+        "points": [
+          "**Centre and a point on it**: r² = (distance from the centre to the point)², e.g. centre (−3, 2) through (1, 3) gives r² = 17.",
+          "**Through two points with centre on a line**: the centre (h, k) is equidistant from both points; solve this with the line equation.",
+          "**Tangent to both axes**: the distance from the centre to each axis equals r, so the centre is (±r, ±r). Use a given point (such as (1, −8), centre (r, −r)) to solve for r; there are often two circles.",
+          "**Point on the circle**: substitute and check it equals r². Inside if the squared distance is less than r², outside if greater."
+        ]
+      },
+      {
+        "heading": "Tangents",
+        "points": [
+          "A **tangent** is perpendicular to the radius at the point of contact: tangent slope = negative reciprocal of radius slope.",
+          "At (x₁, y₁) on x² + y² = r², the tangent is xx₁ + yy₁ = r². Derive it from x₁(x − x₁) + y₁(y − y₁) = 0.",
+          "**Tangent condition**: the perpendicular distance from the centre to the line equals the radius. Distance = |ax₁ + by₁ + c| / √(a² + b²).",
+          "This usually gives two values, e.g. 3x + 4y + k = 0 against radius 3 gives |32 + k|/5 = 3, so k = −17 or −47."
+        ]
+      },
+      {
+        "heading": "Lines and two circles",
+        "points": [
+          "To intersect a line and circle, substitute the line into the circle; the quadratic's roots give the x-values, then find y from the line.",
+          "Two circles touch **externally** if the distance between centres = r₁ + r₂; **internally** if it equals r₁ − r₂.",
+          "At the point of contact, the two centres and the contact point lie on one line.",
+          "Shortest distance from an outside point to a circle = distance to the centre − radius."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the completed-square step, since marks are given for the centre and radius.",
+          "Square roots: give radius as a surd or √ form, e.g. 3√5, unless told to round.",
+          "For tangent-line problems, use the slope method or the distance formula, and state the perpendicularity or distance fact you use.",
+          "Check any final equation by substituting the given point into it."
+        ]
+      }
+    ],
+    "Vectors": [
+      {
+        "heading": "Basics",
+        "points": [
+          "A **vector** (a, b) = ai + bj. Its magnitude is |v| = √(a² + b²), e.g. |5i − 12j| = 13.",
+          "**Unit vector**: divide by the magnitude, e.g. (12i − 35j)/37.",
+          "**Displacement** from A to B: AB = b − a (end minus start). Add vectors and multiply by scalars component by component.",
+          "In a parallelogram OABC, b = a + c. The midpoint of CB is c + ½a."
+        ]
+      },
+      {
+        "heading": "Dot product",
+        "points": [
+          "**Dot product**: u · v = u₁v₁ + u₂v₂ = |u||v| cos θ.",
+          "**Angle**: cos θ = u · v / (|u||v|). A negative dot product means an obtuse angle, e.g. cos θ = −1/√2 gives 135°.",
+          "**Perpendicular** vectors have u · v = 0. Use this to prove a right angle, or to solve for an unknown such as t or k.",
+          "The **perpendicular** of (x, y) after a positive quarter-turn is (−y, x), so (5, −12) becomes (12, 5)."
+        ]
+      },
+      {
+        "heading": "Position vectors and ratios",
+        "points": [
+          "If AD = 3DC, then d = (a + 3c)/4: D is three quarters of the way from A to C.",
+          "**Midpoint** of AB: ½(a + b). Equally spaced points: find one step (q − m)/3, then add steps to m.",
+          "Write OP = a + k(c − a) = (1 − k)a + kc for a point on AC.",
+          "If two vectors a and c are not parallel, equate coefficients of a and of c separately to solve for k and l."
+        ]
+      },
+      {
+        "heading": "Proofs",
+        "points": [
+          "To prove a **parallelogram**, show opposite sides are equal as vectors, e.g. BQ = q − b = c − a = AC.",
+          "To prove **collinear**, show one vector is a multiple of another, e.g. OR = 2c = 2·OC.",
+          "To prove a perpendicular, expand the dot product and show it is 0, using equal radii where needed.",
+          "Sides and a median: use dot squares such as |AD ± ½BC|² and add so the mixed terms cancel."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw a diagram and label the position vectors.",
+          "Show each component subtraction, and say \"end minus start\".",
+          "Show the dot product working, then the lengths, then cos θ, then the angle.",
+          "Give lengths as surds unless told to round, e.g. √388 ≈ 19.7."
+        ]
+      }
+    ],
+    "Matrices": [
+      {
+        "heading": "Operations",
+        "points": [
+          "Add or subtract matrices of the same size entry by entry.",
+          "**Multiplication**: each entry is a row of the first matrix dotted with a column of the second. Check the sizes match.",
+          "Matrix multiplication is not commutative: AB ≠ BA in general, but A + B = B + A.",
+          "XY = 0 does not mean X = 0 or Y = 0. Two non-zero matrices can multiply to zero.",
+          "The **identity** I satisfies AI = IA = A."
+        ]
+      },
+      {
+        "heading": "Determinant and inverse",
+        "points": [
+          "For A = [[a, b], [c, d]], **determinant** det A = ad − bc.",
+          "A⁻¹ = (1/det A) × [[d, −b], [−c, a]]. No inverse exists if det A = 0.",
+          "To solve AB = C, multiply on the left by A⁻¹: B = A⁻¹C. Order matters.",
+          "For two linear equations, write AX = B and then X = A⁻¹B."
+        ]
+      },
+      {
+        "heading": "Powers and diagonal form",
+        "points": [
+          "If A³ = −I, reduce powers by cycles, e.g. A¹⁷ = (A³)⁵A² = −A².",
+          "(A⁻¹BA)ⁿ = A⁻¹BⁿA, because each interior AA⁻¹ becomes I.",
+          "If A⁻¹PA = D is diagonal, then Pⁿ = A Dⁿ A⁻¹, and Dⁿ just raises each diagonal entry to the power n.",
+          "A matrix with A² = 2A gives A² − 2A = 0."
+        ]
+      },
+      {
+        "heading": "Transformations",
+        "points": [
+          "A matrix maps a point (x, y) to a new point; the images of (1, 0) and (0, 1) are the columns of the matrix.",
+          "A map such as (x, y) ↦ (2x + 2, 2y − 4) is an enlargement followed by a translation.",
+          "A line and its image under such a map are parallel when the image displacement is a multiple of the original."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the row-by-column working for each entry.",
+          "Match unknowns by equating corresponding entries of two equal matrices.",
+          "Check an inverse by confirming AA⁻¹ = I.",
+          "For a quadratic in k from a matrix product, set it equal to the given value and factorise."
+        ]
+      }
+    ],
+    "Group Theory": [
+      {
+        "heading": "Group axioms",
+        "points": [
+          "A **group** is a set with an operation that is closed, associative, has an identity, and gives every element an inverse.",
+          "**Abelian** group: also commutative. Show non-commutativity with a single counterexample, e.g. xy(A) = B but yx(A) = D.",
+          "To show something is not a group, give the failing axiom: naturals under subtraction fail closure (2 − 3 = −1); reals under multiplication fail because 0 has no inverse.",
+          "To test a rule such as x ⊕ y = x + y − 4: check closure and associativity, solve x ⊕ e = x for e (e = 4), then x ⊕ y = e for the inverse (8 − x)."
+        ]
+      },
+      {
+        "heading": "Cayley tables",
+        "points": [
+          "The **identity** is the element whose row and column repeat the headings.",
+          "Every element appears exactly once in each row and column.",
+          "The **inverse** of an element is where the identity appears in its row.",
+          "The group is abelian if the table is symmetric across the main diagonal.",
+          "To fill a table, find the identity first (it is the only element equal to its own square in a cyclic group of order four), then use powers of a generator."
+        ]
+      },
+      {
+        "heading": "Order, cyclic groups and subgroups",
+        "points": [
+          "**Order of a group** = number of elements. **Order of an element** a = smallest n with aⁿ = e.",
+          "A **cyclic** group has a generator whose powers give every element; Z₈ addition modulo 8 and the rotations of a regular hexagon (generated by 60° or 300°) are cyclic.",
+          "A nonempty subset is a **subgroup** if it is closed under the operation and under inverses.",
+          "**Lagrange's theorem**: the order of a subgroup divides the order of the group. So an element's order divides the group order, and a group of prime order is cyclic.",
+          "A cyclic group of order 10 has exactly one subgroup for each divisor: orders 1, 2, 5, 10."
+        ]
+      },
+      {
+        "heading": "Symmetry groups and isomorphism",
+        "points": [
+          "Rotations of a regular hexagon: 0°, 60°, 120°, 180°, 240°, 300°. Proper non-trivial subgroups are {0°, 180°} and {0°, 120°, 240°}.",
+          "A non-square rectangle has four symmetries: identity, half-turn and two reflections. Each is its own inverse and the group is abelian.",
+          "The **centre** Z(G) is the set of elements that commute with all others. For an abelian group, Z(G) = G.",
+          "**Isomorphism**: a bijection preserving the operation. Map generators to generators of the same order, e.g. g^k ↦ k for infinite cyclic groups."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "When asked to prove a set is a group, address every axiom in turn.",
+          "Compose permutations in a consistent order and say which, such as right to left.",
+          "Use the table to read off orders, inverses and generators.",
+          "Quote Lagrange's theorem by name when restricting possible subgroup orders."
+        ]
+      }
+    ]
+  }
+}

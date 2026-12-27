@@ -1,0 +1,966 @@
+{
+  "subject": "Computer Science",
+  "sections": {
+    "Algorithms": [
+      {
+        "heading": "Searching",
+        "points": [
+          "**Linear search**: check items one by one from the start until a match or the end. Works on unsorted data; worst case checks all n items.",
+          "**Binary search**: needs sorted data. Compare with the middle item and discard the half that cannot hold the target.",
+          "Trace by writing each item checked: for 7 sorted names, searching Natalia checks Helen, Steve, Natalia.",
+          "Zero-based indexing: the fourth item is at index 3."
+        ]
+      },
+      {
+        "heading": "Sorting methods",
+        "points": [
+          "**Bubble sort**: swap adjacent items that are out of order; each pass moves the largest remaining item to the end.",
+          "**Selection sort**: find the smallest remaining item and swap it into the next position.",
+          "**Insertion sort**: take the next item and shift larger sorted items right to insert it.",
+          "**Quicksort**: pick a **pivot**, split into smaller and larger groups, then sort each group recursively."
+        ]
+      },
+      {
+        "heading": "Tracing",
+        "points": [
+          "Write a trace table with one row per step and every variable as a column.",
+          "Bubble sort: after pass k the last k items are in place. A pass with no swaps means the list is sorted.",
+          "GCD by subtraction: repeat while a ≠ b, subtract the smaller from the larger; stop when equal. GCD by remainder: gcd(a, b) = gcd(b, a % b), base case b = 0."
+        ]
+      },
+      {
+        "heading": "Complexity",
+        "points": [
+          "**O(1)** constant time; **O(log n)** halving (binary search); **O(n)** linear search; **O(n log n)** quicksort best case; **O(n²)** simple sorts and quicksort worst case.",
+          "Best and worst case differ: linear search is O(1) if the target is first, O(n) if absent.",
+          "Sorting costs time up front but makes later binary searches much faster."
+        ]
+      },
+      {
+        "heading": "Recursion",
+        "points": [
+          "A recursive function calls itself on a smaller problem.",
+          "Needs a **base case** that stops (b = 0, empty range) and a **recursive case** that reduces the problem.",
+          "Benefit: code mirrors the definition. Cost: each pending call uses stack memory."
+        ]
+      },
+      {
+        "heading": "Heuristics and graphs",
+        "points": [
+          "**Heuristic**: a rule of thumb that gives a good, not guaranteed best, answer quickly, e.g. always go to the nearest unvisited hub.",
+          "Used when checking every option is too slow (tours grow factorially).",
+          "**Euler walk**: crosses every edge once; a connected graph needs zero or exactly two odd-degree vertices."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show every step of a trace; marks are for each pass or row.",
+          "State the stopping condition of loops and use a while loop when the number of repeats is unknown.",
+          "Use a check digit (e.g. ISBN weights 10 down to 1, sum divisible by 11) to detect typing errors.",
+          "Say why: binary search needs ordered data; a general algorithm works for every valid input."
+        ]
+      }
+    ],
+    "Logic Gates": [
+      {
+        "heading": "Basic gates",
+        "points": [
+          "**AND**: output 1 only if both inputs are 1.",
+          "**OR**: output 1 if at least one input is 1.",
+          "**NOT**: reverses the input. A small circle (bubble) on a gate output means NOT.",
+          "**XOR**: output 1 when the inputs differ."
+        ]
+      },
+      {
+        "heading": "Truth tables",
+        "points": [
+          "AND for 00, 01, 10, 11 gives 0, 0, 0, 1; OR gives 0, 1, 1, 1.",
+          "List inputs in binary order so every combination appears once.",
+          "For three inputs there are 2³ = 8 rows."
+        ]
+      },
+      {
+        "heading": "Combining gates",
+        "points": [
+          "Build from the expression inside brackets outwards: A AND (B OR C) means OR first, then AND with A.",
+          "(A AND B) OR C: AND the first two, then OR with C.",
+          "Evaluate each gate separately and write the intermediate output."
+        ]
+      },
+      {
+        "heading": "Boolean expressions",
+        "points": [
+          "Conditions in code such as x > 0 and y > 0 use AND; both must be true.",
+          "Leap year: divisible by 400, or divisible by 4 but not by 100.",
+          "**De Morgan**: not (P and Q) equals (not P) or (not Q)."
+        ]
+      },
+      {
+        "heading": "Half-adder",
+        "points": [
+          "Adds two bits: sum S = A XOR B, carry C = A AND B.",
+          "1 + 1 = binary 10: sum 0, carry 1."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw gates clearly with labelled inputs and outputs, and connect each input only where needed.",
+          "Check comparison operators: == equal, != not equal, <= at most.",
+          "Show a row-by-row table when asked for outputs."
+        ]
+      }
+    ],
+    "Computational Thinking": [
+      {
+        "heading": "Core skills",
+        "points": [
+          "**Decomposition**: break a problem into smaller parts that are easier to solve.",
+          "**Abstraction**: keep relevant details and ignore the rest, e.g. a route as vertices and weighted edges.",
+          "**Pattern recognition**: spot repeated structure, such as losing positions every three matches.",
+          "**Algorithm design**: write clear steps to solve every case."
+        ]
+      },
+      {
+        "heading": "Abstraction",
+        "points": [
+          "Abstraction makes a model easier to compute and to understand; irrelevant details such as car colour are left out.",
+          "Limitation: lost detail, e.g. real distances, can make predictions less accurate.",
+          "Diagrams like system block diagrams show functions and connections, not internal parts."
+        ]
+      },
+      {
+        "heading": "Problem solving",
+        "points": [
+          "Plan systematically: for 8 coins and a balance, weigh 3 against 3 then compare; two weighings suffice.",
+          "Games: work backwards from the end to classify winning (W) and losing (L) positions.",
+          "In take-1-or-2 games, positions that are multiples of 3 are losing; reply to keep the total at a multiple."
+        ]
+      },
+      {
+        "heading": "Requirements and stakeholders",
+        "points": [
+          "**Stakeholders** are people affected by a system, such as staff, customers and maintenance technicians.",
+          "State each requirement with a goal and benefit for that user.",
+          "**Functional** requirements say what it does; **non-functional** say how well, e.g. speed."
+        ]
+      },
+      {
+        "heading": "Agent-based modelling",
+        "points": [
+          "Model individuals (agents) with simple rules and watch the overall pattern.",
+          "**Emergent behaviour**: group patterns not directly programmed, e.g. illness clusters within a class."
+        ]
+      },
+      {
+        "heading": "Turing machines",
+        "points": [
+          "A **Turing machine** has a tape, a head and states. The controller uses the current state and symbol to write, move and change state.",
+          "It is a precise model of what can be computed, independent of hardware.",
+          "Trace by writing tape, head position and state after each step."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the skill and tie it to the scenario, e.g. decomposition into half-hour charging slots.",
+          "Give reasons, not just answers: one weighing has three outcomes, so one is not enough for eight coins.",
+          "For logic puzzles show the elimination steps."
+        ]
+      }
+    ],
+    "Computer Systems": [
+      {
+        "heading": "The CPU",
+        "points": [
+          "**ALU**: arithmetic and logical operations. **Control unit**: fetches, decodes and coordinates instructions.",
+          "**Fetch–decode–execute** is the processor cycle.",
+          "**Program counter**: address of the next instruction. **Accumulator**: holds a working result.",
+          "Speed depends on **clock rate** (cycles per second), number of cores and **cache** size."
+        ]
+      },
+      {
+        "heading": "Memory",
+        "points": [
+          "**RAM**: working memory, volatile (loses data without power), read and write.",
+          "**ROM**: keeps data without power, such as startup firmware.",
+          "**Cache**: small, very fast memory near the CPU for frequently used data.",
+          "**Registers** are inside the CPU and faster than RAM.",
+          "**Virtual memory**: the OS moves inactive pages to disk when RAM is full; slower."
+        ]
+      },
+      {
+        "heading": "Storage",
+        "points": [
+          "**Primary** storage (RAM) is fast and expensive per GB; **secondary** (disk) is cheaper and larger.",
+          "**SSD**: no moving parts, faster, silent and robust to knocks. **HDD**: spinning platters, cheaper per GB, can be noisy.",
+          "1 TB = 1000 GB (decimal). GB is gigabyte, TB is terabyte."
+        ]
+      },
+      {
+        "heading": "Operating system",
+        "points": [
+          "**System software** that manages hardware and provides services to applications.",
+          "Functions: process scheduling, memory management, file management, I/O management through drivers.",
+          "Resource management shares CPU time and RAM; file management organises saved files."
+        ]
+      },
+      {
+        "heading": "Hardware and layers",
+        "points": [
+          "**Input** devices send data in (keyboard, microphone); **output** devices present results (monitor, speaker).",
+          "The **motherboard** connects components; the fan removes heat.",
+          "Layers: hardware, operating system, applications.",
+          "A **transistor** is a tiny switch; an **integrated circuit** puts many on one chip. Shrinking is limited by physics."
+        ]
+      },
+      {
+        "heading": "Information systems",
+        "points": [
+          "An **information system** collects, processes and outputs data: hardware, software, data, people and procedures.",
+          "Examples: online booking systems that avoid double bookings."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a function and an example: control unit sends operands to the ALU, which adds them.",
+          "Compare in two ways: speed and cost, volatile and non-volatile.",
+          "Choose recursive or iterative code by memory use: each recursive call needs a stack frame."
+        ]
+      }
+    ],
+    "Computers & Society": [
+      {
+        "heading": "Benefits",
+        "points": [
+          "Automation saves time and cost: thermostats, checkout scanners and electronic voting counts.",
+          "AI can flag unusual scans for review and adjust traffic signals.",
+          "Remote working and online services widen access and reduce travel.",
+          "Video calls keep people connected."
+        ]
+      },
+      {
+        "heading": "Risks and limits",
+        "points": [
+          "Privacy: tracking, facial recognition and location data can reveal habits without consent.",
+          "Jobs can be displaced by automation.",
+          "Systems fail: damaged barcodes need manual entry, and outages block online services.",
+          "Hacking and data leaks expose personal data."
+        ]
+      },
+      {
+        "heading": "Fairness and bias",
+        "points": [
+          "Algorithms can reproduce bias in their training data, e.g. poorer accuracy for under-represented groups.",
+          "Rules can treat people unfairly, such as discount conditions that exclude single parents.",
+          "Consistent rules reduce arbitrary variation but do not guarantee fair data."
+        ]
+      },
+      {
+        "heading": "Social media and data",
+        "points": [
+          "If an app is free, users may be the product: advertisers pay for attention using activity data.",
+          "Personalised feeds can create an **echo chamber** with fewer opposing views.",
+          "Protect privacy by refusing unnecessary permissions."
+        ]
+      },
+      {
+        "heading": "Digital divide",
+        "points": [
+          "**Digital divide**: unequal access to devices, connectivity or digital skills.",
+          "Digital government can exclude people without skills or broadband."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For discuss or evaluate questions give a benefit and a risk, each with a reason.",
+          "Name stakeholders and say how each is affected, e.g. residents and traffic managers.",
+          "Use specific examples rather than general statements."
+        ]
+      }
+    ],
+    "Data Representation": [
+      {
+        "heading": "Binary",
+        "points": [
+          "Computers use **binary** because circuits reliably tell two states (low and high voltage) apart.",
+          "n bits give 2ⁿ patterns: 4 bits give 16; 8 choices need 3 bits.",
+          "1 byte = 8 bits; a **nibble** is 4 bits."
+        ]
+      },
+      {
+        "heading": "Data types",
+        "points": [
+          "**Integer**: whole numbers (count, age). **Float**: decimals (price 19.99, temperature).",
+          "**String**: text, including phone numbers to keep leading zeros. **Boolean**: True or False.",
+          "**List**: collection of values, e.g. daily steps.",
+          "**Discrete** data is counted (steps); **continuous** is measured (distance)."
+        ]
+      },
+      {
+        "heading": "Character encoding",
+        "points": [
+          "**ASCII** uses 7 bits for 128 codes: basic letters, digits, punctuation and control codes.",
+          "**Unicode** supports many scripts and emoji; **UTF-8** uses 1–4 bytes and keeps ASCII values.",
+          "An agreed encoding means sender and receiver read code 75 as K.",
+          "ASCII cannot represent many languages or emoji."
+        ]
+      },
+      {
+        "heading": "Units",
+        "points": [
+          "Order by size: bit, byte, kilobyte, megabyte, gigabyte, terabyte.",
+          "Hex digits group 4 bits; 1F44D in binary is 0001 1111 0100 0100 1101."
+        ]
+      },
+      {
+        "heading": "Data modelling",
+        "points": [
+          "Choose a type for each field and justify it: name string, year integer, consent Boolean.",
+          "A flag with two states is Boolean."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "State the reason: ASCII has only 128 codes, so it cannot hold emoji.",
+          "Show working: 2⁸ − 2⁷ = 128 extra codes with an eighth bit.",
+          "Match type to value: quotes mean string, True means Boolean, square brackets mean list."
+        ]
+      }
+    ],
+    "Embedded Systems": [
+      {
+        "heading": "What they are",
+        "points": [
+          "An **embedded system** is a computer built into a device to do a specific job, such as a washing machine or microwave controller.",
+          "Compared with general-purpose computers: dedicated task, little user input, lower power, smaller and cheaper.",
+          "Smart homes use thermostats and controllers; phones contain subsystems such as camera and GPS."
+        ]
+      },
+      {
+        "heading": "Inputs and outputs",
+        "points": [
+          "**Sensors** (inputs) report conditions; **actuators** (outputs) act on commands: fan, buzzer, motorised shade, LED.",
+          "**Digital** inputs have two states (door switch, push button). **Analogue** inputs vary continuously (temperature, light, sound).",
+          "A thermistor in a voltage divider gives a varying voltage."
+        ]
+      },
+      {
+        "heading": "Control logic",
+        "points": [
+          "Use selection rules such as: fan ON if temperature > 30 and door not open, otherwise OFF.",
+          "Avoid two assignments that both run: use if/else so every cycle has a defined state.",
+          "Trace each input row through the rules in order."
+        ]
+      },
+      {
+        "heading": "Real-time operation",
+        "points": [
+          "A response must arrive within a set deadline, e.g. a warning within 100 ms; a late answer can be a failure.",
+          "Embedded systems may run continuously, so low power use matters."
+        ]
+      },
+      {
+        "heading": "Electronics",
+        "points": [
+          "**Resistor**: limits current (I = V/R). **Capacitor**: stores charge. **Transistor**: electronic switch.",
+          "Logging readings, e.g. hourly, helps check whether a cooler works."
+        ]
+      },
+      {
+        "heading": "Testing",
+        "points": [
+          "**Unit test** one rule at its boundaries (30 and 31 degrees).",
+          "**Integration test** checks that connected parts work together, e.g. a simulated hot reading switches on the fan."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give two examples of each input type and say why.",
+          "Say what the pair of components does, not only its name.",
+          "Relate answers to the scenario, e.g. greenhouse outputs such as an alarm or a shade."
+        ]
+      }
+    ],
+    "Communication Protocols, World Wide Web & the Internet": [
+      {
+        "heading": "Internet and web",
+        "points": [
+          "The **Internet** is the global network of networks that carries data.",
+          "The **World Wide Web** is a service of linked pages with URLs served to browsers over the Internet.",
+          "Email also uses the Internet but is not web pages."
+        ]
+      },
+      {
+        "heading": "Protocols",
+        "points": [
+          "A **protocol** is an agreed set of rules for communication.",
+          "**HTTP**: how a client requests a web resource and how the server responds.",
+          "**HTTPS** runs HTTP inside TLS: authenticates the server and protects confidentiality and integrity.",
+          "**TCP** gives reliable delivery with sequence numbers, acknowledgements and retransmission. **IP** addresses and routes packets.",
+          "**VoIP** carries voice calls over IP."
+        ]
+      },
+      {
+        "heading": "Client–server",
+        "points": [
+          "The **client** sends a request; the **server** processes it and returns a response.",
+          "Example: a teacher's computer requests a record; the server checks permission and returns it.",
+          "The client initiates contact."
+        ]
+      },
+      {
+        "heading": "Cloud computing",
+        "points": [
+          "Benefits: expand storage without buying servers, access shared files from any device.",
+          "Drawbacks: needs a network connection, rental costs repeat, shared permissions can expose data.",
+          "Sharing hardware reduces idle capacity but rising demand raises electricity use."
+        ]
+      },
+      {
+        "heading": "Security",
+        "points": [
+          "**Ransomware**: malware that blocks access, usually by encrypting files, until payment is made.",
+          "Protect with updated anti-malware, multifactor authentication, strong individual accounts and role-based permissions.",
+          "**Authentication** identifies a user; **authorisation** limits what they can see."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Distinguish related terms: Internet versus Web, HTTP versus HTTPS.",
+          "Describe request then response in order, naming client and server.",
+          "Use specific examples: a browser requests a timetable and a server returns the page."
+        ]
+      }
+    ],
+    "Number Systems": [
+      {
+        "heading": "Bases",
+        "points": [
+          "**Binary** is base 2, **decimal** base 10 and **hexadecimal** base 16 (digits 0–9 and A–F, where A = 10 and F = 15).",
+          "The base is the number of possible digit values including zero."
+        ]
+      },
+      {
+        "heading": "Binary to decimal",
+        "points": [
+          "Place values double: 128, 64, 32, 16, 8, 4, 2, 1.",
+          "Add the values where there is a 1: 1110₂ = 8 + 4 + 2 = 14.",
+          "The largest nibble is 1111₂ = 15."
+        ]
+      },
+      {
+        "heading": "Decimal to binary",
+        "points": [
+          "Subtract the largest powers of two: 121 = 64 + 32 + 16 + 8 + 1, which is 01111001.",
+          "Keep leading zeros to fill the required bits, e.g. exactly eight bits."
+        ]
+      },
+      {
+        "heading": "Hexadecimal",
+        "points": [
+          "One hex digit equals four bits, so a byte is two hex digits.",
+          "Hex to decimal: C9 = 12 × 16 + 9 = 201.",
+          "Binary to hex by groups of four: 0100 1011 = 4B.",
+          "FFFF is the largest 16-bit value."
+        ]
+      },
+      {
+        "heading": "Uses",
+        "points": [
+          "Hex is compact and easier to read and copy than long bit strings.",
+          "Web colours such as #0A33F0 are red, green and blue pairs: (10, 51, 240)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show place values and working.",
+          "Pad groups to four bits before joining: 3F is 0011 1111.",
+          "Check your answer by converting back."
+        ]
+      }
+    ],
+    "Python": [
+      {
+        "heading": "Basics",
+        "points": [
+          "**Variable**: a named place to store a value that can change. Assignment: x = 5.",
+          "Types: int, float, str, bool, list. input() returns text, so convert with int() or float().",
+          "Operators: + − * / (float result), // floor division, % remainder, pow(x, y) or the double-star operator for powers. Comparison: ==, !=, <, <=.",
+          "Comments with # explain code and can disable lines during testing."
+        ]
+      },
+      {
+        "heading": "Output",
+        "points": [
+          "print(\"Label:\", value) separates items with a space; print() on its own gives a blank line.",
+          "f-strings insert values: f\"{i} x {n} = {i*n}\". Format decimals with :.2f.",
+          "String repetition: \"*\" * 5 gives five stars."
+        ]
+      },
+      {
+        "heading": "Selection",
+        "points": [
+          "if / elif / else: only the first true branch runs, so order tests from most specific to least.",
+          "Test both-conditions cases (divisible by 3 and 5) before the single ones.",
+          "Handle edge cases: a negative number can be rejected with if number < 0, else do the table."
+        ]
+      },
+      {
+        "heading": "Loops",
+        "points": [
+          "for i in range(13) gives 0 to 12; the stop value is excluded.",
+          "while repeats while a condition is true; make sure it can become false.",
+          "Use counters: count += 1 each time. Accumulate totals with total += value.",
+          "Use a validation loop to reject bad input."
+        ]
+      },
+      {
+        "heading": "Lists and strings",
+        "points": [
+          "Index from 0; slicing text[1:3] gives indices 1 and 2.",
+          "min(), max(), len(), sum(), sorted(); append() adds to the end.",
+          "Counting frequencies: frequencies[face - 1] += 1.",
+          "Swap values with x, y = y, x."
+        ]
+      },
+      {
+        "heading": "Functions",
+        "points": [
+          "def name(parameters): return value. return ends the function and passes a result back.",
+          "Variables inside a function are local and do not change the caller's variables unless returned.",
+          "random.randint(1, 100) includes both ends; random.choice(list) picks one item."
+        ]
+      },
+      {
+        "heading": "Tracing and debugging",
+        "points": [
+          "Trace with a table: update variables in order for every line.",
+          "Syntax errors break the grammar: a missing colon, a lowercase for, a missing bracket.",
+          "Logic errors run but give wrong results, such as the wrong order of if/elif.",
+          "Typical data checks: integer conversion before numeric comparison."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Read what the output must look like and match labels exactly.",
+          "Use brackets and indentation carefully; indentation marks the loop or branch body.",
+          "Convert input before arithmetic and comparison.",
+          "Name the purpose of each variable and the loop variable range, as in the ISBN weights."
+        ]
+      }
+    ],
+    "Software Design & Development": [
+      {
+        "heading": "Lifecycle",
+        "points": [
+          "Stages: investigate, plan, design, create, test, evaluate, document.",
+          "Planning stages lets analysis correct misunderstood requirements before coding and helps managers assign resources and track deadlines.",
+          "**Waterfall**: sequential phases. **Agile/iterative**: short cycles with working releases and user feedback."
+        ]
+      },
+      {
+        "heading": "Roles",
+        "points": [
+          "**Project manager**: schedules milestones, assigns work, reports progress. **Business analyst**: interviews users and writes requirements.",
+          "**Developer** codes and fixes defects; **tester** checks behaviour; **interface designer** prototypes screens.",
+          "**Stakeholders** are affected by the project; **end users** actually use it."
+        ]
+      },
+      {
+        "heading": "Design",
+        "points": [
+          "**Modular design** divides a system into components with defined responsibilities, so each can be tested or changed separately.",
+          "Example modules: menu browsing, order capture, payment."
+        ]
+      },
+      {
+        "heading": "Testing",
+        "points": [
+          "**Unit test**: one function in isolation. **Functional test**: a feature gives the promised result. **System test**: the whole app together.",
+          "**Regression test**: rerun old tests after changes. **User acceptance test**: real users try realistic tasks. **Beta**: volunteers try before release.",
+          "**Boundary tests** use values either side of each change: 89/90, 110/111, 130/131.",
+          "Non-functional checks measure quality, such as response time."
+        ]
+      },
+      {
+        "heading": "Errors",
+        "points": [
+          "**Syntax error**: breaks language rules. **Logic error**: runs but is wrong, such as an endless loop.",
+          "**Validation** checks input against rules; it does not prove the data is real."
+        ]
+      },
+      {
+        "heading": "Languages",
+        "points": [
+          "Low-level (assembly) is tied to a CPU's instructions; high-level (Python) is machine independent and translated.",
+          "Programming vocabulary: array, operator, conditional, variable."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give two duties for each role named and tailor them to the scenario.",
+          "Justify a process with two reasons: Agile gives early working releases and changes after feedback.",
+          "Design test cases with one passing and one failing input and the expected result."
+        ]
+      }
+    ],
+    "User Experience & User Interface": [
+      {
+        "heading": "User interface",
+        "points": [
+          "A **user interface** lets a person give input and receive output. A **GUI** uses icons, menus and windows.",
+          "**Native app**: push alerts and device controls but needs installation. **Responsive website**: runs in a browser on any screen."
+        ]
+      },
+      {
+        "heading": "Universal design",
+        "points": [
+          "Make things usable by people with diverse abilities.",
+          "Principles: equitable use, **flexibility in use**, **simple and intuitive use**, **perceptible information**, **tolerance for error**, **low physical effort**.",
+          "Examples: captions, voice or touch input, large controls, an undo or review step."
+        ]
+      },
+      {
+        "heading": "Accessibility aids",
+        "points": [
+          "**Screen reader** speaks labels. **Voice control/dictation** replaces typing. **Screen magnification** enlarges items. Braille labels, switch navigation, trackball.",
+          "Websites: captions, high-contrast text, keyboard access with a visible focus, scalable text, image descriptions."
+        ]
+      },
+      {
+        "heading": "Design process",
+        "points": [
+          "**Wireframe**: rough layout with placeholders. **Prototype**: realistic and interactive for user testing.",
+          "User-centred design: consistent navigation, high-contrast text, simple clear steps.",
+          "Field types: string, integer, Boolean; add validation such as required name and range checks."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the principle and apply it to the scenario, with one example each.",
+          "Link each feature to a group: low vision, hearing loss, limited hand movement.",
+          "In sketches, label every element and show its purpose."
+        ]
+      }
+    ],
+    "JavaScript": [
+      {
+        "heading": "Operators",
+        "points": [
+          "Arithmetic: + − * / %, and the double-star operator for power; remainder: 2 % 5 is 2.",
+          "++a increases first and gives the new value (5 becomes 6).",
+          "a/b gives decimals: 5/2 = 2.5."
+        ]
+      },
+      {
+        "heading": "Selection",
+        "points": [
+          "Use **else if** for related tests so a later test cannot overwrite an earlier assignment.",
+          "Order matters: a distinction grade also satisfies the pass threshold, so chain with else.",
+          "Conditions use ==, ===, <, >=, && and ||."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Evaluate each expression separately and write the result.",
+          "Check that thresholds do not overlap or overwrite each other.",
+          "JavaScript syntax mirrors Python ideas but uses braces and semicolons."
+        ]
+      }
+    ],
+    "Data Analysis": [
+      {
+        "heading": "Data quality",
+        "points": [
+          "Faulty data distorts results: **duplicates** inflate counts; **missing values** block grouping; **inconsistent** entries (Y/N versus Yes/No, Dr. Seuss versus Doc Seus) split groups; **invalid** values such as age −18.",
+          "Blank or error readings must not be treated as real zeros."
+        ]
+      },
+      {
+        "heading": "Cleaning",
+        "points": [
+          "Remove duplicates and keep one verified copy, correct or flag missing values by checking the source, standardise codes, and validate ranges.",
+          "Retry bad sensor readings and flag any unresolved gap."
+        ]
+      },
+      {
+        "heading": "Validation",
+        "points": [
+          "**Presence check**: not blank. **Range check**: within allowed values. **Format check**: e.g. one @ and a dot in the domain.",
+          "A dropdown list of 1 to 10 prevents ambiguous scores.",
+          "Validation checks format, not whether the data is real."
+        ]
+      },
+      {
+        "heading": "Analysis",
+        "points": [
+          "Look for patterns by grouping and counting. Small samples do not prove cause.",
+          "Form a **hypothesis** that can be tested with queries and group counts.",
+          "Classify data: counts such as class size are **discrete**; measurements such as weight are **continuous**."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name each problem and say its effect: a duplicate distorts counts.",
+          "Give three different validation checks when asked.",
+          "Keep conclusions to what the data shows."
+        ]
+      }
+    ],
+    "HTML & CSS": [
+      {
+        "heading": "HTML basics",
+        "points": [
+          "HTML describes page structure with tags: <html> root, <head>, <body>.",
+          "<h1> main heading, <p> paragraph, <ul> unordered list with <li> items.",
+          "Links use <a href=\"destination\">text</a>; images use <img src=\"...\">."
+        ]
+      },
+      {
+        "heading": "Attributes",
+        "points": [
+          "Attributes give extra information inside the tag, such as href for a link destination.",
+          "Tags usually come in opening and closing pairs.",
+          "CSS controls appearance (colours, fonts, layout), separate from content."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Read the code carefully and supply the exact tag or attribute name.",
+          "Know which tag holds the visible heading, the list and the link target."
+        ]
+      }
+    ],
+    "Modelling & Simulation": [
+      {
+        "heading": "Models",
+        "points": [
+          "A **model** simplifies a real situation so predictions can be made.",
+          "In prediction models, the **target** is what you predict (test outcome); **predictors** are known inputs (driver age, transmission).",
+          "More predictors, such as supervised practice hours, can improve a model."
+        ]
+      },
+      {
+        "heading": "Simulation",
+        "points": [
+          "Benefits: test options cheaply and safely, rerun many times, predict long-term results quickly.",
+          "Examples: flight simulators, traffic light timing, crash tests, enrolment planning.",
+          "Limitation: biased data or wrong assumptions give misleading forecasts."
+        ]
+      },
+      {
+        "heading": "State modelling",
+        "points": [
+          "Describe a situation as states, such as the river crossing (farmer, wolf, goat, cabbage) as east or west.",
+          "Goal state (W,W,W,W). Avoid states where the wolf eats the goat or the goat eats the cabbage unsupervised."
+        ]
+      },
+      {
+        "heading": "Agent modelling",
+        "points": [
+          "Represent people as agents with different contact patterns, then compare outcomes such as hospital demand under different rules.",
+          "Individual interactions produce population trends that help with capacity planning."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Link a changeable decision to a measurable outcome.",
+          "Compare policies over the same period and repeated runs to judge them fairly.",
+          "Explain both benefit and limitation."
+        ]
+      }
+    ],
+    "Databases": [
+      {
+        "heading": "Terms",
+        "points": [
+          "A **database** is an organised collection of related data. A **record** is one row; a **field** is a column.",
+          "A **primary key** uniquely identifies each record, e.g. book_id. Names or breeds are not unique, so they are poor keys.",
+          "A **foreign key** links to another table's primary key, e.g. LOANS.member_id."
+        ]
+      },
+      {
+        "heading": "Relational design",
+        "points": [
+          "Split data into related tables (MEMBERS, BOOKS, LOANS) and link by IDs.",
+          "**Redundancy**: repeated storage of the same fact, such as a member's name in every loan. It wastes space and risks conflicting updates.",
+          "Avoid a separate on_loan flag if LOANS already records current loans."
+        ]
+      },
+      {
+        "heading": "Uses",
+        "points": [
+          "Look up a barcode to find a deposit; record when a voucher is redeemed to stop repeat payment.",
+          "Match records using IDs and dates, e.g. seven days before 22 May is 15 May."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Justify a key: unique for every record throughout the table's life.",
+          "Show foreign key as Owner(owner_id, name, address) and store owner_id in Dog.",
+          "Define a term and give an example from the table."
+        ]
+      }
+    ],
+    "Digital & Analogue Input": [
+      {
+        "heading": "Signals",
+        "points": [
+          "**Digital**: discrete high and low states (a switch is open or closed).",
+          "**Analogue**: varies continuously with intermediate levels (temperature, sound, light).",
+          "Sensors measuring physical quantities usually give analogue signals."
+        ]
+      },
+      {
+        "heading": "Tracing",
+        "points": [
+          "Follow a flowchart loop step by step: a countdown from 10 stepping by one to 5 outputs 10, 9, 8, 7, 6, 5.",
+          "Check whether the end value is included."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Contrast in one line: analogue varies continuously; digital has discrete states.",
+          "Give an example of each input."
+        ]
+      }
+    ],
+    "History of Computing": [
+      {
+        "heading": "Key developments",
+        "points": [
+          "**ENIAC**: early electronic computer. **Transistor**: smaller, lower-power, reliable switch replacing vacuum tubes. **Microprocessor**: CPU on one chip.",
+          "**Personal computers** brought computing to homes. The **World Wide Web** let browsers follow links between documents on different servers.",
+          "**USB** gave a common connector for devices and bus power."
+        ]
+      },
+      {
+        "heading": "People",
+        "points": [
+          "**Margaret Hamilton** led the MIT team writing onboard flight software for the Apollo programme.",
+          "Her software helped the spacecraft navigate and prioritise critical tasks."
+        ]
+      },
+      {
+        "heading": "Impact",
+        "points": [
+          "The Internet and smartphones deliver information such as weather alerts immediately to location-aware devices.",
+          "The Web made remote education and shopping widely accessible.",
+          "Standard connectors simplify compatibility."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the development, then explain its significance with two reasons.",
+          "Describe what changed for users, not just the date."
+        ]
+      }
+    ],
+    "Pseudocode & Flowcharts": [
+      {
+        "heading": "Flowchart symbols",
+        "points": [
+          "Oval: start/stop. Rectangle: process. Diamond: decision with True/False branches. Parallelogram: input/output.",
+          "Arrows show the order. Flowcharts are easy to follow when small but tangle as branches grow."
+        ]
+      },
+      {
+        "heading": "Pseudocode",
+        "points": [
+          "Write clear plain-language steps: READ x; SET mean TO (x + y + z) / 3; DISPLAY mean.",
+          "Use IF / ELSE for decisions and loops for repetition.",
+          "Sum before dividing by the number of inputs."
+        ]
+      },
+      {
+        "heading": "Swapping values",
+        "points": [
+          "Use a temporary variable: t = a; a = b; b = t.",
+          "Without t, the first overwrite loses the original value."
+        ]
+      },
+      {
+        "heading": "Decision trees in flowcharts",
+        "points": [
+          "Pricing example: base price, then a discount branch; under 16 pays €16 from €20, qualifying students pay €18.",
+          "Check bands carefully: 25% is below 30, so the top price applies."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Trace with sample inputs and write each output.",
+          "Label decisions with the exact condition: Guess < Number?",
+          "All paths should lead to the end."
+        ]
+      }
+    ],
+    "Machine Learning & Artificial Intelligence": [
+      {
+        "heading": "Definitions",
+        "points": [
+          "**AI**: computer systems doing tasks associated with human intelligence, such as reasoning, recognition, decisions.",
+          "**Machine learning (ML)**: part of AI that learns patterns from examples.",
+          "**Narrow AI** specialises in one task; **AGI** would learn across many tasks like a person.",
+          "**Generative AI** learns from training data and produces new text or images."
+        ]
+      },
+      {
+        "heading": "Training",
+        "points": [
+          "Show examples, compare predictions with expected results and adjust parameters to reduce error.",
+          "Learning systems: spam filters, recommendations, face grouping. Fixed rules (sorting, square root, timers) are not ML."
+        ]
+      },
+      {
+        "heading": "Computer vision",
+        "points": [
+          "Object recognition finds and labels objects; the percentage is the model's **confidence**, not the size of the object.",
+          "Uses: cars detecting pedestrians, counting endangered animals."
+        ]
+      },
+      {
+        "heading": "Limits and bias",
+        "points": [
+          "AI can be wrong: outdated training data or invented details. It can fail for groups poorly represented in training.",
+          "Reduce bias with varied labelled images and test error rates on separate groups.",
+          "Poorly tested chatbots can give confident, inappropriate advice to children."
+        ]
+      },
+      {
+        "heading": "Ethics",
+        "points": [
+          "Benefits: faster diagnosis, tailored practice, translation.",
+          "Risks: job displacement, privacy, unfair results, over-reliance and academic dishonesty.",
+          "Debates, such as pausing powerful AI training, weigh oversight against delay and competition."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a benefit and a limitation with reasons.",
+          "Say both sides when asked to discuss.",
+          "Remember AI is wider than ML: not every AI system is ML."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1493 @@
+{
+  "subject": "Chemistry",
+  "sections": {
+    "Experiment Q1: Titration": [
+      {
+        "heading": "Standard solutions",
+        "points": [
+          "**Standard solution**: a solution whose concentration is accurately known.",
+          "A **primary standard** is pure and stable (not hygroscopic or efflorescent, no change in air), so a weighed mass gives an accurate number of moles. Examples: anhydrous sodium carbonate for HCl; ammonium iron(II) sulfate (Mohr's salt) for permanganate.",
+          "Washing soda (Na₂CO₃·10H₂O) is a poor primary standard because it loses water in air, so its mass of carbonate changes.",
+          "Dissolve in deionised water, transfer through a funnel with all rinsings into a volumetric flask, make up dropwise until the lower meniscus is on the line at eye level, stopper and invert.",
+          "Dissolve iron(II) salts in dilute sulfuric acid, because the acid stops air oxidising Fe²⁺ to Fe³⁺ and a lower titre would result."
+        ]
+      },
+      {
+        "heading": "Apparatus and technique",
+        "points": [
+          "Rinse the burette with deionised water, then with the solution it will hold. Rinse the pipette the same way, so the solution is not diluted.",
+          "Rinse the conical flask with deionised water only, as water adds no moles of reactant.",
+          "Use a pipette filler, set the lower meniscus at eye level to avoid parallax, and let the pipette drain without blowing out the last drop.",
+          "Remove the funnel and fill the burette tip so there are no air bubbles. Swirl throughout and add dropwise near the end point.",
+          "Do a rough titration first, then repeat until two titres agree within 0·1 cm³ and average the concordant ones."
+        ]
+      },
+      {
+        "heading": "Indicators and end points",
+        "points": [
+          "**Methyl orange** for sodium carbonate and HCl: yellow to orange/pink-red. Carbonate is a weak base, so the end point is in the acidic range.",
+          "**Phenolphthalein** for ethanoic acid (vinegar) and NaOH: pink to colourless. It suits weak acid and strong base.",
+          "Permanganate is its own indicator: the end point is the first persistent faint pink.",
+          "Iodine and thiosulfate: add **starch** when the iodine is pale straw-yellow. Blue-black turns colourless.",
+          "EDTA hardness: Eriochrome Black T, wine-red to blue, in a buffer at pH 10."
+        ]
+      },
+      {
+        "heading": "Redox and water analysis",
+        "points": [
+          "Permanganate is not a primary standard, so standardise it just before use against Mohr's salt. Fe²⁺ is oxidised to Fe³⁺ and MnO₄⁻ is reduced to Mn²⁺, so 1 MnO₄⁻ reacts with 5 Fe²⁺.",
+          "Too little sulfuric acid gives brown MnO₂ instead of Mn²⁺.",
+          "Dissolved oxygen (Winkler): MnSO₄ and alkaline KI give a brown precipitate, then acid releases iodine, titrated with thiosulfate. Two S₂O₃²⁻ react per I₂.",
+          "Add reagents below the surface and stopper without trapping bubbles, as air would add oxygen. Analyse river water at once because microbes use up oxygen.",
+          "EDTA binds Ca²⁺ and Mg²⁺ in a 1:1 ratio. Total hardness is temporary plus permanent, quoted as ppm CaCO₃."
+        ]
+      },
+      {
+        "heading": "Calculations",
+        "points": [
+          "Moles = molarity × volume in litres. Use the balanced equation for the mole ratio, for example 2 HCl to 1 Na₂CO₃.",
+          "Scale an aliquot to the full flask: 25 cm³ of 250 cm³ means multiply by 10.",
+          "Water of crystallisation: x = moles of water ÷ moles of anhydrous salt, using 18 g/mol for water and 106 for Na₂CO₃.",
+          "Convert mol/L to g/L by multiplying by the molar mass. Reverse any dilution factor for the original solution, such as ×10 for vinegar.",
+          "Percentage composition = mass of component ÷ total mass × 100."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go to the reason for each step: acid for Fe²⁺, water-rinsed flask, rinsing with solution, eye-level reading.",
+          "Name the indicator and give the colour change in the right direction, matching the order of addition.",
+          "Show the balanced equation, the mole ratio and the units in every calculation.",
+          "Dilute vinegar so the titre is larger, making a fixed burette error a smaller percentage."
+        ]
+      }
+    ],
+    "Short Questions": [
+      {
+        "heading": "Definitions to learn",
+        "points": [
+          "**Mole**: the amount of substance containing 6·02 × 10²³ particles. **Avogadro's law**: equal volumes of gases at the same temperature and pressure contain equal numbers of molecules.",
+          "**Isotopes**: atoms of the same element with the same atomic number but different mass numbers. Relative atomic mass is the abundance-weighted average, so it is not a whole number.",
+          "**Electronegativity**: the attraction of an atom for the shared pair of electrons in a covalent bond.",
+          "**Mean bond energy**: the average energy needed to break one mole of a given type of bond in gaseous molecules.",
+          "**Biochemical oxygen demand (BOD)**: the dissolved oxygen used by microbes per litre of water in 5 days at 20 °C in the dark, in mg per litre.",
+          "**Enzyme**: a biological catalyst. **Le Chatelier's principle**: a system at equilibrium shifts to oppose any change imposed on it."
+        ]
+      },
+      {
+        "heading": "Atoms, bonding and shape",
+        "points": [
+          "Co²⁺ has 27 protons and 25 electrons. Ions change the electron count, never the protons.",
+          "Beta-minus decay turns a neutron into a proton: mass number unchanged, atomic number up by 1, for example ¹⁴₆C → ¹⁴₇N + ⁰₋₁e.",
+          "Shapes follow electron-pair repulsion: BeCl₂ linear, BF₃ trigonal planar, NH₃ pyramidal, H₂O bent at about 104·5° because lone pairs squeeze the bond angle.",
+          "A sigma bond is end-on overlap along the axis. A pi bond is sideways overlap above and below it.",
+          "Write full configurations in order, such as vanadium 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d³. Add the shell electrons to find the element, so [Ar] 4s² 3d⁸ is nickel.",
+          "Molecular crystals (solid iodine) have separate molecules held by weak forces. Giant covalent (diamond) has bonds throughout. Radius shrinks across a period and grows down a group."
+        ]
+      },
+      {
+        "heading": "Calculations",
+        "points": [
+          "Empirical formula: divide each percentage by its atomic mass, divide by the smallest, then clear fractions, for example 40% S and 60% O gives SO₃.",
+          "Moles = mass ÷ molar mass. Molecules = moles × Avogadro's number.",
+          "Dilution: C₁V₁ = C₂V₂, since the amount of solute is unchanged.",
+          "Ideal gas: pV = nRT in pascals, cubic metres and kelvin, with R = 8·314.",
+          "Percentage composition: mass of element ÷ formula mass × 100. Gas volume ratios are mole ratios at the same conditions.",
+          "Work in litres or dm³ for molarity, and write the formula before substituting."
+        ]
+      },
+      {
+        "heading": "Acids, redox and electrolysis",
+        "points": [
+          "A conjugate acid has one more H⁺ than its base. HPO₄²⁻ has conjugate acid H₂PO₄⁻ and conjugate base PO₄³⁻.",
+          "Carbonic acid loses one proton at a time: H₂CO₃ ⇌ HCO₃⁻ + H⁺, then HCO₃⁻ ⇌ CO₃²⁻ + H⁺.",
+          "Self-ionisation of water: 2H₂O ⇌ H₃O⁺ + OH⁻.",
+          "Find oxidation numbers by working to the total charge. A fall in oxidation number is reduction, as nitrogen goes +5 to +2 in nitrate becoming NO.",
+          "Electrolysis of aqueous KI with inert electrodes gives iodine at the anode and hydrogen at the cathode, since water is reduced before K⁺."
+        ]
+      },
+      {
+        "heading": "Organic, environment and industry",
+        "points": [
+          "Alcohol plus carboxylic acid with an acid catalyst gives ester plus water. Methanol with ethanoic acid gives methyl ethanoate, CH₃COOCH₃.",
+          "Draw both C₄H₁₀ isomers with every bond. Name addition polymers from the monomer: phenylethene gives polystyrene and propene gives polypropene.",
+          "Oxygen and nitrogen come from fractional distillation of liquid air. An oxygenate such as ethanol raises the octane number and reduces knocking.",
+          "Temporary hardness: Ca(HCO₃)₂ → CaCO₃ + CO₂ + H₂O on boiling, which is limescale. Limestone removes SO₂: CaCO₃ + SO₂ → CaSO₃ + CO₂.",
+          "Water treatment: aluminium sulfate as flocculant, sodium fluoride for fluoride, calcium hydroxide to raise pH. Tertiary treatment removes nitrate and phosphate to prevent algal blooms.",
+          "Lightning fixes nitrogen: N₂ + O₂ → 2NO. Legume root bacteria also fix nitrogen."
+        ]
+      },
+      {
+        "heading": "Tests and quick facts",
+        "points": [
+          "Flame colours: lithium crimson, sodium yellow, potassium lilac, calcium orange-red, barium apple green, copper blue-green.",
+          "Nitrate: brown ring test with iron(II) sulfate and concentrated sulfuric acid. Phosphate: ammonium molybdate and nitric acid, giving a yellow precipitate.",
+          "Chromatography separates solutes by their different affinity for the stationary and mobile phases.",
+          "Mass spectrometer stages: ionisation, acceleration, deflection in a magnetic field by mass-to-charge ratio, detection.",
+          "A triple bond is the strongest carbon bond, so ethyne beats ethene and ethane.",
+          "Water vapour contributes most to the natural greenhouse effect."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give the exact term the examiner expects, and use the same number of points as marks.",
+          "Show the formula, substitution and units so partial marks are available.",
+          "Draw full displayed formulae with every bond and balance every equation.",
+          "Use the question's data, such as given atomic masses, rather than your own. Attempt every part."
+        ]
+      }
+    ],
+    "Organic Chemistry": [
+      {
+        "heading": "Families, naming and isomers",
+        "points": [
+          "**Homologous series**: compounds with the same functional group and similar properties, each member differing by CH₂.",
+          "Functional groups: alcohol –OH, aldehyde –CHO, ketone C=O, carboxylic acid –COOH, ester –COO–. An alkene has C=C and benzene is aromatic.",
+          "Name from the longest chain, then number to give the lowest position to the functional group: propan-2-ol, butan-2-ol, 2,2-dichlorobutane. In an ester name the group on oxygen first: methyl ethanoate.",
+          "**Structural isomers**: same molecular formula, different structural formula. Propanoic acid and methyl ethanoate are both C₃H₆O₂; propanal and propanone are both C₃H₆O.",
+          "A **saturated** hydrocarbon has only single bonds. A primary alcohol has the C–OH carbon bonded to one carbon; a secondary alcohol to two carbons.",
+          "Boiling points of alcohols rise with chain length because of stronger dispersion forces. Secondary isomers boil lower than primary ones."
+        ]
+      },
+      {
+        "heading": "Oxidation and reduction",
+        "points": [
+          "Primary alcohol → aldehyde → carboxylic acid. Secondary alcohol → ketone. Propan-1-ol gives propanal and propan-2-ol gives propanone.",
+          "Acidified permanganate is reduced from purple to colourless Mn²⁺, with brown MnO₂ as an intermediate.",
+          "**Fehling's test**: warm with an aldehyde and blue Cu²⁺ gives a brick-red precipitate of Cu₂O. Ketones do not react.",
+          "Reduction adds hydrogen: ethanal gives ethanol, and a ketone gives a secondary alcohol, using sodium borohydride or hydrogen over nickel.",
+          "Ethanal and ethanol are water-soluble because the polar group hydrogen-bonds with water."
+        ]
+      },
+      {
+        "heading": "Acids and esters",
+        "points": [
+          "Carboxylic acids release H⁺ because the carboxylate ion is stabilised by delocalised charge over both oxygens. Ethanol is too weakly acidic to react with carbonate.",
+          "Acid with sodium carbonate fizzes: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂.",
+          "Ester formation: acid plus alcohol with an acid catalyst gives ester plus water. This is a substitution.",
+          "Hydrolysis with NaOH gives the alcohol and the sodium salt of the acid: methyl propanoate gives methanol and sodium propanoate.",
+          "Acids boil higher than esters because they form hydrogen-bonded dimers. Ethanoic acid in vinegar and propanoic and benzoic acids are food preservatives."
+        ]
+      },
+      {
+        "heading": "Alkenes and polymers",
+        "points": [
+          "Alkenes are more reactive than alkanes because of the weak, electron-rich π bond. Addition breaks the π bond and keeps the σ bond.",
+          "Carbon changes from trigonal planar to tetrahedral on addition, as it goes from three to four bonding directions.",
+          "HCl adds by **electrophilic addition**: the π pair attacks H of polar HCl, giving a carbocation, then Cl⁻ attacks to give chloroethane.",
+          "Ethanol dehydrates to ethene over hot aluminium oxide, an elimination. Chloroethene comes from 1,2-dichloroethane losing HCl.",
+          "Addition polymers form by opening C=C. Ethene gives polyethene, –CH₂–CH₂–CH₂–CH₂–.",
+          "Test for unsaturation: orange bromine water is decolourised by an alkene or alkyne, but not readily by benzene."
+        ]
+      },
+      {
+        "heading": "Free-radical substitution",
+        "points": [
+          "Ethane and chlorine in UV light: Cl₂ → 2Cl• (initiation, endothermic as Cl–Cl breaks).",
+          "Propagation: Cl• + C₂H₆ → HCl + C₂H₅•, then C₂H₅• + Cl₂ → C₂H₅Cl + Cl•. The chain carrier is regenerated.",
+          "Termination: two radicals combine, such as 2Cl• → Cl₂ or 2C₂H₅• → C₄H₁₀.",
+          "Trace butane is evidence for the radical mechanism. HCl is the inorganic product."
+        ]
+      },
+      {
+        "heading": "Benzene and fuels",
+        "points": [
+          "**Benzene** is a ring of six carbons with six delocalised π electrons shared over the ring. It has 12 electrons in C–C σ bonds, 12 in C–H bonds, and is carcinogenic, so it is limited in petrol.",
+          "Reforming (dehydrocyclisation) turns hexane into benzene. Methylbenzene and styrene are other aromatic compounds.",
+          "Octane number: n-heptane is 0. Cracking splits a long alkane into an alkene and a shorter alkane.",
+          "Combustion data can identify a hydrocarbon: count the moles of O₂ used and water formed per mole of fuel."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw displayed formulae with every bond, including the H on CH₃ and CH₂ groups.",
+          "Give the reagent and the observation: orange bromine water decolourised, or Fehling's brick-red.",
+          "Name the mechanism and write each initiation, propagation and termination equation separately.",
+          "Classify the reaction type: substitution, addition, elimination, oxidation or reduction."
+        ]
+      }
+    ],
+    "Oxidation & Reduction": [
+      {
+        "heading": "Definitions",
+        "points": [
+          "**Oxidation**: loss of electrons, or an increase in oxidation number. **Reduction**: gain of electrons, or a decrease in oxidation number.",
+          "**Oxidising agent**: gains electrons, is itself reduced, and its oxidation number falls. A **reducing agent** loses electrons and is oxidised.",
+          "A low ionisation energy and low electronegativity means an element is a good reducing agent.",
+          "Oxidising power falls down the halogen group, as extra shells and larger radius weaken attraction for an incoming electron.",
+          "Higher metals in the electrochemical series lose electrons more easily and displace lower ones from solution. Iron displaces copper but copper cannot displace magnesium."
+        ]
+      },
+      {
+        "heading": "Oxidation numbers",
+        "points": [
+          "Elements are 0 and the numbers in a neutral compound add to 0, or to the ion's charge.",
+          "Oxygen is usually −2 (but +2 in OF₂). Hydrogen is usually +1 (but −1 in metal hydrides). Group 1 metals are +1.",
+          "Examples: N is +5 in NO₃⁻ and +2 in NO; P is 0 in P₄ and +5 in PO₄³⁻; Mn is +7 in MnO₄⁻ and +2 in Mn²⁺; Cr is +6 in dichromate and +3 in Cr³⁺.",
+          "Spot the oxidised and reduced species from the change: Cd 0 to +2 is oxidised, so Cd is the reductant and nitrate the oxidant."
+        ]
+      },
+      {
+        "heading": "Balancing redox equations",
+        "points": [
+          "Find which atoms change oxidation number and match the electrons lost and gained.",
+          "Balance O with H₂O and H with H⁺ in acid, then check that charge is equal on both sides.",
+          "Permanganate and oxalate: 2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 8H₂O + 10CO₂.",
+          "Cadmium and nitrate: 3Cd + 8H⁺ + 2NO₃⁻ → 3Cd²⁺ + 2NO + 4H₂O.",
+          "Iodine and thiosulfate: I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻. Hypochlorite and iodide: ClO⁻ + 2I⁻ + 2H⁺ → Cl⁻ + I₂ + H₂O."
+        ]
+      },
+      {
+        "heading": "Electrolysis",
+        "points": [
+          "Oxidation is at the anode (positive) and reduction at the cathode (negative). The electrolyte conducts by movement of ions.",
+          "An **inert electrode** does not react in the process; use platinum or graphite.",
+          "Acidify water to supply ions. Anode: 2H₂O → O₂ + 4H⁺ + 4e⁻. Cathode: 2H₂O + 2e⁻ → H₂ + 2OH⁻. Hydrogen and oxygen form in a 2:1 volume ratio.",
+          "Aqueous KI: iodine at the anode, brown (2I⁻ → I₂ + 2e⁻), and hydrogen at the cathode, where the OH⁻ turns phenolphthalein pink or universal indicator blue.",
+          "**Faraday's first law**: the mass of a substance liberated is proportional to the charge passed. Use Q = It, and 4 faradays per mole of O₂.",
+          "Sodium is made by electrolysing molten NaCl in the Downs cell with CaCl₂ added to lower the melting point. Chlorine forms at a graphite anode, as iron would react with it."
+        ]
+      },
+      {
+        "heading": "Redox in the lab",
+        "points": [
+          "Acidified permanganate goes from purple to colourless as Mn²⁺ forms. Use sulfuric acid, as chloride is itself oxidised.",
+          "Acidified dichromate goes orange to green when it oxidises ethanol to ethanal or ethanoic acid.",
+          "Fehling's reagent gives a brick-red precipitate of Cu₂O with an aldehyde, as Cu²⁺ is reduced.",
+          "The permanganate and oxalate reaction speeds up as Mn²⁺ forms, an example of autocatalysis.",
+          "Recycle batteries to keep toxic metals out of soil and water."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define oxidation and reduction both ways, in electron terms and in oxidation numbers.",
+          "State the oxidation numbers before and after, then name the oxidising or reducing agent.",
+          "Write half-equations with electrons, and check the charge balance of the whole equation.",
+          "Say which electrode, give the charge, the product and the colour seen."
+        ]
+      }
+    ],
+    "Acids, Bases & pH": [
+      {
+        "heading": "Acid–base theories",
+        "points": [
+          "**Arrhenius**: an acid produces H⁺ in water. **Brønsted–Lowry**: an acid is a proton donor and a base is a proton acceptor.",
+          "Brønsted–Lowry also covers ammonia, which accepts H⁺ to form NH₄⁺ but does not itself dissociate into OH⁻.",
+          "A **conjugate pair** differs by one H⁺: H₂CO₃/HCO₃⁻ and H₂O/OH⁻ in HCO₃⁻ + H₂O ⇌ H₂CO₃ + OH⁻.",
+          "Water is amphoteric: 2H₂O ⇌ H₃O⁺ + OH⁻.",
+          "**Neutralisation**: an acid reacts with a base to give a salt and water. Antacids such as Mg(OH)₂ neutralise stomach acid."
+        ]
+      },
+      {
+        "heading": "Strong and weak acids",
+        "points": [
+          "A strong acid ionises (donates its proton) almost completely and a weak acid only partly, as in CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺.",
+          "Strength is the extent of ionisation. Concentration is the amount dissolved per litre, so a dilute solution can still be a strong acid.",
+          "At equal concentration a weak acid has a higher pH and a smaller [H⁺] than a strong acid, and a larger Ka means a stronger acid.",
+          "Ka = [H⁺][A⁻]/[HA]. For a weak acid [H⁺] ≈ √(Ka × c), assuming little dissociation.",
+          "A strong acid curve starts near pH 0 to 1."
+        ]
+      },
+      {
+        "heading": "pH calculations",
+        "points": [
+          "**pH** = −log₁₀[H⁺], with concentration in mol/L. [H⁺] = 10 to the power of −pH.",
+          "**Kw** = [H⁺][OH⁻] = 10⁻¹⁴ at 25 °C, so pH + pOH = 14. Pure water has [H⁺] = 10⁻⁷, so pH 7.",
+          "Strong acids: 0.10 M HCl or HNO₃ has pH 1. 0.1 M NaOH has pOH 1, so pH 13. Diluting by 100 raises pH by 2.",
+          "Weak acid: 0.10 M HNO₂ with Ka = 5·0 × 10⁻⁴ gives [H⁺] ≈ 0·00707 M, pH ≈ 2·15.",
+          "At 60 °C, Kw = 9·61 × 10⁻¹⁴, so pure water has pH about 6·51 but is still neutral because [H⁺] = [OH⁻].",
+          "Limit: pH from concentration is unreliable in concentrated solutions."
+        ]
+      },
+      {
+        "heading": "Titration curves and indicators",
+        "points": [
+          "Equivalence is in the steep rise. A strong acid with a strong base goes from about pH 1 through 7 to about 13, so many indicators work.",
+          "A weak acid with a strong base starts near pH 3, rises gradually, jumps through about pH 6·5 to 10·5, and has an equivalence point above 7 because the salt anion reacts with water.",
+          "Phenolphthalein (pH 8–10) suits weak acid with strong base. Methyl orange suits a strong acid with a weak base such as carbonate.",
+          "Choose an indicator whose colour-change range lies inside the steep part, so a drop of titrant gives the full change.",
+          "For an indicator HIn ⇌ H⁺ + In⁻, adding OH⁻ removes H⁺ and shifts it to the In⁻ colour."
+        ]
+      },
+      {
+        "heading": "Oxides",
+        "points": [
+          "Acidic oxide CO₂: CO₂ + 2NaOH → Na₂CO₃ + H₂O, and it makes carbonic acid in water.",
+          "Basic oxide MgO: MgO + H₂O → Mg(OH)₂, and it neutralises acids.",
+          "Amphoteric Al₂O₃ reacts with acid, Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O, and with alkali, Al₂O₃ + 2NaOH + 3H₂O → 2Na[Al(OH)₄].",
+          "Neutral oxide: CO."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define pH with the formula and units, and give Kw with its temperature.",
+          "Write the equilibrium equation for a weak acid and state the approximation you use.",
+          "Link strength to ionisation, not concentration.",
+          "For a titration, convert to moles with the balanced equation, for example 2 HCl per Mg(OH)₂."
+        ]
+      }
+    ],
+    "Option: Atmospheric Chemistry": [
+      {
+        "heading": "The atmosphere",
+        "points": [
+          "Dry air is about 78% nitrogen and 21% oxygen. Nitrogen is fairly inert because of the very strong N≡N triple bond.",
+          "Nitrogen is used in food packaging because it limits oxidation. Oxygen is used in medical breathing support and cutting torches. Both come from fractional distillation of liquid air.",
+          "**Nitrogen fixation**: converting atmospheric N₂ into compounds plants can use. Natural routes are lightning (N₂ + O₂ → 2NO) and bacteria in legume root nodules. Plants take up nitrate through their roots.",
+          "Plants remove CO₂ by photosynthesis, a natural sink. Burning fossil fuels adds CO₂."
+        ]
+      },
+      {
+        "heading": "Ozone and CFCs",
+        "points": [
+          "**Ozone**: O₃, an allotrope of oxygen. In the stratosphere UV splits O₂ into atoms and O + O₂ → O₃, with another molecule carrying off the excess energy. Stratospheric ozone absorbs harmful UV.",
+          "**CFCs**: chlorofluorocarbons, once used as refrigerants. They are stable in the lower atmosphere because little energetic UV reaches it.",
+          "In the stratosphere UV breaks a C–Cl bond: CCl₃F + hν → •CCl₂F + Cl•.",
+          "Chain cycle: Cl• + O₃ → ClO• + O₂, then ClO• + O• → Cl• + O₂. The chlorine radical is regenerated, so one radical destroys many ozone molecules.",
+          "Methane traps chlorine radicals as HCl: CH₄ + Cl• → •CH₃ + HCl."
+        ]
+      },
+      {
+        "heading": "Greenhouse effect and CO₂",
+        "points": [
+          "Greenhouse gases absorb outgoing infrared radiation and re-emit some back to Earth. The natural effect keeps Earth warm enough for life.",
+          "Water vapour contributes most to the natural effect. CO₂ and CH₄ are the main added gases. Consequences include melting ice and sea-level rise.",
+          "Human CO₂ sources are burning coal, oil and petrol. Cut it with wind power and public transport.",
+          "CO₂ dissolves to form carbonic acid, so unpolluted rain is slightly acidic. Species in solution are H₂CO₃, HCO₃⁻ and H₃O⁺."
+        ]
+      },
+      {
+        "heading": "Acid rain and pollutants",
+        "points": [
+          "Sulfur dioxide comes from burning sulfur-containing coal or oil. SO₂ + H₂O ⇌ H₂SO₃, and 2SO₂ + O₂ → 2SO₃ then SO₃ + H₂O → H₂SO₄.",
+          "Effects of acid rain are fish deaths in acidic lakes and nutrients leached from soil.",
+          "Limestone scrubbers remove SO₂ from waste gas: CaCO₃ + SO₂ → CaSO₃ + CO₂.",
+          "Catalytic converters: 2CO + O₂ → 2CO₂ reduces toxic CO, which binds to haemoglobin.",
+          "**BOD**: oxygen used by microbes in a sample kept 5 days at 20 °C in the dark. Multiply the oxygen drop by the dilution factor."
+        ]
+      },
+      {
+        "heading": "Metals extraction",
+        "points": [
+          "Blast furnace feed is iron ore, coke and limestone. Hot air burns the coke, which supplies heat and CO. Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
+          "Limestone forms calcium oxide, which combines with silica to give slag, used in road construction.",
+          "Aluminium: bauxite is dissolved in NaOH to give sodium aluminate, impurities removed, then alumina is precipitated and heated. Alumina is dissolved in molten cryolite to lower the working temperature.",
+          "Anode: 2O²⁻ → O₂ + 4e⁻ and oxygen burns away the graphite anodes. Cathode: Al³⁺ + 3e⁻ → Al.",
+          "Sodium comes from molten NaCl in the Downs cell with CaCl₂ added to lower the melting point. 2NaCl → 2Na + Cl₂, with the products kept apart.",
+          "Recycling aluminium saves energy and bauxite. Zinc galvanising and a magnesium block protect steel from corrosion because the more reactive metal is oxidised first."
+        ]
+      },
+      {
+        "heading": "Crystals",
+        "points": [
+          "A **crystal** is a solid with a regular repeating arrangement of atoms, ions or molecules.",
+          "Ionic (NaCl): alternating ions, dissolve in water as polar water molecules hydrate the ions.",
+          "Metallic (Al): cores in a sea of delocalised electrons, which conduct.",
+          "Molecular (I₂): separate molecules held by dispersion forces.",
+          "Graphite is giant covalent in layers. It is soft and slippery because weak forces between sheets let them slide."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write each radical step of the ozone cycle as an equation, with the dot on the radical.",
+          "Give the source, the effect and the equation for each pollutant.",
+          "For metals, state the ore, the reducing agent or electrolysis, and the half-equations.",
+          "Name a crystal type and explain it by the particles and forces."
+        ]
+      }
+    ],
+    "Water & Water Analysis": [
+      {
+        "heading": "Hardness",
+        "points": [
+          "**Hard water**: water that lathers poorly with soap because dissolved Ca²⁺ or Mg²⁺ forms insoluble scum. Soap is wasted.",
+          "**Temporary hardness**: Ca(HCO₃)₂ with the anion HCO₃⁻. Boiling removes it: Ca(HCO₃)₂ → CaCO₃ + CO₂ + H₂O, leaving limescale.",
+          "**Permanent hardness**: from salts such as calcium sulfate, which boiling does not remove.",
+          "Ion exchange removes both kinds, as a resin swaps Ca²⁺ and Mg²⁺ for Na⁺: 2RNa + Ca(HCO₃)₂ → R₂Ca + 2NaHCO₃.",
+          "Test: shake with soap, as hard water gives scum and poor lather. Limescale with HCl gives CO₂, which turns limewater milky."
+        ]
+      },
+      {
+        "heading": "Tests on water",
+        "points": [
+          "Sulfate: add barium chloride, giving a white precipitate of BaSO₄ that stays in dilute HCl.",
+          "Chloride: add dilute nitric acid then silver nitrate, giving white AgCl that dissolves in dilute ammonia.",
+          "Nitrate: brown ring test with iron(II) sulfate and concentrated sulfuric acid.",
+          "Heavy metals such as lead and mercury are toxic and are measured by atomic absorption spectroscopy.",
+          "Total hardness is found by EDTA titration at pH 10, in ppm of CaCO₃."
+        ]
+      },
+      {
+        "heading": "Solids and oxygen demand",
+        "points": [
+          "**Suspended solids**: filter a measured volume through pre-weighed paper, dry, reweigh, and divide the mass gain by the volume.",
+          "**Dissolved solids**: evaporate a measured volume of filtrate in a weighed dish and reweigh.",
+          "1 ppm = 1 mg per litre, so g/L × 1000 = ppm. For example 1·24 g in 800 cm³ is 1550 ppm.",
+          "**BOD**: dissolved oxygen used by microbes over 5 days in the dark at 20 °C, in mg/L or ppm. High BOD means organic pollution.",
+          "Measure dissolved oxygen by Winkler titration, and for BOD multiply the oxygen drop by the dilution factor."
+        ]
+      },
+      {
+        "heading": "Drinking water treatment",
+        "points": [
+          "Suspended solids are removed by adding a flocculant such as aluminium sulfate, then sedimentation and filtration through sand and gravel.",
+          "Chlorine disinfects by killing microorganisms. Fluoride prevents tooth decay, but too much mottles teeth.",
+          "Calcium hydroxide raises pH and sulfuric acid lowers it. Water outside pH 6–8 can corrode pipes or leave deposits.",
+          "Ion-exchange resins deionise: a cation resin swaps cations for H⁺ and an anion resin swaps anions for OH⁻, and the H⁺ and OH⁻ form water. Dissolved neutral organic matter can pass through, so distillation is purer."
+        ]
+      },
+      {
+        "heading": "Sewage treatment",
+        "points": [
+          "Primary: screening and settling remove suspended solids.",
+          "Secondary: aerobic microorganisms oxidise biodegradable organic matter, lowering BOD.",
+          "Tertiary: removes nitrates and phosphates. It is costly, so it may be omitted unless discharge goes to a lake.",
+          "**Eutrophication**: nutrient enrichment, such as nitrate fertiliser or silage effluent. Algae bloom, then decomposers use up dissolved oxygen and fish die."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the ion causing each kind of hardness and write the boiling equation.",
+          "Give the reagent and the observation for each anion test, including whether the precipitate dissolves in acid or ammonia.",
+          "Show ppm and g/L conversions with the volume in litres.",
+          "Give the reason for each treatment stage, not just its name."
+        ]
+      }
+    ],
+    "Experiment Questions": [
+      {
+        "heading": "Standard solutions and titration",
+        "points": [
+          "A **standard solution** has an accurately known concentration. Anhydrous Na₂CO₃ is a primary standard, but washing soda crystals lose water, so their mass is not reliable.",
+          "Weigh, dissolve in deionised water, transfer through a funnel with all rinsings into a volumetric flask, make up dropwise so the lower meniscus is on the mark at eye level, stopper and invert.",
+          "Rinse the burette and pipette with deionised water then the solution they hold. Use a filler, drain the pipette without blowing out the last drop, and use a conical flask because swirling does not spill it.",
+          "Burette precautions: clamp it vertically, fill the jet with no bubbles, read the bottom of the meniscus at eye level.",
+          "Dilute solutions need a stopper and repeated inversion so the concentration is uniform."
+        ]
+      },
+      {
+        "heading": "Indicators and calculations",
+        "points": [
+          "HCl added to sodium carbonate: **methyl orange**, yellow through orange to red. HCl added to NaOH: phenolphthalein, pink to colourless.",
+          "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂, so moles of HCl = 2 × moles of carbonate. 25·0 cm³ of 0·05 M carbonate and 20·0 cm³ acid gives 0·125 M HCl.",
+          "Take the mean of two titres that agree. For HCl + NaOH the mole ratio is 1:1, so a mean of 26·55 cm³ of 0·20 M HCl gives 0·21 M NaOH, about 8·5 g/L.",
+          "Mass for a solution: moles × molar mass, such as 0·500 × 0·05 × 106 = 2·65 g for 500 cm³. Convert mol/L to g/L with the molar mass: 0·14 M HCl is 5·11 g/L.",
+          "Hydrate x: moles of hydrate = molarity × volume; molar mass = mass ÷ moles; x = (molar mass − 106) ÷ 18. 2·51 g in 250 cm³ of 0·040 M gives x ≈ 8."
+        ]
+      },
+      {
+        "heading": "Organic experiments",
+        "points": [
+          "Ethene: ethanol soaked in glass wool at the closed end, vapour passed over hot aluminium oxide. C₂H₅OH → C₂H₄ + H₂O. Collect over water, as ethene is only slightly soluble.",
+          "Discard the first tubes because they hold displaced air. Remove the delivery tube from the water before stopping the heat to avoid suck-back of cold water into hot glass.",
+          "Ethene is unsaturated because of C=C. It decolourises orange bromine water by addition. Its main use is polyethene.",
+          "Ethyne burns with a bright, smoky, sooty flame because it is carbon-rich. Burnt in oxygen it gives a very hot flame used for cutting and welding metals.",
+          "Catalytic cracking: heat liquid paraffin over silica–alumina to make smaller alkanes and alkenes such as but-1-ene and but-2-ene.",
+          "Oxidation of ethanol with acidified dichromate goes orange to green. Phenylmethanol with permanganate goes purple, then brown MnO₂, then colourless; the product is benzoic acid."
+        ]
+      },
+      {
+        "heading": "Rates and heat",
+        "points": [
+          "Rate is the change in concentration of a product (or reactant) per unit time, in mol L⁻¹ s⁻¹.",
+          "A **catalyst** increases the rate and is not used up. For 2H₂O₂ → 2H₂O + O₂ use black manganese dioxide powder.",
+          "Follow oxygen with a gas syringe on a gas-tight flask, recording volume against stopwatch time. Keep MnO₂ in a small tube and tip it in once the collector is connected, so no gas is lost.",
+          "Heat of neutralisation: plot temperature against time in a lagged calorimeter. The temperature rise is the maximum minus the starting plateau.",
+          "A reaction that releases heat is exothermic. Heat loss to the surroundings is the main source of error."
+        ]
+      },
+      {
+        "heading": "Water and qualitative tests",
+        "points": [
+          "Suspended solids: filter a measured volume through pre-weighed paper, dry, reweigh and divide the mass gain by the volume.",
+          "Dissolved solids: evaporate a measured volume of filtrate in a weighed dish, cool and reweigh. Convert g/L to ppm by multiplying by 1000.",
+          "Hard water gives scum and little lather with soap. Deionised water lathers easily.",
+          "Flame tests: dip a clean probe or wire in the sample and hold it in the blue flame. Lithium crimson, sodium yellow, potassium lilac.",
+          "Nitrate: brown ring with iron(II) sulfate and concentrated sulfuric acid. Fertiliser runoff can cause eutrophication."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Explain why each step is done: rinsing with solution avoids dilution, washings transfer all the solute, inversion mixes it.",
+          "Name the apparatus precisely: volumetric flask, pipette, burette, conical flask, gas syringe.",
+          "State the colour change in the direction of the experiment, such as yellow to orange for methyl orange.",
+          "Give safety points: goggles, remove the delivery tube before stopping heating, supervised flame tests."
+        ]
+      }
+    ],
+    "Periodic Table": [
+      {
+        "heading": "Organisation and history",
+        "points": [
+          "Modern table: elements in order of increasing atomic number (Moseley). Groups are columns with the same outer electron count; periods are rows.",
+          "**Mendeleev** (1869): listed elements broadly by increasing atomic weight, placing those with recurring chemical properties in the same column.",
+          "He left gaps for undiscovered elements and predicted their properties, e.g. germanium (GeH₄ predicted from group neighbours).",
+          "He reversed Te and I, putting Te with sulfur and I with the halogens. Atomic number order removes this reversal (Te 52, I 53).",
+          "No noble gas group in 1869, because the noble gases were not yet known."
+        ]
+      },
+      {
+        "heading": "Definitions",
+        "points": [
+          "**First ionisation energy**: minimum energy to remove one electron from each atom in a mole of isolated, gaseous, ground-state atoms. Unit kJ mol⁻¹.",
+          "Equation: X(g) → X⁺(g) + e⁻. Always include state symbols.",
+          "**Electronegativity**: relative attraction of an atom for the shared pair of electrons in a covalent bond.",
+          "**Covalent radius**: half the distance between the nuclei of two identical atoms joined by a single covalent bond.",
+          "**Allotropes**: different structural forms of the same element in the same physical state."
+        ]
+      },
+      {
+        "heading": "Trends across a period",
+        "points": [
+          "Atomic radius decreases: nuclear charge rises, extra electrons enter the same shell, so shielding barely changes and the shell is pulled in.",
+          "First ionisation energy and electronegativity generally increase for the same reason: greater effective nuclear charge and smaller radius.",
+          "Dips in ionisation energy: B below Be (2p electron is higher in energy than 2s) and O below N (paired electrons repel in a 2p orbital).",
+          "Na to Cl: radius falls as proton count rises while electrons add to the third shell."
+        ]
+      },
+      {
+        "heading": "Trends down a group",
+        "points": [
+          "Radius increases: extra occupied shell, so outer electrons are farther away and more shielded.",
+          "First ionisation energy falls. Group 1 metals become more reactive as the single outer electron is lost more easily.",
+          "Electronegativity falls: bonding electrons are farther from the nucleus and shielded, despite more protons.",
+          "Halogen reactivity decreases down the group, as it is harder to attract an extra electron through greater distance and shielding.",
+          "Francium would react very vigorously with water, giving FrOH and H₂."
+        ]
+      },
+      {
+        "heading": "Successive ionisation energies",
+        "points": [
+          "A big jump marks the start of a new, inner shell. Neon: jump from the 8th to the 9th, since the 9th electron is in the 1s shell.",
+          "Carbon: six values give six electrons, with a large jump after the fourth showing 4 in shell two and 2 in shell one.",
+          "Second ionisation energy is greater than first because the electron is removed from a positive ion.",
+          "Na has a larger second value than Mg: Na⁺ has a noble gas core, whereas Mg⁺ still has a 3s electron.",
+          "K has a lower first value than Cl or Ar: its 4s electron is farther away and shielded by an extra shell."
+        ]
+      },
+      {
+        "heading": "Group 18 and d-block",
+        "points": [
+          "Noble gases are unreactive because of a stable ns²np⁶ outer octet (He is 1s²).",
+          "The d-block is the 3d series. A **transition element** forms at least one common ion with an incomplete d subshell.",
+          "Cr³⁺ is 3d³ and Cu²⁺ is 3d⁹, so both are transition elements. Zn and Zn²⁺ are 3d¹⁰, so Zn is not."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for effective nuclear charge, shielding and distance, in that language, for every trend explanation.",
+          "Learn the definitions word for word: gaseous, ground state, isolated and one mole are all marked.",
+          "State the direction of each trend and give its reason; use named exceptions such as Be/B and N/O.",
+          "In ionisation energy data, find the big jump and say which shell the next electron comes from."
+        ]
+      }
+    ],
+    "Rates of Reaction": [
+      {
+        "heading": "Rate and its measurement",
+        "points": [
+          "**Rate of reaction**: change in concentration of a reactant or product per unit time (mol L⁻¹ s⁻¹).",
+          "Most reactions slow with time because reactant concentration falls, giving fewer collisions per second.",
+          "Instantaneous rate at a time: draw a tangent to the concentration–time curve and find its gradient. Disappearance rate is the size of the negative gradient.",
+          "A secant (average rate) differs from the tangent: on a flattening curve the later instantaneous rate is lower than the average from the start.",
+          "Methods: gas syringe for volume of gas, mass loss as CO₂ escapes, or time for a cross to disappear (HCl with sodium thiosulfate, sulfur precipitates)."
+        ]
+      },
+      {
+        "heading": "Collision theory",
+        "points": [
+          "**Activation energy**: minimum energy colliding particles must have for a reaction to occur.",
+          "An **effective collision** has enough energy and suitable orientation so bonds can rearrange; only some collisions are effective.",
+          "A higher activation energy means fewer collisions are effective, so a slower reaction.",
+          "Ionic reactions such as Ag⁺ with Cl⁻ are fast because ions are already free; covalent reactions need bonds broken first."
+        ]
+      },
+      {
+        "heading": "Factors affecting rate",
+        "points": [
+          "Higher concentration or gas pressure: more particles per unit volume, so more frequent collisions.",
+          "Smaller particles or powder: greater surface area exposed, so more collisions per second. The final amount of product is unchanged if the limiting reactant is the same.",
+          "Higher temperature: collisions become slightly more frequent, but far more have energy above the activation energy. The second effect matters more.",
+          "A 10 K rise leaves the activation energy unchanged, since temperature changes the energy distribution, not the barrier.",
+          "Industrial dust explosions need fine combustible dust in air, oxygen and an ignition source; the large surface area allows very rapid burning."
+        ]
+      },
+      {
+        "heading": "Catalysts",
+        "points": [
+          "**Catalyst**: a substance that increases reaction rate by providing a lower activation energy pathway and is not used up overall.",
+          "On an energy profile a catalyst lowers the peak only. Reactant and product energies and ΔH are unchanged.",
+          "**Heterogeneous catalysis**: catalyst in a different phase, such as a solid with gases. Reactants adsorb at active sites, bonds weaken, products desorb.",
+          "Examples: Pt/Rh/Pd in car converters (2CO + 2NO → 2CO₂ + N₂), iron in the Haber process, Pt with methanol vapour (wire glows), MnO₂ with H₂O₂.",
+          "**Homogeneous catalysis**: same phase, e.g. Co²⁺ with tartrate: pink → green → pink as the intermediate forms and cobalt is regenerated.",
+          "A **poison**, such as lead, binds to active sites so reactants cannot adsorb. Powdered catalyst beats pellets of equal mass through greater surface area.",
+          "An **enzyme** is a biological catalyst made by cells, e.g. catalase (H₂O₂) or amylase (starch)."
+        ]
+      },
+      {
+        "heading": "Energy profiles and graphs",
+        "points": [
+          "Plot energy against reaction progress. Activation energy is the height from reactants to the peak; ΔH is the difference between reactants and products.",
+          "Endothermic: products higher than reactants. Exothermic: products lower.",
+          "Gas volume or CO₂ mass against time rises steeply, then flattens to a plateau when the limiting reactant is used up.",
+          "Label axes with units, plot every point and draw a smooth curve."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define activation energy and rate exactly; both are asked nearly every year.",
+          "For temperature, say a greater fraction of collisions has energy at or above the activation energy, not just more collisions.",
+          "For a catalyst, say alternative pathway with lower activation energy, and state heterogeneous or homogeneous with a reason.",
+          "Show the tangent on the graph and give the units of the rate."
+        ]
+      }
+    ],
+    "Option: Industrial Chemistry": [
+      {
+        "heading": "Ammonia (Haber process)",
+        "points": [
+          "Hydrogen from steam reforming natural gas over nickel: CH₄ + H₂O → CO + 3H₂, then CO + H₂O → CO₂ + H₂. Nitrogen from fractional distillation of liquid air.",
+          "N₂ + 3H₂ ⇌ 2NH₃, over an iron catalyst at about 450 °C and 200 atm.",
+          "High pressure favours the side with fewer gas molecules. A moderate temperature balances yield (exothermic) against rate. The catalyst raises rate only.",
+          "Uses: fertiliser (ammonium sulfate: 2NH₃ + H₂SO₄ → (NH₄)₂SO₄), nitric acid, and urea (2NH₃ + CO₂ → NH₂CONH₂ + H₂O).",
+          "Irish plant (Marino Point, Cork, now closed): natural gas supply and harbour access gave the location advantages."
+        ]
+      },
+      {
+        "heading": "Nitric acid (Ostwald process)",
+        "points": [
+          "Oxidise ammonia over a platinum–rhodium gauze at about 900 °C: 4NH₃ + 5O₂ → 4NO + 6H₂O. The reaction is exothermic, so it helps sustain itself and heat is recovered.",
+          "Cool and oxidise: 2NO + O₂ → 2NO₂.",
+          "Absorb in water: 3NO₂ + H₂O → 2HNO₃ + NO. The NO is recycled.",
+          "Escaping nitrogen oxides cause acid rain and harm vegetation, so emissions are controlled."
+        ]
+      },
+      {
+        "heading": "Magnesium oxide and aluminium",
+        "points": [
+          "MgO: heat limestone (CaCO₃ → CaO + CO₂), slake with water to Ca(OH)₂, add to seawater: Ca(OH)₂ + MgCl₂ → Mg(OH)₂ + CaCl₂.",
+          "Filter and heat the precipitate: Mg(OH)₂ → MgO + H₂O. MgO lines furnaces because of its very high melting point.",
+          "Alumina from bauxite (Aughinish, Co. Limerick): digest in hot NaOH to NaAlO₂, filter impurities, cool and seed to precipitate Al(OH)₃, heat to Al₂O₃.",
+          "Aluminium: electrolyse alumina dissolved in molten cryolite with carbon electrodes. Cathode: Al³⁺ + 3e⁻ → Al. Cryolite lowers the operating temperature.",
+          "Recycling aluminium saves energy and conserves bauxite. Cheap hydroelectric power cuts smelting cost and emissions."
+        ]
+      },
+      {
+        "heading": "Iron, air and oil",
+        "points": [
+          "Blast furnace inputs: iron ore, coke, limestone and hot air. Carbon monoxide is the reducing agent: Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
+          "Pig iron has high carbon content and is brittle, so it is processed into steel.",
+          "Liquid air: remove water vapour and CO₂ (they would freeze), compress and cool, then fractionally distil. Nitrogen (lower boiling point) leaves at the top, oxygen at the bottom.",
+          "Nitrogen uses: ammonia manufacture and food packaging to displace oxygen.",
+          "**Catalytic cracking**: heat and a catalyst split long-chain hydrocarbons into smaller ones, giving petrol components and alkenes to match demand."
+        ]
+      },
+      {
+        "heading": "Process terms and plant design",
+        "points": [
+          "**Batch process**: made in separate lots, with the vessel emptied and recharged. **Continuous process**: feed enters and product leaves without stopping.",
+          "**Feedstock**: the raw materials consumed. **By-product** or co-product: extra product formed alongside.",
+          "**Quality control** checks identity and purity against specification, e.g. X-ray fluorescence and strength tests for cement. **Pollution control** manages effluent and emissions.",
+          "Location factors: raw material supply (natural gas, limestone, seawater), transport links, deep-water access, workforce and energy.",
+          "Safety: leak detectors, enclosed handling to limit dust, alarms; recover and recycle unused reactants to cut cost and waste."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn one full process with raw materials, treatment, equations with conditions and catalyst, use and pollutants.",
+          "Justify conditions with Le Chatelier (pressure, temperature) and mention rate, cost and safety.",
+          "Always give a location advantage tied to a raw material, transport or energy source.",
+          "Name the pollutant for each process, e.g. CO₂ from ammonia, NO₂ from nitric acid, dust from MgO."
+        ]
+      }
+    ],
+    "Fuels & Thermochemistry": [
+      {
+        "heading": "Enthalpy definitions",
+        "points": [
+          "**Heat of reaction** (ΔH): heat change at constant pressure for the amounts in the balanced equation. Negative means exothermic, positive means endothermic.",
+          "**Heat of combustion**: heat released when one mole of a fuel burns completely in excess oxygen. A bomb calorimeter measures it accurately.",
+          "**Standard enthalpy of formation**: enthalpy change when one mole of a compound forms from its elements in their standard states. Elements in standard state have ΔHf = 0.",
+          "**Hess's law**: the enthalpy change for a reaction is the same whatever route is taken, as enthalpy is independent of pathway."
+        ]
+      },
+      {
+        "heading": "Enthalpy calculations",
+        "points": [
+          "ΔH = Σ ΔHf(products) − Σ ΔHf(reactants), multiplying each value by its coefficient. O₂ and other elements contribute zero.",
+          "Example: octane combustion = 8(−393.5) + 9(−285.8) − (−250.3) = −5469.9 kJ mol⁻¹.",
+          "To find an unknown formation value, put x in the equation and solve, keeping track of how many moles of each substance are in the equation.",
+          "Isomerisation of octane to its branched isomer: −260.5 − (−250.3) = −10.2 kJ mol⁻¹, so exothermic.",
+          "Give the sign and units (kJ mol⁻¹), and use coefficients from the balanced equation."
+        ]
+      },
+      {
+        "heading": "Crude oil and refining",
+        "points": [
+          "**Fractional distillation** separates crude oil into fractions by boiling point range. Hot crude enters near the base; shortest, most volatile molecules rise highest.",
+          "Order up the column: refinery gas, light gasoline, naphtha, kerosene, gas oil, residue. Longer chains have stronger dispersion forces and higher boiling points.",
+          "Uses: refinery gas gives propane and butane (LPG), kerosene is jet fuel, residue gives bitumen for roads.",
+          "**Catalytic cracking** breaks long chains into shorter ones, e.g. gas oil to petrol-range alkanes and alkenes.",
+          "**Isomerisation** and **reforming** (hexane → cyclohexane or benzene plus hydrogen) raise octane rating.",
+          "Molecules in one fraction share a similar boiling point range."
+        ]
+      },
+      {
+        "heading": "Alkanes and combustion",
+        "points": [
+          "**Hydrocarbon**: a compound containing only carbon and hydrogen. Alkanes are saturated with general formula CₙH₂ₙ₊₂ and only single bonds.",
+          "**Structural isomers**: same molecular formula, different connectivity. Pentane has three: pentane, 2-methylbutane and 2,2-dimethylpropane.",
+          "Complete combustion: CH₄ + 2O₂ → CO₂ + 2H₂O; C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O. Incomplete combustion gives CO and soot.",
+          "Ethyne burns in air with a luminous, sooty flame: 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O.",
+          "Propane boils below butane because of weaker London dispersion forces between smaller molecules."
+        ]
+      },
+      {
+        "heading": "Octane number and fuels",
+        "points": [
+          "**Octane number**: a measure of a fuel's resistance to knocking (premature ignition) in an engine.",
+          "Reference scale: heptane = 0 and 2,2,4-trimethylpentane = 100. Branching and shorter chains raise the rating.",
+          "Lead was added to raise octane rating but was phased out because lead emissions are toxic.",
+          "Methane comes from anaerobic decay and cattle digestion; it is a fuel and a greenhouse gas absorbing infrared radiation.",
+          "Hydrogen: high energy per kg and no CO₂ on combustion. Made industrially by steam reforming natural gas or electrolysis of water."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write formation-enthalpy calculations as products minus reactants with every coefficient shown.",
+          "Use exact definitions, including one mole, excess oxygen and standard states.",
+          "For boiling point order, link size of molecule to dispersion forces and position in the column.",
+          "Draw a fractionating tower with the hot feed at the base, higher-boiling fractions low down and gas at the top."
+        ]
+      }
+    ],
+    "Ionic & Covalent Bonding": [
+      {
+        "heading": "Ionic bonding",
+        "points": [
+          "Metal atoms lose electrons and non-metal atoms gain them, forming oppositely charged ions held in a lattice by electrostatic attraction (Na⁺ and Cl⁻; Mg²⁺ and O²⁻ give MgO).",
+          "In NaCl each Cl⁻ has six nearest Na⁺ neighbours.",
+          "Properties: high melting point (strong attractions), brittle (shifting layers bring like charges together), conducts when molten or dissolved because ions are free to move.",
+          "A large electronegativity difference predicts ionic bonding, e.g. Na and F: 3.98 − 0.93 = 3.05."
+        ]
+      },
+      {
+        "heading": "Covalent bonding and polarity",
+        "points": [
+          "**Covalent bond**: attraction of both nuclei to a shared pair of electrons. A single bond is one shared pair.",
+          "**Electronegativity**: relative attraction of an atom for the shared pair of electrons in a covalent bond.",
+          "Equal sharing (H₂) is nonpolar. Unequal sharing is polar covalent, with partial charges: Hδ⁺–Clδ⁻, Bδ⁺–Fδ⁻, Clδ⁺–Fδ⁻.",
+          "Use the electronegativity difference to classify a bond. A small difference such as As–H (0.02) is almost nonpolar.",
+          "A molecule with polar bonds can be nonpolar if symmetry cancels the bond dipoles, e.g. CCl₄, BF₃ and CH₄."
+        ]
+      },
+      {
+        "heading": "Dot-and-cross and shapes",
+        "points": [
+          "Dot-and-cross diagrams: show all outer electrons, shared pairs and lone pairs. Check totals, e.g. NF₃ has 5 + 3(7) = 26.",
+          "Electron pairs repel and spread as far apart as possible. Lone pairs repel more than bonding pairs, so they squeeze bond angles.",
+          "CH₄ and CCl₄: tetrahedral, 109·5°. NH₃, NF₃, PH₃, AsH₃: trigonal pyramidal (3 bonds, 1 lone pair), NH₃ about 107°.",
+          "H₂O and H₂S: bent, with two lone pairs (H₂O about 104°). BF₃: trigonal planar, 120°, with no lone pair on B.",
+          "In organic molecules, carbonyl carbons and C=C carbons are trigonal planar, while carbons with four single bonds are tetrahedral. CS₂ is S=C=S."
+        ]
+      },
+      {
+        "heading": "Intermolecular forces",
+        "points": [
+          "London dispersion forces act between all molecules and grow with molecular size, so boiling points rise along a homologous series.",
+          "Permanent dipole–dipole forces act between polar molecules, e.g. NF₃, ethanal and propanone.",
+          "**Hydrogen bonding**: strong attraction between H bonded to N, O or F and a lone pair on a neighbouring molecule. It raises the boiling points of H₂O and NH₃.",
+          "Same-size molecules: propene (−48 °C) < propanone (56 °C) < propan-2-ol (82 °C).",
+          "Ethanoic acid boils above propanol because acid molecules form strongly hydrogen-bonded dimers."
+        ]
+      },
+      {
+        "heading": "Solubility and polarity",
+        "points": [
+          "Polar molecules dissolve in water. Ammonia dissolves by hydrogen bonding with water.",
+          "Methane and other nonpolar molecules are insoluble in water. H₂Se is more soluble than CH₄ because bent H₂Se has a net dipole.",
+          "An OH group helps solubility but a long hydrocarbon chain opposes it: methanol is miscible with water, butan-1-ol only slightly soluble.",
+          "A stream of water is deflected by a charged rod because it is polar; nonpolar cyclohexane is not."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define electronegativity exactly: relative attraction of an atom for the shared pair in a covalent bond.",
+          "For shape, count bonding and lone pairs first, then name the shape and explain any angle change by lone-pair repulsion.",
+          "For nonpolar molecules with polar bonds, say the dipoles are equal and cancel because of the symmetrical shape.",
+          "When boiling or dissolving, say forces between molecules are overcome, not the covalent bonds within them."
+        ]
+      }
+    ],
+    "Instrumentation & Chromatography": [
+      {
+        "heading": "Chromatography principle",
+        "points": [
+          "**Chromatography**: a separation method in which components have different attractions for a stationary phase and a mobile phase, so they travel at different speeds.",
+          "A component more strongly attracted to the mobile phase travels farther; one held by the stationary phase travels less.",
+          "The same principle underlies paper, TLC, column, GC and HPLC.",
+          "In paper chromatography the mobile phase is the moving solvent. The stationary phase is the paper, or the water held on it."
+        ]
+      },
+      {
+        "heading": "Paper and thin-layer experiment",
+        "points": [
+          "Draw a pencil baseline near the bottom (about 2 cm) and spot the mixture on it. Use pencil because ink would run.",
+          "Stand the paper or TLC plate in a covered tank with shallow solvent, keeping the spot above the liquid so it is not washed away.",
+          "Let the solvent rise, remove the paper or plate before the solvent reaches the top, mark the solvent front and dry it.",
+          "Result: separate coloured spots at different heights, as the dyes partition differently between the phases.",
+          "**TLC** uses a coated plate. Forensic uses: comparing ink or fibre dyes with references, and analysing suspected drugs."
+        ]
+      },
+      {
+        "heading": "Gas chromatography and HPLC",
+        "points": [
+          "**Gas chromatography (GC)**: a carrier gas moves a vaporised sample through a column holding a stationary phase such as a non-volatile liquid. Components emerge at different times.",
+          "GC use: blood alcohol analysis, since ethanol is volatile.",
+          "**HPLC** is high-performance liquid chromatography: a liquid mobile phase is pumped under pressure through a packed column.",
+          "HPLC uses: measuring caffeine in drinks and vitamins in fortified foods, compared with standards by retention time."
+        ]
+      },
+      {
+        "heading": "Mass spectrometry",
+        "points": [
+          "Stages in order: vaporisation → ionisation (positive ions) → acceleration → separation by a magnetic field → detection.",
+          "**Principle**: moving positive ions are deflected in a magnetic field by different amounts according to their mass-to-charge ratio.",
+          "The detector records abundance against mass-to-charge ratio, giving a spectrum.",
+          "Uses: relative isotopic abundances (e.g. bromine) and the relative molecular mass of a compound.",
+          "Relative atomic mass example: 0.601 × 69 + 0.399 × 71 = 69.798 for gallium; neon 0.905 × 20 + 0.095 × 22 = 20.19."
+        ]
+      },
+      {
+        "heading": "Other separation techniques",
+        "points": [
+          "**Distillation** separates liquids by boiling point. **Fractional distillation** separates crude oil fractions by boiling range.",
+          "**Recrystallisation** purifies a solid: dissolve in hot solvent and cool; soluble impurities stay in solution.",
+          "**Reflux** boils a mixture for a long time with a condenser returning vapour to the flask.",
+          "**Steam distillation** extracts volatile oils, e.g. clove oil, as steam carries the oil into the condenser. Cold water enters the condenser at the lower inlet."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "State the principle as different attractions for stationary and mobile phases; this is asked almost every year.",
+          "In a diagram, label the solvent, baseline above the solvent level, solvent front and separated spots.",
+          "Give one named application for GC, HPLC, TLC and mass spectrometry.",
+          "List mass spectrometer stages in order and say ions are separated by mass-to-charge ratio."
+        ]
+      }
+    ],
+    "Atomic Structure": [
+      {
+        "heading": "Particles and isotopes",
+        "points": [
+          "Protons +1, neutrons 0, electrons −1. **Atomic number**: number of protons. **Mass number**: protons plus neutrons.",
+          "**Isotopes**: atoms of the same element with the same proton number but different numbers of neutrons, e.g. Br-79 (44 neutrons) and Br-81 (46).",
+          "**Ion**: an atom or group of atoms with a net electrical charge.",
+          "**Alpha particle**: a helium-4 nucleus (two protons and two neutrons). In β⁻ decay a neutron becomes a proton and an electron is emitted, so atomic number rises by one.",
+          "Decay example: ²¹⁰₈₄Po → ²⁰⁶₈₂Pb + ⁴₂He."
+        ]
+      },
+      {
+        "heading": "Relative atomic mass",
+        "points": [
+          "**Relative atomic mass**: the weighted mean mass of the atoms of an element (by isotope abundance) divided by one twelfth of the mass of a carbon-12 atom. It has no units.",
+          "Calculate by multiplying each mass by its fractional abundance and adding: 0.905 × 20 + 0.095 × 22 = 20.19 for neon.",
+          "Bromine: 79(0.5069) + 81(0.4931) = 79.99. Show the working to the stated decimal places.",
+          "A mass spectrometer measures isotope masses and abundances."
+        ]
+      },
+      {
+        "heading": "Development of atomic models",
+        "points": [
+          "**Dalton**: matter is made of indivisible atoms, identical for one element; compounds form in simple whole-number ratios.",
+          "**Thomson**: discovered the electron from cathode rays (a fluorescent glow showed the beam). His atom had electrons embedded in a positive sphere.",
+          "**Rutherford** gold foil: most alpha particles passed straight through, some deflected, a few bounced back. So the atom is mostly empty space with a tiny, dense, positive nucleus.",
+          "**Bohr**: electrons in fixed energy levels. Failures: poor for multi-electron atoms and ignores the electron's wave nature.",
+          "**Moseley** established atomic number. Marie Curie co-discovered radium and polonium. Davy isolated sodium and potassium by electrolysis."
+        ]
+      },
+      {
+        "heading": "Quantum ideas and orbitals",
+        "points": [
+          "**Atomic orbital**: a region around the nucleus with a high probability of finding an electron. Electrons show wave and particle behaviour.",
+          "**Heisenberg's uncertainty principle**: the exact position and momentum of an electron cannot both be known at the same time.",
+          "Level n has n sublevels, n² orbitals and holds 2n² electrons: n = 2 has four orbitals, n = 3 has nine orbitals and 18 electrons.",
+          "The lowest-energy orbital, 1s, is spherical."
+        ]
+      },
+      {
+        "heading": "Spectra and energy levels",
+        "points": [
+          "Ground state is the lowest energy state (n = 1); higher levels are excited states, reached by absorbing exactly matching energy.",
+          "Excited electrons are unstable and fall back, emitting a photon of energy hf equal to the gap between the two levels.",
+          "The **line emission spectrum** is evidence for discrete energy levels, since only certain frequencies appear. A spectroscope separates the lines.",
+          "Hydrogen: transitions to n = 2 give the visible Balmer series; n = 3 to 2 is red. Transitions to n = 1 give the Lyman series (ultraviolet)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn the exact definitions of isotopes, relative atomic mass, atomic orbital and mass number.",
+          "Show full weighted-average working in relative atomic mass questions.",
+          "Link each scientist to what they showed: Thomson electron, Rutherford nucleus, Bohr energy levels.",
+          "For Rutherford, give all three observations and the conclusion drawn from each."
+        ]
+      }
+    ],
+    "Electron Arrangement": [
+      {
+        "heading": "Shells, sublevels and orbitals",
+        "points": [
+          "**Orbital**: a region around the nucleus with a high probability of finding an electron. Each orbital holds at most two electrons of opposite spin.",
+          "s sublevel: 1 orbital (2 electrons). p: 3 orbitals (6). d: 5 orbitals (10). Shell n has n sublevels.",
+          "s orbitals are spherical. p orbitals are dumbbell-shaped, two lobes either side of the nucleus.",
+          "A 2s electron has lower energy and is held more strongly than a 3s electron, which is farther out and more shielded."
+        ]
+      },
+      {
+        "heading": "Filling rules",
+        "points": [
+          "**Aufbau principle**: fill the lowest energy orbitals first. Order: 1s 2s 2p 3s 3p 4s 3d 4p.",
+          "**Hund's rule**: equal-energy orbitals each get one electron with parallel spins before any pairing. Nitrogen 2p³ has three unpaired electrons.",
+          "**Pauli exclusion**: two electrons in one orbital must have opposite spins.",
+          "Sulfur 3p⁴ is shown as [↑↓] [↑] [↑]. Ground-state sulfur has nine occupied orbitals and three principal levels.",
+          "Potassium 4s¹: 4s is lower in energy than 3d when neutral, so it fills first. K has six occupied sublevels and ten orbitals."
+        ]
+      },
+      {
+        "heading": "Writing configurations",
+        "points": [
+          "Be 1s² 2s²; Ne 1s² 2s² 2p⁶; Ca 1s² 2s² 2p⁶ 3s² 3p⁶ 4s²; Br 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁵.",
+          "Shorthand uses the noble gas core: Mg [Ne] 3s²; Mn [Ar] 3d⁵ 4s²; Kr [Ar] 4s² 3d¹⁰ 4p⁶.",
+          "Simple shell arrangements: N 2,5; K 2,8,8,1; Na⁺ 2,8 (loses one electron); Cl⁻ 2,8,8 (gains one).",
+          "Exceptions: Cr is [Ar] 3d⁵ 4s¹ and Cu is [Ar] 3d¹⁰ 4s¹, since half-filled and filled 3d subshells are favoured and 3d and 4s are close in energy.",
+          "Scandium to zinc all have electrons in the 3d sublevel. Neon is unreactive because its octet 2s² 2p⁶ is full."
+        ]
+      },
+      {
+        "heading": "Spectra and energy levels",
+        "points": [
+          "Electrons absorb energy and jump to higher levels (excited state). On falling back they emit a photon with energy hf = ΔE.",
+          "Hydrogen line spectrum: discrete lines show only certain energy gaps exist, which supports Bohr's energy levels. No yellow line appears because no allowed transition matches it.",
+          "Visible hydrogen lines (**Balmer series**) arise from transitions down to n = 2.",
+          "Successive ionisation energy jumps are further evidence of shells, e.g. silicon jumps after electrons 4 and 12 (groups of 4, 8 and 2)."
+        ]
+      },
+      {
+        "heading": "Flame tests",
+        "points": [
+          "Method: clean nichrome wire (or damp splint) with a little salt held in a non-luminous blue Bunsen flame. Use a fresh wire or splint per salt to avoid contamination.",
+          "Colours: sodium yellow, potassium lilac, copper blue-green.",
+          "Sodium traces can mask potassium's lilac. Safety: wear goggles and tie back long hair.",
+          "Cause: excited metal atoms emit light of characteristic wavelengths as electrons return to lower levels. A spectroscope resolves these into lines.",
+          "Sulfate or sulfite: add barium chloride, both give white precipitates, but barium sulfite dissolves in dilute HCl while barium sulfate remains."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write configurations in s, p, d subshell form with superscripts, and in boxes with arrows when asked for orbital occupancy.",
+          "Name the rule you apply: Aufbau for order, Hund for single occupancy, Pauli for opposite spins.",
+          "Count orbitals and sublevels carefully: each p sublevel has three orbitals.",
+          "Explain flame colours and line spectra using electrons falling between energy levels and hf = ΔE."
+        ]
+      }
+    ],
+    "Option: Metals": [
+      {
+        "heading": "Properties and structure",
+        "points": [
+          "Metals conduct electricity because of mobile **delocalised electrons** in the lattice.",
+          "Metals are malleable and ductile because layers of atoms can slide over each other.",
+          "**Transition elements**: form coloured ions and show variable oxidation states, due to partially filled d subshells.",
+          "**Steel**: an alloy of iron containing carbon, which changes hardness and strength."
+        ]
+      },
+      {
+        "heading": "Reactivity and the electrochemical series",
+        "points": [
+          "The **electrochemical series** ranks species by standard electrode potential, showing how readily they lose or gain electrons.",
+          "The more reactive metal loses electrons more easily, so iron corrodes more readily than copper.",
+          "Only unreactive metals such as gold are found native, because they resist oxidation.",
+          "Gold is used in jewellery because it resists corrosion and keeps its shine.",
+          "Sodium corrodes most readily of common metals and is stored under paraffin oil to exclude moist air."
+        ]
+      },
+      {
+        "heading": "Extraction of iron",
+        "points": [
+          "Three solids go into the blast furnace: iron ore, coke and limestone.",
+          "Coke gives heat and forms the reducing gas carbon monoxide; limestone removes impurities as slag.",
+          "Reduction: Fe₂O₃ + 3CO → 2Fe + 3CO₂, with iron going from +3 to 0.",
+          "Carbon is the essential non-metal in steel."
+        ]
+      },
+      {
+        "heading": "Extraction of aluminium by electrolysis",
+        "points": [
+          "**Electrolysis**: electrical energy drives a chemical reaction in an electrolyte.",
+          "Aluminium oxide must be molten so its ions are free to move; a solid ionic lattice cannot carry charge.",
+          "Cathode: Al³⁺ + 3e⁻ → Al. Anode: 2O²⁻ → O₂ + 4e⁻. Overall: 2Al₂O₃ → 4Al + 3O₂.",
+          "In practice the oxygen reacts with the graphite anodes.",
+          "Highly reactive metals were not isolated before about 1800 because a sustained electric current was unavailable.",
+          "Recycling aluminium saves electricity and conserves ore, as remelting needs far less energy than electrolysis."
+        ]
+      },
+      {
+        "heading": "Corrosion and protection",
+        "points": [
+          "**Corrosion**: deterioration of a metal by chemical reaction at its surface, such as oxidation.",
+          "**Rusting**: corrosion of iron, which needs oxygen and water; rust flakes away.",
+          "Aluminium resists attack better because its oxide layer sticks firmly to the surface.",
+          "**Anodising**: thickening aluminium's oxide layer electrochemically, with the aluminium as anode.",
+          "Protect iron by painting, which blocks air and moisture, or galvanising with zinc, which oxidises in preference to iron."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn the three blast furnace raw materials, the role of each, and the CO equation.",
+          "Give balanced half-equations for aluminium and say why the electrolyte must be molten.",
+          "Give two protection methods with the reason each works.",
+          "Link extraction method and corrosion behaviour to position in the reactivity series."
+        ]
+      }
+    ],
+    "Gas Laws, Moles & Gas Properties": [
+      {
+        "heading": "Gas laws",
+        "points": [
+          "**Boyle's law**: for a fixed mass of gas at constant temperature, pressure × volume is constant.",
+          "**Charles's law**: at constant pressure, volume is proportional to absolute temperature (kelvin).",
+          "Combined: P₁V₁/T₁ = P₂V₂/T₂. Convert °C to K by adding 273.",
+          "**Avogadro's law**: equal volumes of gases at the same temperature and pressure contain equal numbers of molecules.",
+          "**Dalton's law**: total pressure equals the sum of the partial pressures of the component gases."
+        ]
+      },
+      {
+        "heading": "Ideal gas equation",
+        "points": [
+          "**Ideal gas**: a gas that obeys PV = nRT at every temperature and pressure.",
+          "Use P in pascals, V in m³ (1 L = 0.001 m³; 1 cm³ = 10⁻⁶ m³), T in kelvin, R = 8.31 J K⁻¹ mol⁻¹.",
+          "Molar mass from a vapour: find n = PV/RT, then Mᵣ = mass ÷ n. The volatile-liquid experiment is a common context.",
+          "Kinetic theory assumptions: gas particles have negligible volume and no attractions between collisions."
+        ]
+      },
+      {
+        "heading": "Real gases",
+        "points": [
+          "Real gases are most ideal at high temperature and low pressure; helium is closest to ideal because its atoms are small with very weak forces.",
+          "Real gases deviate because molecules occupy space and attract each other.",
+          "Ammonia deviates through hydrogen bonding; CO₂ is easier to liquefy than helium because of stronger dispersion forces."
+        ]
+      },
+      {
+        "heading": "The mole and molar volume",
+        "points": [
+          "**Mole**: the amount of substance containing Avogadro's number (6.02 × 10²³) of specified particles.",
+          "Moles = mass ÷ molar mass. Moles of gas = volume ÷ 22.4 L at s.t.p. or ÷ 24 L at room conditions.",
+          "Count atoms, not molecules, when needed: Cl₂ has two atoms per molecule; helium and neon are monatomic.",
+          "**Relative atomic mass**: the average mass of an element's atoms compared with 1/12 of the mass of a carbon-12 atom."
+        ]
+      },
+      {
+        "heading": "States of matter and diffusion",
+        "points": [
+          "Solid particles vibrate about fixed positions; liquid particles slide past one another; gas particles move freely and are furthest apart.",
+          "**Diffusion**: net spreading of particles from higher to lower concentration by random motion.",
+          "Demonstration: a potassium permanganate crystal in still water spreads purple colour without stirring.",
+          "Helium is unreactive because of its full outer shell, so it is used in balloons and diving mixtures; hydrogen and methane are flammable."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show every step: convert units, write the formula, substitute, then give the answer with units.",
+          "Define the mole, ideal gas and diffusion in the marking-scheme wording.",
+          "Moles first: use the equation ratio, then convert to mass or volume.",
+          "When asked why a gas is non-ideal, mention molecular volume and intermolecular attraction."
+        ]
+      }
+    ],
+    "Chemical Equilibrium": [
+      {
+        "heading": "Dynamic equilibrium",
+        "points": [
+          "**Reversible reaction**: products can react to regenerate the starting substances.",
+          "**Dynamic equilibrium**: in a closed system the forward and reverse reactions continue at equal rates, so concentrations stay constant.",
+          "Rates are equal, not concentrations; the reaction has not stopped."
+        ]
+      },
+      {
+        "heading": "Equilibrium constant Kc",
+        "points": [
+          "For aA + bB ⇌ cC + dD, Kc = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ), with products on top and coefficients as powers.",
+          "Example: N₂ + 3H₂ ⇌ 2NH₃ gives Kc = [NH₃]²/([N₂][H₂]³).",
+          "Kc changes only with temperature, not with starting amounts, added reactant, pressure or a catalyst.",
+          "If Kc rises as temperature rises, the forward reaction is endothermic; if it falls, it is exothermic."
+        ]
+      },
+      {
+        "heading": "Le Châtelier's principle",
+        "points": [
+          "**Le Châtelier's principle**: if a system at equilibrium is disturbed, it shifts to oppose the change.",
+          "Adding a reactant or removing a product shifts the equilibrium towards the products.",
+          "Raising pressure favours the side with fewer gas moles; with equal gas moles on each side there is no shift.",
+          "Raising temperature favours the endothermic direction; cooling favours the exothermic direction.",
+          "A catalyst speeds both directions equally, so equilibrium is reached sooner but the position and Kc are unchanged."
+        ]
+      },
+      {
+        "heading": "Colour examples",
+        "points": [
+          "2NO₂ (brown) ⇌ N₂O₄ (colourless) is exothermic forwards: warming darkens the mixture and compression makes it fade relative to just after compression.",
+          "Compressing 2BrCl ⇌ Br₂ + Cl₂ deepens colour but leaves percentage dissociation unchanged, as both sides have two gas moles.",
+          "Indicator HA + H₂O ⇌ H₃O⁺ + A⁻: base removes H₃O⁺ and shifts the equilibrium towards A⁻, changing colour."
+        ]
+      },
+      {
+        "heading": "Calculations and industrial compromise",
+        "points": [
+          "Draw a table of initial, change and equilibrium moles, then divide by the volume to get concentrations.",
+          "Moles of products formed follow the equation ratio; if the volume cancels, say so.",
+          "When a quadratic gives two roots, reject the one that is negative or uses more reactant than is available.",
+          "Haber process: high pressure raises ammonia yield but needs costly, hazardous vessels; about 400–500 °C is a compromise between rate and yield."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give the definition of dynamic equilibrium and Le Châtelier's principle in full when asked.",
+          "Write Kc with correct powers and units before substituting.",
+          "For a shift, name the change, state the principle, then say which side is favoured and why.",
+          "State that a catalyst or a change in concentration leaves Kc unchanged."
+        ]
+      }
+    ],
+    "Stoichiometry, Formulae & Equations": [
+      {
+        "heading": "Moles and masses",
+        "points": [
+          "Moles = mass ÷ molar mass; molar mass is the sum of the atomic masses in the formula, for example glucose C₆H₁₂O₆ = 180 g/mol.",
+          "Particles = moles × 6.02 × 10²³; gas volume = moles × 22.4 L at s.t.p. or × 24 L at room conditions.",
+          "Concentration in mol/L = moles ÷ volume in litres; for w/v percentages, 5% means 5 g per 100 cm³ or 50 g/L.",
+          "**Relative atomic mass**: mean mass of an atom of the element (allowing for isotopes) compared with 1/12 of a carbon-12 atom.",
+          "**Relative molecular mass**: mean mass of a molecule compared with 1/12 of a carbon-12 atom."
+        ]
+      },
+      {
+        "heading": "Percentage composition and formulae",
+        "points": [
+          "Percentage of an element = (mass of that element in one mole ÷ molar mass) × 100; carbon in glucose is 72/180 = 40%.",
+          "**Empirical formula**: the simplest whole-number ratio of atoms. Divide each percentage by its atomic mass, then by the smallest answer.",
+          "Example: 70.59% C, 10.59% H and 18.82% O gives C₅H₉O.",
+          "**Molecular formula**: a whole-number multiple of the empirical formula, found as molecular mass ÷ empirical mass; CH₂O with mass 60 gives C₂H₄O₂.",
+          "Water has identical molecular and empirical formulae."
+        ]
+      },
+      {
+        "heading": "Using equations",
+        "points": [
+          "Balance the equation first; the coefficients give the mole ratio.",
+          "Method: convert the given mass to moles, apply the ratio, then convert to the quantity asked for (mass, volume, particles).",
+          "Example: Mg + 2HCl → MgCl₂ + H₂; 0.15 mol Mg needs 0.30 mol HCl and gives 0.15 mol H₂.",
+          "Conservation of mass: total mass of reactants equals total mass of products, because atoms are rearranged, not created or destroyed.",
+          "The limiting reactant is the one that runs out first and decides the amount of product."
+        ]
+      },
+      {
+        "heading": "Yield and purification",
+        "points": [
+          "Percentage yield = actual mass ÷ theoretical mass × 100.",
+          "Theoretical mass comes from the limiting reactant and the equation ratio.",
+          "**Recrystallisation**: dissolve in the minimum hot solvent, filter off insoluble impurities, cool so crystals form; soluble impurities stay in the liquid."
+        ]
+      },
+      {
+        "heading": "Solutions and titration apparatus",
+        "points": [
+          "Use a pipette to deliver a fixed 25 cm³ portion, a burette for variable volumes and a conical flask for the reaction.",
+          "Rinse the pipette with deionised water then with the solution it will hold, to avoid dilution.",
+          "Read the bottom of the meniscus at eye level to avoid parallax.",
+          "Phenolphthalein is suitable for a strong acid–strong base titration such as HCl with NaOH.",
+          "Moles of NaOH needed depend on the acid: a diprotic acid needs two moles per mole."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show every step with units; marks go for the method as well as the answer.",
+          "Write the balanced equation before using ratios.",
+          "Take atomic masses from the data booklet or the values given in the question.",
+          "Convert units first: cm³ to L, °C to K, g to mol."
+        ]
+      }
+    ],
+    "Experiment Q2: Organic": [
+      {
+        "heading": "Ethene and ethyne preparation",
+        "points": [
+          "Ethene: heat ethanol on glass wool over hot alumina (Al₂O₃) and collect over water. C₂H₅OH → C₂H₄ + H₂O is an elimination (dehydration).",
+          "Ethyne: add water to calcium carbide (grey solid). CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂.",
+          "Collect over water because the gas is only slightly soluble; reject the first tube as it contains air.",
+          "Safety: wear goggles, keep gas away from flames, and lift the delivery tube out of the water before stopping heating to prevent suck-back."
+        ]
+      },
+      {
+        "heading": "Testing unsaturation and burning",
+        "points": [
+          "Both gases decolourise orange bromine water because bromine adds across the carbon–carbon multiple bond.",
+          "Both decolourise purple acidified permanganate.",
+          "Ethene burns with a luminous, slightly smoky flame; ethyne burns with a sootier flame because of its higher carbon-to-hydrogen ratio.",
+          "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O and 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O.",
+          "Uses: ethene makes poly(ethene); ethyne is used in oxyacetylene welding."
+        ]
+      },
+      {
+        "heading": "Soap making (saponification)",
+        "points": [
+          "**Saponification**: alkaline hydrolysis of a fat or oil (triglyceride) by sodium hydroxide, giving soap and glycerol (propane-1,2,3-triol).",
+          "Reflux in ethanol: ethanol is the solvent, and the condenser returns vapour so none is lost.",
+          "Distil off the ethanol, then pour the residue into concentrated brine; soap is less soluble in salt solution, so it separates.",
+          "Filter, rinse with cold brine and air-dry; the excess NaOH stays in the filtrate.",
+          "Soap lathers at once in deionised water but forms scum in hard water, because calcium ions form insoluble salts."
+        ]
+      },
+      {
+        "heading": "Oxidation of ethanol and ethanal",
+        "points": [
+          "Acidified dichromate oxidises ethanol: orange Cr₂O₇²⁻ turns green as it is reduced to Cr³⁺ (+6 to +3).",
+          "Reflux lets oxidation go on to ethanoic acid; add the alcohol dropwise and cool in a water bath to control the heat.",
+          "Isolate the acid by distillation, as the chromium salts stay in the flask.",
+          "Acidified permanganate with ethanal: purple turns almost colourless. MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O.",
+          "Ethanoic acid reddens moist blue litmus and fizzes with sodium carbonate, releasing CO₂; ethanol does neither."
+        ]
+      },
+      {
+        "heading": "Recrystallisation of benzoic acid",
+        "points": [
+          "Water is suitable because benzoic acid dissolves much better in hot water than in cold.",
+          "Dissolve in the minimum hot water, then hot-filter through fluted paper in a warm funnel to remove insoluble impurities without early crystallisation.",
+          "Cool fully so crystals form; soluble impurities stay in the filtrate. Rinse with a little ice-cold water and dry.",
+          "Suction filtration is faster.",
+          "Purity check: a pure sample has a sharp melting point near 122 °C; impurities lower and widen the range."
+        ]
+      },
+      {
+        "heading": "Extraction and separation",
+        "points": [
+          "Steam distillation recovers oils such as clove oil from plant material; the oil and water are immiscible and co-distil, giving a cloudy distillate.",
+          "Extract the oil into a solvent such as ethyl ethanoate in a separating funnel, then evaporate the solvent.",
+          "Percentage yield of oil = mass of oil ÷ mass of plant material × 100.",
+          "Paper chromatography: pencil baseline above the solvent, spot the mixture, mark the solvent front at the end; components moving more with the solvent travel further."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for apparatus labels, the reason for each step and the safety point.",
+          "Quote colour changes with both starting and finishing colours.",
+          "Know why reflux is used and why each solvent or reagent is added.",
+          "Name the reactants and products and give balanced equations."
+        ]
+      }
+    ],
+    "Experiment Q3: Other": [
+      {
+        "heading": "Water analysis",
+        "points": [
+          "Suspended solids: filter a measured volume through pre-weighed paper, dry, reweigh, then divide the mass gained in mg by litres filtered to get ppm.",
+          "Dissolved solids (ppm) = total solids − suspended solids; 1 ppm is 1 mg per litre.",
+          "Hardness: titrate with EDTA, which reacts with calcium and magnesium ions; boiling removes temporary hardness (hydrogencarbonates).",
+          "Free chlorine: add DPD No. 1 to give a pink colour, then compare with a calibrated colour disc (comparator) or read absorbance in a colorimeter.",
+          "Pools need chlorine well above drinking-water levels because swimmers add contaminants; too little risks infection and too much irritates eyes."
+        ]
+      },
+      {
+        "heading": "Qualitative analysis of salts",
+        "points": [
+          "Flame test: clean nichrome loop in a non-luminous flame; sodium gives yellow and potassium gives lilac.",
+          "Chloride: silver nitrate gives white AgCl, which dissolves in ammonia solution.",
+          "Sulfate: barium chloride gives white BaSO₄, which stays with dilute HCl; sulfite also gives a white precipitate but it dissolves in HCl.",
+          "Nitrate: brown-ring test using iron(II) sulfate solution and concentrated sulfuric acid.",
+          "Phosphate: warm with ammonium molybdate and concentrated nitric acid for a yellow precipitate.",
+          "Hydrogencarbonate: dilute acid gives CO₂, which turns limewater milky."
+        ]
+      },
+      {
+        "heading": "Heat of neutralisation",
+        "points": [
+          "Use a polystyrene foam cup with a lid, as foam is a good insulator; stir to spread the heat evenly.",
+          "Mix quickly, lid on immediately and stir continuously to record an accurate peak temperature.",
+          "If the two solutions start at different temperatures, take the mean of their separate readings.",
+          "q = mc∆T, then ∆H = −q ÷ moles; for 0.050 mol releasing 2814 J, ∆H = −56.3 kJ/mol.",
+          "Moderately concentrated solutions give a larger rise, so the thermometer error is a smaller percentage.",
+          "Temperature falls after the peak because heat escapes to the room."
+        ]
+      },
+      {
+        "heading": "Rates and displacement",
+        "points": [
+          "Catalysed decomposition of hydrogen peroxide: 2H₂O₂ → 2H₂O + O₂; plot oxygen volume against time to give a curve that levels off.",
+          "Mean rate = volume change ÷ time; instantaneous rate = gradient of a tangent to the curve.",
+          "Higher concentration or powdered catalyst gives a faster early rate, but only more peroxide gives more oxygen.",
+          "Magnesium and zinc displace copper from blue copper sulfate, leaving brown copper: Zn + CuSO₄ → ZnSO₄ + Cu. The more reactive metal is the stronger reducing agent."
+        ]
+      },
+      {
+        "heading": "Relative molecular mass of a volatile liquid",
+        "points": [
+          "**Volatile liquid**: one that vaporises readily.",
+          "Heat a flask with foil cap and pinhole in a water bath, so the vapour is at the bath temperature and atmospheric pressure.",
+          "Cool, weigh the condensed liquid, and find the flask volume by filling it with water.",
+          "Use PV = nRT in SI units to find n, then Mᵣ = mass ÷ n."
+        ]
+      },
+      {
+        "heading": "Recrystallisation and safety",
+        "points": [
+          "Use the minimum hot solvent; hot-filter to remove charcoal and insoluble impurities, then cool fully in ice water for the best yield.",
+          "Soluble impurities stay in the filtrate; dry crystals in a desiccator or warm place.",
+          "Percentage yield = mass of dry crystals ÷ mass of impure sample × 100.",
+          "Compare melting ranges: purer material melts higher and over a narrower range.",
+          "Pictograms: oxidising means it can intensify fire; corrosive means chemical burns, so wear splash goggles."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the reagent and give the observation, including colours.",
+          "Explain the reason for each step, such as minimum solvent or foam cup.",
+          "Show calculations with units and sensible significant figures.",
+          "Plot graphs with labelled axes and a smooth curve."
+        ]
+      }
+    ],
+    "Radioactivity": [
+      {
+        "heading": "Radioactivity and radiation",
+        "points": [
+          "**Radioactivity**: spontaneous disintegration of unstable atomic nuclei with emission of radiation.",
+          "**Radioisotope**: an isotope with an unstable nucleus that decays spontaneously.",
+          "**Alpha**: a helium-4 nucleus (2 protons, 2 neutrons), charge +2, travels only a few cm in air and is stopped by paper or the casing.",
+          "**Beta (β⁻)**: a fast electron emitted from the nucleus, negative charge, mass about 1/1840 of a proton.",
+          "**Gamma**: uncharged electromagnetic radiation. Penetrating power increases alpha < beta < gamma."
+        ]
+      },
+      {
+        "heading": "Nuclear equations",
+        "points": [
+          "Alpha decay: mass number falls by 4, atomic number by 2. ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He; Po-210 becomes lead-206.",
+          "Beta decay: a neutron becomes a proton, so atomic number rises by 1 and mass number is unchanged. ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + antineutrino.",
+          "Americium-241 emits an alpha particle to give neptunium-237 (Z = 93).",
+          "Check that mass numbers and charges balance on both sides.",
+          "Chemical reactions rearrange electrons, not protons, so chemistry cannot turn lead into gold."
+        ]
+      },
+      {
+        "heading": "Isotopes and atomic numbers",
+        "points": [
+          "**Isotopes**: atoms with the same number of protons but different numbers of neutrons.",
+          "Neutrons = mass number − atomic number: radon-222 (Z = 86) has 136; carbon-14 has 8.",
+          "A neutral atom has equal numbers of protons and electrons."
+        ]
+      },
+      {
+        "heading": "Half-life",
+        "points": [
+          "**Half-life**: time for half the radioactive nuclei in a sample to decay; activity halves too.",
+          "The number of nuclei remaining = original × (½) to the power of the number of half-lives.",
+          "Working backwards one half-life doubles the count: 1.5 × 10¹² atoms now means 3.0 × 10¹² one half-life earlier.",
+          "Americium-241's long half-life (432 years) means a smoke detector source needs no frequent replacement."
+        ]
+      },
+      {
+        "heading": "Uses, risks and history",
+        "points": [
+          "Carbon-14 dating: living things keep a steady ¹⁴C/¹²C ratio; after death it falls, so the remaining ratio gives the age.",
+          "Cobalt-60 gamma rays sterilise medical instruments; radiation also treats cancer.",
+          "Alpha radiation inside the body ionises densely and can damage DNA, causing cancer.",
+          "Becquerel discovered radioactivity in uranium salts (1896); Marie Curie discovered polonium and radium, and won Nobel Prizes in 1903 (physics) and 1911 (chemistry).",
+          "Rutherford used alpha particles to discover the nucleus."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn the definitions of radioactivity, isotope and half-life word for word.",
+          "Complete nuclear equations by subtracting 4 and 2 for alpha, and adding 1 to atomic number for beta.",
+          "Show half-life working step by step.",
+          "Rank penetrating power and give a use for each radiation."
+        ]
+      }
+    ],
+    "Option: Materials & Polymers": [
+      {
+        "heading": "Polymers",
+        "points": [
+          "**Polymer**: a large molecule formed from many small monomer units joined together.",
+          "**Addition polymerisation**: monomer double bonds open and join, with no small molecule lost. LDPE from ethene is an example.",
+          "PTFE: n CF₂=CF₂ → [–CF₂–CF₂–]ₙ. It has low friction and resists chemical attack, so it is used in non-stick coatings and thread-seal tape; Roy Plunkett discovered it.",
+          "LDPE forms flexible films, used for plastic bags.",
+          "PVC is a poor electrical conductor and does not corrode, so it insulates cables and is used for pipes."
+        ]
+      },
+      {
+        "heading": "Recycling plastics",
+        "points": [
+          "After collection, plastics are sorted, washed and shredded, then remelted for reuse.",
+          "Recycling means less waste goes to landfill and material is reused."
+        ]
+      },
+      {
+        "heading": "Metals compared with plastics",
+        "points": [
+          "Metals are generally harder and shinier than plastics, and conduct electricity through mobile electrons.",
+          "Copper is malleable, so it can be rolled into sheets, and ductile, so it can be drawn into wire."
+        ]
+      },
+      {
+        "heading": "Crystal structures",
+        "points": [
+          "**Ionic crystal**: NaCl is a lattice of Na⁺ and Cl⁻ ions held by ionic bonds, the attraction of opposite charges.",
+          "**Macromolecular crystal**: diamond is a giant network of carbon atoms joined by covalent bonds, so it is extremely hard and used in cutting tools.",
+          "**Molecular crystal**: iodine, I₂, has separate molecules held by weak London dispersion forces.",
+          "Graphite is another carbon allotrope, with layers rather than diamond's network.",
+          "X-ray diffraction determines crystal structure; the Braggs (father and son) won the Nobel Prize for this."
+        ]
+      },
+      {
+        "heading": "Industrial chemistry terms",
+        "points": [
+          "**Batch process**: a vessel is charged, processed, emptied and reloaded; **continuous process** feeds reactants and removes product without interruption.",
+          "The **main product** is the principal aim; a **co-product** is also produced, such as nitrogen when oxygen is separated from air.",
+          "Fixed costs such as rent stay steady; variable costs such as raw materials change with output.",
+          "Ammonia at Marino Point, Cobh, used natural gas as the hydrogen source and was continuous, with unreacted gases recycled.",
+          "MgO is used for refractory furnace linings; plants control dust with filters and need a reliable power supply."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define polymer and addition polymerisation exactly, and draw the repeating unit with open bonds.",
+          "Link each use to a property, such as PVC to non-conducting and non-corroding.",
+          "Name the particles and the bonding for each crystal type.",
+          "For case studies, give the product, raw material, location and process type."
+        ]
+      }
+    ]
+  }
+}

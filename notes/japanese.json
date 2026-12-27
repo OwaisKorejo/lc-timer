@@ -1,0 +1,546 @@
+{
+  "subject": "Japanese",
+  "sections": {
+    "Reading Comprehension": [
+      {
+        "heading": "Question types",
+        "points": [
+          "Texts are web pages, blogs, emails, menus, reviews, profiles and timetables on everyday topics: school, food, shopping, sport, travel and Japanese pop culture.",
+          "Many questions ask you to find a numbered **link** or menu item, so match the katakana loanwords by sound (e.g. コントラクト, グローバル, サーチ).",
+          "Others ask for facts: names, prices, dates, times, ages and numbers.",
+          "Some answers must be written in Japanese, often a short sentence."
+        ]
+      },
+      {
+        "heading": "Finding the answer",
+        "points": [
+          "Read the question first, note whether it asks who, when, where, how many or why, then scan for the matching words.",
+          "Question words: **いつ** (when), **どこ** (where), **なぜ/どうして** (why), **いくら** (how much), **何** (what).",
+          "A reason is usually before **から** or **ので**: 韓国人スタッフがいるので… means 'because there are Korean staff'.",
+          "Compare similar items carefully: the text often mentions two things (e.g. what the writer bought and what they expected) and only one is correct."
+        ]
+      },
+      {
+        "heading": "Numbers, dates and time",
+        "points": [
+          "Large numbers: 千 (1,000), 万 (10,000), so 五万 is 50,000 and 九千五百 is 9,500.",
+          "Dates go month then day: 八月六日 is 6 August; 年 marks years, 週間 weeks, か月 months and 分 minutes.",
+          "**前** means ago or before (二週間前 is two weeks ago); **後** and **から** mean after or from.",
+          "Be sure to answer with the right unit, such as ¥, cm, kg, %, or a time of day."
+        ]
+      },
+      {
+        "heading": "Useful reading clues",
+        "points": [
+          "**一番** marks 'the most' (一番高い the highest); **すぎる** means too much; **かもしれない** means might.",
+          "**だけ** means only; **でも** means but or even; **ところが** means however.",
+          "Listing patterns: **〜たり〜たりする** (do things such as) and **と** (and, with).",
+          "Check negatives: ない or ません reverses the meaning of what you are reading."
+        ]
+      },
+      {
+        "heading": "Answering in Japanese",
+        "points": [
+          "Copy the key phrase from the text and finish with the right ending: 〜です, 〜ます or 〜からです for a reason.",
+          "Use the particle that fits: に for location or time, で for place of an action or means, を for objects.",
+          "Keep answers short; a single correct sentence is enough.",
+          "Check your kana: long vowels (おかあさん) and small っ and ゃ ゅ ょ matter."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks are for specific content, so give all details asked for (e.g. two symptoms, three features).",
+          "Do not add detail from your own knowledge; use only what the text says.",
+          "Watch for traps: a person in the text may be described by someone else's opinion, or a past plan may differ from what happened.",
+          "Check that a reason answer says why, not just what happened."
+        ]
+      }
+    ],
+    "Translation": [
+      {
+        "heading": "What translation tests",
+        "points": [
+          "You translate a Japanese sentence or short passage from the reading text into clear English.",
+          "Every key word and grammar point must be carried over: tenses, reasons, contrasts and numbers.",
+          "Accurate meaning matters more than word-for-word order; the English should read naturally."
+        ]
+      },
+      {
+        "heading": "Linking words",
+        "points": [
+          "**から / ので**: because, so (the reason comes before it).",
+          "**が / けど / でも**: but, although (a contrast).",
+          "**たら**: when or if; **前に** before; **後で / てから** after.",
+          "**まで** until; **ので** gives a reason; **ため(に)** for the purpose of."
+        ]
+      },
+      {
+        "heading": "Common patterns",
+        "points": [
+          "**〜たり〜たりする**: do things such as A and B.",
+          "**〜ことができる**: can (be able to); **〜かもしれない**: might.",
+          "**〜たい**: want to; **〜つもり / 予定**: plan or intend; **〜ほうが〜より**: more than.",
+          "**〜ください**: please do; **〜てもいい**: may; **〜ていた**: was doing."
+        ]
+      },
+      {
+        "heading": "Numbers and details",
+        "points": [
+          "Translate numbers and units exactly: 百五十 is 150, 百万円 is a million yen, 二か月 is two months.",
+          "Include time words: 毎日 every day, 先週 last week, 今年 this year.",
+          "Keep names, places and titles; do not leave words out because they seem small.",
+          "Approximation: **ぐらい** means about."
+        ]
+      },
+      {
+        "heading": "Method",
+        "points": [
+          "Read the whole sentence first and find the main verb at the end.",
+          "Split the sentence at the connecting words and translate each clause.",
+          "Decide who is the subject; Japanese often leaves it out, so use context.",
+          "Reread your English to check it is natural and complete."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go to each chunk of meaning, so do not skip a hard word; make your best guess from context.",
+          "Match the tense of the original (past ました/た against present ます).",
+          "Watch for negatives (ない, ません) and for contrast (が), as errors there lose marks.",
+          "Do not add information that is not in the Japanese."
+        ]
+      }
+    ],
+    "Kanji": [
+      {
+        "heading": "Question format",
+        "points": [
+          "You read a kanji word and give its **hiragana reading**, its **English meaning**, or both; some questions give options to choose from.",
+          "Kanji come from the set used in Leaving Cert texts: numbers, time words, family, school, places and common verbs and adjectives.",
+          "Write hiragana carefully, with long vowels and small っ, ゃ, ゅ, ょ."
+        ]
+      },
+      {
+        "heading": "Numbers and time",
+        "points": [
+          "**今** いま (now); **今日** きょう (today); **今年** ことし (this year); **今月** こんげつ (this month).",
+          "**毎日** every day; **毎週** まいしゅう (every week); **毎朝** まいあさ; **毎年** every year; **半年** はんとし (half a year).",
+          "**九月** くがつ (September); **四人** よにん (four people); **七千** 7,000; **二十万** にじゅうまん (200,000); **百** ひゃく.",
+          "**午後** ごご (PM); **十分前** ten minutes before; **年上** としうえ (older)."
+        ]
+      },
+      {
+        "heading": "People and school",
+        "points": [
+          "**外国人** がいこくじん (foreigner); **男子** だんし; **男女** males and females; **女** woman; **男** man; **子ども** children; **二人** two people.",
+          "**高校** こうこう (high school); **中学生** junior high student; **入学** entering school; **勉強** べんきょう (study).",
+          "**お母さん** おかあさん; **英語** えいご (English); **人気** にんき (popularity)."
+        ]
+      },
+      {
+        "heading": "Places and things",
+        "points": [
+          "**駅** えき (station); **駅前** えきまえ (in front of the station); **入口** いりぐち (entrance); **外** そと (outside).",
+          "**川** かわ (river); **雪** ゆき (snow); **火山** かざん (volcano); **北** きた (north); **天気** てんき (weather).",
+          "**電話** でんわ (telephone); **電車** でんしゃ (train); **新聞** しんぶん (newspaper); **本物** ほんもの (genuine); **お金** おかね (money)."
+        ]
+      },
+      {
+        "heading": "Verbs and adjectives",
+        "points": [
+          "**買う** (buy); **買い物** かいもの (shopping); **飲む** (drink); **休み** やすみ (break); **休む** やすむ; **見る** みる (see).",
+          "**出します** だします (put out); **上がります** あがります (go up); **来ます** (come).",
+          "**高い** たかい (expensive or high); **安い** やすい (cheap); **新しい** あたらしい (new).",
+          "Special readings: **上手** じょうず (skilful) and **下手** へた (poor at)."
+        ]
+      },
+      {
+        "heading": "Reading rules",
+        "points": [
+          "Many kanji have two kinds of reading: Chinese-style (on'yomi, e.g. 電 でん) and Japanese-style (kun'yomi, e.g. 川 かわ).",
+          "Sound changes happen in compounds: 山 becomes ざん in 火山 かざん, 口 becomes ぐち in 入口, 人 becomes じん in 外国人.",
+          "Context decides the meaning: 高い can mean expensive when talking about price, and 月 can mean moon or month.",
+          "Some words are irregular: 今日 きょう, 今年 ことし, 下手 へた."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Answer with the meaning that fits the text, such as 'expensive' for 高い in a price context.",
+          "Learn kanji in compounds, as readings change.",
+          "Double-check long vowels (こうこう, おかあさん, べんきょう) in hiragana answers.",
+          "Revise numbers, dates and counters, which appear repeatedly."
+        ]
+      }
+    ],
+    "Grammar": [
+      {
+        "heading": "What is tested",
+        "points": [
+          "Short transformation questions: put a sentence in the past, make it negative, change its style, or supply a verb form before a set phrase.",
+          "Keep the politeness level and any other part of the sentence the same unless told to change it.",
+          "Only the underlined or asked-for word usually changes."
+        ]
+      },
+      {
+        "heading": "Polite and plain forms",
+        "points": [
+          "**Polite**: ます / です; **plain**: dictionary form (飲む, する, 来る) and だ.",
+          "Plain negative of ある is **ない**; しない is plain negative of する; 来ない of 来る.",
+          "**Plain past**: 見た, 食べた, した, 来た; だ becomes だった; 行く becomes 行った (irregular).",
+          "Convert: 飲みます → 飲む; ありません → ない; 日本人でした → 日本人だった."
+        ]
+      },
+      {
+        "heading": "Negatives",
+        "points": [
+          "**Polite verb**: ます → **ません**; past ました → **ませんでした**.",
+          "**い-adjective**: 高い → 高くない / 高くないです; past 高かった → 高くなかった.",
+          "**な-adjective and noun**: 好き → 好きじゃありません; plain 山だ → 山じゃない; past 元気だった → 元気じゃなかった.",
+          "Plain negative of verbs: u-verbs change the last sound to あ + ない (聞く → 聞かない, 入る → 入らない); 出る → 出ない."
+        ]
+      },
+      {
+        "heading": "Past and present",
+        "points": [
+          "**Polite past**: ます → ました; です → でした; ありません → ありませんでした.",
+          "**い-adjective past**: おもしろい → おもしろかった / おもしろかったです.",
+          "To make present, reverse: おもしろかったです → おもしろいです; 行きませんでした → 行きません.",
+          "Continuous: 着ています → 着ていました (past)."
+        ]
+      },
+      {
+        "heading": "Verb forms before patterns",
+        "points": [
+          "**て form** before ください, もいい, はいけません and ています: 住む → 住んで, する → して, 来る → 来て, 行く → 行って, 食べる → 食べて.",
+          "**Plain past + り**: 見たり, 歩いたり; ことがあります also needs the plain past: した.",
+          "**Plain form** before と思います, つもり, 前に, かもしれません and ほうがいいです; 行きません → 行かない before かもしれません.",
+          "**Stem (ます form minus ます)** before たい: 泊まりたい, 使いたい; **たら**: 見た → 見たら."
+        ]
+      },
+      {
+        "heading": "Linking adjectives",
+        "points": [
+          "Link い-adjectives with **くて**: 髪は長くて、ブロンドです.",
+          "Link contrasts with **が**: スポーツは大好きですが、勉強はあまり好きじゃありません.",
+          "な-adjectives link with で: 元気で, 好きで."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Identify the word type first: verb, い-adjective, な-adjective or noun, because each changes differently.",
+          "Keep the polite or plain style unless told otherwise.",
+          "Watch irregulars: する, 来る, ある, 行く (行って / 行った).",
+          "Write the complete new sentence or word as asked, and check your endings."
+        ]
+      }
+    ],
+    "Culture and Society": [
+      {
+        "heading": "What the section covers",
+        "points": [
+          "Short answers in English (Higher also Japanese) comparing Japan and Ireland: school, food, festivals, popular culture, fashion and daily life.",
+          "Questions often ask for two comparisons, so give two clear, separate points.",
+          "Add one detail or example to each point rather than a bare statement."
+        ]
+      },
+      {
+        "heading": "School life",
+        "points": [
+          "The Japanese school year starts in **April**; Irish schools start in late August or September.",
+          "Japanese pupils often clean their own classrooms; Irish schools rely more on cleaning staff.",
+          "Japan has three years of junior high and three of senior high; Ireland has Transition Year in many schools.",
+          "Many Japanese students attend a **cram school (juku)** and school clubs; Irish students may have grinds and school teams."
+        ]
+      },
+      {
+        "heading": "Food and health",
+        "points": [
+          "Rice is the staple of Japanese meals, with miso soup, fish and vegetables; potatoes feature in Irish meals.",
+          "Fish gives protein and omega-3 fats, and vegetables give fibre, which may help explain long life in Japan.",
+          "Challenges for visitors include reading kanji-only menus and using chopsticks.",
+          "Avoid stereotypes: not everyone in Japan eats raw fish, and not every Irish family eats potatoes."
+        ]
+      },
+      {
+        "heading": "Festivals and customs",
+        "points": [
+          "**お正月** (New Year): families gather, eat **おせち料理**, visit a shrine and read New Year cards; Irish people often celebrate at midnight on New Year's Eve.",
+          "**花見** (cherry blossom viewing) in spring; **こどものひ** on 5 May with carp streamers; **たなばた** in July with wishes written on paper.",
+          "**おぼん** in August, when families visit ancestral graves; **しちごさん** on 15 November for children aged seven, five and three; **せつぶん** on 3 February with bean throwing.",
+          "**バレンタインデー** (14 February) and **ホワイトデー** (14 March, return gifts); **ゴールデンウィーク** is a cluster of holidays in late April and early May.",
+          "Christmas is not a public holiday in Japan; people have Christmas Eve outings and Christmas cake."
+        ]
+      },
+      {
+        "heading": "Popular culture",
+        "points": [
+          "**Manga** are comics, often read right to left; **anime** is animation made as TV series or films.",
+          "Characters such as Doraemon (robot cat), Kumamon (bear mascot) and Hello Kitty appear on games and merchandise.",
+          "Harajuku street fashion and cosplay show how fashion groups express identity; **kawaii** means cute.",
+          "Technology: Toyota (hybrid vehicles), Sony (cameras) and Nintendo (game consoles)."
+        ]
+      },
+      {
+        "heading": "Social customs",
+        "points": [
+          "**お辞儀** (bowing) expresses respect and gratitude; **おもてなし** means attentive hospitality.",
+          "**お土産** (souvenir gifts) are bought for family and colleagues, so wrapped sweets in tins sell well.",
+          "Plain form is used with close friends, family and in private diaries; polite form is used with others.",
+          "Traditional practices include tea ceremony, calligraphy and sumo (compare hurling in Ireland)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Use comparison words: **but**, **whereas**, **while**, so both countries are covered.",
+          "Give specific examples (e.g. April start, cleaning, おせち) instead of general claims.",
+          "When asked for reasons, offer cultural or social explanations and say 'may' where it is a possibility.",
+          "Name events correctly in hiragana or katakana, and match them to the right month."
+        ]
+      }
+    ],
+    "Particles": [
+      {
+        "heading": "Place and time: に, で, へ",
+        "points": [
+          "**に**: location of existence (あります/います), time, destination and result: コンビニのとなりにあります; 七時に; 先生になりたい.",
+          "**で**: place of an action, means or tool: カフェで食べます; 電車で行きます; 日本語で話します.",
+          "**へ**: direction (行きます): バスで大学へ行きます; に also works.",
+          "Both に and で can appear: 電車で銀座に行きます."
+        ]
+      },
+      {
+        "heading": "Subject, topic and object",
+        "points": [
+          "**は**: topic: 英語はたのしいです.",
+          "**が**: marks what exists, what is liked or good at: 日本が大好きです; 日本語が上手です; コンビニがあります.",
+          "**を**: direct object: ばんご飯を食べます; プレゼントをあげる.",
+          "Use が with 好き, 上手, ほしい and ある/いる (existence)."
+        ]
+      },
+      {
+        "heading": "Start, end and range",
+        "points": [
+          "**から**: start or origin: 夜7時から; アイルランドから来ました; よしさんからもらいました.",
+          "**まで**: end point: 8時半まで.",
+          "Together: 四月から九月まで; 月曜日から土曜日まで.",
+          "から also means 'because' after a clause."
+        ]
+      },
+      {
+        "heading": "Linking and comparing",
+        "points": [
+          "**の**: links nouns: 寮の友だち; 家の下に; 歌舞伎のチケット.",
+          "**と**: 'and' or 'with': 友だちと映画を見ます; ダンスと歌.",
+          "**より**: than; with **のほうが**: 東京より埼玉のほうが好きです.",
+          "**と**: quotes or reports: 安いと言っています; ハンサムだと聞きました; 楽しいと思います."
+        ]
+      },
+      {
+        "heading": "Other uses",
+        "points": [
+          "**と** after a verb gives a natural result: 秋になると、山が赤くなります.",
+          "**に** marks the recipient: 家族にプレゼントをあげる.",
+          "**に** marks the result with なる: 春になったら.",
+          "**で** marks the means, such as インターネットで買いました."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Look at the verb after the gap first: あります/います means に or が; 食べます needs を (food) or で (place).",
+          "Check whether the word before the gap is a place, time, person or thing.",
+          "Some gaps have two answers (行きます takes に or へ), but give the one that fits the main pattern.",
+          "Write the completed phrase if asked, and check the whole sentence makes sense."
+        ]
+      }
+    ],
+    "Written Expression": [
+      {
+        "heading": "Task types",
+        "points": [
+          "Ordinary Level: short answers about yourself: name, age, hobby, school, family, weekend routine and where you live.",
+          "Higher Level: emails, diaries, speeches, articles, applications and thank-you letters of about 200 or 320 characters.",
+          "You usually choose a set number of headings, such as four, so cover each one with specific detail.",
+          "Write in Japanese script; the length counts Japanese characters."
+        ]
+      },
+      {
+        "heading": "Formats and openings",
+        "points": [
+          "**Email to a friend**: ゆきさん、こんにちは。元気ですか。… closing: お返事を楽しみにしています。 / では、また。 plus your name + より.",
+          "**Speech**: みなさん、こんにちは。… closing: ご清聴ありがとうございました。 / 聞いてくださってありがとうございました。",
+          "**Diary**: begin with the date and weather (六月十日 晴れ), then write in plain form (行った, だった).",
+          "**Formal letter or application**: 〜に応募いたします; use polite forms and finish with どうぞよろしくお願いします。"
+        ]
+      },
+      {
+        "heading": "Useful grammar",
+        "points": [
+          "Reasons: **〜から / 〜ので / 〜ため**; contrast: **が / でも**; sequence: **〜てから / 〜後で / 〜たら**.",
+          "Lists: **〜たり〜たりします**; wants and plans: **〜たいです / 〜つもりです / 〜予定です**.",
+          "Experience: **〜たことがあります**; intensity: **とても / 一番 / 〜すぎる**.",
+          "Comparison: **AよりBのほうが**; time and duration: 毎週土曜日, 二年前から, 三年間."
+        ]
+      },
+      {
+        "heading": "Useful content phrases",
+        "points": [
+          "Introducing family: 父と母と弟と私の四人家族です。",
+          "Weather and place: 朝は晴れていても、午後は雨が降ります。 / 駅から歩いて十分です。",
+          "Feelings: うれしかった, 楽しかった, 寂しい, 大変でした.",
+          "Invitations: ぜひ遊びに来てください。 / 〜ませんか。"
+        ]
+      },
+      {
+        "heading": "Planning your answer",
+        "points": [
+          "Write a clear opening, one or two sentences per heading, and a closing.",
+          "Give concrete details (times, numbers, names, places, a reason) rather than general statements.",
+          "Link ideas with は、が、から、でも and sequence words (まず、それから、最後に).",
+          "Count your characters; aim for the minimum and a little more."
+        ]
+      },
+      {
+        "heading": "Ordinary Level answers",
+        "points": [
+          "Answer each question with one complete sentence: 友だちの名前はエマです。十七才です。",
+          "Time: 朝八時に起きます; duration: 一時間勉強します; 〜から〜まで for a range.",
+          "Place: に for location (駅の近くにあります), で for activity places (学校のコートでします).",
+          "Add a second detail: ポップスが好きです。よく妹と一緒に聞きます。"
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Cover all chosen headings in order and develop each with an example.",
+          "Use a consistent style: polite (です/ます) for letters and speeches, plain for diaries.",
+          "Check particles, verb endings and spelling of kana and kanji only if you are sure of them; use kana otherwise.",
+          "Stick to language you know: accurate simple sentences score better than errors in complex ones."
+        ]
+      }
+    ],
+    "Listening Comprehension": [
+      {
+        "heading": "What to expect",
+        "points": [
+          "Short recordings: interviews, announcements, phone messages, weather forecasts, conversations and radio news.",
+          "You answer in English with specific facts: names, times, prices, places and reasons.",
+          "Recordings are usually played more than once, so use the first listen for the overall idea and the second for details."
+        ]
+      },
+      {
+        "heading": "Numbers, dates and times",
+        "points": [
+          "Listen for **time**: 半 means half past (二時半), 午前 am, 午後 pm, 前 before or ago.",
+          "**Dates**: month then day (三月七日 is 7 March); weekdays are 月 火 水 木 金 土 日.",
+          "**Counters**: 年 years, 週間 weeks, か月 months, 才 age, 人 people, 円 yen, 度 degrees.",
+          "Phone numbers and prices are often read digit by digit or in thousands; write them carefully."
+        ]
+      },
+      {
+        "heading": "Weather and health",
+        "points": [
+          "**Weather**: はれ (sunny), くもり (cloudy), 雨 (rain), 雪 (snow), 風 (wind), 一日中 (all day).",
+          "Compare days: Saturday against Sunday, and note temperatures (〜度).",
+          "**Symptoms**: おなか, 頭, 歯 + 痛い (hurts), ねつ (fever), 風邪; 顔色が悪い (looks unwell).",
+          "Absence messages give who, what is wrong and what will be missed."
+        ]
+      },
+      {
+        "heading": "Directions and places",
+        "points": [
+          "Exits and directions: 東 east, 西 west, 南 south, 北 north; 右 right, 左 left; まっすぐ (straight).",
+          "Landmarks and distances: 〜の前, 〜のとなり, 〜メートル, 歩いて十分.",
+          "Meeting arrangements: place, time and the thing to bring.",
+          "Station and shop details often come with a phone number or price."
+        ]
+      },
+      {
+        "heading": "People and plans",
+        "points": [
+          "Profiles give age (才), origin (出身), job, hobbies and ambitions (将来).",
+          "Plans: 〜つもり, 〜予定, 〜たい; study and career plans appear in interviews.",
+          "Past experiences use 〜ました and 〜たことがあります.",
+          "Distinguish who is speaking: the interviewer, the student, a friend or a relative."
+        ]
+      },
+      {
+        "heading": "Dealing with traps",
+        "points": [
+          "Recordings often mention two options and then settle on one (バスにする), so wait for the decision.",
+          "Negatives change the answer: ありません, ない, じゃない.",
+          "Listen for corrections or extra details after the first answer.",
+          "Note both parts of a two-part answer, such as colour and item."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Read the questions beforehand so you know what to listen for.",
+          "Write brief notes during the first play, then complete answers on the second.",
+          "Give all details asked for (e.g. two symptoms), and write numbers clearly with units.",
+          "Never leave a gap: a sensible guess from context may earn the mark."
+        ]
+      }
+    ],
+    "Cloze Test": [
+      {
+        "heading": "What a cloze test is",
+        "points": [
+          "A short text (email, diary, family description) with gaps; you fill each gap with a word or phrase, sometimes from a word box.",
+          "The gap can be a noun, verb, adjective, number, time or particle.",
+          "Read the whole text first, then use the words around each gap to decide what fits."
+        ]
+      },
+      {
+        "heading": "Use the clues",
+        "points": [
+          "Particles show the word type: **を** follows food or things (パンケーキを), **に** a place, **で** a place or means (バスで), **と** a person (友だちと, かぞくと).",
+          "Verbs: **あります** for events and things (トレーニングがあります), **行きます** after a destination に, **します** after 勉強 or ショッピング.",
+          "Time clues: **から** needs a start time and **まで** an end time; 4時から6時まで.",
+          "Look at the answer's meaning: おちゃを → 飲みます; すし → 食べたい."
+        ]
+      },
+      {
+        "heading": "Family and people",
+        "points": [
+          "Family words: かぞく (family), 五人かぞく, 母, あね / おねえさん (older sister), あに (older brother), 二人.",
+          "Age: 十八才; **才** counts years; years at school: 二年生, 四年生.",
+          "Describe people with adjectives: しんせつな人, やさしい, かわいい, たのしい.",
+          "Languages: 英語, 日本語, スペイン語, フランス語."
+        ]
+      },
+      {
+        "heading": "Daily life words",
+        "points": [
+          "School: しゅみ (hobby), クラス, 先生, 学校, かんじ, テスト, むずかしい (difficult), たのしい (fun).",
+          "Days: 火曜日と木曜日; 土よう日; 日曜日.",
+          "Food: すし, パンケーキ, 日本りょうり, おいしい; places: レストラン, ダブリン.",
+          "Intensifiers and opinions: とても (very), 大好き (love), 好き (like), こわい (scary)."
+        ]
+      },
+      {
+        "heading": "Numbers and duration",
+        "points": [
+          "Duration of a stay: 2週間 (two weeks), 20分 (20 minutes); かかります takes a time amount.",
+          "People count: 3人 (three people); family of five: 五人かぞく.",
+          "Times: 十二時 (twelve o'clock), 6時.",
+          "Word-box answers may need the polite past: 15ユーロでした."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Check that your answer is the right part of speech and fits the particle before and after it.",
+          "Copy words from the box exactly, with their kana spelling.",
+          "Use each box item once if the question says so, and cross off as you go.",
+          "Reread the finished text to check it makes sense."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "subject": "Russian",
+  "sections": {
+    "Language and Grammar": [
+      {
+        "heading": "Cases and prepositions",
+        "points": [
+          "**Prepositional**: used after в/на for location and after о for \"about\", e.g. в маленькой компании, о дисциплине.",
+          "**Instrumental**: used after с meaning \"with\" (с подругой) and for a job or aim after стать/заниматься (кем, чем).",
+          "**Genitive**: used after нет, у, около, из, мало and for months in dates (1 июля).",
+          "**Dative**: used after по and for the person experiencing something (мне, ей, им, всем).",
+          "**Accusative**: marks the direct object, e.g. свою старость, свою бабушку."
+        ]
+      },
+      {
+        "heading": "Agreement",
+        "points": [
+          "**Adjectives** match the noun in gender, number and case: в небольшом городе, всех взрослых котов.",
+          "**Past tense** matches gender and number of the subject: отдыхала, понравился, вы закончили (polite вы is plural).",
+          "**Свой** agrees with the thing possessed, not the owner: свою старость, в своём городе.",
+          "Neuter nouns take -ое/-ее adjectives: соседнее село, моё творчество."
+        ]
+      },
+      {
+        "heading": "Numbers and time",
+        "points": [
+          "**Numerals** decline in every part: около пятидесяти (genitive, both halves change).",
+          "Five and above take the genitive plural: девять часов.",
+          "Time of day uses the instrumental: днём, ночью, утром, вечером.",
+          "Dates take the genitive month: первого июля."
+        ]
+      },
+      {
+        "heading": "Verbs and infinitives",
+        "points": [
+          "To find the infinitive, remove the ending and restore -ть/-ти/-чь: спешишь → спешить, поставили → поставить.",
+          "**Prefix and aspect** stay in the infinitive: пошли → пойти, подошёл → подойти, забыл → забыть.",
+          "**Reflexive** verbs keep -ся/-сь: просыпаюсь, нравится/нравятся.",
+          "Learn irregular verbs: беречь → берегут, идти → шёл."
+        ]
+      },
+      {
+        "heading": "Gender, number, word building",
+        "points": [
+          "Masculine adjectives end in -ый/-ий/-ой, feminine -ая, neuter -ое, plural -ые/-ие.",
+          "Restoring nominative: любого города → любой город; на первом этаже → первый этаж.",
+          "**Compound words** split into parts: кинозвезда = кино + звезда.",
+          "**Same root** words: война → военный; школа → дошкольная."
+        ]
+      },
+      {
+        "heading": "Question words",
+        "points": [
+          "**Как** (how), **где** (where), **когда** (when), **почему** (why), **куда** (where to), **какой** (which, agrees with its noun).",
+          "**Кем/чем** are instrumental: кем ты хочешь стать? чем ты занимаешься?",
+          "Fit the question word to the answer given: a place answers где, a time answers когда."
+        ]
+      },
+      {
+        "heading": "Vocabulary lists",
+        "points": [
+          "Expect to list five or more words by theme: school (школа, учитель, урок, экзамен), work (работа, зарплата, курьер), family, music, university, travel, sport.",
+          "Copy words from the passage in dictionary form unless told otherwise.",
+          "Examples: университет, факультет, семестр, общежитие; бассейн, вода, плавание."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Work out the case from the preposition or verb first, then choose the ending.",
+          "Check gender and number of the noun before inflecting an adjective or verb.",
+          "Write the exact form needed; a correct word in the wrong form earns no marks.",
+          "Reread the sentence with your answer in place to check it makes sense."
+        ]
+      }
+    ],
+    "Listening Comprehension": [
+      {
+        "heading": "Text types",
+        "points": [
+          "Expect everyday conversations (shops, hotel, doctor, tickets), adverts, news items, interviews and biographies.",
+          "Each text is usually played twice, so use the first for gist and the second for detail.",
+          "Questions follow the order of the recording."
+        ]
+      },
+      {
+        "heading": "Numbers and dates",
+        "points": [
+          "Many answers are figures: prices (12 000 roubles), times (8:20), scores, ages, years, percentages.",
+          "Learn months in the genitive (июля, августа) and the numbers 11–100 well.",
+          "A date such as 21 and 22 июля shares one month: listen for the single month word.",
+          "Years and ages: 1921 year, пять лет назад means five years ago."
+        ]
+      },
+      {
+        "heading": "Key listening words",
+        "points": [
+          "**Только** (only) limits a claim; **ещё не** (not yet) signals something undecided.",
+          "**Назад** after a time means ago; **через** means in/after; **завтра** switches from today.",
+          "**С балконом** means with a balcony; **одноместный** means single room; **в один конец** means one way.",
+          "**Скидка** is a discount; **бесплатно** is free; **прокат** is hire/rental."
+        ]
+      },
+      {
+        "heading": "Typical question patterns",
+        "points": [
+          "Two or three details: give each separately, such as symptoms and advice, or purchase and size.",
+          "Biography questions ask birthplace, year, parents, education, career; note the order.",
+          "Adverts ask what is offered, when, how long and how much.",
+          "Contrast questions need both sides: a local option and an overseas one."
+        ]
+      },
+      {
+        "heading": "Accuracy of detail",
+        "points": [
+          "Match each number to the right item: 94 in Russian and 85 in physics.",
+          "Distinguish similar facts: a person counted (twenty volunteers) versus rooms counted (nineteen).",
+          "A change of plan matters: Today's play is replaced and the original is put back until tomorrow.",
+          "Original city names appear in older biographies: Leningrad, not St Petersburg."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Answer in English unless told otherwise, with enough detail for every part asked.",
+          "If asked for two details, give two: marks are awarded per separate point.",
+          "Do not guess an answer that is only partly heard; use context to check it fits.",
+          "Do not copy the question back; give the new fact asked for."
+        ]
+      }
+    ],
+    "Reading Comprehension": [
+      {
+        "heading": "Question types",
+        "points": [
+          "**Short answers**: one or two facts such as a place, age or number.",
+          "**Descriptive** questions: weather, a scene, an event, in a few words.",
+          "**Summary** questions: four or so linked points in your own English.",
+          "**Higher level** tasks include character analysis and explaining narrator tone."
+        ]
+      },
+      {
+        "heading": "Narrative texts",
+        "points": [
+          "Follow who does what and in what order: arrival, problem, outcome.",
+          "Mixed feelings often appear together, e.g. happiness, sadness and hope at the Last Bell.",
+          "A contrast is usually the point: a lively first train trip versus a dull second one.",
+          "Look for reasons: why a character was happier, delayed writing or refused a job."
+        ]
+      },
+      {
+        "heading": "Biographical and factual texts",
+        "points": [
+          "Extract details in order: origin, age, studies, jobs, travel, current life.",
+          "Watch number phrases: полгода is half a year; с небольшим means just over.",
+          "Note education details: subjects, university, fees, placements.",
+          "Career texts show certainties and doubts: separate what someone knows from what they are unsure of."
+        ]
+      },
+      {
+        "heading": "Summary technique",
+        "points": [
+          "Aim for the number of details asked, often four.",
+          "Link the points in connected sentences using the cause and result in the text.",
+          "Write in your own English words; do not copy Russian or translate word for word.",
+          "Keep to the section named, not the whole text."
+        ]
+      },
+      {
+        "heading": "Ordinary level",
+        "points": [
+          "Questions ask simple facts: when a school opens, how many play on a team, which countries were visited.",
+          "Give exactly what was asked: a place, a name, two options.",
+          "Count and list items: two transport options, three leisure activities."
+        ]
+      },
+      {
+        "heading": "Higher analysis",
+        "points": [
+          "To identify personality traits, name the trait and support it with a decision or habit from the text.",
+          "In literary analysis, pair each example with why it is amusing or revealing.",
+          "For a written reaction, link questions to answers and add your own opinion with a reason."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Read the question first so you know what to look for.",
+          "Marks go to specific detail, not general statements.",
+          "Check for extra qualifiers such as who, where, why, how many.",
+          "Do not confuse similar facts: a first journey versus a later one, or one person's opinion versus another's."
+        ]
+      }
+    ],
+    "Cultural Awareness": [
+      {
+        "heading": "Task format",
+        "points": [
+          "You write a short Russian text, often about 50 words, with a title and five facts.",
+          "At ordinary level, three connected facts in three to five sentences is common.",
+          "Each fact must be specific: a name, date, place or number."
+        ]
+      },
+      {
+        "heading": "Cities and sights",
+        "points": [
+          "**Moscow**: on the Москва-река, with the Kremlin, Red Square and Saint Basil's Cathedral; the Bolshoi Theatre; Tretyakov Gallery.",
+          "**St Petersburg**: founded by Peter the Great in 1703 on the Neva; the Hermitage in the Winter Palace; raised bridges.",
+          "**Lake Baikal**: deepest lake in the world, home of the baikal seal (нерпа).",
+          "**Sochi**: Black Sea resort and host of the 2014 Winter Olympics."
+        ]
+      },
+      {
+        "heading": "People and arts",
+        "points": [
+          "**Pushkin**: born in Moscow 1799; wrote the verse novel Евгений Онегин.",
+          "**Chekhov**: born in Taganrog 1860, trained as a doctor, wrote short stories and plays such as The Cherry Orchard.",
+          "**Tchaikovsky**: composer of Swan Lake, The Sleeping Beauty and The Nutcracker, and the opera Eugene Onegin.",
+          "**Yuri Nikulin**: clown and actor, born 1921 in Demidov, later director of the Moscow circus."
+        ]
+      },
+      {
+        "heading": "Sport and transport",
+        "points": [
+          "Moscow hosted the 1980 Summer Olympics; Sochi the 2014 Winter Olympics; Russia the 2018 football World Cup.",
+          "The 2018 final was at Luzhniki Stadium in Moscow, where France beat Croatia.",
+          "Popular sports include ice hockey and figure skating.",
+          "Moscow metro opened in 1935; the Sapsan fast train links Moscow and St Petersburg; the Trans-Siberian Railway reaches Vladivostok."
+        ]
+      },
+      {
+        "heading": "School and family",
+        "points": [
+          "**День знаний**: Knowledge Day, the school year starts on 1 September.",
+          "Primary school lasts four years; after grade nine pupils take exams, then college or two more school years; grade eleven ends with the ЕГЭ.",
+          "**Отчество**: patronymic from the father's name, e.g. Иванович or Ивановна.",
+          "**День семьи, любви и верности**: 8 July, symbol the camomile (ромашка)."
+        ]
+      },
+      {
+        "heading": "Customs and food",
+        "points": [
+          "Orthodox Christmas is 7 January; New Year is celebrated with a decorated tree, салат оливье and Дед Мороз with Снегурочка.",
+          "**Масленица**: the week before Orthodox Lent, with blini and the burning of a straw effigy.",
+          "**Dishes**: щи (cabbage soup), пельмени (dumplings), блины (pancakes), окрошка (cold soup on квас).",
+          "**Дача**: a country cottage for summer and weekends.",
+          "**Электричка**: suburban electric train."
+        ]
+      },
+      {
+        "heading": "Climate and nature",
+        "points": [
+          "The north has long winters and short cool summers.",
+          "Eastern Siberia has extremely cold winters (Yakutsk can fall below minus forty).",
+          "Sochi has a humid subtropical climate.",
+          "Wildlife: Amur tiger in the Far East, polar bear in the Arctic, brown bear in Siberia, reindeer in the tundra."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a title and stick to the number of facts asked, each with a concrete detail.",
+          "Write only facts you are sure of; marks go to accurate, checkable detail.",
+          "Use simple correct Russian: dates as ordinals in the genitive (девятого мая).",
+          "Learn one answer on each popular topic: city, sport, school, holidays, a writer."
+        ]
+      }
+    ],
+    "Matching and Sequencing": [
+      {
+        "heading": "How it works",
+        "points": [
+          "You match texts or descriptions to numbered headings, questions or categories.",
+          "There are usually more headings than texts, so some are decoys.",
+          "Sequencing tasks ask where a sentence fits in a story."
+        ]
+      },
+      {
+        "heading": "News and media",
+        "points": [
+          "Newspaper sections: Экология, Транспорт, Здоровье, Кулинария, Спорт, Праздники, Погода.",
+          "TV genres: Реклама, Кулинарное шоу, Анимационный фильм.",
+          "Match by the subject of the item, not by single words: a doctor who runs marathons is Спорт.",
+          "Find the main focus: the origin of a commemorative day, not just the vehicles involved."
+        ]
+      },
+      {
+        "heading": "Everyday vocabulary",
+        "points": [
+          "Places: Банк (account, loan), Кинотеатр (films), Учительская (teachers' room), Классная доска (board).",
+          "Shop departments: Мясной отдел (meat), Фруктово-овощной отдел (fruit and veg); also floors of a department store (одежда, подарки и сувениры).",
+          "Sports clues: ракетки and корт point to tennis; ринг и перчатки to boxing; мяч в корзину to basketball.",
+          "CV headings: имя (given name), отчество (patronymic), дата рождения, место рождения."
+        ]
+      },
+      {
+        "heading": "Occupations and subjects",
+        "points": [
+          "Link each description to its job or subject: books (librarian), animals (vet), repairs (mechanic), dough (confectioner).",
+          "Distinguish near matches such as cook versus confectioner, or driver versus mechanic.",
+          "Subjects: mathematics, drawing, PE, computing, literature, music, home economics, biology, history, geography."
+        ]
+      },
+      {
+        "heading": "Forums and interviews",
+        "points": [
+          "Match each answer to the question it responds to: dates match \"when\", prefix +353 matches how to call.",
+          "Key words in the answer repeat words in the question: учителя and сертификат point to teachers' qualifications.",
+          "Interview replies are in order, so use the sequence of clues to match them."
+        ]
+      },
+      {
+        "heading": "Sequencing",
+        "points": [
+          "Look at linking words: а потом (and then), ведь (because/after all), сначала (first), потом (then).",
+          "A sentence explaining a feeling or reason follows the sentence it explains.",
+          "Check that the order makes sense for the story's events."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Work through the easy matches first and cross them off.",
+          "Do not use a heading twice unless told you can.",
+          "Look for the key word, then check the whole text agrees with your choice.",
+          "Write the number clearly as asked; extra words are not needed."
+        ]
+      }
+    ],
+    "Guided Writing": [
+      {
+        "heading": "Task types",
+        "points": [
+          "**Letter or email**: informal to a friend or pen pal, formal to an organisation, parents or teacher.",
+          "**Blog or post**: first person, lively, about a trip, job or event.",
+          "**Narrative**: a story with setting, problem and outcome.",
+          "**Discussion**: advantages and disadvantages, balanced with a conclusion.",
+          "**Review**: a film, book or festival."
+        ]
+      },
+      {
+        "heading": "Letter layout",
+        "points": [
+          "**Informal**: Дорогая Анна! or Привет, Лена!; end with До скорой встречи! Обнимаю or Пиши скорее!",
+          "**Formal**: Уважаемый директор! or Уважаемые сотрудники!; introduce yourself, state the purpose and end politely.",
+          "Cover every bullet point given in the task, in order.",
+          "About 140 words is the usual target."
+        ]
+      },
+      {
+        "heading": "Narrative technique",
+        "points": [
+          "Open by setting the scene: when, where, who.",
+          "Use time words: в прошлую субботу (last Saturday), вдруг (suddenly), сначала, потом.",
+          "Use past imperfective for background and perfective for single events.",
+          "Finish by explaining how it ended or why you remember it."
+        ]
+      },
+      {
+        "heading": "Discussion structure",
+        "points": [
+          "Introduce the question, then give reasons: во-первых, во-вторых.",
+          "Support each view with a personal example rather than a general claim.",
+          "Show both sides: с одной стороны, с другой стороны; однако.",
+          "End with a conclusion: по-моему, в заключение."
+        ]
+      },
+      {
+        "heading": "Useful phrases",
+        "points": [
+          "**По моему мнению**: in my opinion.",
+          "**На самом деле**: in fact.",
+          "**К сожалению**: unfortunately.",
+          "**Больше всего мне понравилось**: what I liked most.",
+          "**Я хотел бы**: I would like to (conditional expresses a wish).",
+          "**Если бы… то бы**: if … would, for hypothetical situations."
+        ]
+      },
+      {
+        "heading": "Reviews and interviews",
+        "points": [
+          "A review gives a short plot, an opinion with reasons and a recommendation.",
+          "Balance praise and criticism: name a specific strength and weakness.",
+          "For interviews, write both questions and answers using different question words.",
+          "Include concrete details: names, places, times."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks reward covering all the bullets, variety of vocabulary and structures, and accuracy.",
+          "Use a range of tenses and linking words rather than short repeated sentences.",
+          "Give a reason or example for each point.",
+          "Check endings, cases, verb agreement and spelling at the end."
+        ]
+      }
+    ],
+    "Extended Writing": [
+      {
+        "heading": "Task format",
+        "points": [
+          "Write 6–10 sentences in Russian on a given topic.",
+          "Prompts list points to cover: companions, place, activities, opinion.",
+          "Every part of the prompt must be answered."
+        ]
+      },
+      {
+        "heading": "Common topics",
+        "points": [
+          "Holidays and school breaks: summer, winter, Easter, autumn.",
+          "People: best friend, role model, favourite teacher, grandmother.",
+          "Home, town and county, hobbies, a part-time job, a camp stay.",
+          "Letters and cards: pen pal introduction, birthday, invitation, postcard."
+        ]
+      },
+      {
+        "heading": "Sentence building",
+        "points": [
+          "Keep sentences simple and correct rather than ambitious and wrong.",
+          "Use time words: утром (in the morning), после обеда (after lunch), вечером (in the evening).",
+          "Use **больше всего** (most of all) to give a favourite.",
+          "Use **потому что** and **поэтому** to link reasons."
+        ]
+      },
+      {
+        "heading": "Tense and agreement",
+        "points": [
+          "Past tense for a trip already taken: мы поехали, мы жили.",
+          "Present tense for routines: я обычно еду к бабушке.",
+          "Future for plans: я поеду, я буду работать.",
+          "Plural past when two people act together: мы гуляли."
+        ]
+      },
+      {
+        "heading": "Letters and cards",
+        "points": [
+          "**Opening**: Привет, Маша! or Дорогая Катя!",
+          "**Closing**: Пиши скорее!, До встречи!, Обнимаю.",
+          "Ask a question to the reader: А ты когда-нибудь была в Лондоне?",
+          "Use ты forms with a friend, вы with someone formal."
+        ]
+      },
+      {
+        "heading": "Interviews and biography",
+        "points": [
+          "Question words fit the reply: почему for reasons, чему for what was taught, какой for choice.",
+          "A biography names the person, birth year and place, family, achievements.",
+          "Imagined interviews use вы and the person's name and patronymic."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Plan one sentence per bullet point, then add detail.",
+          "Include who, where, when, what and why to earn marks for content.",
+          "Use vocabulary you know well and check spelling and endings.",
+          "Stay within six to ten sentences."
+        ]
+      }
+    ],
+    "Cyrillic Handwriting": [
+      {
+        "heading": "What it tests",
+        "points": [
+          "You copy a short Russian phrase by hand in joined cursive script.",
+          "The task tests handwriting and accuracy, not translation.",
+          "Typed or block capitals do not show cursive."
+        ]
+      },
+      {
+        "heading": "Joining and spacing",
+        "points": [
+          "Join the letters within each word.",
+          "Leave a clear space between words: на работу has two separate words.",
+          "Short prepositions like в, на, для stay separate from the next word."
+        ]
+      },
+      {
+        "heading": "Tricky letters",
+        "points": [
+          "**т** is written like a cursive m with three strokes.",
+          "**д** has a loop below the line.",
+          "**ц** and **щ** finish with a short tail descending below the line.",
+          "**ш** has three strokes, and **у** has a loop below the line."
+        ]
+      },
+      {
+        "heading": "Signs and marks",
+        "points": [
+          "**Soft sign (ь)** must be kept: стиральная, очень, посетить.",
+          "**Breve (й)** needs its mark: опытный, концертный.",
+          "Dots on **ё** matter: Орлёнок.",
+          "Capital letters stay capitals: Москву, Наши."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Copy every letter, ending and mark exactly; each letter counts.",
+          "Practise the whole alphabet in cursive and common endings such as -ый, -ая, -ие.",
+          "Write slowly and clearly so every letter can be read.",
+          "Check the finished phrase against the original."
+        ]
+      }
+    ]
+  }
+}

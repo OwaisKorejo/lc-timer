@@ -1,0 +1,1490 @@
+{
+  "subject": "Technology",
+  "sections": {
+    "Information and Communications Technology": [
+      {
+        "heading": "Wireless and location",
+        "points": [
+          "**Bluetooth**: short-range wireless data exchange between paired devices, typically about 10 m. Uses: headphones, hands-free car, file transfer, remote control, tethering.",
+          "**Bluetooth pairing**: switch on Bluetooth, make the accessory discoverable, select its name on the other device, confirm the request.",
+          "**Bluetooth** suits an item finder because low-energy signalling saves the small battery and most phones can receive it.",
+          "**Wi-Fi**: wireless network link with longer range and higher data rates than Bluetooth. A **hotspot** is an area giving wireless internet access.",
+          "**GPS**: a receiver calculates position from timed satellite signals. Repeated fixes give distance, speed and route checks.",
+          "**Infrared**: line-of-sight light used in remote controls; also measures surface temperature without touching the object.",
+          "**IoT** (Internet of Things): physical devices connected online to exchange data, such as a remote air quality sensor."
+        ]
+      },
+      {
+        "heading": "Codes and payments",
+        "points": [
+          "**QR code** (Quick Response): two-dimensional pattern read by a phone camera that stores data such as a link or ticket.",
+          "**Barcode**: lines read by an optical scanner. At a checkout it looks up the price and updates stock records.",
+          "Barcoded tickets are cheap to print and fast to read.",
+          "**RFID / smart card chip**: a tag or chip exchanges data by radio or contact with a reader, such as in ticketing and chip-and-PIN cards.",
+          "**Contactless payment** is faster and avoids carrying change; app payment gives instant payment and a digital receipt."
+        ]
+      },
+      {
+        "heading": "Storage, memory and files",
+        "points": [
+          "**SSD** (solid state drive): flash memory, no moving parts, so faster, quieter and more shock resistant. **HDD** usually costs less per gigabyte.",
+          "**Cloud storage**: files kept on remote servers, reachable from several devices and safe if one device fails.",
+          "**Cache**: fast store of recently used data that avoids a slower retrieval. **Cookies**: small records a browser stores for a website.",
+          "Units rise by 1000 each step: KB, MB, GB, TB. A 32 GB SD card holds 32 gigabytes of non-volatile memory.",
+          "**Root folder** is the top level; a **subfolder** sits inside another folder. Organised folders make files quick to find.",
+          "**Bitmap** images store pixels and look blocky when enlarged; **vector** images store paths and stay sharp. JPEG suits photographs, PNG supports transparency, GIF simple animation."
+        ]
+      },
+      {
+        "heading": "Displays, interfaces and systems",
+        "points": [
+          "**UHD**: Ultra High Definition; 4K is about 3840 × 2160 pixels.",
+          "**AR** overlays digital information on the real scene; **VR** replaces it with a simulated environment.",
+          "**USB** (Universal Serial Bus). **USB-C** has a reversible plug and can deliver enough power to charge laptops.",
+          "**Hardware** is the physical equipment (keyboard); **software** is the programs and instructions (word processor, operating system such as Android or iOS).",
+          "**URL** (Uniform Resource Locator) is a web address; **HTML** (HyperText Markup Language) structures web pages.",
+          "A **smart home** hub links sensors (input) to devices such as thermostats, lights and blinds, which respond to commands from a phone or schedule."
+        ]
+      },
+      {
+        "heading": "Security and safety",
+        "points": [
+          "**Two-factor authentication**: login needs two independent factors, such as a password plus a code from a registered device.",
+          "**Strong password**: long, random (about 16 or more characters) and unique to each account.",
+          "**Phishing**: a message impersonates a trusted organisation to trick you into giving away confidential information.",
+          "**Ransomware**: malware that blocks access to files until a payment is made.",
+          "**Antivirus** software detects, blocks or quarantines malicious files. A **patched** device has vendor fixes installed for known faults.",
+          "**Biometrics**: matching a fingerprint, face or voice against a stored template, for example to unlock a phone or open a restricted door.",
+          "**Data protection**: personal data must be collected fairly, kept secure and used only for its stated purpose."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Expand abbreviations in full when asked, such as UHD, GPS, URL, IoT, QR.",
+          "Give the reason with every benefit, for example low energy use saves a small battery.",
+          "Give two distinct points when two are asked, and name a real device or use.",
+          "For comparisons, address each item asked (for example speed, price and capacity), not just one."
+        ]
+      }
+    ],
+    "Electricity & Electronics": [
+      {
+        "heading": "Laws and calculations",
+        "points": [
+          "**Ohm's law**: V = I × R. **Power**: P = V × I (so I = P ÷ V).",
+          "**Series resistors**: R total = R₁ + R₂ + R₃; the same current flows through each, and cell voltages add.",
+          "**Parallel resistors**: 1/R total = 1/R₁ + 1/R₂; for two equal resistors R total is half of one. Parallel branches share the same voltage.",
+          "Mixed networks: combine each parallel group first, then add the series parts. Then current = supply voltage ÷ total resistance.",
+          "Voltage across one series resistor = current × its resistance. Show units (V, A, Ω) and each step.",
+          "**Current gain** of a transistor = collector current ÷ base current, in the same units."
+        ]
+      },
+      {
+        "heading": "LEDs and resistor codes",
+        "points": [
+          "**LED resistor**: R = (supply voltage − LED voltage) ÷ LED current. Example: (12 − 2) ÷ 0.025 = 400 Ω. Two LEDs in series: subtract both voltage drops.",
+          "The resistor limits current so the LED is not damaged. A slightly higher standard value keeps current under the limit.",
+          "**Colour code**: first two bands are digits, third is the multiplier, fourth is tolerance. Brown, black, red, gold = 1000 Ω ±5%, so 950 Ω to 1050 Ω.",
+          "**Tolerance**: the allowed percentage variation from the stated value (gold ±5%).",
+          "**Polarised** parts must be connected the right way round: LED (anode positive), diode (cathode band), electrolytic capacitor (negative stripe)."
+        ]
+      },
+      {
+        "heading": "Components",
+        "points": [
+          "**Conductor** (copper) passes current readily; **insulator** (PVC) resists current; **semiconductor** (silicon) has controllable conduction.",
+          "**Capacitor**: stores charge and energy; smooths a supply. **Diode**: current flows one way only.",
+          "**Transistor**: electronic switch or amplifier, where a small base current controls a larger collector current. A **Darlington pair** gives very high gain.",
+          "**Relay**: a coil magnetises a core and pulls an armature, so a small current switches a separate, larger circuit.",
+          "**Solenoid**: current in a coil pulls in an iron plunger, changing electrical energy to movement.",
+          "**DPDT** centre-off switch reverses a DC motor by swapping its polarity. **Potentiometer**: variable resistor with a sliding wiper.",
+          "**AC** reverses direction periodically (mains); **DC** flows one way (batteries)."
+        ]
+      },
+      {
+        "heading": "Sensors and control",
+        "points": [
+          "**LDR**: resistance falls as light rises. **Thermistor (NTC)**: resistance falls as temperature rises. Moisture probes conduct through water.",
+          "**Potential divider**: two resistors in series give a fraction of the supply; one being a sensor gives a signal that switches a transistor and then a relay, LED or buzzer.",
+          "Dusk light: the LDR resistance rises in the dark, the base voltage rises, the transistor turns on. A preset or variable resistor adjusts sensitivity.",
+          "**Open-loop** control has no feedback; **closed-loop** uses a sensor to compare and correct, such as treadmill speed.",
+          "Motor speed can be changed electrically (duty cycle) or mechanically (gearbox)."
+        ]
+      },
+      {
+        "heading": "Circuits and building",
+        "points": [
+          "Draw circuits as one loop with correct symbols: battery, switch, motor M, LED with resistor, buzzer.",
+          "Parallel branches each get full supply voltage, so give each LED its own resistor.",
+          "A **PCB** has purpose-made tracks, so fewer wire links and faster repeat assembly than stripboard. Mount on insulating bosses with screws.",
+          "A **multimeter** measures voltage and resistance; measure resistance with the component disconnected.",
+          "Batteries convert chemical energy to electrical energy. Lithium-ion cells store much energy in a small, light pack."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write the formula, substitute, then answer with units.",
+          "Convert kΩ to Ω and mA to A before calculating.",
+          "Say what a component does and why it is there, such as the LED resistor limits current.",
+          "In circuit sketches label supply polarity, components and the load; show motor, relay or LED branches clearly."
+        ]
+      }
+    ],
+    "Energy": [
+      {
+        "heading": "Energy conversions",
+        "points": [
+          "Energy cannot be created or destroyed, only converted from one form to another. Wasted energy is mostly heat.",
+          "Solar cell: light to electrical. Motor: electrical to mechanical. Speaker: electrical to sound. Battery discharge: chemical to electrical.",
+          "**Wind**: kinetic energy of wind, to shaft rotation, to electrical energy in the generator.",
+          "**Coal station**: chemical to heat, to steam and turbine rotation, to electricity. **Tidal stream**: kinetic energy of water turns a turbine and generator.",
+          "**Potential energy** is stored by position or state; **kinetic energy** is energy of motion."
+        ]
+      },
+      {
+        "heading": "Calculations",
+        "points": [
+          "**Work done** = force × distance (J). **Power** = work ÷ time (W). Example: 1200 N raised 5 m in 6 s = 6000 J ÷ 6 = 1000 W.",
+          "**Electrical power**: P = V × I. **Potential energy** = mgh (g = 9.81 m/s²). **Kinetic energy** = ½mv².",
+          "**Efficiency** = (useful output ÷ total input) × 100%. Example: 2400 W out of 240 V × 12 A = 2880 W gives 83.3%.",
+          "**kWh**: the energy used by 1 kW running for one hour. Cost = kW × hours × price per kWh. Convert watts to kW and cent to euro first.",
+          "Bills: add any fixed standing charge to units × unit price.",
+          "**MW** (megawatt) = 1,000,000 W and measures rate of energy delivery; installed capacity is rated power, not energy produced."
+        ]
+      },
+      {
+        "heading": "Renewable and other sources",
+        "points": [
+          "**Renewable** sources replenish naturally: solar, wind, flowing water (hydro, tidal, wave). **Fossil fuels** are limited and release carbon dioxide.",
+          "**Solar PV** onsite reduces bills from the grid and cuts emissions. A battery stores daytime output for night.",
+          "**Offshore wind**: stronger, steadier wind with few obstacles, but marine foundations and maintenance vessels are costly, and it can clash with fishing.",
+          "**Hydro** dams can block fish migration and flood habitats.",
+          "**Nuclear** gives high energy density but an accident can release radioactive material. **Shale gas** can bring jobs but risks groundwater contamination."
+        ]
+      },
+      {
+        "heading": "Efficiency and saving energy",
+        "points": [
+          "Motor losses: winding resistance gives heat, bearing friction wastes mechanical energy. Cable losses come from resistance (I²R).",
+          "**Energy label**: A to G class compares efficiency and gives kWh use, so running cost can be estimated.",
+          "Save energy with insulation, LED lighting (less heat, longer life), efficient motors and daylighting using open structures.",
+          "**Automation** saves energy: occupancy sensors switch off lights, and remote or timed heating avoids waste.",
+          "Battery and hydrogen vehicles have no tailpipe carbon dioxide, but production emissions depend on how the electricity is made."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "When asked for environmental and financial benefits, give one of each.",
+          "Show every formula, working and unit (J, W, kWh, €).",
+          "Convert units before multiplying: W to kW, minutes to hours, cent to euro.",
+          "Pair a source with one advantage and one limitation, and trace conversions step by step."
+        ]
+      }
+    ],
+    "A Process of Design": [
+      {
+        "heading": "Design process and research",
+        "points": [
+          "Typical stages: **identify the need**, **research**, **specification**, **ideas**, **development**, **prototype**, **test**, **evaluate**. Results of testing lead to improvements.",
+          "**Research** methods: search existing products online and compare specifications; **reverse engineer** a product by mapping its parts and functions; ask users and measure.",
+          "**Idea generation**: brainstorm associations, then draw thumbnail variations from a mood board of shapes and colours.",
+          "Test against the **specification**: measure results, such as speed at each setting, compare with the permitted range, record failures and fix them.",
+          "**Simulation** (airflow, stress, weather) lets designs be compared before building a prototype."
+        ]
+      },
+      {
+        "heading": "Ergonomics and inclusive design",
+        "points": [
+          "**Ergonomics**: designing products to fit people for comfort, safety and efficiency, such as back support and adjustable seat height to reduce strain.",
+          "**Anthropometric data**: measurements of users' bodies, such as seated hip breadth, knee height and lower-leg height, used to set seat width and height.",
+          "An **ergonomic keyboard** suits the hands and keeps wrists in a natural position, so there is less strain and better concentration.",
+          "Laptop stand: raises the screen towards eye level to reduce neck bending and improves airflow underneath.",
+          "**Universal design**: usable by everyone, such as wide wheelchair routes and continuous support rails. Compliant materials like soft grips cut vibration."
+        ]
+      },
+      {
+        "heading": "Prototyping and modelling",
+        "points": [
+          "A **prototype** is an early working version built to test a design before production.",
+          "**Rapid prototyping**: 3D printing a CAD model gives a physical part to check fit and appearance quickly.",
+          "Prototype before production because changes are cheaper before tooling is committed, and fit and comfort can be checked with users.",
+          "A full-size physical model reveals fit, clearance and pressure points that are hard to see on paper.",
+          "3D printing a helmet liner gives a lightweight lattice and a custom fit without new tooling."
+        ]
+      },
+      {
+        "heading": "Product life cycle and marketing",
+        "points": [
+          "**Product life cycle** graph: sales (vertical) against time (horizontal). Stages are introduction (low), growth (steep), maturity (plateau or peak), decline (fall as newer products replace it).",
+          "**Market research** before launch finds likely buyers, wanted features and acceptable price. Surveying owners later reveals defects.",
+          "**Branding**: a logo or emblem makes a product or event recognisable and encourages repeat sales. Use simple, high-contrast shapes.",
+          "**Product placement**: a brand shown in use inside a film or programme. Online promotion includes sponsored search listings and social posts.",
+          "**Innovation**: applying a new idea to a useful product, such as headphones combined with an air purifier.",
+          "**Aesthetics**: how a product appeals to the senses, such as appearance and feel."
+        ]
+      },
+      {
+        "heading": "Design difficulties and sustainability",
+        "points": [
+          "Think about the environment of use: water needs electrical isolation and corrosion-resistant parts.",
+          "Trade-offs: low weight against strength, battery size against range or flight time, and cost against safety.",
+          "**Rechargeable batteries** reduce waste and the demand for new raw materials compared with disposable cells.",
+          "Efficient LEDs and solar charging cut energy use and disposable cell replacement.",
+          "Design for service access: removable cover held by screws and replaceable battery."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Link every answer to the product named in the question and give a reason.",
+          "For sketches, label parts, materials and fixings, for example a stem pivot with a locking latch or a keyed sliding battery with a snap cover.",
+          "Name a specific material for a feature (polycarbonate shell, foam padding) and state the property that suits it.",
+          "Give two clearly different points when two are asked."
+        ]
+      }
+    ],
+    "Structures & Mechanisms": [
+      {
+        "heading": "Forces, moments and structures",
+        "points": [
+          "**Moment** = force × perpendicular distance from the pivot (N m). A balanced lever has clockwise moments equal to anticlockwise moments, with all distances measured from the **fulcrum**.",
+          "**Mechanical advantage** = load ÷ effort. Example: 250 N load balanced by 50 N effort gives MA = 5. Load force = mass × 9.81.",
+          "**Tension** pulls apart, **compression** squashes, **shear** slides layers, **torsion** twists.",
+          "**Triangulation**: a diagonal brace turns a rectangle into rigid triangles that cannot distort without a side changing length.",
+          "Strengthening: triangulation, **alloying** (a metal mixed with other elements), corrugation. A **shell structure** is a thin skin that gets rigidity from its shape.",
+          "**Static load** does not change; **dynamic load** moves or varies. **Safety factor** multiplies the working load, for example 8 × 80 kg × 4.",
+          "A low **centre of gravity** improves stability and reduces tipping. Support reactions come from taking moments about one support, then balancing vertical forces."
+        ]
+      },
+      {
+        "heading": "Gears and drives",
+        "points": [
+          "**Speed ratio**: output speed = input speed × driver teeth ÷ driven teeth. In **compound gears** multiply the stage ratios: 2000 rpm through three 20:50 stages gives 128 rpm.",
+          "**Compound gears** give large reductions in a compact space. **Helical gears** are quieter and carry more load; **bevel gears** link intersecting shafts, as in a hand drill.",
+          "**Worm and wheel**: one worm turn advances the wheel one tooth, giving a large reduction and fine positioning, for example a guitar tuning peg.",
+          "**Chain drive**: transmits high torque without slip; **toothed timing belt** keeps timing quietly without oil. Chain speed out = speed in × driver teeth ÷ driven teeth.",
+          "**Rack and pinion** turns rotary motion into linear motion, as in car steering. A **ratchet and pawl** gives intermittent motion."
+        ]
+      },
+      {
+        "heading": "Cams, levers and linkages",
+        "points": [
+          "**Cam and follower**: the cam profile decides the follower movement; a spring keeps the follower on the cam. A snail cam gives gradual lift and sudden drop.",
+          "**Motion types**: rotary, linear, reciprocating (jigsaw blade up and down), oscillating (swinging back and forth).",
+          "**Levers**: first class has the pivot between effort and load. A **linkage** is connected members that transmit or change motion; a **bell crank** changes the direction of motion by 90°.",
+          "**Pulleys**: ideal mechanical advantage equals the number of supporting rope strands; work = force × distance, so more strands mean more rope pulled.",
+          "**Linear actuators** such as a screw jack give straight-line movement, for example to tilt a screen or treadmill."
+        ]
+      },
+      {
+        "heading": "Bearings, friction and fixings",
+        "points": [
+          "**Ball bearing**: balls roll between inner and outer races, replacing sliding with rolling to cut friction, heat and wear.",
+          "**Lubricants**: oil flows between surfaces; grease stays in place at contact points.",
+          "A **grub screw** through a hub locks a pulley to a shaft flat and stops slip.",
+          "Resilient rubber pads under a frame reduce vibration passing to the floor.",
+          "Folding joints need a hinge plus a separate lock, such as a pin with an R-clip."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write the moment or ratio equation first, then solve for the unknown; state units and keep mm or m consistent.",
+          "Name the mechanism and say what motion it converts, such as rotary to reciprocating.",
+          "For sketches, show motor, gear or worm, bearings, pivots and fixings, and label input and output directions.",
+          "Give a reason for each choice, such as triangles resist racking or a worm gives high reduction."
+        ]
+      }
+    ],
+    "Materials and Production - All Materials": [
+      {
+        "heading": "Material properties and selection",
+        "points": [
+          "**Strength**: resists load; **stiffness**: resists bending; **hardness**: resists scratching or wear; **toughness**: resists impact; **elasticity**: returns to its shape when the force is removed.",
+          "**Ductile** materials stretch; **malleable** ones can be hammered flat; **brittle** ones snap. Gold is malleable and resists tarnish.",
+          "Pick a material and give the matching property: carbon fibre (stiff, strong, light), nylon webbing (tensile strength), aluminium alloy (strong for its weight), fibreglass (corrosion resistant, watertight).",
+          "Helmets: a hard polycarbonate shell resists penetration; expanded polystyrene or polyurethane foam crushes to absorb energy.",
+          "Heat: copper conducts heat to a soldering tip; a thermosetting plastic such as Bakelite resists softening in a saucepan handle.",
+          "Racket frame: low density and stiff; strings: flexible and high tensile strength."
+        ]
+      },
+      {
+        "heading": "Material classes and composites",
+        "points": [
+          "**Composite**: two or more materials combined, keeping their separate parts, such as glass-fibre reinforced plastic (GRP) and reinforced concrete.",
+          "Fibres carry the tensile load inside a resin matrix, giving high strength at low mass. Carbon fibre can be moulded into one complex shape.",
+          "**Ceramic** (alumina) is a hard inorganic non-metal.",
+          "**Lamination**: glass sheets bonded around a PVB interlayer with heat and pressure; the layer holds broken glass together.",
+          "Wood–plastic composite decking resists weathering and needs no repainting."
+        ]
+      },
+      {
+        "heading": "Joining and finishing",
+        "points": [
+          "**Soldering**: a lower-melting filler bonds prepared surfaces, such as copper fittings, without melting them.",
+          "**Adhesives**: epoxy bonds dissimilar materials such as metal to composite; PVA suits porous timber.",
+          "**Fasteners**: screws into moulded bosses give a strong but removable joint. Hook-and-loop straps and buckles with resilient catches give adjustable fastening.",
+          "**Flatpack**: furniture supplied as separate parts for customer assembly, giving cheaper transport and less storage space.",
+          "**Chrome plating** protects steel from moisture and oxygen and gives a bright finish. Corrugated cardboard stiffens and cushions."
+        ]
+      },
+      {
+        "heading": "Manufacturing and automation",
+        "points": [
+          "**Additive manufacturing** (3D printing) builds parts layer by layer from CAD, with little scrap and no tooling; **subtractive** methods such as turning on a lathe cut material away.",
+          "**CAM**: computer-aided manufacture uses software to control machines. **CNC**: computer numerical control follows coded movements.",
+          "**Vacuum forming**: heat HIPS sheet, draw it over a former with draft using vacuum, cool, release, trim.",
+          "**Laser cutting** acrylic from CAD profile gives accurate flat parts. Moulding repeats shapes; extrusion gives a uniform section.",
+          "**Automation** (robots, pick-and-place) gives speed, repeatability and consistency without fatigue.",
+          "3D printing a house wall places concrete only where needed, but printers are costly and need space and skilled setup."
+        ]
+      },
+      {
+        "heading": "Production, tools and sustainability",
+        "points": [
+          "Tool life improves with lubrication (less rubbing) and cooling (carries heat from the edge).",
+          "Drill speeds vary because bigger tools and different materials need different cutting speeds, to prevent overheating.",
+          "**Recycling** reprocesses material; **upcycling** turns waste into a higher value product.",
+          "Additive manufacture usually makes less scrap than machining, but energy and feedstock footprint should also be compared."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Choose a material and name the property that matches the use, then link it to the product.",
+          "For joining or making questions, name the method and give ordered steps.",
+          "Give two benefits when two are asked and relate each to the product.",
+          "For comparisons, address each heading given, such as energy, waste and materials."
+        ]
+      }
+    ],
+    "Materials - Metal": [
+      {
+        "heading": "Types",
+        "points": [
+          "**Ferrous metals** contain iron: mild steel, cast iron, stainless steel.",
+          "**Non-ferrous metals** do not: copper, aluminium, brass, bronze, gold.",
+          "**Alloy**: a metal mixed with at least one other element to improve its properties."
+        ]
+      },
+      {
+        "heading": "Properties and uses",
+        "points": [
+          "**Copper**: ductile, readily formed and bent, good conductor, takes a bright polish; used for wiring, pipes and decorative lamps.",
+          "**Gold**: conducts well, malleable and resists tarnish, so electronic contacts keep a low resistance.",
+          "**Aluminium**: light and corrosion resistant. **Mild steel**: strong and cheap but rusts without protection. **Cast iron**: good for casting.",
+          "**Hardness**: resistance to indentation and scratching, important for a steel lock."
+        ]
+      },
+      {
+        "heading": "Forming and finishing",
+        "points": [
+          "**Pressing** sheet metal into two channel halves gives a stiff, hollow, low-mass section with an internal cavity for wiring or a battery.",
+          "Sheet metal can be cut, bent, folded and formed over shapes.",
+          "**Annealing** softens metal after work hardening.",
+          "Finishes include painting, plating and polishing."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Pair each metal with a property and a use.",
+          "Say why the property matters for the product given, such as polish for a decorative lamp.",
+          "Define terms like hardness exactly."
+        ]
+      }
+    ],
+    "Technology in Society": [
+      {
+        "heading": "Sustainability and waste",
+        "points": [
+          "**Sustainability**: meeting present needs without harming future generations.",
+          "**Fast fashion**: collections change quickly and garments are mass produced at low prices, so people buy often. **Planned obsolescence**: designed or marketed to wear out or look unfashionable quickly.",
+          "**Recycling** recovers raw material; **upcycling** repurposes an item for higher value (a sail made into a bag); **composting** turns organic waste into soil conditioner. **Biodegradable** items are broken down by microorganisms.",
+          "**E-waste**: electronic waste has hazardous and valuable parts, so cells and electronics must be separated and collected. Recycling is hard when parts are different polymers, such as a PET bottle with a different cap.",
+          "**Incineration** greatly cuts landfill volume but gives off emissions that need controls.",
+          "Greener products: replaceable rechargeable batteries, right-sized packaging with recycled padding, less scrap by nesting parts on sheet."
+        ]
+      },
+      {
+        "heading": "Transport and energy",
+        "points": [
+          "**Hybrid** vehicles combine an engine with an electric motor; regenerative braking and electric running cut fuel use, noise and local exhaust.",
+          "Electric vehicles have no tailpipe emissions. Barriers: limited range and sparse charging points.",
+          "**E-bikes** replace car journeys, ease hills and reduce congestion and noise.",
+          "**Autonomous vehicles** may cut driver-error accidents and help non-drivers, but cost and safety validation slow adoption. Enablers include radar sensing.",
+          "Infrastructure such as tunnels shortens journeys but construction disturbs habitats; sustainable building uses local materials and reusable formwork.",
+          "Cruise ships and fossil fuels give emissions and waste discharge; wind power displaces fossil generation."
+        ]
+      },
+      {
+        "heading": "Technology and people",
+        "points": [
+          "**Assistive and medical technology**: **telemedicine** gives remote consultations and monitoring; anti-gravity treadmills allow early rehabilitation with less impact.",
+          "**Wearables** (trackers, headsets) record distance and pace and keep hands free. **GPS** gives route length and speed.",
+          "**Sports technology**: slow-motion video for technique, electronic timing, live streaming and ticket scanners.",
+          "**Drones** map damage and give aerial views cheaply, but can capture private property and have limited battery life.",
+          "**Robots** reduce manual strain and give consistency, but installation is costly.",
+          "**AI** surveillance can wrongly flag innocent people."
+        ]
+      },
+      {
+        "heading": "Consumer and ethical issues",
+        "points": [
+          "**Fair trade** supports fair producer pay and conditions.",
+          "**Card skimming**: unauthorised copying of card data. An RFID-shielding wallet blocks unauthorised contactless reading.",
+          "Online buying is convenient, but use the official seller and give only the information needed.",
+          "**Carbon footprint** label: emissions in CO₂ equivalent per product unit, not the item's mass.",
+          "The **EPA** monitors environmental quality, licenses activities and enforces conditions."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a benefit and a drawback, covering social, environmental and economic effects where asked.",
+          "Use a specific example of the technology and explain its impact.",
+          "Give two distinct points when two are asked, each with a short reason.",
+          "Define key terms exactly, such as hybrid, upcycling and fast fashion."
+        ]
+      }
+    ],
+    "Health & Safety": [
+      {
+        "heading": "Machine and workshop safety",
+        "points": [
+          "Name the precaution and the injury it prevents, tied to the machine: jigsaw, bandsaw and scroll saw need the blade guard in place and eye protection.",
+          "**Isolate the power** before changing a blade; an **emergency stop** allows rapid shutdown.",
+          "Drilling: clamp the work securely and tie back long hair and loose clothing to avoid entanglement; do not wear gloves near rotating parts.",
+          "Sanders: use dust extraction, hearing protection and a hood over the belt return; rubber mounting pads damp vibration.",
+          "Vacuum former: a hot sheet burns and the clamp traps fingers; a thermostatic cut-out limits heating.",
+          "**PPE** means personal protective equipment, such as glasses, ear defenders, dust mask and overalls."
+        ]
+      },
+      {
+        "heading": "Soldering, adhesives and finishes",
+        "points": [
+          "**Soldering**: use local fume extraction at the source, return the hot iron to its stand and use an insulated stand.",
+          "Fumes come from the resin flux in the solder core and irritate the respiratory system.",
+          "**Adhesives**: work with ventilation, wear splash-resistant eye protection and use an applicator to avoid skin contact.",
+          "Adhesive vapours (inhalation) and uncured adhesive (skin irritation) are different exposure routes.",
+          "Lacquers and finishes: use ventilation and extraction."
+        ]
+      },
+      {
+        "heading": "Risk assessment and management",
+        "points": [
+          "**Hazard**: something that can cause harm; **risk**: how likely harm is and how serious.",
+          "Three stages: identify the hazard, assess the risk (likelihood and severity), apply controls and review them.",
+          "Example: solder fumes are the hazard, exposure and respiratory harm are assessed, local extraction is the control.",
+          "A risk table records the hazard, the harm, the severity and the control; tick Y only for controls confirmed in place.",
+          "The **HSA** inspects workplaces and enforces corrections; schools schedule equipment checks and give supervised training."
+        ]
+      },
+      {
+        "heading": "Safety signs",
+        "points": [
+          "**Prohibition**: red circle with a diagonal bar, meaning do not do the action shown (no entry, no photography, no running).",
+          "**Mandatory**: blue circle, meaning an action you must take (ear protection, safety helmet, wash hands, overshoes).",
+          "**Warning**: yellow triangle, meaning a hazard is present (flammable, electrical danger, corrosive, slipping or trip hazard).",
+          "**Safe condition**: green, for escape routes, exits and first aid.",
+          "Red also marks fire equipment such as an extinguisher.",
+          "Standard colours and symbols let people recognise a message quickly across languages."
+        ]
+      },
+      {
+        "heading": "Electrical and product safety",
+        "points": [
+          "Plug colours: earth is green/yellow, neutral is blue, live is brown.",
+          "A **fuse** melts and breaks the circuit when current is too high, limiting overheating.",
+          "Treadmill safety: emergency stop and a safety key that cuts the drive if pulled free.",
+          "Children's toys: check finish toxicity and that small parts cannot detach and cause choking.",
+          "Cycling products: lights and reflective strips for visibility, effective brakes, flexible posts that deflect on impact."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a precaution and state what it prevents; the marks reward the reason as well as the measure.",
+          "Be specific to the named machine or task, not general workshop advice.",
+          "Identify signs by colour and shape: red prohibits, blue is mandatory, yellow warns, green is safe.",
+          "For a risk assessment, follow the three stages and name a control that suits the hazard."
+        ]
+      }
+    ],
+    "Materials - Plastics": [
+      {
+        "heading": "Types and key terms",
+        "points": [
+          "**Thermoplastics** soften when heated and can be reshaped: acrylic, PVC, polythene, polystyrene, nylon.",
+          "**Thermosetting plastics** have permanent cross-links, so once cured they do not remelt: epoxy resin, melamine, polyester resin.",
+          "**Monomer**: a small molecule that links with others to form a polymer.",
+          "**Plasticity**: ability to deform permanently without breaking; **brittleness**: fracture with little plastic deformation."
+        ]
+      },
+      {
+        "heading": "Properties and uses",
+        "points": [
+          "**HDPE** (high-density polyethylene): tough, used in crates and bottles.",
+          "**Nylon**: resists wear and runs quietly, so suits gears.",
+          "**Acrylic**: rigid, clear and easy to polish.",
+          "**PVC**: durable and weather resistant, used in pipes.",
+          "**Polyurethane**: moulded for impact-resistant soles and curved chair sides; foamed it is soft and compressible for linings; UV-stabilised flexible grades suit outdoor bollards."
+        ]
+      },
+      {
+        "heading": "Foams and packaging",
+        "points": [
+          "**Expanded polystyrene (EPS)**: its cellular structure compresses to absorb impact energy.",
+          "Foam packaging is lightweight, which cuts freight cost, and can be moulded to fit the product closely so it cannot move."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Say whether the plastic is thermo or thermosetting and why that suits the job.",
+          "Link a named property directly to the product, such as wear resistance for gears.",
+          "Expand abbreviations in full, such as HDPE and EPS, and define terms in one clear sentence."
+        ]
+      }
+    ],
+    "Materials - Fabrics": [
+      {
+        "heading": "Fibres",
+        "points": [
+          "**Natural fibres**: cotton, wool, silk, linen.",
+          "**Synthetic fibres**: nylon, polyester, acrylic, elastane.",
+          "**Blended fabrics** combine benefits of different fibres."
+        ]
+      },
+      {
+        "heading": "Properties and uses",
+        "points": [
+          "**Nylon**: light and resistant to tearing, so woven nylon suits sails and parachutes.",
+          "**Kevlar**: high tensile strength, so its fibres resist tearing in protective boots and clothing.",
+          "**Polyester**: durable and dries quickly.",
+          "**Neoprene**: insulating and flexible, used in wetsuits.",
+          "**Cotton**: breathable and soft."
+        ]
+      },
+      {
+        "heading": "Fabric construction",
+        "points": [
+          "**Woven** fabrics are stable; **knitted** fabrics stretch; **non-woven** fabrics are bonded fibres.",
+          "A woven fabric such as nylon holds its shape under tension, which suits a sail."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Choose a fabric and give a property that fits the use, such as light and tear resistant for a sail.",
+          "Explain why the property matters: a low-mass fabric catches wind while resisting tension."
+        ]
+      }
+    ],
+    "Communications Graphics & Media": [
+      {
+        "heading": "Drawing types",
+        "points": [
+          "**Orthographic projection**: straight-on views (front elevation, side elevation, plan) with no perspective; widths, heights and depths line up between views.",
+          "**Pictorial drawing** (isometric, oblique, perspective) shows a 3D view with parallel receding edges drawn consistently.",
+          "**Exploded drawing**: parts separated along their common axis but kept aligned so assembly is clear.",
+          "Turning an exploded view into an assembled one: keep the common axis, close the gaps and show only visible outlines."
+        ]
+      },
+      {
+        "heading": "Sketching method",
+        "points": [
+          "Start with a centreline and light construction lines; draw circular faces as ellipses aligned to the same axis.",
+          "For orthographic views, project heights across and widths down from the first view using aligned projectors.",
+          "Look along the arrow given: depth along the viewing direction disappears, so do not add receding edges.",
+          "Show visible edges only and keep proportions to the picture given."
+        ]
+      },
+      {
+        "heading": "Rendering techniques",
+        "points": [
+          "**Tonal shading**: grade from light to dark around curved surfaces from one light direction to show form.",
+          "**Cast shadow**: a shadow opposite the light source locates the object on a surface.",
+          "**Colour**: contrasting colours separate materials or components such as buttons from a body.",
+          "**Highlights and texture**: sharp white bands suggest gloss or metal; fine stippling suggests a matt surface.",
+          "Heavier outlines on the silhouette separate the object from the background."
+        ]
+      },
+      {
+        "heading": "CAD and digital imaging",
+        "points": [
+          "**CAD** (computer-aided design) builds 3D models to check fit, inspect the design and produce dimensioned drawings for manufacture; designs can be revised on screen.",
+          "**Simulation** tests a model, for example deformation of a helmet under impact, before making it.",
+          "**Raster** images are pixels and lose detail when enlarged at low resolution; **vector** images (Inkscape) stay sharp at any size, suiting logos.",
+          "**MP** is megapixel, about one million pixels; photo edits include crop, brightness and white balance."
+        ]
+      },
+      {
+        "heading": "Digital media and presentation",
+        "points": [
+          "File formats: JPEG for photographs, MP4 for video, MP3 for audio; **USB** is Universal Serial Bus.",
+          "A **logo** gives a consistent identity that makes a group or brand recognisable.",
+          "To print at A4: open the image, choose size and orientation, fit within margins, preview, then print.",
+          "Interconnectors let countries import when supply is tight and export surplus renewable power."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "When asked to improve a drawing, name each technique (tonal shading, cast shadow, contrasting colour) and say what it shows.",
+          "Keep views aligned and in proportion, with light construction lines and clear final outlines.",
+          "Sketch exactly the view and direction requested: marks go for correct elements, positions and proportions.",
+          "Define terms and expand abbreviations in one clear sentence."
+        ]
+      }
+    ],
+    "Project & Quality Management": [
+      {
+        "heading": "Planning tools",
+        "points": [
+          "**Work breakdown structure**: splits the project into smaller tasks or work packages, often by component, so dependencies and resource needs are clear.",
+          "Typical layout: project at the top, branches for design, materials, manufacture, then assembly and inspection; parallel branches join at assembly.",
+          "**Gantt chart**: task bars on a time grid showing durations, overlaps, dependencies and resource clashes before work starts.",
+          "Plan time, people and budget: sequence dependent tasks, assign people by skill and cost against available money."
+        ]
+      },
+      {
+        "heading": "Network planning and critical path",
+        "points": [
+          "**Critical path**: the longest path through the network; its tasks have zero float, so delaying one delays the project.",
+          "**EST**: earliest start time; **LST**: latest start time; **EFT** and **LFT**: earliest and latest finish times.",
+          "Find the critical path by adding durations along each path of dependent tasks.",
+          "Parallel branches: elapsed time is the longest branch plus any final task, such as 40 + 15 = 55 minutes.",
+          "To shorten a project, shorten a task on the critical path."
+        ]
+      },
+      {
+        "heading": "Quality terms",
+        "points": [
+          "**Quality control**: checking samples against specifications and acting on defects.",
+          "**Conformance**: meeting the specification, such as dimensions or tolerances; **performance**: how well it works.",
+          "**Reliability**: likelihood of working without failure for a stated time; **durability**: useful service life; **serviceability**: ease of repair.",
+          "**Perceived quality**: the buyer's opinion from finish or reputation, unlike measured test results.",
+          "Make quality measurable, for example mass below a stated limit or luminous intensity at a fixed setting.",
+          "A faulty batch costs returns, warranty claims, lost reputation and future sales."
+        ]
+      },
+      {
+        "heading": "Cause and effect and failure",
+        "points": [
+          "**Cause and effect (fishbone) diagram**: groups possible causes under headings such as people, method, environment, material and machine.",
+          "Example: poor solder joints from poor training, inconsistent preparation, poor lighting or oxidised metal.",
+          "**Bathtub curve**: early failures from latent defects, then a level random-failure period, then rising wear-out failures."
+        ]
+      },
+      {
+        "heading": "Improvement and standards",
+        "points": [
+          "**Deming cycle**: Plan a change and target, Do a small trial, Check results against the target, Act by adopting or revising.",
+          "**NSAI** sets standards used in industries such as construction and electrical equipment.",
+          "**CE marking**: the maker declares conformity with applicable European requirements such as safety; it is not a quality rating.",
+          "Standard connectors let consumers share cables and let makers buy common parts cheaply."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give specific, realistic causes and checks tied to the product named, not general statements.",
+          "Define each quality term and give a measurable example from the product.",
+          "For a work breakdown or Gantt chart, show parallel tasks and make sure dependent tasks come in the right order.",
+          "Show working on critical path times and name which task to shorten."
+        ]
+      }
+    ],
+    "Option - Applied Control Systems": [
+      {
+        "heading": "Control basics",
+        "points": [
+          "Control chain: **input** (sensors), **process** (controller), **output** (actuators).",
+          "**Open loop** has no feedback; **closed loop** compares measured with commanded value and corrects the difference, repeating continuously.",
+          "A **microcontroller** is a programmable chip: sensors give signals, stored decisions run, outputs drive LEDs, buzzers or motor drivers.",
+          "Benefits of programmable chips: behaviour updated in software, many functions on one chip, fewer connections.",
+          "Timers: count the delay in seconds (two hours is 7200 s); an interrupt on a switch can reset a countdown early."
+        ]
+      },
+      {
+        "heading": "Flowcharts",
+        "points": [
+          "Symbols: oval for start/stop, rectangle for process, diamond for decision with yes/no branches, parallelogram for input/output.",
+          "Branches rejoin and loop back to repeat a check, such as scanning again or returning to the next shelf.",
+          "Gate actions on checks: valid card before the door opens, a recognised item and spare capacity before a bin accepts.",
+          "Counters start at zero and increment once per completed cycle; check that every path reaches an end."
+        ]
+      },
+      {
+        "heading": "Sensors, actuators and motors",
+        "points": [
+          "Sensors: LiDAR maps surroundings by laser reflections; ultrasonic detects nearby obstacles; an optical beam detects a full compartment.",
+          "**Servo**: feedback gives accurate, smooth angle positioning; **stepper**: moves in discrete steps per pulse and may lose steps in open loop.",
+          "Geared DC motor gives torque with controllable speed; a **solenoid** gives linear motion for a lock.",
+          "Active piezo buzzer: an audible output when energised."
+        ]
+      },
+      {
+        "heading": "Robotics and automation",
+        "points": [
+          "Robot types: **Cartesian** (X, Y, Z), **polar** (rotating base, elevating arm, telescopic reach), **SCARA** (two parallel rotary axes plus a linear axis, for pick-and-place).",
+          "**Working envelope**: the region the arm can reach, limited by joint and slide limits.",
+          "Programming: teach mode records positions, speeds and spray commands; offline simulation checks the path before storing it.",
+          "A jig must locate each workpiece consistently because the robot repeats coordinates.",
+          "Benefits of automation: consistent seams and quality, shorter cycles and repeatable positioning.",
+          "**Cobots** work in assessed shared workspaces with people; **computer vision** interprets camera images to identify objects."
+        ]
+      },
+      {
+        "heading": "Pneumatics",
+        "points": [
+          "Compressed air drives **cylinders**; valves control direction. A 5/2 valve with a double-acting cylinder: supply, two cylinder lines, two exhausts.",
+          "Reversing the valve swaps supply and exhaust; a one-way flow control on the exhaust slows the stroke.",
+          "Delay: a flow control valve with a reservoir builds switching pressure slowly.",
+          "Force = pressure × piston area; 0.4 N/mm² on a 20 mm radius gives 0.4 × π × 20 × 20, about 503 N.",
+          "Reasons to use it: repeatable linear force, no oil leaks, and no electrical sparks in hazardous areas."
+        ]
+      },
+      {
+        "heading": "CAD/CAM, connectivity and emerging technology",
+        "points": [
+          "**CAD** computer-aided design, **CAM** computer-aided manufacture, **CNC** computer numerical control: drawing defines geometry, CAM makes instructions, CNC executes them.",
+          "3D printing a prototype checks fit without a mould; a breadboard tests real parts and a simulator allows cheap changes.",
+          "**NFC** uses very short range for tap-to-pay, transport tickets and staff badges; it suits small data and not large files.",
+          "**VR** replaces the surroundings with a simulation; **AR** adds information to the real scene.",
+          "Wi-Fi or Bluetooth lets a phone app read and adjust devices remotely.",
+          "A nanometre is 1 × 10⁻⁹ m, or 0.000000001 m."
+        ]
+      },
+      {
+        "heading": "Data and society",
+        "points": [
+          "**Digital footprint**: the trail of data from online activity, shared deliberately or recorded automatically.",
+          "Data protection: collect less, process locally, discard identifiable images and restrict access.",
+          "Recommendations save search time but can narrow what a user sees.",
+          "Rapid electronic obsolescence creates difficult waste and uses more manufacturing energy.",
+          "Recycling cans cuts demand for mined bauxite and saves energy."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw flowcharts neatly with correct symbols, a decision for each check, and loops that return to the right place.",
+          "For pneumatic diagrams label the valve ports, cylinder lines and exhausts, and explain how reversing the valve works.",
+          "Give benefits tied to the example named; marks reward the reason as well as the statement.",
+          "Define terms in one clear sentence and show working on calculations."
+        ]
+      }
+    ],
+    "Option - Electronics & Control": [
+      {
+        "heading": "Logic gates and Boolean logic",
+        "points": [
+          "**AND**: high only when both inputs are high; **OR**: high if either input is high; **NOT**: inverts the input.",
+          "Write the expression first, such as unlock = (F OR P) AND B, then build the truth table in order 000 to 111.",
+          "Safety interlock: guard AND vice AND extractor must all be true to enable a saw; a limit switch senses the guard.",
+          "A **latch** remembers a trigger until reset, so an alarm stays on after a door closes.",
+          "**Digital** signals have two states (AND gate); **analogue** signals vary continuously (thermistor)."
+        ]
+      },
+      {
+        "heading": "555 timer",
+        "points": [
+          "**Astable**: output alternates high and low continuously with no trigger, used for flashing lights and buzzers.",
+          "Frequency f = 1.44 ÷ [(R1 + 2 × R2) × C], with resistance in ohms and capacitance in farads.",
+          "Example: 10 kΩ, 68 kΩ and 10 µF give 1.44 ÷ (146 000 × 0.00001), about 0.99 Hz.",
+          "Pin 2 triggers the output high below one third of supply; pin 6 resets it above two thirds; pin 7 discharges the timing capacitor.",
+          "Astable connections: pins 8 and 4 to positive, pin 1 to 0 V, pins 2 and 6 joined to the capacitor, R1 from positive to pin 7, R2 from pin 7 to pin 2/6, output at pin 3."
+        ]
+      },
+      {
+        "heading": "Op-amps, transistors and relays",
+        "points": [
+          "**Comparator**: output goes high when the (+) input exceeds the (−) input; a divider with a variable resistor sets the threshold.",
+          "Voltage divider: Vout = Vin × lower resistor ÷ total resistance; an LDR or thermistor in the divider senses light or temperature.",
+          "**Transistor** switches or amplifies a small signal; gain = collector current ÷ base current.",
+          "**Darlington pair**: two transistors give very high gain from a tiny base current.",
+          "**Relay**: a coil operates isolated contacts (COM, NC, NO) so a logic output can switch a separate load; a **flyback diode** across the coil limits the surge at switch-off."
+        ]
+      },
+      {
+        "heading": "Power supplies and calculations",
+        "points": [
+          "Regulated supply stages: transformer steps AC down, bridge rectifier makes pulsating DC, smoothing capacitor, regulator holds the output steady.",
+          "LED series resistor: R = (supply − LED voltage) ÷ current; choose the nearest standard value above, for example 466.7 Ω gives 470 Ω.",
+          "Battery life = capacity ÷ current, so 3000 mAh at 150 mA lasts 20 h.",
+          "Energy cost = power in kW × hours × tariff; efficiency = useful output ÷ input × 100.",
+          "A series diode blocks reverse polarity, a circuit breaker stops overload and a heat-sink conducts heat away."
+        ]
+      },
+      {
+        "heading": "Motors, solenoids and transducers",
+        "points": [
+          "DC motor parts: brushes pass current through the segmented commutator to the armature in a permanent magnet field.",
+          "**Back EMF**: voltage generated by the rotating armature that opposes the supply and limits current.",
+          "Reverse a motor with a DPDT switch or relay changeover contacts; extra gear meshes reverse output direction.",
+          "**Solenoid**: current in a coil pulls an iron plunger, giving linear motion; a spring returns it.",
+          "**Loudspeaker**: current in the voice coil in a magnetic field moves the cone, turning electrical energy into sound."
+        ]
+      },
+      {
+        "heading": "Electromagnetic induction and energy",
+        "points": [
+          "**Wireless charging**: alternating current in the pad coil makes changing flux in the phone coil, inducing a voltage that is rectified and regulated.",
+          "Benefits: no connector wear and charging by placing the phone on a pad.",
+          "**Photovoltaic** cells convert light to DC; an inverter gives AC; glass on the front protects the cells and lets light through.",
+          "Conductors (copper), insulators (PVC) and semiconductors (silicon) differ in available charge carriers.",
+          "Rechargeable batteries reduce raw material use and waste."
+        ]
+      },
+      {
+        "heading": "Manufacture and society",
+        "points": [
+          "**PCBs** give fixed tracks, compact layouts and automatic assembly; **flexible printed circuits** fit curved spaces; surface-mount parts need no drilled holes.",
+          "Soldering a socket first and fitting the IC afterwards protects it from heat.",
+          "Phone recycling is hard because metals sit in bonded layers and damaged lithium-ion batteries can burn; reuse of working parts preserves value.",
+          "**AI** uses learned patterns to predict or classify, such as stock demand or programme recommendations."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show formulas, substitution and units in every calculation, with resistance in ohms and capacitance in farads.",
+          "Draw circuits with labelled inputs, outputs and supply rails, and state what each component does.",
+          "Build truth tables systematically and state the logic expression.",
+          "Explain why a relay, flyback diode or heat-sink is included."
+        ]
+      }
+    ],
+    "Option - Information & Communications Technology": [
+      {
+        "heading": "Networks and devices",
+        "points": [
+          "**LAN**: local area (Ethernet or Wi-Fi); **WAN**: links distant sites; **WPAN**: short-range personal links such as Bluetooth.",
+          "**Router** forwards traffic between networks; **switch** links local wired devices; **wireless access point** connects Wi-Fi clients; **firewall** filters traffic.",
+          "**Server** roles: file server stores shared files and sets permissions; domain controller authenticates users; web server answers site requests.",
+          "**Star** topology: each device connects to a central switch, so one cable fault leaves others working; **ring**: neighbours linked in a circuit.",
+          "**Ad-hoc** network: devices link directly as peers without an access point; a repeater retransmits a signal into weak areas.",
+          "Walls absorb radio signals; metal reflects them, causing interference."
+        ]
+      },
+      {
+        "heading": "Security and data protection",
+        "points": [
+          "**Encryption**: turns data into ciphertext readable only with the key; a **VPN** gives a protected tunnel; firewalls filter traffic at boundaries.",
+          "**DDoS**: floods a service with traffic from many sources; **eavesdropping**: intercepting communications; **ransomware**: blocks data and demands payment.",
+          "**Spear phishing** targets a chosen person; **whaling** targets senior decision-makers; training simulations teach staff to spot and report them.",
+          "**Endpoint protection**: security controls on user devices; multi-factor authentication and password managers reduce account compromise.",
+          "**Hacking**: unauthorised access; **spam**: unsolicited bulk messages; a **virus** replicates by infecting files.",
+          "Biometrics (voice, fingerprint) are something you are; chip and PIN is a card you have plus a number you know."
+        ]
+      },
+      {
+        "heading": "Data representation and media",
+        "points": [
+          "**Resolution**: 1280 × 800 is 1280 pixels across by 800 rows, or 1 024 000 pixels; 4K is about 3840 × 2160; **fps** is frames per second.",
+          "**Bitmap** images store pixels and show detail but pixelate when enlarged; **vector** images store shapes and scale cleanly.",
+          "**ASCII** has 128 codes; **Unicode** covers many scripts and keeps those first 128.",
+          "Digital audio: sample rate is measurements per second, amplitude is level and sample format is bits per sample.",
+          "Example formats: .png image, .mp4 video, .wav audio; JPEG for photographs.",
+          "Fibre: light pulses are guided by total internal reflection; high bandwidth and low signal loss over long distances."
+        ]
+      },
+      {
+        "heading": "Software",
+        "points": [
+          "**Systems software** (operating system) manages hardware; **utilities** such as antivirus maintain the computer; **drivers** let the OS talk to hardware.",
+          "Applications: spreadsheet (Excel) for cells, formulas and charts, presentation (PowerPoint) for slides, graphics (GIMP) for images.",
+          "A database organises records for queries; a spreadsheet suits calculations and modelling.",
+          "**Open source** shares source code under a licence allowing inspection and modification; proprietary software offers vendor support but fees and restrictions.",
+          "Chatbots give instant replies at any hour and handle many routine enquiries at once; machine learning recognises differently worded questions."
+        ]
+      },
+      {
+        "heading": "Hardware and ergonomics",
+        "points": [
+          "Laptop buying criteria: processor speed, RAM for active programs, storage size and type, compatible operating system, graphics for CAD.",
+          "**Solid-state storage**: no moving parts, so fast access and shock resistant, suiting tablets.",
+          "Cooling: heat pipes conduct heat to fins, a fan moves air and vents release it; heat-sinks prevent throttling.",
+          "**VR** replaces the surroundings with a simulation; **AR** overlays digital content on the real view.",
+          "Mobile computing risks: neck pain and wrist strain from static posture and repetitive input."
+        ]
+      },
+      {
+        "heading": "Internet and communication",
+        "points": [
+          "A URL has a scheme (https), a host (www.example.com) and a resource path.",
+          "**Blog**: dated posts; **wiki**: pages anyone can edit; **podcast**: downloadable recorded episodes.",
+          "**VoIP**: speech carried in packets; **TCP/IP**: ordered delivery over IP addressing.",
+          "Remote working saves commuting and gives flexibility but can cause isolation.",
+          "Privacy: limit personal information, check audience settings and share location only with chosen contacts.",
+          "Search wildcard: an asterisk stands for an unknown word."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define each term in one clear sentence, then give an example from the scenario.",
+          "Distinguish similar terms by what each does: availability, confidentiality, content or scale.",
+          "Give both a benefit and a limitation when asked to discuss a technology.",
+          "For specifications, say what each figure measures, such as pixels, frames per second or storage size."
+        ]
+      }
+    ],
+    "Option - Manufacturing Systems": [
+      {
+        "heading": "Production systems",
+        "points": [
+          "**One-off**: a single bespoke item. **Batch**: a limited run, tooling changed between runs, good for personalised items. **Mass**: large volumes of standard items. **Continuous**: uninterrupted flow, like a paper mill.",
+          "The product-process matrix runs from one-off project, to batch, to mass production, to continuous; volume and standardisation rise along it.",
+          "Manual production sells as customised; machine production sells as consistent and interchangeable."
+        ]
+      },
+      {
+        "heading": "Lean production",
+        "points": [
+          "**Just in time (JIT)**: parts arrive when needed, cutting stock, storage cost and surplus output. Frequent small deliveries can add transport waste.",
+          "**Kanban**: a card (paper or electronic) signals replenishment after use. Boards with waiting, active and complete columns show bottlenecks.",
+          "**Lean** removes non-value-adding work. **TQM** involves everyone in preventing defects.",
+          "**Design for assembly**: fewer parts, locating tabs instead of fasteners, standard modules and simulated fitting paths cut cost and errors."
+        ]
+      },
+      {
+        "heading": "Quality and control charts",
+        "points": [
+          "**Control limits**: UCL and LCL = mean ± 3σ. Crossing them signals a special cause, not necessarily a faulty product.",
+          "Worked example: mean = 48 ÷ 12 = 4; with σ = 1.1, UCL = 4 + 3.3 = 7.3 and LCL = 4 − 3.3 = 0.7.",
+          "**Process yield** = good units ÷ total units × 100. Reworked units count as good in final yield.",
+          "**Capability index** Cp = tolerance ÷ 6σ. Cp above 1 means the process spread fits within tolerance; choose the higher Cp.",
+          "**Reliability** is fault-free operation over a period; **durability** is total useful life. The bathtub curve has early failures, steady useful life, then wear-out."
+        ]
+      },
+      {
+        "heading": "Costs and break-even",
+        "points": [
+          "**Fixed costs** (rent, machine set-up) stay constant; **variable costs** (materials) rise with output.",
+          "On a cost graph, plot quantity across and euros up. Fixed cost is the intercept and unit cost is the slope.",
+          "Break-even or crossover is where the two lines meet. Example: 20Q = 3000 + 5Q gives Q = 200.",
+          "Below the crossover the lower-fixed-cost method is cheaper; above it the automated method wins. Profit = revenue − total cost."
+        ]
+      },
+      {
+        "heading": "Layout, marketing and environment",
+        "points": [
+          "**Plant layout**: product (line in sequence, high volume), process (similar machines grouped, varied jobs) or fixed position (bulky product stays put).",
+          "**Perceptual map**: plots rival products on axes such as price and quality to find a gap. **Capacity planning** compares demand with available hours and staff; strategies are lead, lag or average.",
+          "**Order qualifier** gets you shortlisted; **order winner** secures the sale.",
+          "**Design for Environment**: reduce harm over the whole life cycle, for example recycled input, low-energy processes, repairable modular design and recyclable disposal.",
+          "**Product life cycle**: introduction, growth, maturity, decline. **Planned obsolescence** brings producers repeat sales but costs consumers."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show every step of calculations (mean, ±3σ, Cp, yield, crossover). Marks follow the working.",
+          "Give a named example, such as a bike or phone factory, whenever asked to explain JIT, layouts or kanban.",
+          "For 'give two benefits' answers, state two separate points: for example lower cost and fewer errors.",
+          "Draw graphs with labelled axes, a plotted point for each value and a marked crossover."
+        ]
+      }
+    ],
+    "Option - Materials Technology": [
+      {
+        "heading": "Classifying materials",
+        "points": [
+          "**Thermoplastic**: softens when reheated and can be remoulded (HIPS, PVC, polyethylene). **Thermoset**: cross-linked, sets permanently, rigid and heat resistant (epoxy, phenolic resin).",
+          "**Ferrous** metals are iron-based and rust (mild steel). **Non-ferrous** are not (copper, aluminium). An **alloy** mixes metals, such as brass (copper and zinc).",
+          "**Hardwood** (oak, ash) comes from broadleaf trees; **softwood** (pine) from conifers. **Manufactured boards** (plywood, MDF) are bonded veneers or fibre.",
+          "**Synthetic fibre**: a manufactured filament from chemically made polymers, such as nylon. **Smart materials** respond to a stimulus, such as thermochromic ink.",
+          "**Composites** combine materials for strength with low weight, such as glass-fibre plastic or aluminium honeycomb panels."
+        ]
+      },
+      {
+        "heading": "Choosing materials",
+        "points": [
+          "Always give a property and link it to the use: cast iron has good castability and heat resistance; polycarbonate is impact resistant; HDPE is moisture resistant and recyclable.",
+          "Tubular or hollow sections give stiffness for low mass because material sits away from the neutral axis.",
+          "Aluminium alloy is light and corrosion resistant but dearer; steel is strong and cheap but heavy and rusts.",
+          "Nylon has low friction and wear resistance, good for gears and bushes; PET is light and moisture resistant for packaging."
+        ]
+      },
+      {
+        "heading": "Polymer processes",
+        "points": [
+          "**Injection moulding** (mass production): hopper, heated screw barrel, nozzle, split mould cavity. Fill, cool, open mould, eject. Tooling cost is spread over many parts.",
+          "**Blow moulding**: air inflates a softened tube inside a split mould to make hollow bottles. Ribs in the wall resist buckling.",
+          "**Vacuum forming**: heated sheet is clamped over a vented former and air is removed so pressure pushes sheet onto the mould. Cheap tooling suits small batches.",
+          "**Additives** change properties: pigment gives colour and lubricant helps flow and release.",
+          "**Snap fits**: flexible hooked tabs spring behind shoulders to join parts without screws; screws on bosses allow servicing."
+        ]
+      },
+      {
+        "heading": "Environment and sustainability",
+        "points": [
+          "**Circular economy**: keep materials in use. Return incentives cut waste and recycled plastic replaces virgin resin.",
+          "Plastic degrades through UV breaking polymer chains and chemicals causing swelling or cracking. Weather damage is cut by UV-stable seals and corrosion-resistant metals.",
+          "**Modular design**: shared power unit and replaceable modules cut waste and extend life, but extra connectors add material.",
+          "**Embodied energy**: primary aluminium takes much energy, so recycling scrap saves energy and ore.",
+          "3D printing uses little waste but long heated builds use electricity and supports add waste."
+        ]
+      },
+      {
+        "heading": "Testing, workshop and finishing",
+        "points": [
+          "**Accelerated testing** repeats use cycles (button presses, hinge cycles) in compressed time to find wear before launch. Non-destructive testing preserves prototypes.",
+          "**Impact test**: a pendulum strikes identical notched samples; energy absorbed = mg(h₁ − h₂).",
+          "Finishes: thin polyurethane coats over sanded wood, wax, and marquetry for decoration.",
+          "Hazards: MDF dust, solvent vapours, hot swarf, epoxy on skin and superglue bonding tissue. Use guards, extraction, gloves and eye protection.",
+          "Bandsaw safety features: adjustable blade guard and interlocked wheel cover."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give two properties and tie each to the use. The scheme rewards the link, not a bare list.",
+          "For process sketches, label every stage in order and show how the part is released.",
+          "For 'assess environmental impact', cover material, manufacture and disposal, and give a benefit and a drawback.",
+          "Define terms with an example: copper pipe, brass fitting, oak, pine, plywood."
+        ]
+      }
+    ],
+    "Materials & Production": [
+      {
+        "heading": "Materials and properties",
+        "points": [
+          "**Thermoplastic**: softens when heated and hardens on cooling, so it can be reshaped (acrylic, PET, polypropylene, ABS). Chains slide past each other when hot.",
+          "**ABS**: tough, impact resistant, an electrical insulator and easy to mould and colour. Used for casings, shells and torch bodies.",
+          "**Acrylic (PMMA)**: clear and rigid; light entering the faces shows brightly at the edges.",
+          "**Polyurethane** resists abrasion (skateboard wheels). **HDPE** is light and impact resistant (wheelbarrow pan).",
+          "**Concrete** is a composite: cement paste binds sand and aggregate. It resists compression and can be cast in many shapes."
+        ]
+      },
+      {
+        "heading": "Choosing a material",
+        "points": [
+          "Give the material, a property, and the reason it suits the job. A bare name earns little.",
+          "Aluminium alloy: strong, light and corrosion resistant (e-bike frame, laptop stand, lunar rover). Stainless steel: corrosion resistant and easy to clean (saucepan).",
+          "Carbon fibre reinforced polymer: very high strength for low mass (aircraft fuselage, yacht hull). Woven polyester suits sails.",
+          "Tubular mild steel gives bending stiffness cheaply. Structural steel carries heavy loads.",
+          "Cedar suits outdoor use; pine is an easily worked softwood. Phenolic plastic is a poor heat conductor, good for pan handles."
+        ]
+      },
+      {
+        "heading": "Wood, boards and finishes",
+        "points": [
+          "**Plywood**: crossed veneers give dimensional stability and thin plies bend over a former. **Chipboard** and **MDF** are made from bonded chips and fibres.",
+          "Clear lacquer or varnish shows the grain and protects from wear and spills; beeswax gives a softer sheen.",
+          "Finish end grain and exposed timber to limit wetting and decay.",
+          "Sawn acrylic edges are draw-filed then polished."
+        ]
+      },
+      {
+        "heading": "Manufacturing and joining",
+        "points": [
+          "**CAD** gives precise dimensions and quick revision. **CAM** uses digital instructions to control machines for accurate, repeatable production.",
+          "3D printing workflow: CAD model, export STL, slicer settings, preview layers, print. It needs no tooling, so suits one-offs and prototypes.",
+          "Additive builds up layers; subtractive (turning, milling) cuts material away.",
+          "**Injection moulding**: hopper, heated screw barrel, split mould with core. Inject, cool, open, eject.",
+          "**Prefabrication**: casting parts in a factory speeds production and improves consistency. Flat packs cut transport cost.",
+          "Adhesives: epoxy (resin plus hardener), contact adhesive, solvent cement for acrylic, PVA for wood. Nuts and bolts are semi-permanent joints."
+        ]
+      },
+      {
+        "heading": "Sustainability",
+        "points": [
+          "**Sustainability**: meeting present needs without reducing future generations' ability to meet theirs.",
+          "**Biodegradable**: broken down naturally by organisms. Degradable plastics suit short-lived packaging but only help where breakdown conditions exist.",
+          "Reusing waste, fast-growing bamboo and recyclable plastics conserve resources."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Pair every material choice with a property and a reason tied to the product.",
+          "For 'give two advantages' questions, name two distinct points, such as speed and accuracy.",
+          "Label sketches in sequence, such as a bolt, deck, baseplate, washer and locking nut.",
+          "Name tools exactly: sliding bevel, drill gauge, bandsaw."
+        ]
+      }
+    ],
+    "Option 1 - Applied Control Systems": [
+      {
+        "heading": "Microcontrollers (PIC)",
+        "points": [
+          "A **microcontroller** is a programmable chip with a processor, memory and input/output interfaces. It reads inputs, runs stored instructions and drives outputs.",
+          "Advantages of a **PIC**: one chip handles several inputs and outputs, and reprogramming changes behaviour without rewiring.",
+          "Uses: washing machines, microwave ovens, air fryers, interactive toys, alarms, gates.",
+          "Common programming mistakes: wrong chip model selected or a switch assigned to the wrong input pin.",
+          "On a dual-in-line chip, pin 1 is next to the notch or dot, top left when viewed from above."
+        ]
+      },
+      {
+        "heading": "Flowcharts and sequences",
+        "points": [
+          "Use standard symbols: start/stop, process, decision (yes/no), input/output. Each decision loops back to itself on No while waiting.",
+          "Typical sequence: wait for button → output on → wait (timed) → motor on → wait → everything off → return to the test.",
+          "To repeat a cycle, send the end of the chart back to the start of the loop, not to Stop.",
+          "For safety, check conditions continuously: for a gate, add a clear-path test during closing. A guard-closed lathe also needs a start command.",
+          "Limit switches detect end positions (fully open or closed), so two are needed for two directions."
+        ]
+      },
+      {
+        "heading": "Sensors and outputs",
+        "points": [
+          "**LDR**: light-dependent resistor, whose resistance falls as light rises. A broken light beam signals a vehicle or obstruction.",
+          "Other sensors: PIR motion, infrared beam, ultrasonic distance, temperature, float switch, **RFID** tags read without line of sight.",
+          "Outputs: LEDs, buzzers, speakers, motors, relays. A geared DC motor gives slow rotation with torque.",
+          "Feedback: a limit switch or sensor reports the real position so the system can stop accurately."
+        ]
+      },
+      {
+        "heading": "Robotics",
+        "points": [
+          "**Robotics**: the design, programming and use of robots to do tasks.",
+          "**End effector**: the tool at the arm tip, such as a gripper. **Work envelope**: the volume the end effector can reach.",
+          "**Degrees of freedom**: independent movements. Six means X, Y, Z translation plus roll, pitch and yaw.",
+          "**Cartesian robot**: moves along perpendicular X, Y and Z linear axes. **Humanoid**: resembles the human body.",
+          "Advantages: repeatable accuracy, hazardous or repetitive work. Disadvantages: high installation and servicing cost.",
+          "Moment = force × perpendicular distance, for example 30 × 0.3 = 9 N·m."
+        ]
+      },
+      {
+        "heading": "Pneumatics",
+        "points": [
+          "**Pneumatics**: power transmitted by compressed air to an actuator, as in bus doors, nailers and packaging clamps.",
+          "Advantages: fast movement, widely available air and no oil spill. Disadvantage: compressing air uses energy.",
+          "A **single-acting cylinder**: air extends the rod and a spring returns it. A 3/2 valve has an exhaust port and a return spring.",
+          "A **shuttle valve** gives OR logic: air at either inlet reaches the outlet while the ball seals the other inlet."
+        ]
+      },
+      {
+        "heading": "Automation and drones",
+        "points": [
+          "Home automation: timed heating and motion-controlled lights save energy and effort, but installation may be costly.",
+          "Agricultural automation: automated milking cuts manual labour and monitors yield per cow.",
+          "Drones: civilian uses include searching for missing walkers and crop photography. Remote operation avoids hazards but cameras raise privacy concerns."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For flowcharts, follow the specification's timings and outputs exactly, including turning outputs off at the end.",
+          "Give two distinct advantages when asked, and tie each to the example.",
+          "Define terms in one clear sentence and add a short example."
+        ]
+      }
+    ],
+    "Option 2 - Electronics & Control": [
+      {
+        "heading": "Components and symbols",
+        "points": [
+          "**Resistor** colour code: first two bands are digits, third is the multiplier, gold = ±5%. Brown-black-red-gold = 1000 Ω, range 950–1050 Ω.",
+          "**LED**: polarised, with anode (longer lead) and cathode (flat side). It needs a series resistor: R = (supply − LED voltage) ÷ current, for example (3 − 2) ÷ 0.01 = 100 Ω.",
+          "**Diode**: conducts one way only; it protects against reversed polarity. The cathode is at the band.",
+          "**Capacitor** stores charge, measured in farads. Electrolytic types are polarised; non-polarised ones work either way round.",
+          "**Transistor**: amplifies current or switches a load. On the NPN symbol the emitter carries the arrow. A Darlington pair lets a tiny current drive a larger one.",
+          "**LDR**: resistance falls as light rises. **Thermistor** senses temperature; **phototransistor** detects light, such as a broken beam. Variable resistors set the switching point."
+        ]
+      },
+      {
+        "heading": "Circuit calculations",
+        "points": [
+          "Power P = V × I: for 12 V at 0.25 A, P = 3 W. Current I = P ÷ V: 3 W at 9 V gives 0.333 A.",
+          "Series resistances add. Two equal parallel resistors give half: two 10 Ω in parallel is 5 Ω, plus 8 Ω in series gives 13 Ω.",
+          "**Semiconductor**: such as silicon, with controllable conductivity between a conductor and an insulator.",
+          "**AC** reverses direction periodically; **DC** flows one way. A **binary** signal has two states; an **analogue** signal varies continuously."
+        ]
+      },
+      {
+        "heading": "Logic and 555 timer",
+        "points": [
+          "Build truth tables row by row: an AND gate is high only when both inputs are high; OR when either is high; NOT inverts. OR then NOT gives NOR.",
+          "**555 monostable**: one timed pulse per trigger; length is about 1.1 × R × C, so a larger R or C lengthens it. Use: stair light, egg timer.",
+          "**555 astable**: output switches high and low repeatedly. Use: flashing indicator.",
+          "To show the output, wire pin 3 through a limiting resistor to an LED, cathode to 0 V.",
+          "Fit an **IC socket** so the chip avoids soldering heat and can be replaced."
+        ]
+      },
+      {
+        "heading": "Motors, switches and relays",
+        "points": [
+          "A **DPDT** switch with the motor on the common terminals and crossed supply links reverses the voltage and so the rotation.",
+          "A **relay** lets a small transistor-switched current operate a separate motor circuit through contacts.",
+          "Switch terminals: **COM** common, **NO** normally open, **NC** normally closed. A reed switch is closed by a nearby magnet.",
+          "An **electromagnet**: current in a coil magnetises an iron core, used in scrap cranes.",
+          "Live is brown and neutral is blue."
+        ]
+      },
+      {
+        "heading": "Measuring, making and energy",
+        "points": [
+          "A multimeter measures voltage (in parallel), resistance (component disconnected) and continuity.",
+          "**PCB**: printed circuit board with copper tracks on an insulating base. Classroom kits save design time and supply matched parts. Breadboards allow quick changes.",
+          "Simulating before building checks operation and component values without damage.",
+          "Solar PV converts light to electricity, cutting bills and fossil use. Batteries store it for evenings or outages. Pressing a trigger on a finished kit should start the motor and stop it after the delay."
+        ]
+      },
+      {
+        "heading": "Safety and exam tips",
+        "points": [
+          "Soldering: use fume extraction and an iron stand. Drilling or routing a board: clamp it, wear eye protection and use guards and dust extraction.",
+          "Show working for formulae and state units.",
+          "State each component's job in the circuit, such as variable resistor sets the switching point.",
+          "Draw correct symbols and polarity, and place meters in parallel for voltage."
+        ]
+      }
+    ],
+    "Option 3 - Information & Communications Technology": [
+      {
+        "heading": "Hardware and storage",
+        "points": [
+          "**Hardware** is physical equipment (keyboard, printer); **software** is the instructions it runs. Peripherals supply input or output.",
+          "**RAM**: temporary working memory for running programs. **ROM**: retains fixed instructions. The **GPU** renders graphics and drives the display; its fan removes heat.",
+          "A **desktop** gives strong performance for the price and upgradeable parts; a **laptop** or tablet is portable.",
+          "An external **SSD** beats a hard disk for shock resistance and lower power, since it has no moving parts.",
+          "Connectors: **USB** (Universal Serial Bus) for peripherals; **USB-C** is reversible and can carry data, video and power; stereo jack for analogue sound; **HDMI** for digital audio and video."
+        ]
+      },
+      {
+        "heading": "Software and licensing",
+        "points": [
+          "The **operating system** (such as Windows) manages hardware, files and running applications. Keep it updated and keep storage free.",
+          "A **licence** gives legal permission to use proprietary software. Scopes: individual, multi-user and site.",
+          "**Open source**: the source code can be inspected, modified and redistributed under its licence. It may be free but lack guaranteed support.",
+          "Digital imaging: **bitmaps** store a pixel grid and show pixels when enlarged; **vectors** use mathematical curves and scale smoothly. JPG records a photo; DXF exchanges CAD outlines. **Export** saves a copy in another format."
+        ]
+      },
+      {
+        "heading": "Networks and cloud",
+        "points": [
+          "A **network**: linked devices that exchange data and share files, printers and services. In a **star** layout devices connect to a central switch; in a **ring** they form a loop.",
+          "A small **LAN**: PCs and a file server connect to a switch linked to a router. Shared folders keep one version; read-only access prevents edits.",
+          "A **Wi-Fi hotspot** gives wireless internet through an access point. Place access points centrally and add more in weak areas.",
+          "**Cloud computing**: remote storage and hosted applications give access from any device and easier sharing. It is unsuitable where connectivity is unreliable.",
+          "**Data centres** use much electricity because servers run continuously and cooling is needed. Hot-aisle layouts stop exhaust air recirculating.",
+          "**Streaming** buffers content in advance. Wired Ethernet and enough bandwidth improve it."
+        ]
+      },
+      {
+        "heading": "Security and safety",
+        "points": [
+          "**Authentication** checks identity. **Biometrics** use traits such as fingerprints, face or iris, giving quick sign-in without remembered passwords.",
+          "**Encryption** turns data into ciphertext that only authorised holders of a key can read.",
+          "Threats: **phishing** (deceptive messages posing as trusted sources), baiting, hacking (unauthorised entry), identity theft and fraud.",
+          "Safeguards: unique passwords, multifactor authentication, prompt updates, anti-malware, and checking unexpected requests independently.",
+          "Ergonomics: prolonged use causes eye strain and back pain, so take breaks and adjust chair and desk. Late gaming disrupts sleep."
+        ]
+      },
+      {
+        "heading": "Digital communication and simulation",
+        "points": [
+          "**Email** is rapid and cheap; the domain follows the @ sign. Video conferencing cuts travel but a poor connection interrupts it.",
+          "**VR** replaces the view with a simulated environment; **AR** overlays information on the real surroundings.",
+          "**Simulation**: software models a system and predicts behaviour from chosen inputs, for example crash tests or production scheduling, before costly real trials.",
+          "**Analogue** values vary continuously; **digital** uses discrete codes. Upload sends a file to a remote service; download brings it to you."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give two separate, specific points when the question asks for two, with a short reason for each.",
+          "Define terms precisely, then add an example: for instance, biometrics such as fingerprints.",
+          "Give a benefit and a drawback when asked to compare, such as free open source but limited support.",
+          "Link answers to the scenario: school, home or workplace."
+        ]
+      }
+    ],
+    "Option 4 - Manufacturing Systems": [
+      {
+        "heading": "Production and CAM",
+        "points": [
+          "**CAM**: software converts design data into instructions for machines. Advantages: faster repeat production and consistent dimensions.",
+          "Match method to product: one-off (original painting), batch (club hats), mass (identical bottles). High volume spreads fixed set-up cost. Made to order, such as a wedding cake, follows a specific brief.",
+          "**Assembly to order**: hold standard parts and assemble after the specification arrives, so fewer finished goods are stocked (bikes, PCs).",
+          "**Production line**: specialised stations cut cycle time and unit cost; suits cars and computers.",
+          "**Capacity planning**: match output to demand. Add a shift or subcontract overflow; **lead capacity** adds capacity before forecast demand."
+        ]
+      },
+      {
+        "heading": "Lean and quality",
+        "points": [
+          "**Just in time**: inputs and goods arrive as needed, cutting storage cost but leaving little reserve; a late delivery can stop the line.",
+          "**Kanban**: consumption signals trigger replenishment, giving lower stock and fewer ordering errors.",
+          "**Deming cycle**: Plan (find the problem, set a target), Do (pilot), Study (compare with target), Act (adopt or revise).",
+          "**Control chart**: UCL and LCL bound normal variation. Points outside them mean the process is out of control. **Cp** above 1 means tolerance exceeds six standard deviations, but does not prove centring.",
+          "**Pareto analysis**: focus on the few dominant causes. Cause-and-effect diagrams organise possible causes.",
+          "**CE marking**: the maker declares conformity with applicable EU requirements. It supports market access."
+        ]
+      },
+      {
+        "heading": "Product development",
+        "points": [
+          "**Market research**: gathering and analysing information on customers, competitors and demand. Pre-orders are stronger evidence than general interest.",
+          "**Perceptual map**: plots rival products on axes such as price and quality; empty regions suggest a gap.",
+          "**Prototype**: a trial version to check comfort, function and assembly before tooling, avoiding repeated defects.",
+          "**Concurrent engineering**: tasks run in parallel with early manufacturing input, shortening development and cutting redesign.",
+          "**Reverse engineering**: studying a finished product to see how it works. **Benchmarking**: comparing measured performance with a leader to set targets.",
+          "Copying a patented mechanism found by reverse engineering could infringe rights."
+        ]
+      },
+      {
+        "heading": "Life cycle and sustainability",
+        "points": [
+          "Sales curve stages: introduction, growth, maturity, decline. Tracking it helps expand output in growth and time a replacement.",
+          "**Planned obsolescence**: consumers pay for early replacement and more waste; makers gain repeat sales.",
+          "**Design for recycling**: removable screws not glue, marked polymer types, recyclable frame metal, and replaceable batteries with take-back schemes.",
+          "Greener packaging: recycled card and boxes sized to fit the product."
+        ]
+      },
+      {
+        "heading": "People and organisation",
+        "points": [
+          "A **managing director** sets direction, allocates resources and coordinates department heads; at start-up they recruit staff and negotiate suppliers.",
+          "Good leaders communicate targets clearly, listen and delegate by skill.",
+          "Training and careful recruitment improve output and cut errors; good teams pool experience.",
+          "Departments: production makes the goods; finance budgets and monitors costs. Defective products bring recall and compensation costs."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Explain a term in one sentence and add a concrete example such as a bicycle, phone or marmalade.",
+          "Give a benefit and a drawback for JIT or planned obsolescence when asked to evaluate.",
+          "When asked for two points, give two clearly different ones with reasons.",
+          "Read control-chart questions for points outside the limits before concluding."
+        ]
+      }
+    ],
+    "Option 5 - Materials Technology": [
+      {
+        "heading": "Materials and classification",
+        "points": [
+          "**Hardwood** (oak) comes from flowering broadleaf trees; **softwood** (pine) from conifers, usually faster growing. The terms describe botany, not guaranteed hardness.",
+          "**Alloy**: a metal combined with other elements to change its properties, for example steel (iron and carbon), bronze (copper and tin), traditional soft solder (tin and lead).",
+          "**Ferrous** metals are iron-based; **non-ferrous** have another principal element (aluminium, copper, gold).",
+          "**Composite**: materials combined, such as glass-fibre reinforced plastic where fibres carry tension and resin holds them in place. Engineered bamboo is light and tough.",
+          "**Smart material**: its property changes predictably in response to a stimulus, such as shape-memory spectacle frames that recover after bending.",
+          "Examples: nylon for fabric and bristles, polyurethane for resilient grips, ABS for injection-moulded parts, polyethylene for squeezable bottles."
+        ]
+      },
+      {
+        "heading": "Timber and boards",
+        "points": [
+          "**Plywood**: an odd number of thin veneers with grain alternating at 90°, glued under pressure. This limits movement and gives strength in both directions.",
+          "**Laminated timber (CLT)**: glued layers with crossed grain make large stable panels that can be prefabricated, but adhesive makes reuse harder.",
+          "**Manufactured boards** are cheaper and more dimensionally stable than solid timber and come in large panels. A **veneer** is a thin decorative facing bonded to the board.",
+          "Responsible forestry gives sustained timber supply, jobs and habitats."
+        ]
+      },
+      {
+        "heading": "Joining and finishing",
+        "points": [
+          "**Permanent** joints (welding, riveting) cannot be undone without damage. **Semi-permanent** joints (bolts, screws) can be dismantled.",
+          "In sketches, use washers and locking nuts with bolts, and screws that stop short of the visible face. Brackets spread load between materials.",
+          "**Galvanising**: a zinc coating on steel that forms a barrier and corrodes in preference to the steel. **Anodising**: thickens aluminium's oxide layer and allows colour. Paint or powder coat protects steel; varnish protects timber.",
+          "M4 means an ISO metric thread of 4 mm nominal diameter.",
+          "A chamfer is a sloping cut on an edge, making it safer and more comfortable."
+        ]
+      },
+      {
+        "heading": "Manufacturing and CNC",
+        "points": [
+          "**CNC**: computer numerical control gives repeatable dimensions and rapid repeat production. **CAD/CAM**: design the part, generate toolpaths, then the CNC machine cuts it.",
+          "**FDM printing**: filament from a spool is fed by an extruder into a heated nozzle, which deposits layers on a bed to build the part.",
+          "Printing benefits: custom shapes and internal structure, no mould, less waste and made-on-demand production.",
+          "**Blow moulding**: a hot tube in a split mould is inflated, cooled and released. **Injection moulding**: polymer is injected into a cavity, cooled and ejected."
+        ]
+      },
+      {
+        "heading": "Safety and sustainability",
+        "points": [
+          "Painting: local extraction, respiratory protection and gloves. 3D printers: interlocked enclosure and filtered extraction. Router: isolate power before changing the cutter and keep the cable clear.",
+          "Site hazards include falls and suspended loads; use edge protection and exclusion zones.",
+          "**Carbon footprint**: total greenhouse gas emissions of a product or activity, in carbon dioxide equivalent.",
+          "Plastics are made from fossil fuels and persist as waste. Plan end-of-life: reuse parts, recycle separated metal, and nest parts to cut scrap.",
+          "**Critical materials** such as lithium and cobalt face supply pressure because demand grows and accessible supplies are limited."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a material, a property and a reason linked to the product.",
+          "Define terms briefly with an example: alloy, composite, smart material.",
+          "Sketch joints and processes with every part labelled in order.",
+          "Name protections that match the hazard, such as extraction and respirator for paint."
+        ]
+      }
+    ],
+    "Materials - Smart": [
+      {
+        "heading": "What they are",
+        "points": [
+          "A **smart material** changes a property predictably in response to an external stimulus, often reversibly.",
+          "The response is inherent in the material, not commanded by a separate mechanism.",
+          "Name the stimulus (heat, light, pressure) and the response (colour, shape, charge)."
+        ]
+      },
+      {
+        "heading": "Examples",
+        "points": [
+          "**Shape memory alloy** (nickel–titanium, Nitinol): a trained element regains its original form when warmed, as in flexible spectacle frames.",
+          "**Thermochromic** materials change colour with temperature: mug indicators and temperature strips show heat without a moving pointer.",
+          "**Photochromic** materials darken with UV light, as in spectacle lenses; they change how much light passes through.",
+          "**Piezoelectric** materials develop an electrical charge when stressed, for example a pressure sensor."
+        ]
+      },
+      {
+        "heading": "Smart textiles",
+        "points": [
+          "A fabric is smart if it responds to its environment, for example changing permeability with moisture.",
+          "The useful property adapts to conditions, as in some sports clothing."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define the term, then give an example with its stimulus, response and use.",
+          "Compare types by what the response is: shape change or an electrical signal.",
+          "Say what the change achieves, such as a visible warning or a changed light transmission."
+        ]
+      }
+    ],
+    "Materials - Wood": [
+      {
+        "heading": "Types",
+        "points": [
+          "**Hardwood** comes from broadleaf trees (oak, beech); **softwood** from conifers (pine, spruce). Tropical hardwoods are slow to replace.",
+          "**Manufactured boards** (plywood, MDF, chipboard) are made from bonded veneers, fibres or chips."
+        ]
+      },
+      {
+        "heading": "Lamination",
+        "points": [
+          "**Lamination**: bond thin wood layers together over a shaped former.",
+          "Each thin strip bends easily, and the combined layers keep the curved profile once the glue sets.",
+          "Used for curved table parts and chair frames."
+        ]
+      },
+      {
+        "heading": "Sustainability",
+        "points": [
+          "Reducing demand for tropical hardwood limits depletion of slow-replacing trees.",
+          "It also preserves forest wildlife habitats, since harvesting can exceed regrowth and fragment ecosystems.",
+          "Fast-growing softwoods and certified, managed timber are alternatives."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Explain lamination in steps and say why it works: thin layers bend, glue holds the shape.",
+          "Give two distinct environmental reasons when asked.",
+          "Match the timber to the use."
+        ]
+      }
+    ]
+  }
+}

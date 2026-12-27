@@ -1,0 +1,1125 @@
+{
+  "subject": "Design & Communication Graphics",
+  "sections": {
+    "Intersecting Planes & Laminar Planes": [
+      {
+        "heading": "Plotting from coordinates",
+        "points": [
+          "Each point is given as three numbers: the first is the shared horizontal position (station) for both views, the second is height in elevation, the third is depth in plan.",
+          "Plot each point on one projector, then join the triangles in both views. Planes that share an edge must share that edge in both views.",
+          "Hidden edges are dashed. Label every point in both views."
+        ]
+      },
+      {
+        "heading": "True length and true shape",
+        "points": [
+          "**True length**: a line parallel to the reference line in one view shows true length in the other. Otherwise project a new view with the reference line parallel to it.",
+          "**Edge view** of a plane: look along a horizontal (level) line in the plane. Draw a horizontal in elevation, project it to plan, then put the new reference line perpendicular to it.",
+          "**True shape**: from the edge view, take a second reference line parallel to the edge view and transfer offsets from the earlier view.",
+          "Distance between points: combine the plan length and the height difference as two legs of a right triangle."
+        ]
+      },
+      {
+        "heading": "Inclination and traces",
+        "points": [
+          "**Slope of a plane** is the angle between its edge view and the horizontal; **inclination of a line to the vertical plane** is its plan angle to XY when it is horizontal.",
+          "**Horizontal trace** (H): where the plane meets the ground, at zero height. **Vertical trace** (V): where it meets the vertical plane, at zero depth.",
+          "Find traces by extending two edges until they reach zero height (or zero depth), then joining the points."
+        ]
+      },
+      {
+        "heading": "Dihedral angle",
+        "points": [
+          "**Dihedral angle**: true angle between two planes that share an edge.",
+          "Method: first reference line parallel to the plan of the common edge to get its true length; second reference line perpendicular to that true length. The edge appears as one point.",
+          "Join that point to the other corners of each plane and measure the angle between the two rays.",
+          "Looking along the common edge shows both planes edge-on, so there is no foreshortening."
+        ]
+      },
+      {
+        "heading": "Line of intersection",
+        "points": [
+          "Cut both planes with a horizontal cutting plane at a chosen height in elevation, project the section lines to plan, and mark where they cross.",
+          "Repeat at a second height. Two common points fix the line of intersection; project back to elevation.",
+          "Limit the line to the area where the two triangles overlap."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for accurate plotting, correct projectors, all construction lines kept, and the final measured angle or length.",
+          "Label the reference lines X₁Y₁ and X₂Y₂ and keep all construction lines visible.",
+          "Coordinates are given in a table; check each value before plotting, as one error spoils later steps.",
+          "Many questions repeat the pattern: plot, true length, dihedral angle or slope. Practise the standard sequence until it is automatic."
+        ]
+      }
+    ],
+    "Conic Sections": [
+      {
+        "heading": "Focus–directrix definition",
+        "points": [
+          "A conic is the set of points where distance to the **focus** ÷ distance to the **directrix** = **eccentricity** e.",
+          "**Parabola** e = 1; **ellipse** e < 1; **hyperbola** e > 1.",
+          "To plot: draw parallels to the directrix at distances d, and cut each with an arc centred on F (radius d for a parabola, radius e × d otherwise)."
+        ]
+      },
+      {
+        "heading": "Parabola",
+        "points": [
+          "The **vertex** is midway between the focus and the directrix on the axis.",
+          "Rectangle method: divide the side and half-width into matching equal parts, join V to the side divisions and draw axis-parallels through the others. Intersections give points because the drop varies with the square of the offset.",
+          "The curve is symmetrical: reflect points across the axis and fair a smooth curve with the tangent at V perpendicular to the axis.",
+          "Bridge arches use y = rise × [1 − (x/half-span)²]: at ½ of the half-span the drop is ¼ of the rise."
+        ]
+      },
+      {
+        "heading": "Ellipse",
+        "points": [
+          "**Foci**: with a minor-axis endpoint as centre and the semi-major axis as radius, cut the major axis twice. The sum of focal distances equals the major axis.",
+          "**Concentric circles method**: draw circles on the major and minor axes, divide with common rays, then take a vertical from the outer circle and a horizontal from the inner circle.",
+          "**String method**: pick a point T on the major axis and strike arcs AT and TB from the foci.",
+          "**Tangent** to an ellipse: join the point to both foci and bisect the angle; the tangent is perpendicular to the bisector."
+        ]
+      },
+      {
+        "heading": "Hyperbola",
+        "points": [
+          "Use an **eccentricity line**: for e = 3:2 place V so VF/VD = 3/2 by dividing DF into five parts with V two from D.",
+          "At a distance x from the directrix, the focal radius is e × x. Plot points on each side of the axis and fair the curve.",
+          "The curve opens away from the directrix; plot at least three points above the axis and the mirror points below."
+        ]
+      },
+      {
+        "heading": "Tangents and normals",
+        "points": [
+          "**Parabola tangent** at P: join P to the focus, drop a perpendicular PN to the directrix, and bisect angle FPN; the tangent bisects the angle between the focal ray and the line parallel to the axis.",
+          "**Normal** is perpendicular to the tangent at the contact point.",
+          "A circle touching a curve at P has its centre on the normal at P; use angle bisectors for circles touching two tangents."
+        ]
+      },
+      {
+        "heading": "Cylinder sections",
+        "points": [
+          "A plane cutting a right cylinder obliquely gives an ellipse. Generators (lines on the cylinder) are parallel to the axis.",
+          "Divide the circular end view into equal parts, project generators to the cut and combine the heights with plan depths.",
+          "True shape: take a view with a reference line parallel to the cut face seen edge-on.",
+          "**Dandelin sphere**: touches both the cutting plane and the cylinder wall; the contact point on the plane is the focus."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct vertex, axis and focus location, enough accurately plotted points (usually five or more), and a smooth fair curve.",
+          "Show all construction lines and arcs; do not rub them out.",
+          "Tangents must be shown with the bisector or perpendicular construction, not by eye.",
+          "A smooth curve through the vertex with the correct tangent direction earns the final mark; avoid a corner at V."
+        ]
+      }
+    ],
+    "The Oblique Plane": [
+      {
+        "heading": "Key terms",
+        "points": [
+          "**Oblique plane**: a plane inclined to both the horizontal and vertical planes. It is defined by two traces that meet at a point on XY.",
+          "**Horizontal trace (HT)**: where the plane cuts the horizontal plane (zero height). **Vertical trace (VT)**: where it cuts the vertical plane (zero depth).",
+          "A line in the plane parallel to HT is a horizontal at constant height."
+        ]
+      },
+      {
+        "heading": "Finding the traces",
+        "points": [
+          "Extend two edges of the plane until they reach zero height; join those points for HT.",
+          "Extend the same edges to zero depth; join those points for VT.",
+          "Both traces meet at the same point on XY. An edge lying on the ground is already part of HT.",
+          "For an upright face, the vertical trace is a vertical line through the XY intercept."
+        ]
+      },
+      {
+        "heading": "Using the traces",
+        "points": [
+          "**Elevation from plan**: through a plan point draw a line parallel to HT to meet VT in plan, project to VT in elevation, then carry that height back to the point's projector.",
+          "**Inclination to the horizontal**: set the reference line perpendicular to HT and project an auxiliary elevation; the angle between the edge view and the reference line is the slope.",
+          "Only the dimension perpendicular to HT shortens, by cos of the slope (90 cos 40° ≈ 68.9)."
+        ]
+      },
+      {
+        "heading": "True angles and shapes",
+        "points": [
+          "**True angle between traces**: pick A on HT and B on VT, find the true length AB, then build a triangle with sides TA, TB and AB and measure the angle at T.",
+          "**True shape of a cut**: take a second reference line parallel to the edge view of the cut, project normally and transfer offsets from plan.",
+          "Rotating the plane about one trace until it lies flat also gives true angles."
+        ]
+      },
+      {
+        "heading": "Prisms and curves",
+        "points": [
+          "A cutting plane VTH on a prism: view from the edge view, mark where the cutting plane crosses each edge, and project the points back to plan and elevation.",
+          "Join intersections on each face with straight lines; dash hidden edges.",
+          "For curved edges plot at least five points, including turning points, and fair a smooth curve."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct traces, accurate projectors, correct auxiliary reference line positions and visible construction lines.",
+          "Keep scales in mind: lengths scale, angles do not (1:10 divides lengths by ten but keeps angles).",
+          "State the angle with a tolerance in mind (e.g. about 44° with a few degrees allowed); measure carefully.",
+          "Dash hidden edges and label HT, VT and T."
+        ]
+      }
+    ],
+    "Developments & Envelopments": [
+      {
+        "heading": "Development basics",
+        "points": [
+          "**Development**: the flat net of a surface. Distances along each face and around a cylinder are preserved when unrolled.",
+          "Draw the base or end shape first, then attach faces along fold lines. Fold edges must have the same length in each adjoining face.",
+          "Show folds differently from free edges and leave space beyond every side for flaps."
+        ]
+      },
+      {
+        "heading": "Cylinders and curves",
+        "points": [
+          "Divide the end circle into equal generators (30° or 15° steps) and number them. Space the generators across the flat blank by arc length, not chord width.",
+          "Transfer axial lengths from elevation to each generator, then fair a smooth curve through the cut edge.",
+          "To transfer a point P, use its position around the rim from a seam and its axial distance from the end."
+        ]
+      },
+      {
+        "heading": "Envelopment (wrapping)",
+        "points": [
+          "**Envelopment**: wrapping a flat label or pattern around a solid. Distance along the strip equals distance around the perimeter, and heights stay the same.",
+          "For a cylinder: divide the plan circle and label into equal parts and project label edge heights to each projector.",
+          "For prisms and hexagonal jars: step each face width along the flat label, project fold positions up and carry heights across."
+        ]
+      },
+      {
+        "heading": "Boxes and folded forms",
+        "points": [
+          "Rotate walls through 90° about base edges to find three-view projections of a folded box.",
+          "A curve such as an elliptical window changes slope at each crease; transfer points using distances along and perpendicular to each fold.",
+          "To develop two adjoining faces together, build the true outline of one and attach the other along the shared edge."
+        ]
+      },
+      {
+        "heading": "Shortest paths",
+        "points": [
+          "Within a plane the shortest route from a point to a boundary line is the perpendicular.",
+          "Unfold faces into one true-shape strip, drop perpendiculars across each fold, then project each segment back to plan and elevation."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct true lengths, stretch-out accuracy, folds clearly shown and construction lines kept.",
+          "Check that points on the development match the original views by consistent numbering.",
+          "For an ellipse window, minor axis b = OR × HP/HQ: use similar triangles and concentric circles.",
+          "Dash concealed edges and distinguish fold lines from outlines."
+        ]
+      }
+    ],
+    "Skew Lines": [
+      {
+        "heading": "Definitions",
+        "points": [
+          "**Skew lines**: lines that do not meet and are not parallel. Check: the apparent crossings in plan and elevation do not lie on the same projector.",
+          "**Shortest connector** between skew lines is the common perpendicular. The question often asks for the shortest **horizontal** connector, with both ends at equal height.",
+          "**True length**: obtained from a right triangle on the plan length and height difference."
+        ]
+      },
+      {
+        "heading": "Plotting and true length",
+        "points": [
+          "Given coordinates (x, y, z): x sets the projector, y gives plan depth below XY, z gives elevation height above XY (in the given order).",
+          "True length of AC: base = plan length AC, height = difference in elevation; the hypotenuse is the true distance.",
+          "Or rotate plan AC until it is parallel to XY and project the new elevation."
+        ]
+      },
+      {
+        "heading": "Shortest horizontal connector",
+        "points": [
+          "Step 1: through A draw a line parallel to CD in both views, forming a plane containing AB and parallel to CD.",
+          "Step 2: find a horizontal line in that plane (join equal-height points) and set X₁Y₁ perpendicular to its plan.",
+          "Step 3: project both lines; the horizontals look parallel or end-on. Take X₂Y₂ perpendicular to X₁Y₁ and project again.",
+          "Step 4: where the lines cross at equal height gives the connector; transfer its ends back to both views."
+        ]
+      },
+      {
+        "heading": "Alternative method",
+        "points": [
+          "Draw plan connectors for two pairs of equal heights, move them to a common origin, and join their tips.",
+          "Drop a perpendicular from the origin to that line. It gives the shortest connector; the fraction along the line fixes the height.",
+          "Equal-height displacement varies linearly with height, which is why this works."
+        ]
+      },
+      {
+        "heading": "Measurements",
+        "points": [
+          "A horizontal connector appears in true length in plan.",
+          "Its angle to the vertical plane is the plan angle to XY.",
+          "The shortest connector in the auxiliary view shows true length; measure it there and dimension it in mm."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for the parallel construction, correct auxiliary lines, transfer of ends back to both views and the final dimension.",
+          "Always draw the connector as a firm line and mark the endpoints on both lines.",
+          "Plot accurately: small errors in plotting change the answer.",
+          "Write the measured length on the answer sheet at the stated scale."
+        ]
+      }
+    ],
+    "Axo, Di & Trimetric Projection": [
+      {
+        "heading": "Types of axonometric",
+        "points": [
+          "**Isometric**: the three axes are 120° apart and equally foreshortened. Reference triangle is equilateral.",
+          "**Dimetric**: two axes have equal foreshortening and one differs; the reference triangle is isosceles (e.g. OY upright, OX and OZ symmetric about it).",
+          "**Trimetric**: all three scales differ; the reference triangle is scalene.",
+          "The three projected axes are the **altitudes** of the reference triangle and meet at its orthocentre."
+        ]
+      },
+      {
+        "heading": "Setting up the axes",
+        "points": [
+          "Draw the vertical Y axis, set the other axes at the given angles, and mark the given intercepts to form triangle abc.",
+          "Draw each triangle side perpendicular to its opposite axis (e.g. bc ⟂ OY). The axes then meet at the orthocentre.",
+          "For isometric: draw an equilateral triangle and its medians; the rays from the centre are the three axes at 120°."
+        ]
+      },
+      {
+        "heading": "Rotating the true views",
+        "points": [
+          "The plan and elevation are unfolded onto the triangle sides, used as hinges.",
+          "Draw a semicircle on the triangle side; the angle in a semicircle is 90°, restoring the right angle of the rotated view.",
+          "Set out the true views (plan, elevation, end view) on these rotated axes at full size, then project.",
+          "Corresponding projectors are drawn perpendicular to the respective triangle sides."
+        ]
+      },
+      {
+        "heading": "Constructing the pictorial",
+        "points": [
+          "Each spatial point is found by intersecting two projectors: one from the plan view and one from the elevation or end view.",
+          "Edges parallel in space remain parallel in the pictorial. Close the shape with lines parallel to the axes.",
+          "Curves: sample at least five points (more for ellipses), project each from both views and fair a smooth curve.",
+          "A sphere's outline is a circle of true radius, centred where the centre projectors meet."
+        ]
+      },
+      {
+        "heading": "Other tasks",
+        "points": [
+          "**Line–plane intersection**: collapse the plane to an edge in an end view, find the crossing, then project back to the pictorial.",
+          "**True length of a diagonal**: use the true length and width from the orthographic views, √(L² + W²); the pictorial diagonal is foreshortened.",
+          "**True shape or inclination**: use an auxiliary view; apparent angles in a pictorial are not true angles.",
+          "Wraparound label: carry boundaries across folds so each fold has a continuous outline."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct axes and triangle, accurate views, correct projectors, a fair curve and visible construction lines.",
+          "State which axes are equally reduced to avoid treating all scales as equal.",
+          "Use full size values given; do not scale for isometric or dimetric because projection from two views includes the reductions automatically.",
+          "Visible edges firm; hidden edges are normally omitted in pictorial views."
+        ]
+      }
+    ],
+    "Perspective": [
+      {
+        "heading": "Setting up",
+        "points": [
+          "Draw the **plan** at the stated scale first, with the **picture plane** (PP) through the corner A and the **station point** S (eye) at the given distance from A.",
+          "Draw the **horizon line** at the given height above the ground line. Scale real sizes: at 1:20, 1.8 m becomes 90 mm.",
+          "Edges lying on the picture plane keep true scale, so true heights are set at A."
+        ]
+      },
+      {
+        "heading": "Vanishing points",
+        "points": [
+          "**Vanishing point (VP)**: where parallel horizontal edges appear to meet on the horizon.",
+          "Find each VP by drawing a line through S parallel to the plan direction until it meets the picture plane, then project that point onto the horizon.",
+          "Each family of parallel horizontal edges shares one VP; vertical edges stay vertical in two-point perspective."
+        ]
+      },
+      {
+        "heading": "Constructing the view",
+        "points": [
+          "Draw sight lines from S to every plan corner and mark where they cross the picture plane; project these down as vertical lines.",
+          "Take true heights at A, run lines towards the correct VP and intersect them with the verticals to fix each corner.",
+          "Close the shape in order: base, uprights, then top and details such as windows or openings.",
+          "Features with the same height share a vanishing line towards the same VP."
+        ]
+      },
+      {
+        "heading": "Inclined edges",
+        "points": [
+          "**Auxiliary vanishing point**: a sloping edge has the same plan direction as a level one but vanishes above or below the horizon.",
+          "On the vertical through the horizontal VP, measure the true distance from S to that VP multiplied by tan of the slope angle (e.g. 15°, 20°, 25°, 30°).",
+          "All parallel sloping edges share that auxiliary VP.",
+          "For doors or roof lights swung open, rotate in a section normal to the hinge to find true positions."
+        ]
+      },
+      {
+        "heading": "Heights and angles",
+        "points": [
+          "**Recovering a true height**: carry the base and top along their common VP direction to the vertical at the picture plane, then measure the separation there.",
+          "**Sight angle** to a top: draw a right triangle with plan SC as run and height above eye level as rise.",
+          "Equal steps foreshorten with depth: divide the full rise equally on one vertical and project to the VP."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for the correct plan, positions of PP, S and horizon, accurate vanishing points, sight lines kept, and a complete, clear final form.",
+          "Check every dimension against the scale before starting, as a wrong scale spoils the whole drawing.",
+          "Keep construction lines light but visible; final outline firm.",
+          "Ordinary level questions give a partial view: continue existing edges to the VPs and project plan corners."
+        ]
+      }
+    ],
+    "Geological Geometry": [
+      {
+        "heading": "Scale and contours",
+        "points": [
+          "Maps are at 1:1000, so 1 mm on the drawing is 1 m on the ground; contours are every 5 m, which is 5 mm of height on a profile.",
+          "**Contour lines** join points of equal height. Close contours mean steep ground; wide spacing means gentle slope.",
+          "**Gradient** 1:15 means 15 m horizontal for each 1 m rise; a 5 m rise needs 75 m (75 mm) of run."
+        ]
+      },
+      {
+        "heading": "Ground profiles",
+        "points": [
+          "Draw level lines 5 mm apart for a 5 m interval. Mark every point where the section line AB crosses a contour.",
+          "Project each crossing at right angles to its own height level, and join the points in order with a smooth line.",
+          "Include repeated crossings: they show where the ground rises then falls (ridges and hollows).",
+          "A finished profile replaces the original ground by the new surface: road, level platform and cut or fill slopes."
+        ]
+      },
+      {
+        "heading": "Earthworks",
+        "points": [
+          "**Cut**: ground higher than the road, excavated. **Fill**: ground lower, built up as an embankment.",
+          "Slope 1:1 cut: 5 m rise needs 5 mm on the map. Slope 1:1.5 needs 7.5 mm; slope 1:2 needs 10 mm. Read the question for which applies to cut and fill.",
+          "Level edge: offset the edge by the spacing for each contour. Round a corner, use concentric arcs centred at that corner.",
+          "Rising or falling edge: mark the heights along it (e.g. 75 mm per 5 m for 1:15) and draw slope contours tangent to the arcs at the stations.",
+          "Join each point where a slope contour meets the ground contour of the same height; this is the **daylight line**."
+        ]
+      },
+      {
+        "heading": "Strike and dip",
+        "points": [
+          "**Strike**: a horizontal line in a bed or plane; found by joining two points of equal height (interpolate the middle height on the line from highest to lowest point).",
+          "**True dip**: the steepest slope, at right angles to strike. Put the reference line perpendicular to strike, project the plane edge-on and measure its angle to the horizontal.",
+          "The dip direction is the downhill side of the plane.",
+          "Heights can be taken from boreholes: at 1:1000, 10 mm below the collar means 10 m deep."
+        ]
+      },
+      {
+        "heading": "Boreholes, thickness and distances",
+        "points": [
+          "Three points not in a line define the ore plane. Inclined holes must be set off at true length from the surface point.",
+          "**True thickness** is measured normal to the beds, in the dip view between parallel boundaries, not vertically.",
+          "**Shortest distance** from a point to a plane is the perpendicular to it, true length in the dip view.",
+          "Intersection of a horizontal road with an inclined plane is a line parallel to strike."
+        ]
+      },
+      {
+        "heading": "Visibility and trajectories",
+        "points": [
+          "**Line of sight**: draw a line from the observer grazing the crest. Anything below the line is hidden. Minimum height at a point is where the line meets its vertical.",
+          "**Parabolic path**: drop from the vertex is proportional to the square of the horizontal distance; at half the distance, one quarter of the drop.",
+          "**Flood level**: a horizontal line at the flood height across the valley."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for the correct scale conversion, accurate offsets, tangents to the correct arcs and matching intersections at equal heights.",
+          "Read whether the slope is cut or fill; the two have different run per metre.",
+          "Label heights and show both views with projectors in strike and dip questions.",
+          "Read each drawing millimetre as one metre when giving answers; state units."
+        ]
+      }
+    ],
+    "Structural Forms": [
+      {
+        "heading": "Hyperbolic paraboloid",
+        "points": [
+          "**Hyperbolic paraboloid** (saddle, roof or hat): a warped surface made of two families of straight lines (**rulings** or generators).",
+          "Plan: set out the skew quadrilateral ABCD, divide opposite edges into the same number of equal parts, and join matching marks in both directions.",
+          "Elevation and end view: project each ruling; heights come from the corners (e.g. B and D low, A and C high), depths from plan.",
+          "Perimeter points (e.g. an ellipse or circular rim) take their heights from the ruling through them."
+        ]
+      },
+      {
+        "heading": "Sections of the saddle",
+        "points": [
+          "For a vertical cutting plane (e.g. BD) mark where BD crosses each ruling in plan.",
+          "Transfer the distances along BD and the heights of those rulings to an auxiliary or end view; join smoothly through the points.",
+          "A circular opening: project the plan circle's crossings with each generator, including turning points, and fair the curve in elevation."
+        ]
+      },
+      {
+        "heading": "Hyperboloid of revolution",
+        "points": [
+          "**Hyperboloid**: surface formed by rotating a skew straight line about an axis. Every horizontal section is a circle; the outline is a hyperbola.",
+          "Plan: draw the base, top and **throat** (waist) circles. Straight generators are tangent to the throat circle; divide it every 30° for 12 elements.",
+          "Elevation: project the tangent's ends to the top and bottom circles and join; the silhouette is the smooth envelope touching successive generators.",
+          "Radius at any level = distance from the axis to the generator at that level."
+        ]
+      },
+      {
+        "heading": "Hyperbola geometry",
+        "points": [
+          "**Hyperbola**: x²/a² − y²/b² = 1, where a is the throat radius. Asymptotes pass through the centre with slopes ±b/a.",
+          "c² = a² + b² gives the focus distance; eccentricity e = c/a.",
+          "The **directrix** lies a²/c from the centre, on the same side as the focus (found by similar triangles).",
+          "To find b from a profile point (x, y): b = a|y| ÷ √(x² − a²)."
+        ]
+      },
+      {
+        "heading": "Parabolic forms and translation",
+        "points": [
+          "**Generating parabola**: drop from the vertex is proportional to the square of the offset, e.g. at ¼, ½, ¾ of the half-span the drops are 1/16, 4/16, 9/16 of the rise.",
+          "**Translation surface**: one parabola (the generator) is moved along another (the guide) with its vertex on the guide. The shape of each section stays the same; its height changes.",
+          "Combine ordinates: height = guide ordinate + generator rise at each station. Read half-widths at each level to give the plan outline.",
+          "Extending a parabola: keep the quadratic coefficient, so new rise = h × (new span ÷ original half-span)²."
+        ]
+      },
+      {
+        "heading": "Other constructions",
+        "points": [
+          "**Ellipse** (e.g. cushion profile): concentric circles on the two axes, taking the major coordinate from the outer circle and the minor from the inner.",
+          "**Smooth corners**: an arc joins a straight edge only where its radius is normal to the edge; locate arc centres and mark contacts.",
+          "**Shortest distance** between skew lines: view AB in true length, then end-on; drop a perpendicular to the other line.",
+          "**True shape of a plane**: fold it about its trace into a principal plane, keeping distances to the hinge."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct plan, matched divisions, accurate rulings, projected points and a smooth fair outline.",
+          "Silhouettes are envelopes tangent to the straight elements, not zigzags joining crossings.",
+          "Dash hidden edges and show the plane of any section clearly.",
+          "Check the scale at the start (1:2, 1:5, 1:10, 1:100, 1:200) and convert all dimensions."
+        ]
+      }
+    ],
+    "Surface Geometry": [
+      {
+        "heading": "Cone development",
+        "points": [
+          "**Radial development**: extend the outlines to the apex. Draw a sector with radius L (the true slant length) and an arc equal to the base circumference; sector angle = 360° × (base radius ÷ L).",
+          "Divide the base circle into twelve equal parts and number the generators; project each to the apex in the views.",
+          "A cut cone: rotate each cut point across to an outline generator to read its true distance from the apex, then set that off on the matching ray and fair a curve.",
+          "The development of a cut that runs the shortest seam starts and ends on the shortest generator."
+        ]
+      },
+      {
+        "heading": "Cylinders and pyramids",
+        "points": [
+          "**Parallel development** of a cylinder: a rectangle of length πD and the cylinder height. Divide into the same number of equal parts as the plan.",
+          "Transfer opening limits and heights to the matching vertical lines; arc distance around the cylinder, not chord.",
+          "**Pyramid**: find the true length of a sloping edge by rotating it parallel to XY. Swing that radius from the apex and step the true base edge for each face.",
+          "A truncated pyramid: transfer the truncation distance along each true edge."
+        ]
+      },
+      {
+        "heading": "True lengths and true shape",
+        "points": [
+          "**True length of a sloping line**: right triangle with plan length and height difference as the two legs; the hypotenuse is the true length.",
+          "**True shape of a triangle**: build it from three true sides by intersecting arcs; for a quadrilateral use a diagonal as well.",
+          "For a flat face: take an edge view looking along a horizontal in the face, then a second reference parallel to the edge view.",
+          "Developments of faces of a solid join along shared fold edges, which must have the same true length."
+        ]
+      },
+      {
+        "heading": "Dihedral angles and pitch",
+        "points": [
+          "**Dihedral angle** between two faces: first reference parallel to the plan of the common edge, second perpendicular to its true length. The edge becomes a point.",
+          "**Pitch of a roof face**: draw a horizontal in the face and look along it; measure the angle of the edge view to the horizontal.",
+          "Equal-pitch roofs: use equal height contours at equal setbacks, with run = rise ÷ tan (pitch). Join intersections to find hips and valleys.",
+          "Folding planes: set the given angle (e.g. 120° or 160°) at the hinge in the end view, then return points to plan and elevation."
+        ]
+      },
+      {
+        "heading": "Inclined lines and sections",
+        "points": [
+          "**Inclination of a line to the horizontal**: rotate its plan parallel to XY and project; the angle with the horizontal is its true inclination.",
+          "A line at 45° to the horizontal has plan run equal to the height change.",
+          "**Cone sections**: each cut point belongs to one generator in both views; return each point to its matching radius in plan.",
+          "**Focal sphere**: its centre lies on the cone axis, equally distant from the cutting plane and the outlines."
+        ]
+      },
+      {
+        "heading": "Projection tasks",
+        "points": [
+          "Corresponding corners share projectors: plan and elevation share x, elevation and end view share height, plan and end view share depth.",
+          "Scales: lengths scale, angles do not (1:6, 1:10, 4:1 and 10:1 occur).",
+          "Draw regular polygons by dividing the circumcircle (octagon, pentagon 72°, hexagon 60°).",
+          "A tilted cube seen along a body diagonal gives a regular hexagon silhouette."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct true lengths, accurate development, matching fold lengths and kept construction lines.",
+          "For shortest path across faces: unfold the faces in one net and join the points with a straight line.",
+          "Margins and offsets must be applied in the true shape view, not a foreshortened one.",
+          "Dash hidden edges and label the end of every generator."
+        ]
+      }
+    ],
+    "Dynamic Mechanisms": [
+      {
+        "heading": "Cam displacement diagrams",
+        "points": [
+          "Draw a baseline for one turn (e.g. 180 mm for 360° at 15 mm per 30°) and plot lift against angle.",
+          "**Uniform velocity**: straight sloping line. **Dwell**: horizontal line. **Uniform acceleration**: lift follows squared time; for the first half rise use fractions 1/9, 4/9, 1 of the half-lift, then mirror for retardation.",
+          "**Simple harmonic motion (SHM)**: draw a semicircle on the lift as diameter, divide into equal angles (six parts) and project levels across to equal stations.",
+          "Lift = maximum radius − minimum radius (not the full radius)."
+        ]
+      },
+      {
+        "heading": "Drawing the cam profile",
+        "points": [
+          "Draw the shaft circle and the base circle, divide into 30° sectors and number the rays.",
+          "Rotate the plotting direction **opposite** to the cam rotation (a fixed cam with a rotating follower), measured from the follower line.",
+          "Radius on each ray = base radius + lift. Include extra intermediate stations where the profile changes fast, then fair a smooth curve through the points.",
+          "**Roller follower**: the roller centre follows the pitch curve; draw the inner envelope of roller circles to get the working profile. **Knife-edge** follower: the profile is the point locus directly."
+        ]
+      },
+      {
+        "heading": "Linkage loci",
+        "points": [
+          "Divide the crank circle into at least twelve equal positions in the direction given.",
+          "At each position find the other joint by intersecting arcs of fixed link lengths, keeping the same assembly branch (don't switch to the mirror solution).",
+          "Mark the tracing point (midpoint or a fixed distance along the link) at each position and fair a smooth closed curve.",
+          "Slider mechanisms: strike the rod length from A to the guide line; a point on the rod stays at its fixed distance along it.",
+          "Dead centres: the rocker reverses when the crank and coupler are in line (distances sum or difference)."
+        ]
+      },
+      {
+        "heading": "Rolling loci",
+        "points": [
+          "**Cycloid**: path of a point on a wheel rolling along a straight line; the centre moves by an arc length (rθ) for each angle turned. One full turn advances 2πr.",
+          "**Epicycloid**: wheel rolls on the outside of a circle; the centre moves on a circle of radius R + r. **Hypotrochoid**: point inside a wheel rolling within a ring; the centre path radius is R − r.",
+          "Divide the wheel into 12 parts and the arc travelled into 12 equal arcs; rotate the radius to P by 30° at each centre. Equal arcs, not angles, are matched.",
+          "A point at the top of the wheel moves at twice the centre speed: a block on the roller moves 2d when the roller moves d."
+        ]
+      },
+      {
+        "heading": "Spirals and helices",
+        "points": [
+          "**Archimedean spiral**: the radius changes by a constant amount per equal angle: radius on ray k = start + k × (total change ÷ 12).",
+          "**Helix**: constant pitch. Divide the plan circle into 12 and the rise into 12 equal steps; project each ray to its numbered level; rear half dashed.",
+          "**Conical spiral**: radius and height both grow uniformly, so at step n use radius nR/N and height nH/N.",
+          "**Development of a helix on a cylinder**: a straight line on a rectangle of width πD; project heights back to give a curved elevation."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct displacement graph, accurate plotting at each station, a fair profile and visible construction.",
+          "Check direction of rotation for cam and crank problems; the cam plot goes the opposite way.",
+          "Take twelve positions (30°) at least and add intermediate positions where the curve changes fast.",
+          "Link lengths stay constant; use arcs, not guesses, at every position."
+        ]
+      }
+    ],
+    "Assemblies": [
+      {
+        "heading": "What is asked",
+        "points": [
+          "Draw a full-size **sectional assembly** (section A–A) from the part drawings: put the parts together in the position described (lever at 45°, handle vertical, jaw raised, lid closed).",
+          "Extra tasks: find a limit of movement (maximum angle, travel or height), dimension a distance, or draw an outside elevation."
+        ]
+      },
+      {
+        "heading": "Building the assembly",
+        "points": [
+          "Start with the main body or base and its centre lines; position mating parts on **common axes** (coaxial holes, spindles and pins).",
+          "Locate moving parts by their pivots, link lengths and guides: a pivot and fixed link lengths fix the position of a lever, jaw or handle.",
+          "Spacers, washers, bushes and springs are placed exactly as the parts list shows.",
+          "Add default fillets (e.g. R5) and chamfers (e.g. 1 × 45°) where the question states."
+        ]
+      },
+      {
+        "heading": "Section conventions",
+        "points": [
+          "Hatch cut material with thin lines at 45°. **Adjacent cut parts** use different hatch directions or spacing so they can be told apart.",
+          "Holes, cavities and empty interiors are **not** hatched.",
+          "Standard fasteners (screws, bolts, nuts, pins) cut lengthwise are **not hatched**; show threads and washers.",
+          "Include centre lines, hidden detail only where needed, and keep the section plane A–A consistent."
+        ]
+      },
+      {
+        "heading": "Fasteners",
+        "points": [
+          "M6 × 20 means a metric 6 mm thread, 20 mm long. Use the stated size for each bolt, screw or stud, and show washers beneath nuts.",
+          "Unspecified holes use the stated default size (e.g. Ø4). Screws seat in threaded holes with thread detail shown.",
+          "Pins pass through aligned holes in each part; a single pin can join parts only with coaxial holes."
+        ]
+      },
+      {
+        "heading": "Movement and limits",
+        "points": [
+          "**Maximum rotation**: rotate the part about its pivot until it first touches an obstruction. Every point sweeps the same angle about the pin, measured at the pin centre.",
+          "**Linked motion**: pin spacings stay fixed; intersect arcs of the fixed spacings about the known centres to find the new position.",
+          "**Parallelogram linkage** (equal links, four pins) keeps a post or plate vertical or parallel.",
+          "A gap or height dimension: rotate the part to the limiting contact and measure perpendicular to the surface."
+        ]
+      },
+      {
+        "heading": "Dimensioning",
+        "points": [
+          "Use extension (witness) lines from the features, a dimension line between them with inward arrowheads, and the number in mm.",
+          "Dimension the true vertical or horizontal separation, not an inclined length.",
+          "Place external dimensions clear of the drawing."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct position of each part, mating alignment, correct hatching and fasteners, and specified details (fillets, chamfers, centres).",
+          "Check the starting position in the question (handle upright, jaw raised, opening 30 mm).",
+          "Draw main body outlines first; then add parts in assembly order so that nothing is missed.",
+          "Leave construction lines and centre lines visible; check against the parts list."
+        ]
+      }
+    ],
+    "Solids in Contact": [
+      {
+        "heading": "Basic rules of contact",
+        "points": [
+          "**External contact** of two spheres: the centres are a distance R + r apart, and the contact point lies on the line joining the centres.",
+          "At any contact the **common normal** passes through the centres (or the axis) and the contact point; the radius at contact is perpendicular to the shared tangent.",
+          "A sphere resting on the ground has its centre one radius above the floor; in plan and elevation it always appears as a circle of its true radius."
+        ]
+      },
+      {
+        "heading": "Using a right triangle",
+        "points": [
+          "In plan the distance between centres is only the horizontal part of the true centre distance. Build a right triangle: hypotenuse = sum of the radii (R + r), vertical leg = difference in centre heights.",
+          "The other leg is the plan distance. Swing it as an arc about the known centre in plan to meet the new centre's projector.",
+          "Example: a ball of radius r on the ground touching a sphere of radius R: vertical leg = R − r."
+        ]
+      },
+      {
+        "heading": "Sphere and cone",
+        "points": [
+          "Take an axial section through the cone. Offset the sloping side outward by the sphere radius; the centre lies on that offset line.",
+          "Read the radial distance from the cone axis at the given centre height, then swing it about the axis in plan to meet the centre's projector.",
+          "A sphere on the ground and touching a cone: the centre lies on the normal at the contact point and on the bisector between the generator and ground; the radius equals the centre height."
+        ]
+      },
+      {
+        "heading": "Sphere and cylinder",
+        "points": [
+          "Look along the cylinder axis (X₁Y₁ normal to it): contact becomes two tangent circles.",
+          "Centre distance from the axis = R + r. Intersect it with the known centre height, then return the centre to plan.",
+          "A cylinder touching a sphere in plan: strike an arc of radius rA + rC about the centre of A."
+        ]
+      },
+      {
+        "heading": "Tangent arcs and shapes",
+        "points": [
+          "Arc centres for tangent circles: externally tangent circles have centres a sum of radii apart (e.g. two circles of radius R: centres 2R apart).",
+          "A circle tangent to a line: offset the line by the radius and use that parallel as the locus of the centre.",
+          "Mark each contact by joining the centres or dropping a perpendicular from the centre to the line.",
+          "Symmetry: reflect distances from the centreline; reflection keeps radii and tangencies."
+        ]
+      },
+      {
+        "heading": "Ordinary level hints",
+        "points": [
+          "Read whether a given number is a radius or a diameter (R10 is a 20 mm diameter circle).",
+          "Parallel curves of constant thickness: reduce convex arc radii by the thickness using the same centres.",
+          "Dash hidden parts; show projected outlines of spheres as circles."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct centre location, accurate arcs shown in construction, true radii and tangency, and dashed hidden detail.",
+          "Draw the right-triangle construction and leave all arcs visible.",
+          "Choose the intersection that matches the side shown in the question.",
+          "Check the final drawing: the solids should just touch, not overlap."
+        ]
+      }
+    ],
+    "Orthographic & Auxiliary Projection": [
+      {
+        "heading": "Views and what they share",
+        "points": [
+          "**Orthographic projection**: viewing an object along perpendicular directions to get plan, front elevation and end elevation.",
+          "Plan and front elevation share **widths** (same vertical projectors); elevation and end view share **heights**; plan and end view share **depths**.",
+          "Viewing along the arrow collapses the depth in that direction, leaving horizontal width and vertical height."
+        ]
+      },
+      {
+        "heading": "Drawing a view from others",
+        "points": [
+          "Project every corner from one view to the next; points on the same projector line up.",
+          "For an end view, carry heights across from elevation and turn depths from plan through a 45° mitre line.",
+          "Start with the base and overall outline, then add changes of level, slopes, openings and details.",
+          "Take dimensions from the pictorial or isometric given, noting which dimension survives in each view."
+        ]
+      },
+      {
+        "heading": "Hidden detail",
+        "points": [
+          "Edges covered by nearer faces are **dashed** (hidden lines).",
+          "Decide visibility by comparing plan depth: the nearer face hides the rear edge.",
+          "Use thick firm lines for visible outlines and light construction lines for projectors."
+        ]
+      },
+      {
+        "heading": "Auxiliary views",
+        "points": [
+          "**Auxiliary elevation**: set X₁Y₁ parallel to the plan edge of the face (A) you want. Project all plan corners at right angles to X₁Y₁ and transfer the original heights from the datum.",
+          "The new plane is parallel to the face, so A appears in **true shape** without foreshortening.",
+          "Complete the rest of the object in the same auxiliary view.",
+          "**True angle** between two faces: look along their common edge (auxiliary plane perpendicular to the intersection) and measure where the two lines meet."
+        ]
+      },
+      {
+        "heading": "Cut solids and sections",
+        "points": [
+          "Where a cutting plane crosses a pyramid or prism, find where the plane meets each edge using the edge view, then transfer each point back along the same edge to the other views.",
+          "Join adjacent cut points in face order. Each cut vertex lies on the same physical edge in every view.",
+          "True shape of the cut: project parallel to the cutting plane."
+        ]
+      },
+      {
+        "heading": "Small techniques",
+        "points": [
+          "A door swung open: rotate its plan width about the vertical hinge; heights stay the same.",
+          "A sloping face can be 20 high and 28.3 wide (√(20² + 20²)): widths along slopes must be calculated from true dimensions.",
+          "Scale: divide actual dimensions by the scale (1:20 means ÷ 20)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct projectors, accurate dimensions from the pictorial, hidden lines dashed and the true shape of face A.",
+          "Draw the mitre line carefully when turning depths into an end view.",
+          "Label X₁Y₁ and keep all projector lines visible.",
+          "Check each view against the others: every vertex should appear consistently in all views."
+        ]
+      }
+    ],
+    "Axonometric Projection": [
+      {
+        "heading": "Isometric axes",
+        "points": [
+          "**Isometric projection** is an axonometric view in which all three axes are equally foreshortened and 120° apart.",
+          "Construct the equilateral reference triangle abc by intersecting equal-radius arcs (from a and b to find c).",
+          "Draw the three altitudes (medians); they meet at the common centre. Label the axes X, Y and Z in the order given, with Y upright.",
+          "The positive axes run from the centre to the vertices."
+        ]
+      },
+      {
+        "heading": "Positioning the views",
+        "points": [
+          "Plan and elevation are placed against the triangle sides, which act as fold lines.",
+          "Construct a semicircle on the indicated side and intersect it with the perpendicular through the axis centre to find the folded origin. The angle in a semicircle is 90°, restoring true orthographic axes.",
+          "Set out the true-size views at full size on those perpendicular axes, matching the stated offsets.",
+          "A wrong rotation puts matching corners in different positions, so check the arrangement against the question."
+        ]
+      },
+      {
+        "heading": "Projecting corners",
+        "points": [
+          "Each spatial corner is fixed by two projectors: one from the plan, normal to the plan's triangle side, and one from the elevation, normal to its side.",
+          "Join the intersections along the axis directions. Parallel edges in space stay parallel in the pictorial.",
+          "Build the prism or box first (base, shoulder, top), then add features such as openings, steps and recesses.",
+          "Darken visible edges; hidden edges are normally omitted."
+        ]
+      },
+      {
+        "heading": "Curves and circles",
+        "points": [
+          "A circle on an inclined plane appears as an **ellipse**. Never draw it with a compass in the final view.",
+          "Divide the true circle or semicircle into twelve (or equal) parts. Transfer each point to the other view, then intersect the matching projectors and fair a smooth curve.",
+          "Repeat the curve at the rear face and join with visible tangents for the depth.",
+          "Arches, round openings and semicircular roofs follow this method."
+        ]
+      },
+      {
+        "heading": "Common features",
+        "points": [
+          "Steps: project each tread and riser corner and join the visible edges.",
+          "Openings: mark the offsets from the elevation, e.g. 20 mm from each side, and project to both faces.",
+          "Rounded ends and half-ellipses: sample enough points to give a smooth shape through the extremes."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct reference triangle and axes, correct view placement, accurate intersection of projectors, correct ellipses and clear visible outlines.",
+          "Keep construction lines and arcs visible.",
+          "Check the side lengths and scale used for the equilateral triangle (e.g. 100 mm or 106 mm).",
+          "Ordinary-level questions usually have the views set out for you to project; apply the same two-projector idea at every corner."
+        ]
+      }
+    ],
+    "Interpenetration": [
+      {
+        "heading": "Key idea",
+        "points": [
+          "**Interpenetration**: the line (seam) where two solids pass through each other, found as the set of points lying on both solids at the same height.",
+          "Between a pair of flat faces the intersection is a **straight line**; it changes direction where it crosses an edge of either solid.",
+          "Find every point where an edge of one solid pierces a face of the other, then join points on the same pair of faces."
+        ]
+      },
+      {
+        "heading": "Method with cutting planes",
+        "points": [
+          "Pass a horizontal cutting plane through an edge of the prism. It cuts the pyramid in a smaller similar figure (scaled about the apex in plan).",
+          "Where the section of the pyramid meets the prism edge in plan is a point on the seam; project it back up to the edge in elevation.",
+          "Also test each pyramid edge against the prism faces: points can be found in either direction.",
+          "Use enough levels to catch every change of direction, and check extra points at ridges."
+        ]
+      },
+      {
+        "heading": "Joining and visibility",
+        "points": [
+          "Join consecutive points only if they lie on the same face of both solids.",
+          "Segments hidden behind nearer faces are drawn dashed; decide visibility from the plan depth.",
+          "For two roofs or a tunnel and body: horizontal levels from the elevation give the same height on each surface, which are projected to plan."
+        ]
+      },
+      {
+        "heading": "True shape and auxiliary views",
+        "points": [
+          "The **true shape** of a face: edge view along a level line in the face, then a second reference parallel to that edge view; transfer distances in order.",
+          "Triangle from true lengths: each side from plan length and height difference as right-triangle legs; intersect arcs.",
+          "Auxiliary views also give penetration crossings: find the upper and lower crossings, return them to both principal views."
+        ]
+      },
+      {
+        "heading": "End views and setting out",
+        "points": [
+          "End view: heights from the elevation and depths from the plan swung through a 45° mitre line.",
+          "Pyramid apex lies above the centre of the square plan (use the diagonals); set out base corners at zero height.",
+          "Equilateral prism or peg: draw its true end triangle in a view normal to its axis, then project its edges.",
+          "Surfaces of revolution: circular sections normal to the axis give plan half-widths at each station."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct set-up of the solids, accurate crossing points, joining on common faces, correct hidden lines and an end view where asked.",
+          "Show cutting-plane construction lines; they are evidence of method.",
+          "Remember the seam changes direction at every edge crossed.",
+          "Check Ordinary-level wording: you usually project crossings between plan and elevation at equal heights."
+        ]
+      }
+    ],
+    "Structural Forms & Developments": [
+      {
+        "heading": "Setting out profiles",
+        "points": [
+          "Draw straight edges first, then add arcs. Each arc is found from its centre, which is one radius from the tangents it joins.",
+          "**Tangent arc**: offset the two adjoining tangents by the radius; their intersection is the centre. Contact points are the feet of perpendiculars from the centre to the tangents.",
+          "An arc through three points: bisect two chords; the intersection of the perpendicular bisectors is the centre.",
+          "At the join of an arc and a straight line the radius is perpendicular to the line."
+        ]
+      },
+      {
+        "heading": "Projecting views",
+        "points": [
+          "Plan and elevation share widths; the plan adds depth. Project all changes of profile between views.",
+          "End view: heights from elevation, depths from plan via a 45° mitre or quarter turn.",
+          "A smooth crown has no ridge line; only visible changes of surface or hidden detail are drawn.",
+          "Check which hidden edges are covered by nearer faces and dash them."
+        ]
+      },
+      {
+        "heading": "Development of extruded forms",
+        "points": [
+          "The section is constant along the length, so the unfolded strip has a constant width equal to the length of the object, and its length equals the perimeter of the profile.",
+          "Lay out flat faces at true size and attach them along shared fold edges with identical lengths on both faces.",
+          "Attach the two end profiles to opposite edges of the strip and mark folds as separate lines."
+        ]
+      },
+      {
+        "heading": "Curved surfaces",
+        "points": [
+          "A curved panel unrolls to its **arc length**, not the chord: arc = πrθ/180 for θ degrees (or rθ in radians).",
+          "If an exact arc length is not easy, divide the arc finely and step the short chords along the strip.",
+          "A semicircle of radius r develops to length πr.",
+          "Mark tangency lines where flat and curved surfaces meet."
+        ]
+      },
+      {
+        "heading": "One-piece nets",
+        "points": [
+          "Choose a base face as the hinge and attach neighbours in sequence along true common edges.",
+          "Include only what the question lists; omit handles, logos and decoration if told.",
+          "Transfer openings (slots, teeth, windows) by their position along the strip.",
+          "The minimum sheet size is the rectangle enclosing the extreme points of the flat pattern."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct profile construction with arc centres, correct projection, true fold lengths and arc lengths in the net.",
+          "Show arc centres and tangent points as construction.",
+          "Check that fold edges match in length between adjoining faces.",
+          "Always label full-size or scale (1:10) and convert dimensions."
+        ]
+      }
+    ],
+    "Tetrahedron": [
+      {
+        "heading": "Regular tetrahedron facts",
+        "points": [
+          "A **regular tetrahedron** has four equal equilateral triangle faces and six equal edges of length a.",
+          "Each face is equilateral, so a face's true shape is an equilateral triangle of the true edge length.",
+          "The centre is equidistant from all four vertices and all four faces, so the largest internal sphere (insphere) is centred there."
+        ]
+      },
+      {
+        "heading": "Key angles",
+        "points": [
+          "**Dihedral angle** between two faces: cos θ = 1/3, so θ ≈ 70.5° (70.53°).",
+          "**Angle at the centre** between two vertices (e.g. angle BNC): cos = −1/3, so ≈ 109.47°.",
+          "Each centre-to-vertex distance is (√6 ÷ 4) × a, and the cosine rule then gives −1/3."
+        ]
+      },
+      {
+        "heading": "Dihedral construction",
+        "points": [
+          "Project along AB to show its true length, then look along it so AB appears as a point.",
+          "Join this point to the images of C and D; the internal angle between the rays is the dihedral angle.",
+          "The view is perpendicular to the edge, so there is no angular distortion."
+        ]
+      },
+      {
+        "heading": "Inscribed sphere and sign problems",
+        "points": [
+          "**Largest internal sphere**: bisect the base angle in the elevation and intersect it with the vertical from the centre; draw a circle tangent to the base and repeat the radius in plan.",
+          "A sign or plane fixed on a face: transfer corners by their fractional positions along the edges; projection preserves division ratios on a line.",
+          "A line joining two points in a plane lies entirely in that plane, so use such lines to find heights."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for the true-length edge view, the point view of the hinge, and a clearly measured angle with construction visible.",
+          "Remember the standard values (70.5° and 109.5°) to check your construction.",
+          "Start from the equilateral base and apex height; label all four vertices in each view."
+        ]
+      }
+    ],
+    "Rotation & Inclination of Solids": [
+      {
+        "heading": "Rotation basics",
+        "points": [
+          "**Rigid rotation** about a hinge or pivot P: every point moves on its own circle about P, keeping its distance and relative angles.",
+          "To rotate a figure: measure the directed angle, rotate each corner by the same angle at its original radius, rotate arc centres as well, then reconnect the outline.",
+          "Looking along the hinge (end view) gives the true view of the rotation: use the hinge's end projection as the centre."
+        ]
+      },
+      {
+        "heading": "Rotating about an axis",
+        "points": [
+          "Rotation about AC leaves each station along AC unchanged and changes only height and depth.",
+          "Method: keep the station position along AC, take the new height from the rotated end view and intersect with the projector in elevation.",
+          "Doors, lids, bridges and baler doors all use this; for a bridge raised 60° swing every corner by 60°, including those behind the pivot."
+        ]
+      },
+      {
+        "heading": "Circles and arcs in plan",
+        "points": [
+          "Bridge or deck circular in plan: bisect two chords normally to find the arc centre.",
+          "A parabolic arch in elevation and a circular deck in plan need separate constructions, then project between them with end-view depths.",
+          "Cable stations are joined in both views by matching them."
+        ]
+      },
+      {
+        "heading": "Tilted cubes and spheres",
+        "points": [
+          "A tilted cube: project each plan vertex up and match the height of the same vertex from the end or auxiliary view; join in three parallel families of edges; dash hidden edges.",
+          "**Smallest sphere containing a cube** of edge s has diameter equal to the body diagonal, s√3, centred at the diagonal's midpoint.",
+          "True body diagonal length: obtain by auxiliary projection or the right-triangle method."
+        ]
+      },
+      {
+        "heading": "Headlight or beam problems",
+        "points": [
+          "The beam rotates rigidly with the car; rotate the target point backwards by the same angle to put the limiting ray in its original position.",
+          "Mark where the rotated limiting ray crosses the path."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for the correct pivot, same angle for every point, original radii kept, and all points reconnected with hidden edges dashed.",
+          "Rotate arc centres, not just corner points.",
+          "Show the angle clearly and keep construction arcs visible."
+        ]
+      }
+    ],
+    "Orthographic & Auxiliary Projection Plus": [
+      {
+        "heading": "True length and inclination",
+        "points": [
+          "**True length** of line OB: rotate its plan about one end until parallel to XY, project the rotated end to its original height and join in elevation.",
+          "**Inclination to the horizontal**: the angle of the true-length line with a horizontal.",
+          "A line parallel to a projection plane shows full size in that view."
+        ]
+      },
+      {
+        "heading": "True angles",
+        "points": [
+          "Angle between two lines OA and OC: use the plan of AC as base, find true OA and true OC from right triangles, and construct the triangle from its three true sides.",
+          "When A and C are at the same level, plan AC is already the true length.",
+          "A true angle at P between PA and the line to a target centre: fold the triangle about PA (horizontal) and use the right-triangle method to restore the true perpendicular distance."
+        ]
+      },
+      {
+        "heading": "Planes and slopes",
+        "points": [
+          "**Inclination of a face**: draw a horizontal (strike) on the face by joining equal-height points, set the auxiliary reference perpendicular to it and measure the edge-view angle with the horizontal.",
+          "**True shape of a face**: draw a second reference parallel to its edge view, project each corner and transfer depths from the preceding plan.",
+          "A **line on a plane at a given slope**: at height h from P find the run = h ÷ tan(angle); swing that run about plan P to cut the horizontal section line.",
+          "Inclined board: every vertex lies on the same board plane, so its position on the slope fixes its elevation."
+        ]
+      },
+      {
+        "heading": "Spheres, circles and beams",
+        "points": [
+          "A circular footprint or beam on a sphere: in the auxiliary view draw the beam limits, mark stations on the diameter and use a semicircle on it for half-chords.",
+          "The nearer surface of a sphere hides the back arc, so dash the far-hemisphere part of the curve and change visibility at the outline contacts.",
+          "Smallest cube packaging a sphere: side equals the diameter, with the stick leaving the middle of a face."
+        ]
+      },
+      {
+        "heading": "Flight paths",
+        "points": [
+          "A path entering a goal halfway up: extend PS to the goal line, join P to the crossing at the stated height in end view, and transfer the hit back to plan and elevation.",
+          "A ray at a given angle above ground (e.g. 15°): use an auxiliary baseline parallel to the path so the true inclination is seen."
+        ]
+      },
+      {
+        "heading": "Scale and setting out",
+        "points": [
+          "Divide real dimensions by the scale: 1:15, 1:2000 (each metre 0.5 mm).",
+          "Facets and slopes: connect the facet boundaries and project corners to level bands."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for true length construction, correct auxiliary reference lines, accurate transfer of heights and a clearly labelled angle or length.",
+          "Never measure an angle on a foreshortened view; construct the true view first.",
+          "Dash hidden lines and keep projector lines visible."
+        ]
+      }
+    ]
+  }
+}

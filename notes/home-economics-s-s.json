@@ -1,0 +1,1811 @@
+{
+  "subject": "Home Economics S & S",
+  "sections": {
+    "Nutrition: Protein": [
+      {
+        "heading": "Structure",
+        "points": [
+          "**Amino acid**: central carbon bonded to H, an amino group (–NH₂), a carboxyl group (–COOH) and a variable side chain R.",
+          "**Peptide bond**: –CO–NH– link formed by condensation, losing water, between the carboxyl of one amino acid and the amino group of the next.",
+          "**Elements**: carbon, hydrogen, oxygen and nitrogen; nitrogen distinguishes protein from fat and carbohydrate.",
+          "**Primary structure**: the sequence of amino acids. **Secondary structure**: alpha helices or beta pleated sheets held by hydrogen bonds. **Tertiary structure**: 3D folding held by side-chain links such as disulphide bridges."
+        ]
+      },
+      {
+        "heading": "Types and classes",
+        "points": [
+          "**Essential amino acids**: cannot be made in sufficient amounts, so must come from food (e.g. lysine).",
+          "**Non-essential amino acids**: the body can synthesise them (e.g. alanine).",
+          "**HBV protein**: all essential amino acids in suitable proportions, e.g. egg, meat, fish, milk, soya.",
+          "**LBV protein**: limited in one or more essential amino acids, e.g. peas, beans, lentils, cereals.",
+          "**Simple proteins** have only amino acids (ovalbumin, collagen); **conjugated proteins** have a non-protein part (casein with phosphate, haemoglobin and myoglobin with haem)."
+        ]
+      },
+      {
+        "heading": "Named food proteins",
+        "points": [
+          "Milk: casein. Egg white: albumin (ovalbumin).",
+          "Meat and fish muscle: actin and myosin. Stewing beef connective tissue: collagen.",
+          "Wheat flour: gluten, from gliadin and glutenin."
+        ]
+      },
+      {
+        "heading": "Functions and metabolism",
+        "points": [
+          "Growth and repair of cells and tissues; also forms enzymes, hormones and antibodies.",
+          "Gives 4 kcal per gram; used for energy when carbohydrate and fat are short.",
+          "**Deamination**: in the liver the amino group is removed from surplus amino acids. Ammonia becomes urea, which the kidneys excrete in urine; the carbon skeleton gives energy.",
+          "**Trypsin**: pancreatic enzyme that breaks proteins and peptones into smaller peptides in the small intestine."
+        ]
+      },
+      {
+        "heading": "Sources and complementation",
+        "points": [
+          "Animal sources: meat, fish, eggs, milk, cheese. Plant sources: pulses, soya, nuts, cereals.",
+          "**Complementation**: combining LBV proteins so each supplies what the other lacks, e.g. beans (lysine) on toast (methionine).",
+          "**Novel proteins**: soya beans give tofu and textured vegetable protein; fungi give mycoprotein (Quorn). Tempeh and seitan are other vegan options.",
+          "Cheap protein: lentils extending mince, eggs, yoghurt."
+        ]
+      },
+      {
+        "heading": "Changes on cooking",
+        "points": [
+          "**Denaturation**: protein unfolds due to heat, acid (lemon juice curdling milk) or mechanical action (whisking).",
+          "**Coagulation**: denatured proteins bond into a network and set, e.g. scrambled egg, baked custard. Fish turns opaque.",
+          "**Foam**: whisked egg white unfolds at air surfaces, forming films round bubbles; baking sets a meringue.",
+          "**Gel**: gelatine dissolves in warm liquid, then forms a network on cooling that traps water, e.g. cheesecake.",
+          "Rennet clots milk protein into curd in cheese making. Slow moist cooking softens collagen into gelatine.",
+          "**Gluten**: stretches and springs back when kneaded, giving bread structure."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name a food example every time: lysine and alanine, casein, albumin, actin, tofu, Quorn.",
+          "Deamination earns marks for liver, amino group removed, urea made, kidneys excrete, carbon skeleton gives energy.",
+          "For cooking changes name the cause (heat, whisking, acid, enzyme), the change (denaturation then coagulation) and the food.",
+          "Peptide bond answers need condensation, loss of water and –CO–NH–."
+        ]
+      }
+    ],
+    "Nutrition: Carbohydrates": [
+      {
+        "heading": "Classification",
+        "points": [
+          "**Monosaccharides**: one sugar unit, C₆H₁₂O₆: glucose, fructose (honey, fruit), galactose.",
+          "**Disaccharides**: two units joined by condensation, C₁₂H₂₂O₁₁, losing water: sucrose (glucose + fructose), lactose (milk), maltose.",
+          "**Polysaccharides**: many glucose units, (C₆H₁₀O₅)ₙ: starch (potatoes, cereals), glycogen, cellulose (plant cell walls, fibre)."
+        ]
+      },
+      {
+        "heading": "Functions and fibre",
+        "points": [
+          "Main energy source, 4 kcal per gram. Adequate carbohydrate spares protein for growth and repair.",
+          "**Dietary fibre**: indigestible plant material, mainly cellulose. Insoluble fibre adds stool bulk, prevents constipation and stimulates bowel movement.",
+          "Fibre promotes fullness, helping weight control. Soluble fibre such as oat beta-glucan slows glucose absorption and can lower LDL cholesterol.",
+          "Raise fibre: wholemeal bread, porridge, beans in soups, fruit with skins. Target 25–30 g a day.",
+          "Low fibre is linked with bowel disease, e.g. diverticulitis (inflamed pouches in the colon wall causing pain and altered bowel habit)."
+        ]
+      },
+      {
+        "heading": "Sources",
+        "points": [
+          "Starch: bread, pasta, rice, potatoes, cereals. Sugars: fruit, honey, sweets, table sugar, milk (lactose).",
+          "Fibre: wholemeal bread, bran, pulses, oats, fruit and vegetables with skins.",
+          "Wheat bran is the fibrous outer layer of the grain, largely removed when white flour is made."
+        ]
+      },
+      {
+        "heading": "Cooking changes in starch",
+        "points": [
+          "**Gelatinisation**: starch heated in liquid absorbs water, swells and may burst, thickening it, e.g. white sauce, soup. Starch is insoluble in cold water.",
+          "**Dextrinisation**: dry heat breaks starch into shorter dextrins, browning toast.",
+          "**Hygroscopic**: absorbs moisture from the air."
+        ]
+      },
+      {
+        "heading": "Properties of sugar",
+        "points": [
+          "**Solubility**: dissolves in water, more as it warms, giving syrups for poached fruit.",
+          "**Caramelisation**: heated sugar breaks down and browns, e.g. caramel sauce, crème caramel; bitter if overheated.",
+          "**Crystallisation**: supersaturated syrup forms crystals on cooling, giving fudge its grain.",
+          "**Preservation**: concentrated sugar binds water, so jam keeps. Sugar also keeps sponges moist.",
+          "**Hydrolysis**: acid or invertase splits sucrose into glucose and fructose (invert sugar).",
+          "**Fermentation**: microbes break down sugar, giving carbon dioxide and ethanol."
+        ]
+      },
+      {
+        "heading": "Digestion and sweeteners",
+        "points": [
+          "Salivary amylase starts starch digestion in the mouth; pancreatic amylase gives maltose.",
+          "Maltase splits maltose to glucose; lactase splits lactose to glucose and galactose, in the small intestine.",
+          "**Intense sweeteners** (aspartame) sweeten in tiny amounts; **bulk sweeteners** (sorbitol) also replace volume and hold moisture.",
+          "Excess sugar harms teeth (acid attacks on enamel) and adds energy, favouring weight gain."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give formulas, two examples and a food source for each class; sucrose is C₁₂H₂₂O₁₁ and starch is (C₆H₁₀O₅)ₙ.",
+          "Use exact terms: gelatinisation, dextrinisation, caramelisation, crystallisation, with a dish example.",
+          "Link fibre to specific benefits: bulk, constipation, fullness, slower glucose absorption.",
+          "For digestion tables give enzyme, substrate and product, e.g. amylase, starch, maltose."
+        ]
+      }
+    ],
+    "Foods: Meat, Fish, Cereals, Fruit, Vegetables, Dairy & Eggs": [
+      {
+        "heading": "Meat",
+        "points": [
+          "Nutrients: HBV protein for repair, haem iron against anaemia, B12 for nerves and red cells, zinc. Fatty cuts add saturated fat; no fibre or vitamin C, so serve with vegetables.",
+          "Toughness: older animals and heavily used muscles have more collagen; fierce dry heat contracts muscle protein.",
+          "Tenderise: mince or pound to shorten fibres, use fruit enzymes, or stew slowly so collagen softens into gelatine.",
+          "On cooking, muscle protein coagulates and myoglobin denatures, changing colour.",
+          "Liver is richest in iron; chicken is a lower-fat choice than pork."
+        ]
+      },
+      {
+        "heading": "Fish",
+        "points": [
+          "**White fish**: low fat, oil in the liver (cod). **Oily fish**: oil in the flesh, omega-3 and vitamin D (salmon, mackerel). Sea fish gives iodine; canned sardines with bones give calcium.",
+          "Fish has little carbohydrate or fibre, so serve with potatoes or rice and vegetables.",
+          "Fresh fish: bright clear eyes, firm elastic flesh, red gills, chilled on ice. Heat sets protein, turns flesh opaque and softens collagen to gelatine.",
+          "Spoils quickly: enzymes soften flesh, bacteria cause odours, oxygen turns oils rancid.",
+          "Cooking: bake or grill (dry); steam or poach at 80–90°C (moist).",
+          "**Cold smoking** flavours without cooking; **hot smoking** also cooks the flesh."
+        ]
+      },
+      {
+        "heading": "Cereals and flour",
+        "points": [
+          "Wheat grain: bran (fibre), endosperm (starch, protein), germ (B vitamins, fat). Wholegrain keeps all three.",
+          "Cereals give starch for energy, fibre, thiamine, some protein and non-haem iron; vitamin C foods improve iron uptake.",
+          "White flour: clean and condition wheat, break on ridged rollers, separate bran and germ, grind endosperm, sieve, pack and label.",
+          "Uses: strong flour for yeast bread, self-raising for sponges, plain for sauces, wholemeal for brown bread, cornflour to thicken.",
+          "Boiling rice: grains absorb water and the starch gelatinises. Pasta: durum semolina and water, shaped through a die and dried."
+        ]
+      },
+      {
+        "heading": "Fruit and vegetables",
+        "points": [
+          "Supply vitamin C, fibre, carotene, potassium and natural sugars; low in fat. Potatoes give starch and beans give protein.",
+          "Classes: citrus (orange, lemon), stone (peach, cherry), dried (raisins, prunes); roots (carrot, parsnip), greens (cabbage, spinach), pulses (peas, lentils).",
+          "Retain nutrients: keep skins, cut just before cooking, wash without soaking, use little water, steam, cook briefly.",
+          "Cooking softens cell walls and gelatinises starch but loses vitamin C.",
+          "Buying: loose, pre-cut, frozen or seasonal; refrigerate greens, keep potatoes cool and dark, remove damaged items."
+        ]
+      },
+      {
+        "heading": "Milk and dairy",
+        "points": [
+          "Milk gives complete protein, calcium, phosphorus, lactose, vitamins A, B12 and D, but little iron or fibre.",
+          "**Pasteurisation**: 72°C for 15 seconds. **UHT**: about 135°C for two seconds, aseptic packing.",
+          "**Homogenisation**: milk forced under pressure through tiny openings breaks fat globules into fine droplets so cream cannot separate.",
+          "Yoghurt: heat-treated milk fermented by lactic acid bacteria, which sets the protein; chilled and labelled with use-by date.",
+          "Dairy spreads: low-fat replaces some fat with water; Benecol contains plant stanols to help lower cholesterol."
+        ]
+      },
+      {
+        "heading": "Cheese",
+        "points": [
+          "Making: lactic acid bacteria turn lactose to lactic acid; rennet coagulates casein into curd; cut, drain whey, scald, mill, salt, press and mature.",
+          "Classes: hard (Parmesan), semi-hard (Gouda, Cheddar), soft (Brie).",
+          "Nutrients: HBV protein, calcium, vitamin A; lacks vitamin C and fibre; high in saturated fat and salt.",
+          "Heat melts fat; overheating toughens the protein.",
+          "Uses: sandwich filling, pasta sauce, cheesecake. Serve with wholemeal bread and salad."
+        ]
+      },
+      {
+        "heading": "Eggs",
+        "points": [
+          "HBV protein, yolk fat, vitamins A and B12, iron; no fibre and little carbohydrate, so add wholemeal bread and vegetables.",
+          "Coagulate when heated (set custard, bind fishcakes, thicken sauces); overheating causes rubbery shrinkage.",
+          "Foam when whisked; **emulsify**: lecithin in yolk holds oil and water together in mayonnaise.",
+          "A fresh egg sinks in water."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For nutritive or dietetic value, name each nutrient with its function, then note what is lacking and what to serve alongside.",
+          "Link cooking method to cut or food, with the reason (collagen to gelatine, starch gelatinises).",
+          "Process questions reward the sequence of steps, then packaging and labelling: name, weight, allergens, date.",
+          "Buying guidelines and freshness signs are asked often."
+        ]
+      }
+    ],
+    "Consumer Studies": [
+      {
+        "heading": "Consumer rights and law",
+        "points": [
+          "Sale of Goods and Supply of Services Act 1980: goods must be of merchantable quality, fit for the purpose made known to the seller, and as described.",
+          "Services must be provided with skill, due care and diligence, using sound materials.",
+          "The contract is with the retailer, so redress (repair, replacement or refund) comes from the seller, not only the manufacturer's guarantee.",
+          "Consumer Protection Act 2007: bans misleading claims, leaving out material facts and aggressive practices. Consumer Credit Act 1995: regulates credit advertising and written agreements.",
+          "Furniture fire safety: upholstery must pass ignition tests and carry a permanent label with the warning \"Carelessness causes fire\" and the maker's or importer's details.",
+          "Four consumer rights: information, safety, quality and redress."
+        ]
+      },
+      {
+        "heading": "Complaints and redress",
+        "points": [
+          "Stop using the faulty item, contact the retailer promptly with proof of purchase, state the fault and the remedy wanted.",
+          "Follow up in writing with dates, keep copies, and escalate to the manager if unresolved.",
+          "**Small claims procedure**: low-cost route for modest claims, no solicitor normally needed.",
+          "A shop need not refund a faultless item just because the buyer dislikes it; a credit note is goodwill.",
+          "Consumer responsibilities: compare price and quality, follow care and safety instructions, report faults promptly."
+        ]
+      },
+      {
+        "heading": "Consumer bodies",
+        "points": [
+          "**Statutory**: Competition and Consumer Protection Commission (CCPC) gives rights information, investigates breaches and enforces consumer law. Food Safety Authority of Ireland oversees food safety.",
+          "**Voluntary**: Consumers' Association of Ireland publishes independent product comparisons and represents consumers.",
+          "**ASAI**: administers the advertising code and investigates complaints.",
+          "Citizens Information Board: information on entitlements and advocacy services."
+        ]
+      },
+      {
+        "heading": "Shopping choices and influences",
+        "points": [
+          "Influences: disposable income, advertising, recommendations, time, health, after-sales service, loyalty schemes.",
+          "Outlets: supermarket (Tesco), discount store (Aldi), department store (Brown Thomas), farmers' markets, online.",
+          "**Online shopping**: open at all hours, easy price comparison; but no inspection or trying on, delivery fees and delays, return costs.",
+          "**Loyalty schemes**: points become vouchers and encourage repeat visits, e.g. Tesco Clubcard, but may blind shoppers to cheaper offers.",
+          "Trends: click-and-collect, comparison sites, contactless payment, discount stores, ready meals."
+        ]
+      },
+      {
+        "heading": "Retail marketing",
+        "points": [
+          "**Merchandising**: eye-level premium brands, checkout snacks for impulse buys, staples at the back, related items side by side (pasta and sauce).",
+          "Multi-buy offers raise quantity; prices just below round numbers look smaller.",
+          "Advertising builds brand familiarity; celebrity endorsement makes ownership seem desirable.",
+          "Shop responsibly: set a spending limit, compare unit prices, read labels, keep receipts."
+        ]
+      },
+      {
+        "heading": "Consumer research and symbols",
+        "points": [
+          "**Desk research**: existing data such as CSO figures. **Field research**: new data from surveys, interviews, focus groups or observation.",
+          "Research helps consumers get better-matched products and prices; retailers forecast demand and spot gaps.",
+          "**CE mark**: complies with EU safety requirements. Double-insulation symbol: extra protection against electric shock.",
+          "**Best before** relates to quality; **use by** relates to safety."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the correct law or body and say exactly what it protects or does.",
+          "Give complaint steps in order: stop use, retailer with receipt, written complaint, then outside body or small claims.",
+          "Online shopping questions need two advantages and two disadvantages, each explained.",
+          "Use named examples: Tesco Clubcard, Aldi, Consumer Choice."
+        ]
+      }
+    ],
+    "Meal Planning & Preparation": [
+      {
+        "heading": "Planning and choosing meals",
+        "points": [
+          "Influences on food choice: budget, time, skills, equipment, health, allergies, beliefs and culture, shift work, convenience.",
+          "Cost-saving: replace some meat with lentils, compare price per serving, buy seasonal produce.",
+          "Older adults: small frequent nutrient-dense meals with protein, plus calcium and vitamin D. Preschoolers: small portions, fruit and vegetables, little added sugar.",
+          "Teenagers need calcium, iron and energy; schoolchildren need fibre spread across the day.",
+          "Heart-healthy: whole grains, oily fish, fruit and vegetables, little salt or saturated fat.",
+          "Serve a salad with vitamin C alongside a vegetarian meal to improve non-haem iron absorption."
+        ]
+      },
+      {
+        "heading": "Convenience and purchasing",
+        "points": [
+          "Benefits of processed foods: save time and skill, extend availability, reduce waste (frozen peas, canned tomatoes, dried pasta).",
+          "Drawbacks: can be high in salt, and dearer than raw ingredients.",
+          "Checks: sealed pack, use-by date, price per serving, salt per 100 g, allergens.",
+          "Soup forms: dried sachets, cans, chilled cartons. Soup classes: thin (consommé) and thick (puréed lentil). A liaison of egg yolk thickens soup; croutons garnish it."
+        ]
+      },
+      {
+        "heading": "Heat transfer and cooking methods",
+        "points": [
+          "**Conduction**: heat passes through contact in solids, e.g. pan-frying. **Convection**: currents in liquid or air, e.g. boiling potatoes, baking. **Radiation**: infrared waves, e.g. grilling.",
+          "Moist methods: boiling, steaming, poaching, stewing. Dry or fat methods: baking, roasting, grilling, frying.",
+          "Grilling: preheat, use thin even portions, turn; fat drains away but some B vitamins are lost.",
+          "Steaming keeps nutrients, colour and needs no fat, but gives no browning. Poaching is gentle and suits fish and eggs."
+        ]
+      },
+      {
+        "heading": "Chemical changes and raising agents",
+        "points": [
+          "**Maillard reaction**: reducing sugars and amino groups brown, e.g. bread crust. **Caramelisation**: sugar alone browns on heating.",
+          "**Enzymic browning**: enzymes oxidise cut apple; non-enzymic browning needs no enzyme (toast).",
+          "Physical change: butter melts. Cheese heated: fat melts, protein toughens if overheated.",
+          "Raising agents: air (whisked sponge), yeast (bread), baking powder releasing carbon dioxide (muffins, cakes)."
+        ]
+      },
+      {
+        "heading": "Sauces and pastry",
+        "points": [
+          "**Roux**: equal weights of fat and flour cooked, liquid stirred in gradually, starch gelatinises, e.g. béchamel.",
+          "Sauce classes: roux (béchamel), egg (hollandaise, mayonnaise), fruit (apple sauce), sweet (caramel).",
+          "Shortcrust: rub fat into flour; keep cold, lift flour, handle little for light pastry. Puff is layered and flaky; choux rises on steam for éclairs and profiteroles.",
+          "A milk sauce can add calcium and protein to vegetables."
+        ]
+      },
+      {
+        "heading": "Meal plans and presentation",
+        "points": [
+          "Plan each course for the person: include a drink, fruit or vegetables, and a source of protein, carbohydrate and fibre.",
+          "Vary colour, texture, flavour and shape; serve hot food hot, with simple garnish.",
+          "Lower-energy changes: grill rather than fry, lean mince with beans, lemon instead of butter, salad instead of chips.",
+          "Responsible living: seasonal local produce, little packaging, use leftovers."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Meal plans must name each course and drink and suit the person or occasion in the question.",
+          "Justify each choice with a nutrient and its function, or cost and time.",
+          "Name the heat transfer with a cooking example, and the browning type with a food.",
+          "Pastry and sauce guidelines should say why, e.g. cold fat stays separate; fat disperses flour."
+        ]
+      }
+    ],
+    "Diet & Health": [
+      {
+        "heading": "Healthy eating and energy",
+        "points": [
+          "**Food pyramid**: wider shelves mean more servings. Adults aim for 5–7 fruit and vegetables, 3–5 cereals or potatoes, 3 dairy, 2 meat, fish, egg or pulses; oils sparingly, treats occasionally.",
+          "Servings rise with activity, growth and age band, e.g. active teenage boys 5–7 cereal servings, sedentary 4–5.",
+          "**BMR**: minimum energy used at complete rest to keep vital processes going. Age, body size and muscle mass affect it.",
+          "Energy needs also rise with growth, physical work, breastfeeding and pregnancy.",
+          "**Energy balance**: intake equals output. A sustained surplus is stored as fat; a deficit uses reserves.",
+          "**Balanced diet**: all nutrients in proportions suited to the person's age and activity."
+        ]
+      },
+      {
+        "heading": "Diet-related disorders",
+        "points": [
+          "**Obesity**: energy intake above output over time. Causes: large portions, sweet drinks, car travel, sedentary jobs. Raises risk of heart disease and type 2 diabetes.",
+          "**Coronary heart disease**: fatty deposits narrow coronary arteries, cutting oxygen supply to heart muscle. Cut saturated fat and salt, eat oats, use olive oil, stop smoking, exercise.",
+          "Saturated fat raises LDL cholesterol and can cause plaque, heart attack and stroke; excess salt raises blood pressure.",
+          "**Anaemia**: too little iron lowers haemoglobin, causing tiredness and breathlessness. Eat lentils, beef or fortified cereal with vitamin C foods.",
+          "**Osteoporosis**: bone mass and structure decline, so fractures are likely. Risks: low calcium or vitamin D, inactivity, falling oestrogen after menopause.",
+          "Excess sugar: tooth decay, weight gain, type 2 diabetes risk."
+        ]
+      },
+      {
+        "heading": "Special diets",
+        "points": [
+          "**Coeliac**: avoid wheat, rye and barley (gluten), which damage the small intestine. Use rice, potatoes, maize; check labels and avoid cross-contact.",
+          "**Diabetes**: type 1 lacks insulin; type 2 involves insulin resistance. Plan carbohydrate portions, choose high-fibre foods, avoid sugary drinks.",
+          "**Vegetarian types**: lacto-ovo (dairy and eggs), lacto (dairy only), vegan (no animal products). Sources: pulses, tofu, TVP, nuts.",
+          "Vegan gaps: B12 (fortified foods or supplement), calcium (fortified soya drink), iron (lentils with vitamin C).",
+          "Manufacturers can meet needs by gluten-free lines, lower salt, added bran, fortification."
+        ]
+      },
+      {
+        "heading": "Life stages",
+        "points": [
+          "**Pregnancy**: protein for tissue, iron for blood, calcium for fetal bones, folic acid before conception and early on to prevent neural tube defects. Use pasteurised dairy and cook eggs and meat thoroughly.",
+          "**Teenagers**: energy, calcium with vitamin D, iron, protein. Barriers to healthy eating: likes and dislikes, convenience, availability, cost.",
+          "**Preschool and children**: varied food groups, child-sized portions, water not sugary drinks, check allergens. Parents model choices and offer new vegetables repeatedly.",
+          "Active people need water to replace sweat and keep blood volume."
+        ]
+      },
+      {
+        "heading": "Water and bowel health",
+        "points": [
+          "Water carries dissolved nutrients in blood, removes waste in urine and cools the body by sweating.",
+          "Bowel health: fibre from wholegrain bread, whole fruit with skins and pulses, plus plenty of water.",
+          "Sugar-reduction tactics: compare sugars per 100 g, buy plain yoghurt, swap sweet drinks for water, cut added sugar in recipes."
+        ]
+      },
+      {
+        "heading": "Irish eating trends",
+        "points": [
+          "More ready meals, takeaways and eating out; main meal moved to evening.",
+          "Wider ingredients and cuisines from travel and migration; pasta and rice alongside potatoes.",
+          "Growing interest in lower-fat, wholegrain and plant-based choices, and in sustainability.",
+          "Survey answers give percentages, then possible reasons: time, cost, convenience, health campaigns."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define terms exactly: BMR is minimum energy at rest; a balanced diet suits the individual.",
+          "Link each disorder to cause, effect and dietary correction, with food examples.",
+          "Chart questions: quote figures, compare, then suggest possible reasons without claiming proof.",
+          "Meal plans for special groups must name the nutrient and why that group needs it."
+        ]
+      }
+    ],
+    "Food Industry & Packaging": [
+      {
+        "heading": "Food processing and additives",
+        "points": [
+          "**Added-value food**: raw ingredients processed into a more convenient, higher-value product, e.g. milk into cheese, ready-made soup.",
+          "**Functional food**: gives a health benefit beyond basic nutrition, e.g. plant sterol spreads lower LDL cholesterol; folic acid foods help prevent neural tube defects.",
+          "**Fortification**: adding nutrients above natural level, e.g. vitamin D milk, iron-enriched breakfast cereal.",
+          "**Additives**: sweeteners, emulsifiers (lecithin), humectants (hold moisture), anti-caking agents (free-flowing powders). Only EU-authorised additives, in limited amounts, are allowed and shown by class and E number.",
+          "**Intense sweeteners** (aspartame) are used in tiny amounts; **bulk sweeteners** (sorbitol) also supply volume.",
+          "Preservation: canning (heat and seal, softens food, loses some vitamin C), dehydration (removes water), freezing, pasteurisation, modified atmosphere packing."
+        ]
+      },
+      {
+        "heading": "Useful microorganisms and speciality foods",
+        "points": [
+          "Yeast makes carbon dioxide that raises bread; lactic acid bacteria acidify milk for yoghurt; moulds ripen blue cheese; mushrooms are eaten as large fungi.",
+          "**Speciality foods**: distinctive, often small-batch foods using local ingredients, e.g. farmhouse cheese, artisan chutney.",
+          "Appeal of small producers: distinctive flavour, traceable local sourcing, local jobs, farmers' markets, tourism. Drawback: higher unit price.",
+          "**GM** foods have altered genes; **organic** foods follow production standards limiting synthetic inputs."
+        ]
+      },
+      {
+        "heading": "Packaging",
+        "points": [
+          "Functions: protect from damage and contamination, extend shelf life, inform and attract buyers, allow portions or resealing.",
+          "Materials: polystyrene insulates, glass lets you see contents, waxed cartons resist moisture, plastic trays are light and leak-resistant.",
+          "**Modified atmosphere packaging**: air replaced by a gas mixture before sealing to delay spoilage. **Biodegradable**: broken down by microorganisms.",
+          "Environmental drawbacks of plastic: made from oil, persists as waste, mixed layers are hard to recycle.",
+          "**Green Dot**: contribution made to packaging recovery costs, not proof the pack is recyclable. **PET** code identifies the plastic for recycling."
+        ]
+      },
+      {
+        "heading": "Labelling",
+        "points": [
+          "Labels show name, ingredients in descending weight order, highlighted allergens, nutrition per 100 g, net weight, date mark, storage and cooking instructions, origin.",
+          "**Use by** is a safety date; **best before** is a quality guide.",
+          "Uses: compare salt or sugar per 100 g, avoid allergens, check percentage of main ingredient, compare unit cost, plan storage.",
+          "A gluten-free symbol shows suitability for coeliac disease."
+        ]
+      },
+      {
+        "heading": "Sensory analysis",
+        "points": [
+          "Used to compare recipes, develop new products and check batch quality against a reference.",
+          "**Triangle test**: three coded samples, two identical; taster picks the odd one out. A correct guess happens one time in three by chance.",
+          "**Paired preference test**: compare two coded samples and choose the one preferred.",
+          "Controls: random codes, equal portions, same temperature, tasters separated, water between samples."
+        ]
+      },
+      {
+        "heading": "Agencies and legislation",
+        "points": [
+          "**Bord Bia** promotes Irish food and drink at home and abroad and runs quality assurance schemes with farm audits and traceability.",
+          "Food hygiene law (Hygiene of Foodstuffs Regulations) requires staff training and a HACCP-based food safety system.",
+          "Irish food industry: exports such as beef and butter, imports such as tea and coffee; dairy is a major sector.",
+          "Small and home enterprises give rural jobs, use local ingredients and develop niche products."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Process questions reward the stages in order, then packaging and labelling details.",
+          "Define each term with an example: added-value, functional, fortified, speciality.",
+          "Packaging answers weigh protection and information against environmental impact.",
+          "Sensory tests need controls named and why each is used."
+        ]
+      }
+    ],
+    "Food Spoilage & Safety": [
+      {
+        "heading": "Causes of spoilage",
+        "points": [
+          "**Microorganisms**: bacteria, yeasts and moulds break down food. They need food, moisture, warmth, oxygen (for aerobes) and time.",
+          "**Enzymes**: ripening softens fruit; oxidases brown cut apples and potatoes; tissue enzymes soften fish after death.",
+          "**Oxidation**: air turns fats rancid and browns cut fruit. Vegetables also wilt through water loss.",
+          "**Mould structure**: mycelium (network of hyphae), sporangiophore (upright stalk), sporangium (spore case). Penicillium is blue-green and powdery.",
+          "**Yeast** is a single-celled fungus with nucleus, vacuole and cytoplasm; it ferments sugar to ethanol and carbon dioxide."
+        ]
+      },
+      {
+        "heading": "Useful microorganisms",
+        "points": [
+          "Yeast makes carbon dioxide to raise bread; lactic acid bacteria make cheese and yoghurt (L. bulgaricus in yoghurt); moulds ripen blue cheese.",
+          "**Aerobic** organisms need oxygen; **anaerobic** cannot tolerate it; **facultative anaerobes** grow with or without it.",
+          "Enzymes in food cause deterioration; chilling and lemon juice (acid) slow enzymic browning."
+        ]
+      },
+      {
+        "heading": "Food poisoning and contamination",
+        "points": [
+          "**Infection**: live pathogens such as Salmonella (raw eggs, poultry) are eaten and multiply in the gut, often taking hours to show.",
+          "**Intoxication**: a toxin already formed in food, e.g. Staphylococcus enterotoxin, acts within hours; Bacillus cereus spores survive cooking and grow in rice left warm.",
+          "Salmonella: rod-shaped, Gram-negative, in animal intestines. Listeria: Gram-positive rods found in soil.",
+          "**Cross-contamination**: bacteria move from raw to ready-to-eat food by hands, boards or drips.",
+          "Contaminants: chemical (lead from old pipes, pesticide residues) and physical (glass); each can harm health."
+        ]
+      },
+      {
+        "heading": "Safe storage, cooking and hygiene",
+        "points": [
+          "Fridge 0–5°C; freezer −18°C or colder; bacteria multiply fastest between 5°C and 63°C.",
+          "Cook poultry to a core temperature of 75°C; reheat leftovers only once until piping hot throughout.",
+          "Store raw meat covered in a leakproof container on the lowest shelf, below cooked food.",
+          "Wash hands, use separate boards, keep surfaces clean; check use-by dates.",
+          "**HACCP**: identify hazards, set critical controls, monitor them and correct failures, e.g. check 75°C at the centre and keep cooking if below it."
+        ]
+      },
+      {
+        "heading": "Preservation methods",
+        "points": [
+          "**Freezing**: ice makes water unavailable and cold slows microbes and enzymes. Rapid freezing at −25°C forms small crystals that damage cells less; slow freezing forms large crystals.",
+          "Home freezing of vegetables: wash, blanch to inactivate enzymes, cool, drain, pack in moisture-proof bags, label, freeze at −18°C. Lettuce and bananas freeze poorly.",
+          "**Jam**: heat kills organisms, sugar binds water, pectin gels, sealed jars stop recontamination. **Chutney**: vinegar, sugar and spices.",
+          "**Drying** removes water; **canning** heats and seals, giving long shelf life, but fish in brine is salty. **Irradiation** reduces pathogens and delays sprouting but may lose some vitamins.",
+          "Cold smoking flavours without cooking; hot smoking cooks the fish.",
+          "Frozen food helps meal planning: out-of-season produce, exact portions, less waste."
+        ]
+      },
+      {
+        "heading": "Agencies and law",
+        "points": [
+          "**FSAI**: assesses hazards, coordinates enforcement through official agencies, advises businesses and coordinates alerts and recalls. It does not promote food (that is Bord Bia).",
+          "Food hygiene regulations require clean premises open to inspection and clean, protected handling by staff.",
+          "Public analyst laboratories test food and water for safety and labelling compliance.",
+          "The Department of Agriculture monitors meat and dairy hygiene and livestock tracing."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the principle of each preservation method: remove water, lower temperature, kill microbes, inactivate enzymes or lower pH.",
+          "Give figures: fridge 0–5°C, freezer −18°C, core 75°C.",
+          "Distinguish infection from intoxication with an example of each.",
+          "HACCP answers pair a stage with its hazard, control and corrective action."
+        ]
+      }
+    ],
+    "Household Finances": [
+      {
+        "heading": "Income and deductions",
+        "points": [
+          "**Gross income**: pay before deductions. **Net income**: take-home pay after deductions, so gross minus deductions equals net.",
+          "**PAYE**: employer deducts income tax from pay and sends it to Revenue. Tax funds public services such as schools and hospitals.",
+          "**PRSI**: compulsory earnings-related contributions from workers and employers. They build a record for social insurance benefits.",
+          "**USC**: Universal Social Charge, a tax on liable income above the exemption threshold, charged in bands. A **tax credit** directly reduces the income tax due.",
+          "Income differs between households through number of earners, hours worked, qualifications, experience, caring commitments and retirement pensions."
+        ]
+      },
+      {
+        "heading": "Budgeting",
+        "points": [
+          "**Budget**: a plan comparing expected income with expected spending. It shows overspending, protects essentials and avoids borrowing.",
+          "**Essential spending**: needs such as rent, food and heating. **Discretionary spending**: optional items such as cinema tickets.",
+          "Steps: total take-home income, list fixed costs, divide annual bills by twelve and save monthly, limit optional spending, compare receipts with the plan and adjust.",
+          "A budget should balance, spend no more than net income, and include savings for emergencies. State whether there is a surplus or deficit.",
+          "Spending varies with income, family stage, number of dependants, values and location, for example extra car costs in rural areas."
+        ]
+      },
+      {
+        "heading": "Saving and credit",
+        "points": [
+          "Reasons to save: emergencies, spreading the cost of future purchases, and avoiding interest on borrowing.",
+          "**Demand deposit account**: withdraw without notice. **Notice account**: needs notice, so access is restricted but interest may be higher.",
+          "Compare saving options on interest rate, access, notice periods and withdrawal penalties. Emergency money must stay accessible.",
+          "Credit types: personal loan, hire purchase, credit card, overdraft. Advantages: immediate use, spread the cost. Disadvantages: interest, total cost above cash price.",
+          "**APR**: annual percentage rate, the true yearly cost of credit. The Consumer Credit Act 1995 requires written agreements, APR disclosure, honest advertising and regulates moneylenders."
+        ]
+      },
+      {
+        "heading": "Insurance",
+        "points": [
+          "**Premium**: the sum paid to the insurer. **Policy**: the document setting out risks covered, exclusions and terms. **Excess**: the part of a claim you pay yourself.",
+          "Home insurance: buildings cover for rebuilding, contents cover for belongings, and personal liability cover for injury to visitors.",
+          "Check the sum insured matches rebuilding cost; underinsuring leaves a shortfall. Compare premium and excess on equivalent policies.",
+          "**Term assurance**: pays a lump sum if death occurs in a fixed period. **Whole-life assurance**: pays on death whenever it occurs. **Mortgage protection**: clears the loan if the borrower dies.",
+          "Private health insurance, for example VHI, can cover hospital and consultant costs and protect savings from large bills."
+        ]
+      },
+      {
+        "heading": "Mortgages and State support",
+        "points": [
+          "Lenders check deposit, verified stable income, repayment history and ability to pay after regular expenses. They also need a property valuation and clear title.",
+          "**Repayment (annuity) mortgage**: each payment covers interest plus part of the principal. Interest is larger early on and falls as the balance falls.",
+          "**Fixed rate**: unchanged for an agreed term, so budgeting is certain. **Variable rate**: can rise or fall with repayments.",
+          "**Social insurance** (for example Jobseeker's Benefit, Maternity Benefit) depends on PRSI contributions. **Social assistance** (Jobseeker's Allowance, Supplementary Welfare Allowance) is means-tested.",
+          "Contributory State pension needs a sufficient PRSI record; non-contributory is means-tested. Child Benefit is universal. **Working Family Payment** tops up low-paid working families with children, at 60% of the gap between income and the family-size limit.",
+          "**MABS**: free, independent money advice. It helps prepare a realistic budget and negotiate affordable repayments with creditors."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always give an example with each point, such as rent for essential spending or a demand account for saving.",
+          "For budget questions, allocate every euro, make the total equal the income given, and cover savings and irregular bills.",
+          "Distinguish pairs clearly: gross and net, essential and discretionary, social insurance and social assistance, term and whole-life.",
+          "In 'discuss' or 'evaluate' answers give an advantage and a disadvantage, for example credit spreads cost but adds interest."
+        ]
+      }
+    ],
+    "Nutrition: Lipids": [
+      {
+        "heading": "Structure",
+        "points": [
+          "**Lipids**: fats and oils made of carbon, hydrogen and oxygen only. They contain no nitrogen and do not dissolve in water.",
+          "**Triglyceride**: one glycerol joined to three fatty acids by ester bonds, formed by three condensation reactions that release three water molecules.",
+          "**Saturated**: no carbon double bonds, maximum hydrogen, for example stearic acid (18:0). **Monounsaturated**: one C=C, for example oleic acid. **Polyunsaturated**: two or more C=C, for example linoleic acid.",
+          "**Cis**: hydrogens on the same side of the double bond, giving a bent chain. **Trans**: hydrogens on opposite sides, giving a straighter chain.",
+          "**Omega-3**: the first double bond is at the third carbon from the methyl end."
+        ]
+      },
+      {
+        "heading": "Sources and types",
+        "points": [
+          "Animal: butter, cream, suet, cheese. Vegetable: olive oil, sunflower oil, nuts, avocado. Marine: salmon, mackerel, fish oils.",
+          "Saturated fats are mostly animal and solid at room temperature. Unsaturated fats are mostly plant or fish and liquid.",
+          "**Essential fatty acids**: linoleic and alpha-linolenic acid. The body cannot make them, so they must come from food.",
+          "**Visible fat** can be seen, such as meat fat or butter. **Invisible fat** is hidden in foods such as pastry, biscuits and cheese."
+        ]
+      },
+      {
+        "heading": "Functions and health",
+        "points": [
+          "Fat gives 9 kcal (37 kJ) per gram, more than twice the energy of carbohydrate. It supplies essential fatty acids and carries vitamins A, D, E and K.",
+          "Stored fat under the skin insulates the body and fat around organs cushions them. Fatty acids also form cell membranes.",
+          "**Omega-3** supports brain and eye development and can lower blood triglycerides, helping heart health. Sources: salmon, mackerel, walnuts.",
+          "**LDL**: carries cholesterol to tissues and high levels build up in artery walls. **HDL**: carries excess cholesterol back to the liver.",
+          "**Cholesterol**: a waxy lipid made in the liver and found in animal foods. It is needed for cell membranes, hormones and bile. Industrial trans fats raise LDL.",
+          "Replacing saturated fat with unsaturated fat can lower LDL. Reduce fat by trimming visible fat, grilling not frying and using low-fat milk."
+        ]
+      },
+      {
+        "heading": "Digestion",
+        "points": [
+          "Mouth and stomach: little fat digestion. **Bile** from the liver emulsifies fat into tiny droplets in the small intestine.",
+          "Pancreatic juice and intestinal juice contain **lipase**, which breaks triglycerides into fatty acids and glycerol.",
+          "Fatty acids and glycerol are absorbed into the lacteals in the villi."
+        ]
+      },
+      {
+        "heading": "Properties and spoilage",
+        "points": [
+          "**Melting point**: temperature at which solid fat becomes liquid. Natural fats melt over a range as they contain mixed triglycerides.",
+          "**Smoke point**: fat gives off visible smoke as it breaks down, forming acrolein. **Flash point**: higher; vapour can briefly ignite near a flame.",
+          "**Plasticity**: ability of a fat to be spread or moulded without breaking. **Hydrogenation**: adding hydrogen to unsaturated oil to harden it.",
+          "**Emulsion**: oil droplets dispersed in water, for example mayonnaise. **Lecithin** in egg yolk is the emulsifier; its water-loving head and oil-loving tail stop droplets joining.",
+          "**Oxidative rancidity**: oxygen attacks unsaturated bonds giving off-smells. **Hydrolytic rancidity**: water and lipase split triglycerides, releasing free fatty acids.",
+          "**Homogenisation**: milk fat is broken into small globules so cream does not separate."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define terms exactly and give a named example, such as stearic, oleic and linoleic acid for the three types of fatty acid.",
+          "Questions often ask for two functions: use energy and insulation, then cushioning or fat-soluble vitamins. Quote 9 kcal per gram.",
+          "Distinguish pairs carefully: smoke and flash point, oxidative and hydrolytic rancidity, cis and trans, LDL and HDL.",
+          "Name food sources by type: butter animal, olive oil vegetable, salmon marine."
+        ]
+      }
+    ],
+    "Nutrition: Vitamins & Minerals": [
+      {
+        "heading": "Vitamin C and the B group",
+        "points": [
+          "**Vitamin C**: water-soluble. Functions: makes collagen for wound healing, improves non-haem iron absorption, acts as an antioxidant. Sources: oranges, blackcurrants, red peppers, broccoli. Deficiency: scurvy, with bleeding gums and slow healing.",
+          "Protect vitamin C: prepare just before use, avoid soaking, steam briefly or use little water. It is lost by leaching, heat and oxidation.",
+          "**Vitamin B1** (thiamine): helps release energy from food. Deficiency: beriberi. **Niacin** (B3) deficiency: pellagra. **B12** deficiency: anaemia.",
+          "**Folate** (folic acid, B9): needed for red cell production and DNA synthesis. Taken before and in early pregnancy to reduce neural tube defects. Sources: spinach, lentils, fortified cereals.",
+          "Folic acid is water-soluble, so it is lost into cooking water."
+        ]
+      },
+      {
+        "heading": "Fat-soluble vitamins",
+        "points": [
+          "**Vitamin A** (retinol): forms the visual pigment rhodopsin for dim-light vision, keeps skin and linings healthy, aids growth. Deficiency: night blindness, dry eyes, infections.",
+          "Vitamin A sources: eggs, liver, oily fish give retinol. Carrots give beta-carotene, which the body converts. Excess supplements can be harmful.",
+          "Vitamin A is fat-soluble, fairly stable in brief cooking, and damaged by oxygen.",
+          "**Vitamin D**: helps absorb calcium and phosphorus and mineralises bones and teeth. Sources: sunlight on skin, oily fish, eggs. Deficiency: rickets in children, osteomalacia in adults.",
+          "**Vitamin K**: needed for blood clotting; deficiency causes poor clotting. Vitamin D is fat-soluble, insoluble in water and stable in cooking."
+        ]
+      },
+      {
+        "heading": "Calcium and sodium",
+        "points": [
+          "**Calcium**: strong bones and teeth, muscle contraction, blood clotting. Sources: milk, cheese, yoghurt, sardines with bones, kale.",
+          "Calcium deficiency: rickets, osteomalacia, and higher risk of osteoporosis later.",
+          "Vitamin D improves calcium absorption. Oxalic acid and phytic acid bind calcium and reduce absorption.",
+          "**Sodium**: fluid balance and nerve impulses. Sources: table salt, bread, cured bacon. Too much raises blood pressure.",
+          "**Potassium**: muscle contraction and fluid balance; bananas and beans."
+        ]
+      },
+      {
+        "heading": "Iron",
+        "points": [
+          "**Iron**: part of haemoglobin carrying oxygen in blood, myoglobin storing oxygen in muscle, and enzymes releasing energy. Deficiency: iron-deficiency anaemia with tiredness.",
+          "**Haem iron**: from meat, liver and beef; well absorbed. **Non-haem iron**: from lentils, spinach and fortified cereals; less well absorbed.",
+          "Vitamin C turns ferric iron into the more absorbable ferrous form. Eat fruit or peppers with plant iron foods.",
+          "Phytates in bran and tannins in tea bind iron and reduce uptake, so drink tea between meals.",
+          "Teenagers and menstruating women need extra iron for growth and blood loss."
+        ]
+      },
+      {
+        "heading": "Other minerals and supplements",
+        "points": [
+          "**Iodine**: thyroid hormones; deficiency causes goitre. **Zinc**: skin repair and healing.",
+          "Match deficiencies to diseases: vitamin A night blindness, vitamin D rickets, B1 beriberi, niacin pellagra, vitamin C scurvy, iodine goitre.",
+          "Supplements help identified needs but cannot replace a varied diet, and excess can be costly or harmful."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For each nutrient give two functions, two named food sources and a deficiency disease. Name the disease, not just 'illness'.",
+          "Always link vitamin C with iron and vitamin D with calcium.",
+          "Explain absorption with the reason: tea tannins or phytates bind iron; vitamin C makes it absorbable.",
+          "Give preservation tips for vitamin C and say why water-soluble vitamins are lost."
+        ]
+      }
+    ],
+    "Household Appliances": [
+      {
+        "heading": "Choosing an appliance",
+        "points": [
+          "Compare purchase price and running costs, capacity against household size, and the space available including door clearance.",
+          "Check energy rating, guarantee, repair service, noise and ease of cleaning. A cheap model can cost more over its life.",
+          "Research using manufacturer specifications, independent test reports, reviews and retailer advice, not sales claims alone.",
+          "**Energy label**: EU rating comparing efficiency of similar models, with annual kWh. Multiply kWh by the unit price of electricity to estimate yearly cost. Also compare capacity.",
+          "Look for safety marks and quality marks, such as the CE mark."
+        ]
+      },
+      {
+        "heading": "Refrigerator",
+        "points": [
+          "**Compressor**: raises refrigerant pressure and temperature. **Condenser**: releases heat outside as gas turns to liquid. **Expansion valve**: lowers pressure.",
+          "**Evaporator**: refrigerant boils and absorbs heat from inside the cabinet. Gas returns to the compressor. A **thermostat** switches cooling on and off.",
+          "Use guidelines: keep at 0–5°C, leave space for air circulation, keep door openings brief, cover raw meat and store it below cooked food.",
+          "Modern features: door alarm, digital display, automatic defrost, LED lighting, humidity drawers."
+        ]
+      },
+      {
+        "heading": "Microwave oven",
+        "points": [
+          "**Transformer**: steps up mains voltage for the magnetron. **Magnetron**: converts electrical energy into microwaves. **Waveguide**: directs them into the metal cavity.",
+          "**Turntable**: rotates food for even heating. The door is screened and interlocked to contain radiation.",
+          "Microwaves make polar water molecules vibrate, producing heat. Heat then spreads inwards by conduction.",
+          "Guidelines: use microwave-safe containers with no metal, stir midway, observe standing time and check food is heated throughout.",
+          "Advantages: quick reheating, defrosting, little water so nutrients are kept. Limits: poor browning and uneven heating. A combination model adds a grill or convection oven.",
+          "Modern features: weight-based defrost, digital controls, programmable memory."
+        ]
+      },
+      {
+        "heading": "Kettle and motorised appliances",
+        "points": [
+          "**Electric kettle**: current heats a resistive element, heat passes to the water and convection circulates it. Steam triggers an automatic cut-out.",
+          "Kettle use: fill between the level marks, close the lid before switching on, boil only the water needed and keep the base dry.",
+          "**Food processor**: a motor turns a blade or disc. Use the locking lid, respect the fill limit, use pulse for texture and unplug before cleaning.",
+          "Care: unplug and cool before cleaning, never immerse the electrical base, descale a kettle regularly."
+        ]
+      },
+      {
+        "heading": "Safety, technology and sustainability",
+        "points": [
+          "Safety: dry hands, undamaged leads, correct plug fuse, earth wire, no overloaded sockets, and disconnect before cleaning.",
+          "Technology saves time and labour: washing machines, dishwashers, timers, heating apps, online banking and budgeting apps.",
+          "Sustainable use: choose an efficient, correctly sized and repairable model, use full loads on eco settings, and switch off standby.",
+          "Dispose of old appliances through retailer take-back or WEEE collection so materials are recovered."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn the order of fridge parts and what each does: compressor, condenser, expansion, evaporator, thermostat.",
+          "For microwaves, name magnetron, transformer and waveguide and explain heating by polar water molecules.",
+          "'Profile an appliance' answers need operation, guidelines for use, and care or modern features, with a named appliance.",
+          "Give a reason with each selection factor, such as measure space so it fits."
+        ]
+      }
+    ],
+    "Textiles": [
+      {
+        "heading": "Fibres",
+        "points": [
+          "**Natural**: cotton, wool, linen, silk. **Regenerated**: viscose, made from plant cellulose. **Synthetic**: polyester, nylon, acrylic.",
+          "Cotton: absorbent, cool, strong even when wet, withstands frequent washing, so suits towels and sheets. It creases and can shrink.",
+          "Wool: warm, absorbent, but shrinks or felts with heat and agitation. Hot washing locks the scales together.",
+          "Polyester: hard-wearing, crease-resistant, dries quickly, so suits curtains. Nylon: strong and elastic, used in tights.",
+          "Blends combine the strengths of fibres and can be cheaper than pure fibres such as linen."
+        ]
+      },
+      {
+        "heading": "Fabric construction and finishes",
+        "points": [
+          "**Woven**: warp and weft threads interlaced. **Knitted**: interlocking loops, stretchy. **Non-woven**: bonded fibres, for example felt.",
+          "**Finishes** improve performance: waterproofing, stain-resistant, crease-resistant and flame-retardant. Choose a finish to suit the use.",
+          "**Flame-retardant finish**: Proban on cotton reduces flammability and makes fabric self-extinguish when the flame is removed. It is not fireproof.",
+          "Upholstery fire labels show tested resistance to ignition by cigarettes and matches.",
+          "Fabric conditioner reduces static cling on synthetics."
+        ]
+      },
+      {
+        "heading": "Fabric properties",
+        "points": [
+          "**Absorbent**: takes up moisture readily, suits towels. **Colourfast**: dye resists fading and running in washing.",
+          "**Crease-resistant**: recovers shape so less ironing is needed. **Flammable**: catches fire and burns readily.",
+          "Other useful properties: strength, durability, abrasion and stain resistance for upholstery, insulation for blankets, opacity for curtains.",
+          "Choose by purpose, cost, appearance (colour, texture, drape), personal comfort and ease of care."
+        ]
+      },
+      {
+        "heading": "Laundry and care labels",
+        "points": [
+          "**Surfactants** in detergent lower the surface tension of water, wet the fibres and lift grease. **Enzymes** such as proteases break down protein stains. **Fluorescents** make whites look brighter.",
+          "Care symbols: wash tub with a number is the maximum temperature; a hand means hand wash; a crossed triangle means do not bleach.",
+          "Iron dots show heat: one dot cool, two medium, three hot. A crossed-out circle means do not dry clean. A crossed-out tumble dryer means do not tumble dry.",
+          "Drying symbols include line dry, drip dry and dry flat. Wool is reshaped and dried flat as hanging wet stretches it.",
+          "Sort washing by colour and fabric, and follow the label to prevent shrinkage and damage."
+        ]
+      },
+      {
+        "heading": "Uses of household textiles",
+        "points": [
+          "Towels absorb water, blankets give warmth, curtains give privacy and block light, rugs dampen sound, oven gloves protect from heat.",
+          "Buying criteria: resistance to repeated washing, durability, colour to suit the room, safety and price.",
+          "Upholstery needs to be hard-wearing, stain-resistant and carry a fire-safety label."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always link a fibre or finish to a named use and a property, such as cotton for towels because it is absorbent.",
+          "Learn the care symbols in order: wash, bleach, dry, iron, dry clean. Say exactly what each means.",
+          "Say a flame-retardant finish slows burning and self-extinguishes; never call fabric fireproof.",
+          "Define terms such as absorbent, colourfast and crease-resistant in one clear sentence."
+        ]
+      }
+    ],
+    "Energy": [
+      {
+        "heading": "Energy sources",
+        "points": [
+          "**Non-renewable**: coal, oil, peat, natural gas. They are finite, take millions of years to form and release carbon dioxide when burned.",
+          "**Renewable**: wind, solar, hydro, biomass. They are naturally replenished, so they cannot run out.",
+          "Always give one named example with each definition, for example wind renewable and coal non-renewable."
+        ]
+      },
+      {
+        "heading": "Benefits of renewables",
+        "points": [
+          "Little operating air pollution, because wind and solar need no fuel burned to generate electricity.",
+          "Fewer greenhouse gas emissions, helping reduce climate change.",
+          "Reduce reliance on imported fuels. Wind power suits Ireland's windy climate."
+        ]
+      },
+      {
+        "heading": "Saving energy at home",
+        "points": [
+          "Heating: insulate the attic, walls and hot-water cylinder, fit draught excluders, use timers and thermostats. Slower heat loss means less fuel used.",
+          "Lighting: use LED lamps, which give the same light for less electricity, and switch off lights in empty rooms.",
+          "Appliances: switch off instead of leaving on standby, choose high energy ratings, and use full loads."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give two renewable and two non-renewable examples when asked to contrast them.",
+          "Pair every saving measure with the reason it saves energy, such as insulation slows heat loss.",
+          "Dispose of old appliances through WEEE collection or retailer take-back so materials are recycled."
+        ]
+      }
+    ],
+    "The Family": [
+      {
+        "heading": "Family types and sociology terms",
+        "points": [
+          "**Family**: a group linked by birth, marriage, adoption or ongoing care, whose members support one another.",
+          "**Nuclear**: parents and children. **One-parent**: one adult raising children. **Extended**: other relatives such as grandparents live together or close by. **Blended** (reconstituted): partners and children from earlier relationships.",
+          "**Universality**: families exist in every society, though their form differs. **Kinship**: ties by descent, marriage or adoption. **Monogamy**: one spouse at a time.",
+          "**Socialisation**: learning society's values and behaviour. **Social mobility**: movement between socio-economic groups. **Social change**: shift in society's practices or institutions.",
+          "**Culture**: shared way of life. **Norms**: expected behaviour. **Values**: principles such as fairness. **Role**: behaviour expected of a position, such as parent."
+        ]
+      },
+      {
+        "heading": "Functions and needs",
+        "points": [
+          "Functions: economic (earn and budget), physical (food, shelter, clothing), emotional (affection, security), educational (reading, homework), social (manners, sharing).",
+          "Children's needs: physical, emotional, social and intellectual. Nutritious food, warm shelter, consistent affection and praise build health and confidence.",
+          "State supports: Child Benefit for economic costs, public schools for education, public health services for physical care."
+        ]
+      },
+      {
+        "heading": "Family change",
+        "points": [
+          "Since the mid-1900s: smaller households, rural to urban movement, later marriage, more cohabitation, lone-parent and blended families.",
+          "Economic: dual incomes, high rents keep adult children at home, high childcare costs may rely on grandparents.",
+          "Social: greater gender equality means shared care and earning, and separation and remarriage are more accepted.",
+          "Technological: remote working and video calls keep relatives connected."
+        ]
+      },
+      {
+        "heading": "Roles through the life cycle",
+        "points": [
+          "Stages: new couple, expanding with children, contracting as children leave, retirement and later life.",
+          "Parents move from hands-on infant care to guiding teenagers; adult children may later help ageing parents.",
+          "Children progress from simple chores to helping siblings, cooking and sharing decisions.",
+          "Gender roles are now negotiated: earning, childcare and household tasks are shared by time and skill, not by sex."
+        ]
+      },
+      {
+        "heading": "Resource management",
+        "points": [
+          "**Inputs**: resources and goals, such as money, time, skills and people. **Throughputs**: planning, decisions and actions. **Outputs**: results, checked against the goal.",
+          "Example: for a meal, budget and time are inputs, shopping and cooking are throughputs, the finished meal is the output.",
+          "Non-financial resources: time, skills and people, such as a meal-planning skill or children doing chores.",
+          "Good management sets shared priorities, budgets income, divides chores fairly and reviews routines."
+        ]
+      },
+      {
+        "heading": "Communication and conflict",
+        "points": [
+          "Good communication builds trust, clarifies expectations and lets problems be solved before they grow.",
+          "Teenage conflict often involves curfews, chores, devices and school work. Adolescents seek independence while parents stress safety.",
+          "Resolve by calming down first, listening without interrupting, then negotiating a clear compromise such as a later curfew with a check-in.",
+          "Positive parent-child relationships build self-esteem and teach children to resolve disputes."
+        ]
+      },
+      {
+        "heading": "Additional needs and supports",
+        "points": [
+          "Challenges for a family caring for a member with additional needs: reduced income, equipment and travel costs, time on appointments and services, fatigue, and less time for siblings.",
+          "Voluntary organisations such as Enable Ireland give children's services, respite breaks and adult skills training.",
+          "Older relatives help with childcare, advice, skills and passing on traditions."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define each term and add a family example. Questions repeatedly ask for family definitions, types and functions.",
+          "Use inputs, throughputs and outputs in the correct order when applying the framework to a task such as a holiday or a family Monday.",
+          "For change questions name a social, economic and technological change and its effect on family structure or roles.",
+          "For conflict questions give a specific cause and a resolution method, not just 'talk about it'."
+        ]
+      }
+    ],
+    "Older Persons": [
+      {
+        "heading": "Needs and independence",
+        "points": [
+          "Needs: secure income, healthcare, safe suitable housing, nutritious food and social contact.",
+          "**Independence**: managing daily life and making choices. It preserves dignity and confidence and limits isolation.",
+          "Ways to keep it: an accessible home such as a bungalow, a pension for regular bills, free travel, meal delivery, home support and a social group."
+        ]
+      },
+      {
+        "heading": "State and community supports",
+        "points": [
+          "**State Pension**: regular income for daily expenses.",
+          "**Free Travel**: lets older people attend appointments and visit others.",
+          "**Meals on Wheels**: meals delivered to those unable to cook regularly.",
+          "**Home support**: help with dressing, personal care and household tasks so a person can stay at home.",
+          "**Sheltered housing**: a private home with help nearby."
+        ]
+      },
+      {
+        "heading": "Roles in the family",
+        "points": [
+          "Grandparents give childcare for working parents, emotional support, advice and family stories.",
+          "They may also give occasional financial help, collect children from school and help with homework.",
+          "Responsibilities shift over the family life cycle: parents may care for older relatives while grandparents' role changes as grandchildren grow."
+        ]
+      },
+      {
+        "heading": "Changes affecting older people",
+        "points": [
+          "People live longer thanks to better healthcare, nutrition, safer housing and home help.",
+          "Social and economic change: dual-earner families need childcare, lone parents need support, high housing costs keep adult children at home.",
+          "Pensions give greater financial independence, and better health allows volunteering and activity."
+        ]
+      },
+      {
+        "heading": "Challenges",
+        "points": [
+          "Loneliness and isolation, health problems, mobility difficulties and rising costs.",
+          "Stairs and large homes may no longer suit; downsizing or accessible housing helps.",
+          "Heavy caring demands can strain grandparents' health and time."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name a specific support and what it provides, such as Meals on Wheels delivers dinner.",
+          "Link each support to the need it meets, such as money, mobility, food or personal care.",
+          "For living together, give two advantages and two disadvantages: closer relationships and easier childcare against reduced privacy and disagreement over routines.",
+          "Evaluate grandparents' role by covering both benefits and strain."
+        ]
+      }
+    ],
+    "Marriage & Family Law": [
+      {
+        "heading": "Marriage and its requirements",
+        "points": [
+          "**Marriage**: a voluntary, legally recognised, exclusive union of two people. It gives legal rights and duties beyond cohabitation.",
+          "Both must be at least 18, freely consent, be free to marry and not be in a prohibited relationship.",
+          "Normally give three months' notice to the registrar, marry before a registered solemniser and two witnesses, then register the marriage.",
+          "Marriages vary: same or different sex, shared or different beliefs, civil, religious or secular ceremony, first marriage or remarriage."
+        ]
+      },
+      {
+        "heading": "Rights and responsibilities of spouses",
+        "points": [
+          "Rights: succession (inheritance) rights, and protection of the family home.",
+          "**Family Home Protection Act 1976**: one spouse generally cannot sell, lease or mortgage the family home without the other's prior written consent.",
+          "Responsibilities: financially support the family according to means, share care and education of children, share household tasks.",
+          "Maintenance: a court can order support for a dependent spouse or children; attachment of earnings deducts it from wages if unpaid."
+        ]
+      },
+      {
+        "heading": "Preparing for marriage",
+        "points": [
+          "Pre-marriage courses let couples practise listening and resolving conflict without blame.",
+          "They agree a household budget and joint finances before commitments are made.",
+          "They discuss expectations about children, roles and sharing care and domestic work.",
+          "Marriage customs differ by culture: how couples meet (independently or by family introduction), civil or religious ceremony, dress and symbols."
+        ]
+      },
+      {
+        "heading": "Marriage difficulties and breakdown",
+        "points": [
+          "**Counselling**: a trained counsellor confidentially helps partners communicate; it cannot impose a settlement.",
+          "**Mediation**: an impartial mediator (Family Mediation Service) helps partners agree parenting and finances themselves.",
+          "**Separation agreement or judicial separation**: sets maintenance, housing and child arrangements; the couple stay married and cannot remarry.",
+          "**Divorce**: ends the marriage and allows remarriage. Spouses must have lived apart at least two of the previous three years, with no reasonable prospect of reconciliation and proper provision for spouses and dependants."
+        ]
+      },
+      {
+        "heading": "Wills",
+        "points": [
+          "Reasons: records who inherits, avoids family disputes and relying on intestacy rules, names guardians for minor children, appoints an executor.",
+          "**Executor**: the person who carries out the will and administers the estate.",
+          "Procedure: list assets, choose beneficiaries and gifts, appoint an executor, write the will, then sign it.",
+          "Valid will: maker has capacity, it is written, and signed before two independent witnesses present together, who also sign in the maker's presence. Witnesses should not be beneficiaries.",
+          "Date it and store it safely; tell the executor where it is."
+        ]
+      },
+      {
+        "heading": "Children's rights and protection",
+        "points": [
+          "Children's rights: adequate food and shelter, protection from abuse and neglect, medical care, education, play, privacy and a say in matters affecting them.",
+          "**Child Care Act 1991**: authorities can intervene where a child is at risk, using supervision at home or a court care order for placement in care.",
+          "**Maintenance Act 1976**: courts can order financial support for dependent children."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward the full list of marriage requirements: age 18, free consent, free to marry, not prohibited relationship, three months' notice, solemniser and witnesses.",
+          "For wills, give reasons and then the steps in order, including two independent witnesses present together.",
+          "Compare counselling, mediation, separation and divorce, stating that only divorce ends the marriage.",
+          "For rights and responsibilities, give one point each on money, home, children and inheritance."
+        ]
+      }
+    ],
+    "Elective 1: Irish Housing": [
+      {
+        "heading": "Housing tenure and provision",
+        "points": [
+          "**Owner-occupied**: buyer pays a deposit, legal fees and stamp duty, then mortgage, property tax and repairs. Repayments build equity; owners control alterations and have security of tenure.",
+          "**Private renting**: smaller upfront cost (deposit plus advance rent), easier to move for work, landlord handles major repairs. No equity and limited freedom to alter.",
+          "**Social housing**: local authorities and approved or voluntary housing bodies (for example Respond) rent to eligible households; rent is related to income and allocation follows assessed need.",
+          "**Housing co-operative**: members organise housing together and share land, building and legal costs, unlike applying individually for a council tenancy.",
+          "Private renting tenancies are registered with the PRTB, and rented homes must meet minimum standards for heating, light, ventilation and sanitation."
+        ]
+      },
+      {
+        "heading": "Supports and policy",
+        "points": [
+          "**Housing Assistance Payment (HAP)**: for households approved for social housing; the council pays rent to a private landlord and the tenant pays an income-related contribution.",
+          "**Tenant purchase scheme**: eligible local authority tenants could buy their home at a discount.",
+          "**Affordable housing scheme**: eligible buyers could buy new local authority homes at a discount.",
+          "**Housing for All** features: more social housing and shared equity to help affordable purchase.",
+          "Energy-efficiency grants for insulation lower running costs."
+        ]
+      },
+      {
+        "heading": "Housing history and trends",
+        "points": [
+          "Nineteenth century: small single-storey thatched rural cottages; Georgian terraces in towns, some later becoming tenements.",
+          "Twentieth century: council estates, two-storey semi-detached suburban houses with gardens, rural bungalows.",
+          "Recent: apartments, townhouses and higher density; commuter towns; conversion of older buildings; better insulation and heat pumps; grants to reuse vacant homes.",
+          "Causes of change: urbanisation, public building programmes, car ownership and rising land costs."
+        ]
+      },
+      {
+        "heading": "Influences on housing choice",
+        "points": [
+          "Economic: income limits repayments or rent; interest rates change borrowing costs; maintenance costs affect running affordability.",
+          "Social: family size sets bedroom and storage needs; nearby schools, work, relatives and transport.",
+          "Environmental: orientation, compact shape, shared walls and a high BER cut heating costs.",
+          "Supply and policy: scarce urban rentals and long waiting lists push households to renting, apartments or commuting."
+        ]
+      },
+      {
+        "heading": "Needs of different households",
+        "points": [
+          "Families: more bedrooms, storage, safe play space and nearby schools.",
+          "Single adults or students: affordable compact flat or shared house near work, college and transport.",
+          "Older people: single-storey layout, level access, warmth and nearby shops and health services.",
+          "Wheelchair users: step-free entrance, wide doors and circulation, accessible bathroom.",
+          "Homeless people: reliable shelter, private washing and toilet, secure storage and cooking facilities."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward linking each factor to the household given: income to affordability, size to bedrooms, location to travel.",
+          "For buy versus rent, give both upfront and ongoing costs, and mention equity for buying.",
+          "Name a specific scheme, say what it does and who qualifies.",
+          "When assessing provision, discuss affordability, waiting time and location, not just numbers of homes."
+        ]
+      }
+    ],
+    "Elective 1: Housing, Planning & Building": [
+      {
+        "heading": "Choosing a site and location",
+        "points": [
+          "Site price must leave enough of the budget for building and connecting services.",
+          "Check distance to schools, work, shops, clinics and public transport.",
+          "Check flood risk, drainage and soil stability, which affect safety and foundation design.",
+          "Aspect and slope: south-facing living areas gain daylight and winter sun; a steep site may suit a split-level house."
+        ]
+      },
+      {
+        "heading": "Professionals",
+        "points": [
+          "**Architect**: turns the brief into plans and elevations suited to the site and oversees construction.",
+          "**Structural engineer**: designs and checks foundations, loads and supporting walls.",
+          "**Surveyor**: assesses the site or inspects the building and reports defects.",
+          "**Solicitor**: checks title and rights of way, and handles the contract and transfer of ownership.",
+          "Others: registered electrician for wiring and lighting."
+        ]
+      },
+      {
+        "heading": "Planning permission",
+        "points": [
+          "**Planning permission**: local authority approval so development fits local plans and protects neighbours and landscape.",
+          "Steps: check local policy, publish a newspaper notice, display a site notice, lodge plans, site map, forms and fee with the planning authority.",
+          "The public can inspect the application and make submissions; the authority assesses it and issues a decision with conditions or reasons for refusal.",
+          "Final grant follows once any appeal period has passed; do not build before it.",
+          "**Outline permission** approves the principle only; **full permission** covers detailed plans."
+        ]
+      },
+      {
+        "heading": "Building standards and construction",
+        "points": [
+          "**Building Regulations**: minimum standards for structure, ventilation, insulation, drainage and fire safety, enforced by local building control authorities.",
+          "Warranty schemes (such as the National House Building Guarantee Scheme or HomeBond) cover major structural defects for up to ten years and protect deposits if a registered builder fails.",
+          "**BER certificate**: shows a home's energy performance.",
+          "**Solid floor**: concrete slab on a damp-proofed base. **Suspended floor**: timber joists over a ventilated void."
+        ]
+      },
+      {
+        "heading": "Designing for needs and amenities",
+        "points": [
+          "Present and future needs: enough bedrooms and storage, plus flexible rooms such as a playroom that can become a study or downstairs bedroom.",
+          "Young children: open kitchen-dining for supervision, hall and under-stair storage, safe garden access.",
+          "Wheelchair users: step-free entrance, wider doors, lowered worktops with knee space, switches within seated reach, accessible toilet.",
+          "Technology and energy: CAD to test layouts, heating zones with timers, solar panel space, insulation and high-performance windows.",
+          "Amenities: schools, buses, parks and clinics cut travel and support families without cars."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward naming each professional with a precise role: architect designs, engineer checks structure, surveyor inspects, solicitor handles title.",
+          "Give planning steps in order and include both notices, plans and fee.",
+          "Justify every design point by who lives there and how needs change.",
+          "For plan questions, give a feature, its benefit and a drawback or adaptation."
+        ]
+      }
+    ],
+    "Elective 1: Heating, Water & Lighting": [
+      {
+        "heading": "Central heating and heat transfer",
+        "points": [
+          "**Wet central heating**: a boiler (often gas-fired) heats water, a pump circulates it through pipes to radiators and cooler water returns to be reheated.",
+          "Radiators warm rooms by convection (warm air rises, cooler air moves in below) and radiation.",
+          "Other options: local electric room heaters (quick, costly to run), underfloor heating (even but slow to respond), passive solar heating.",
+          "Choose by heat loss and house size, installation and running cost, space, safety and emissions of the fuel.",
+          "Burning gas releases carbon dioxide, a greenhouse gas from a non-renewable fuel. Solar thermal panels heat water from a renewable source but need backup in winter."
+        ]
+      },
+      {
+        "heading": "Controlling heat",
+        "points": [
+          "**Timer**: heats only when the house is occupied, saving fuel.",
+          "**Room thermostat**: switches heating off at the set temperature and on when the room cools. A cylinder thermostat does the same for hot water.",
+          "**Thermostatic radiator valves**: set a different temperature in each room.",
+          "**Bimetal thermostat**: strip of two metals (such as brass and invar) bonded together expands unequally, bends and opens contacts; used in irons and immersion heaters.",
+          "Comfort guide: about 20–21°C in a living room, lower in kitchens. Insulate the attic and draught-proof to cut heat loss."
+        ]
+      },
+      {
+        "heading": "Ventilation and condensation",
+        "points": [
+          "Ventilation supplies fresh air, dilutes carbon dioxide, removes odours and carries away moisture.",
+          "**Condensation**: water vapour turns to liquid on cold surfaces, causing damp patches, mould, peeling finishes and risks for asthma.",
+          "Reduce it by extracting steam at source, ventilating rooms and insulating cold surfaces. A well-insulated home still needs ventilation.",
+          "Natural: open windows on opposite sides for cross-ventilation. Mechanical: ducted cooker hood with fan and grease filter discharges moist air outside, with vents letting replacement air in."
+        ]
+      },
+      {
+        "heading": "Domestic cold-water supply",
+        "points": [
+          "Mains water enters through a service pipe with a **stopcock**, which isolates the supply for repairs or emergencies.",
+          "The kitchen cold tap is fed directly from the mains, so drinking water stays fresh and uncontaminated.",
+          "A rising main fills a covered, insulated attic cistern through a **ball valve** (float valve), which shuts off inflow when the tank is full.",
+          "The **overflow pipe** carries excess water outside if the ball valve fails, preventing flooding.",
+          "The attic cistern feeds bathroom outlets and the hot cylinder by gravity; height gives pressure. Lag pipes and insulate the tank against freezing."
+        ]
+      },
+      {
+        "heading": "Water treatment and conservation",
+        "points": [
+          "Public water treatment: screening removes debris, sedimentation settles solids, filtration removes fine particles, chlorination disinfects, fluoridation helps prevent tooth decay, then testing checks quality.",
+          "Urban homes use treated mains water; rural homes may use wells or group schemes, which need testing.",
+          "Save water: repair dripping taps, run full washing-machine and dishwasher loads, dual-flush toilets, low-flow showerheads, turn off taps, collect rainwater for the garden."
+        ]
+      },
+      {
+        "heading": "Lighting",
+        "points": [
+          "Properties of light: reflection (mirror brightens a hall), diffusion (frosted shade softens shadows), absorption (dark matt walls cut glare), refraction (bending through glass).",
+          "**Compact fluorescent lamp**: a discharge through low-pressure mercury vapour gives ultraviolet, which a phosphor coating turns into visible light; less energy is wasted as heat than in a filament bulb.",
+          "Modern lighting: LEDs use little electricity and last long; motion sensors and daylight controls cut time lights are on; recessed downlights, pendants and under-cabinet strips suit different tasks.",
+          "Plan general light, task light over worktops and accent light, with separate switches or dimmers; avoid glare and screen reflections.",
+          "Admit more daylight with larger windows or rooflights and by keeping curtains clear of glass."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward naming each part of the cold-water system (stopcock, ball valve, overflow, cistern) with its function.",
+          "For heating, state the fuel, how heat is carried and transferred, and a control with its saving.",
+          "Link properties of light and ventilation to a room use, such as kitchen, study or hall.",
+          "Give at least four distinct water-saving or lighting points and say why each helps."
+        ]
+      }
+    ],
+    "Elective 1: Energy & Emissions": [
+      {
+        "heading": "Energy sources",
+        "points": [
+          "**Non-renewable fuels**: coal, oil, gas and peat are finite; coal formed from ancient plant material over a very long time. Burning them releases carbon dioxide.",
+          "**Renewable energy**: replenished naturally, such as solar, wind and hydro.",
+          "**Solar photovoltaic panels**: turn sunlight into electricity (an inverter supplies alternating current). Benefits: lower bills, no on-site combustion. Drawbacks: high installation cost, low winter output, none at night.",
+          "**Solar thermal collectors**: absorb sunlight and heat water in the cylinder, reducing boiler fuel. Output needs backup, and an unshaded south-facing roof helps."
+        ]
+      },
+      {
+        "heading": "Emissions and their effects",
+        "points": [
+          "Carbon dioxide traps heat (greenhouse effect), enhancing global warming.",
+          "Sulphur dioxide causes acid rain, which damages soils, lakes and ecosystems.",
+          "Nitrogen oxides and smoke particles contribute to smog and poorer air quality.",
+          "Households cut emissions by insulating roofs, using efficient appliances and recycling old fridges at authorised centres to recover refrigerant."
+        ]
+      },
+      {
+        "heading": "Insulation and heat loss",
+        "points": [
+          "Insulation works because trapped air or gas conducts heat poorly and restricted circulation limits convection.",
+          "Attic: mineral wool quilt between and across joists, keeping eaves ventilated. Walls: cavity insulation, professionally installed. Windows: double glazing with a sealed gas gap.",
+          "Also lag the hot-water cylinder and pipes, and draught-proof doors.",
+          "Benefits: warmer, steadier rooms, lower bills, less fuel burned and fewer emissions, and less condensation on warm walls.",
+          "Walls and roof are the biggest heat-loss routes, so insulate them first."
+        ]
+      },
+      {
+        "heading": "Efficiency and BER",
+        "points": [
+          "**Building Energy Rating (BER)**: a registered assessor grades a home from A (most efficient) to G on standard assumptions; needed when selling or letting and shown in adverts.",
+          "A BER compares buildings and does not guarantee actual bills.",
+          "Design choices: south-facing living rooms, roof insulation, double glazing, zoned heating with timer and thermostat.",
+          "Appliance habits: LED or compact fluorescent lamps, full washing and dishwasher loads, lower wash temperatures, line-drying, switching off standby."
+        ]
+      },
+      {
+        "heading": "Electricity supply and bills",
+        "points": [
+          "Supply route: grid, transformer, service cable, meter, consumer unit, circuits.",
+          "**Ring circuit**: leaves the consumer unit, serves several sockets and returns to the same unit, with an earth.",
+          "**kWh**: energy used by 1 kW in one hour. Cost equals kW × hours × unit price; an 1800 W cleaner on for an hour uses 1.8 kWh.",
+          "**Standing charge**: fixed fee for supply. **Unit charge**: price per kWh used. **PSO levy** supports designated generation such as renewables. VAT is added.",
+          "**Voltage**: electrical potential difference in volts; Irish supply is nominally 230 V."
+        ]
+      },
+      {
+        "heading": "Electrical and gas safety",
+        "points": [
+          "**MCB (miniature circuit breaker)**: trips on overload or short circuit and can be reset. A **fuse** melts and must be replaced.",
+          "**Earth wire**: gives a low-resistance path from exposed metal so protection disconnects the supply and a casing does not stay live.",
+          "Safe use: buy approved appliances, keep appliances and wet hands apart, replace damaged leads, avoid overloaded sockets, unplug before cleaning, use qualified electricians.",
+          "Gas: service appliances regularly, keep ventilation clear, switch off burners after use; if gas is suspected, avoid switches, leave and call emergency services."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward the principle behind each measure, such as trapped air conducting poorly, not just the name.",
+          "Pair every saving with a benefit: lower bill, less fuel or fewer emissions.",
+          "For solar, give one advantage and one limitation. For safety, give the hazard each precaution prevents.",
+          "Define kWh, standing charge and BER precisely; match each emission to its effect."
+        ]
+      }
+    ],
+    "Elective 2: Patterns & Fashion": [
+      {
+        "heading": "Fashion influences and trends",
+        "points": [
+          "Influences: friends, celebrities, influencers, social media, magazines and television, budget, hobbies, culture, climate and occasion.",
+          "Current trends: **athleisure** (sports leggings and sweatshirts worn every day), oversized tailoring, romantic lace and ruffles, vintage or retro revival.",
+          "Vintage and second-hand clothing appeal because pieces are distinctive and reuse extends garment life and cuts textile waste.",
+          "Economic conditions shape fashion: in recession buyers prefer durable, versatile basics and producers may use cheaper fabrics.",
+          "Technology: computer-aided design speeds pattern making and grading; stretch fibres such as elastane allow close-fitting sportswear."
+        ]
+      },
+      {
+        "heading": "Design elements and principles",
+        "points": [
+          "Elements: line, shape, colour, texture. Vertical seams and related colours from top to toe suggest height; high contrast draws the eye to a feature.",
+          "**Balance**: equal visual weight, for example matching pockets or lapels (symmetrical).",
+          "**Proportion**: pleasing size relationship between parts, such as a short jacket over long trousers.",
+          "**Emphasis**: one focal point, such as a contrasting brooch or neckline trim.",
+          "**Harmony** from similar tones; **rhythm** from repeating a colour or shape, such as yellow earrings echoed in a bag."
+        ]
+      },
+      {
+        "heading": "Commercial patterns",
+        "points": [
+          "Choose a pattern by actual body measurements against the size chart, your sewing skill and suitability of the fabric.",
+          "Envelope details: fabric requirement chart (length to buy for size and fabric width), notions needed, suggested fabrics, line drawings.",
+          "Pattern markings include grain line, notches, darts and fold line; lay pieces along the grain.",
+          "To lengthen a pattern, cut across the alteration line, insert tissue equal to the extra length, keep grain lines aligned, tape and redraw the side seams.",
+          "Press seams and darts as each stage is finished so they lie flat before other seams cross them."
+        ]
+      },
+      {
+        "heading": "Choosing and evaluating clothing",
+        "points": [
+          "Functions of clothing: protection from weather, modesty, identification through uniform, and self-expression.",
+          "Match garment to purpose: stretch and moisture-wicking fabric for running, waterproof layers and boots for festivals, close fit and safety footwear for workwear.",
+          "School and healthcare uniforms: washable fabrics, room to move, pockets, removable layers, crest or colours for identity.",
+          "Children's clothing: easy fastenings such as Velcro, flexible fabrics, removable layers and flat shoes for active play.",
+          "Evaluate any outfit under comfort, function and appearance (shape, colour, line), giving a point for each."
+        ]
+      },
+      {
+        "heading": "Sketching and restyling",
+        "points": [
+          "Sketch a clear front or back view with labels for neckline, sleeves, fastenings, pockets and trims, and state the fabric and colour.",
+          "Restyle old denim by shortening hems, reshaping sleeves, or adding patches or appliqué; stitch only the patch face so a pocket stays usable.",
+          "Accessories such as scarves, belts and bags update outfits cheaply, but too many details compete visually.",
+          "Formal outfits: fitted bodice with flared skirt or tailored jacket and trousers, with one focal accent."
+        ]
+      },
+      {
+        "heading": "Irish fashion industry",
+        "points": [
+          "The industry has family firms and larger firms across clothing, footwear and accessories; some design in Ireland and outsource manufacture.",
+          "Small firms and home knitters create local jobs, keep traditional crafts alive and sell specialist limited-run products.",
+          "**Philip Treacy** is an Irish milliner known for sculptural hats and dramatic runway headpieces, often with feathers.",
+          "Traditional crafts such as Aran cables, tweed and lace inspire modern designs.",
+          "Promotion: Irish designer shows for overseas buyers, fashion weeks, online campaigns, collaborations with retailers.",
+          "Careers: fashion designer (researches trends, sketches, chooses fabric, develops samples) and stylist (selects garments and accessories for a brief)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward evaluating outfits under named headings such as comfort, function and appearance, with a feature plus reason for each.",
+          "Name design principles and say where they appear in the outfit.",
+          "In sketches, add labels and fabric details, as marks go to clear features.",
+          "For Irish fashion, name a designer and give two specific features of their work."
+        ]
+      }
+    ],
+    "Elective 2: Fabrics": [
+      {
+        "heading": "Natural fibres",
+        "points": [
+          "Two groups: plant fibres (cotton, mainly cellulose) and animal fibres (wool, a protein).",
+          "**Cotton** production: harvest bolls, gin to remove seeds, clean, card, spin into yarn, weave. Absorbent, strong when wet, breathable, easy to launder, but creases. Used for shirts, sheets, towels.",
+          "**Wool** production: shear sheep, grade, scour, card, spin. Warm (crimp traps air), absorbent and resilient; may shrink.",
+          "Burn test: cotton gives a paper-like smell and soft grey ash; wool gives a burnt-feather smell and a dark crushable residue."
+        ]
+      },
+      {
+        "heading": "Manufactured and blended fibres",
+        "points": [
+          "**Regenerated fibres** (viscose) reform natural cellulose; **synthetic fibres** (polyester, nylon) are made from chemical polymers.",
+          "Production: monomers form polymer chains, which are melted, extruded through a spinneret, cooled and drawn into filaments; cut to staple length if needed.",
+          "**Nylon**: strong, light, abrasion-resistant, quick-drying. **Polyester**: strong, crease-resistant, low absorbency; fleece traps air for warmth but can pill.",
+          "Synthetic fibres melt and shrink from the flame, leaving a hard bead on cooling.",
+          "**Polycotton**: polyester and cotton blended before spinning; strong, quick-drying, crease-resistant and more absorbent than pure polyester. Used for shirts, sheets and school uniforms.",
+          "Blends improve performance and reduce cost, each fibre offsetting the other's weakness."
+        ]
+      },
+      {
+        "heading": "Fabric construction",
+        "points": [
+          "**Plain weave**: weft passes alternately over and under the warp, reversing each row; gives a stable, strong cloth.",
+          "**Knitting**: loops pulled through existing loops, so fabric stretches and traps warmth but can snag.",
+          "**Weft knitting**: one yarn forms loops across a row, by hand or machine. **Warp knitting**: machine with many yarns forming loops down the length.",
+          "**Filament modification**: crimping adds bulk; twisting improves cohesion."
+        ]
+      },
+      {
+        "heading": "Fabric finishes",
+        "points": [
+          "**Finish**: treatment after manufacture that improves appearance, performance or care.",
+          "Examples: crease-resistant (helps recovery, less ironing), water-repellent (droplets bead and roll off), pre-shrunk (keeps size), softening, stain resistance.",
+          "**Mercerisation**: improves cotton lustre and dye uptake.",
+          "Untreated fibres may lack properties buyers need, so finishes suit the fabric to its use."
+        ]
+      },
+      {
+        "heading": "Colour, decoration and testing",
+        "points": [
+          "**Dyeing**: fibres absorb colour from a dye bath. **Tie-dye**: tied areas resist dye, leaving pale patterns once released.",
+          "**Screen printing**: ink is pushed through open areas of a stencil mesh onto fabric.",
+          "**Appliqué**: shaped fabric pieces stitched onto a background, tacked flat and edged with close zigzag.",
+          "Elasticity test: hang equal weights on equal strips, record extension, remove weights and measure recovery; closest to original length recovers best.",
+          "Microscope: cotton looks like twisted ribbons; polyester looks smooth and regular."
+        ]
+      },
+      {
+        "heading": "Choosing fabrics",
+        "points": [
+          "Children's trousers or cargo shorts: cotton twill, strong and washable.",
+          "Interview suit: wool–polyester blend, which drapes well and resists creasing.",
+          "School cardigan: acrylic, washes easily and dries quickly.",
+          "Ball gown: satin or silk satin for lustre and drape. Jacket for warmth: polyester fleece.",
+          "Always give the property that fits the use, such as absorbency, durability or easy care."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Fabric profiles are marked on three parts: production steps in order, properties, and identification or uses.",
+          "Learn one natural and one manufactured fabric in full, with the burn test result for each.",
+          "Link each fabric choice to a stated property and the wearer's need.",
+          "Define finishes by what they do, with a named example and garment."
+        ]
+      }
+    ],
+    "Elective 3: Education in Ireland": [
+      {
+        "heading": "Irish education system",
+        "points": [
+          "Stages: early years, primary, second level, further education and higher education.",
+          "Primary school starts around age four or five and lasts eight years. School types: denominational, multi-denominational (such as Educate Together) and Irish-medium (Gaelscoileanna).",
+          "Primary curriculum: languages, maths, arts, PE and environmental studies.",
+          "Second level: Junior Cycle, optional Transition Year (school-designed modules, enterprise and work experience), then Leaving Certificate or Leaving Certificate Applied (practical modules over two years).",
+          "After school: PLC courses, apprenticeships or third-level study."
+        ]
+      },
+      {
+        "heading": "Early years education",
+        "points": [
+          "**ECCE programme**: free preschool for eligible children, three hours a day, five days a week during programme weeks. Extra hours may cost more.",
+          "**Early Start**: preschool for three- and four-year-olds in disadvantaged areas, building language and social skills.",
+          "Benefits of preschool: group play teaches sharing and cooperation, routines build independence, games develop coordination, stories and counting build language.",
+          "Choose a preschool by staff qualifications, adult-to-child ratio, secure premises and opening hours."
+        ]
+      },
+      {
+        "heading": "Education and development",
+        "points": [
+          "Physical: PE and games improve coordination and fitness.",
+          "Emotional: friendships, group work and supportive feedback build empathy and confidence.",
+          "Moral: discussing fairness and following rules teach respect.",
+          "Intellectual: reading, maths and problem-solving build language and reasoning.",
+          "Socialisation: routines teach responsibility, and group projects teach cooperation and respect for difference.",
+          "Preparing for work: literacy, numeracy and IT skills, plus teamwork, deadlines and work placements."
+        ]
+      },
+      {
+        "heading": "Factors affecting achievement",
+        "points": [
+          "Home: a quiet study space, family encouragement and enough income for books and devices.",
+          "Personal and peer: motivation, regular attendance and peers who value learning.",
+          "School: resources, subject choice and targeted learning support.",
+          "Socio-economic status affects tutoring, housing and the pressure to leave school for paid work, so equal admission does not guarantee equal opportunity.",
+          "Gender equity: avoid stereotypes in textbooks, widen subject choice in single-sex schools and encourage girls into science."
+        ]
+      },
+      {
+        "heading": "Supports against disadvantage",
+        "points": [
+          "**DEIS**: extra staffing and resources in disadvantaged schools, including homework clubs, literacy support and home-school liaison.",
+          "**School Completion Programme**: supports pupils at risk of leaving early, with attendance monitoring, homework clubs and holiday activities.",
+          "**HEAR**: higher education access route; eligible disadvantaged applicants compete for places at reduced points.",
+          "Special educational needs: special education teachers, special needs assistants, assistive technology and exam accommodations.",
+          "Diversity: language support and multilingual or culturally inclusive materials."
+        ]
+      },
+      {
+        "heading": "Second-chance and adult education",
+        "points": [
+          "**Youthreach**: education and practical training for early school leavers.",
+          "**VTOS** (Vocational Training Opportunities Scheme): full-time courses for eligible unemployed adults.",
+          "**Back to Education Initiative**: flexible part-time courses leading to recognised qualifications.",
+          "Other routes: ETB literacy classes and PLC courses.",
+          "Adults return to retrain after redundancy, update IT skills, gain a qualification for promotion or pursue interests.",
+          "Returners weigh fees and lost earnings, childcare, transport and whether the course leads to work."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward naming the scheme and then stating who it helps and what it provides.",
+          "Give one distinct benefit per mark, such as language support, study space or retraining.",
+          "For development questions, cover physical, emotional, moral and intellectual with a school activity for each.",
+          "For achievement questions, give factors from home, school and personal motivation, not ability alone."
+        ]
+      }
+    ],
+    "Elective 3: Family Life & Leisure": [
+      {
+        "heading": "Leisure and personal development",
+        "points": [
+          "**Leisure**: free time used for enjoyment and relaxation, either personal or shared as a family.",
+          "Physical benefits: sport and cycling build stamina, coordination and fitness.",
+          "Social benefits: team activities teach cooperation, communication and friendship.",
+          "Emotional benefits: mastering a skill builds confidence and a sense of achievement; hobbies relieve stress.",
+          "Link each benefit to a named activity, e.g. team sport builds cooperation through shared tactics."
+        ]
+      },
+      {
+        "heading": "Family leisure and its influences",
+        "points": [
+          "Shared outings strengthen bonds, give time to talk and ease the strain of work and school.",
+          "Budget, children's ages, friends, family traditions and local facilities all influence choices.",
+          "Age, gender stereotypes and unequal caring duties can limit leisure time and opportunity.",
+          "In a recession, families may swap paid memberships for free walks, parks and home games.",
+          "Compare facilities such as a GAA club and a gym on cost per visit, coaching and equipment included."
+        ]
+      },
+      {
+        "heading": "Childcare and early childhood",
+        "points": [
+          "Childcare needs depend on parents' working hours, the child's age, family help such as grandparents, and income.",
+          "**Crèche**: trained staff, group play and cover for absences, but fixed closing hours and high fees.",
+          "**Childminder**: flexible hours and individual attention, but illness can leave no backup and the peer group is small.",
+          "**Playschool**: short daily sessions of group play. **Montessori**: specially designed materials and a trained teacher guiding independent activity.",
+          "Pre-school builds sharing, independence, language and hand–eye coordination; staff, hygiene, safety and resources matter."
+        ]
+      },
+      {
+        "heading": "Family roles and social change",
+        "points": [
+          "Cohabitation, remarriage and blended families are more accepted; many couples delay marriage for education or careers.",
+          "**Role overload**: total demands of paid work, housework and care exceed the time available.",
+          "**Role conflict**: two duties clash at once, e.g. a late meeting and school collection.",
+          "Dual incomes can raise living standards, but childcare costs may absorb gains; shared rotas ease pressure.",
+          "Under the 1996 Act, 16–17-year-olds work at most 8 hours a day and 40 a week, with a 30-minute break after 4½ hours."
+        ]
+      },
+      {
+        "heading": "Urbanisation and migration",
+        "points": [
+          "Reasons to move to towns and cities: wider choice of jobs and colleges, frequent public transport and nearby services.",
+          "Rural push factors include farm mechanisation reducing local jobs.",
+          "Urban effects: easier access to work and leisure, but crowded schools, longer service waits and higher housing costs.",
+          "Rural effects: an ageing population, smaller school enrolments, closing shops and post offices, and isolated relatives left behind.",
+          "Government responses include decentralising public jobs and investing in rural roads and transport."
+        ]
+      },
+      {
+        "heading": "Volunteering and family supports",
+        "points": [
+          "**Volunteering**: freely given unpaid work for community benefit, unlike unpaid household work.",
+          "Community examples: Meals on Wheels, youth coaching and Tidy Towns clean-ups.",
+          "Personal benefits: transferable skills, teamwork, friendships and confidence; overcommitment reduces gains.",
+          "**Child Benefit**: monthly payment for children under 16, or under 18 in full-time education; not means-tested.",
+          "**Working Family Payment**: weekly tax-free payment for low-paid employees with children. St Vincent de Paul gives visits, help with bills and school costs."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward a specific named example for each point, such as Tidy Towns or a crèche.",
+          "Evaluate options: give a strength and a limit for each, as with a crèche and a childminder.",
+          "Follow the number asked for: three effects, four factors or two points each.",
+          "For development questions, name the type (physical, social, emotional, intellectual) and link it to an activity."
+        ]
+      }
+    ],
+    "Elective 3: Employment, Unemployment & Poverty": [
+      {
+        "heading": "Work, sectors and attitudes",
+        "points": [
+          "**Primary** sector takes raw materials, **secondary** manufactures them, **tertiary** provides services. Food example: farmer grows wheat, mill makes flour, shop sells bread.",
+          "**Work ethic**: the commitment and responsibility a person brings to their work, e.g. reliability and pride in quality.",
+          "Attitudes to work are shaped by family examples, education, pay, security, meaningful tasks, colleagues and safe conditions.",
+          "**Intrinsic** rewards come from within (enjoyment, competence); **extrinsic** rewards are external (pay, promotion, security).",
+          "Work experience in school tests career interests and builds teamwork and punctuality."
+        ]
+      },
+      {
+        "heading": "Patterns and changes in employment",
+        "points": [
+          "More women work because of further education, equality law, childcare, flexible hours and high housing costs needing two incomes.",
+          "Flexible options include flexitime, job sharing and remote work; unpredictable shifts and irregular availability cause problems.",
+          "Technology raises output and removes repetitive tasks, but automation displaces routine workers and may need retraining.",
+          "Dual earners can raise living standards, but childcare costs and clashing shifts reduce net gain and family time.",
+          "Relocating for work can raise income but disrupts schools and support networks at both ends."
+        ]
+      },
+      {
+        "heading": "Employment law and supports",
+        "points": [
+          "**Protection of Young Persons (Employment) Act 1996**: 16–17-year-olds work at most 8 hours a day and 40 a week, with rest breaks and night-work limits.",
+          "**Organisation of Working Time Act 1997**: average 48-hour week limit, rest breaks (15 minutes after 4½ hours) and paid annual leave.",
+          "**National Minimum Wage Act 2000** sets a pay floor. Safety, Health and Welfare at Work Act 2005 requires employers to manage hazards.",
+          "**Employment Equality Acts** ban discrimination, e.g. on grounds of gender, in recruitment and promotion.",
+          "IDA Ireland attracts foreign investment; Enterprise Ireland helps Irish firms export; JobsPlus pays employers who hire eligible jobseekers."
+        ]
+      },
+      {
+        "heading": "Unemployment",
+        "points": [
+          "**Unemployment**: being without work, available for work and actively seeking it. The rate is a percentage of the labour force.",
+          "Causes: recession, automation, seasonal work such as tourism, remote location, cheap imports and low qualifications.",
+          "Individuals: lost income, rent arrears, isolation and lower confidence.",
+          "Society: more welfare spending, less tax collected, and less local spending that risks further job losses.",
+          "Groups facing barriers include early school leavers, migrants with unrecognised qualifications and disabled applicants."
+        ]
+      },
+      {
+        "heading": "Poverty",
+        "points": [
+          "**Absolute poverty**: lacking essentials for survival such as food, shelter and clothing.",
+          "**Relative poverty**: resources well below normal living standards in that society, restricting participation.",
+          "**At risk of poverty**: income below 60% of national median disposable income, adjusted for household size.",
+          "**Consistent poverty**: low income together with enforced deprivation. **Poverty trap**: lost benefits and added costs leave little gain from extra wages.",
+          "Vulnerable groups: unemployed people, low-paid workers, lone parents and people with long-term illness. Poor diet, housing and early school leaving continue the cycle."
+        ]
+      },
+      {
+        "heading": "Anti-poverty supports and volunteering",
+        "points": [
+          "**Family Income Supplement** (now Working Family Payment): weekly top-up for low-paid employees with children, based on the gap to a family-size limit.",
+          "Child Benefit (monthly, not means-tested), medical card and the Back to School Clothing and Footwear Allowance cut family costs.",
+          "DEIS targets educational disadvantage; SUSI grants help with college costs; Back to Education Allowance lets welfare recipients study.",
+          "St Vincent de Paul volunteers visit households, assess needs and help with food, fuel and school costs.",
+          "Volunteering benefits individuals (skills, friends, confidence) and communities (youth coaching, meal deliveries, clean-ups)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the Act and state its exact protection, e.g. 8 hours a day and 40 a week for 16–17-year-olds.",
+          "Define key terms precisely: unemployment, work ethic, absolute, relative and consistent poverty.",
+          "Give a specific example for each point asked, and match the number of points requested.",
+          "Explain cause and effect, including the poverty cycle and how policy interrupts it."
+        ]
+      }
+    ],
+    "Environment": [
+      {
+        "heading": "Types of pollution",
+        "points": [
+          "**Air pollution**: traffic exhaust, burning fossil fuels in power stations. Effects: smog, acid rain from sulphur dioxide, and global warming from carbon dioxide.",
+          "**Water pollution**: untreated sewage and phosphate-rich detergents. Excess nutrients cause algal blooms, whose decay uses up oxygen and kills fish.",
+          "**Noise pollution**: persistent sound such as construction drilling.",
+          "**Land pollution**: waste dumped or sent to landfill, including hazardous waste like batteries."
+        ]
+      },
+      {
+        "heading": "Resources",
+        "points": [
+          "**Renewable** resources are replaced naturally within human timescales, e.g. wind.",
+          "**Non-renewable** resources have a finite stock that takes millions of years to form, e.g. coal.",
+          "Replace fossil-generated electricity with wind or solar power to avoid combustion emissions."
+        ]
+      },
+      {
+        "heading": "Reduce, reuse, recycle",
+        "points": [
+          "**Reduce**: avoid excess packaging, buy refill packs and plan meals and portions to prevent food waste.",
+          "**Reuse**: shopping bags, refillable bottles and containers.",
+          "**Recycle**: sort packaging; compost suitable vegetable peelings; use designated points for batteries.",
+          "Cut food waste by checking supplies and use-by dates, storing dairy at about 4°C and using older stock first."
+        ]
+      },
+      {
+        "heading": "Environmental labels and appliances",
+        "points": [
+          "**EU Ecolabel** (flower): the product meets environmental criteria across its life.",
+          "**Green Dot**: the producer has contributed to packaging recovery; it does not guarantee the pack is recyclable.",
+          "**Recycling loop**: the material can be recycled.",
+          "Choose efficient models of the right size, compare energy labels, use full loads and economy programmes.",
+          "**WEEE**: return old electrical appliances to the retailer on buying a replacement, or to a civic amenity site."
+        ]
+      },
+      {
+        "heading": "Consumer action and initiatives",
+        "points": [
+          "Cycle or use public transport; use phosphate-free detergents, efficient lamps and rechargeable batteries.",
+          "Buy seasonal local produce to limit transport emissions; refuse unnecessary packaging.",
+          "**TidyTowns**: a national competition where communities organise litter patrols and improve shared spaces.",
+          "**Waste Management Act 1996**: promoted waste reduction, reuse and recycling and regulated waste collection and disposal."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward a specific action paired with its environmental benefit.",
+          "Give a named source, effect and remedy when asked about pollution.",
+          "Give exactly the number of examples requested, such as four shopping choices.",
+          "Name a label correctly and say exactly what it tells the shopper."
+        ]
+      }
+    ],
+    "Elective 1: Interior Design": [
+      {
+        "heading": "Planning factors",
+        "points": [
+          "Key factors: budget (including fitting and labour), family size and circumstances, room function, daylight and ergonomics.",
+          "Large families need seating and storage; young children need washable, safe surfaces; teenagers need study space.",
+          "**Ergonomics**: fitting the room to the user, e.g. worktops at suitable height, clear walkways and easy reach between cooker, sink and fridge.",
+          "Environmental choices: low-emission paints, insulation, reused furniture and sustainably sourced timber."
+        ]
+      },
+      {
+        "heading": "Design elements and principles",
+        "points": [
+          "**Colour**: warm colours cosy a north-facing room; cool colours calm a sunny one; pale colours reflect light and enlarge a dim space.",
+          "**Texture**: how a surface feels or looks. A deep rug adds warmth; polished tiles reflect light.",
+          "**Pattern**: adds interest, e.g. a patterned cushion on plain upholstery; use sparingly.",
+          "**Balance**: visual weight spread evenly. **Proportion**: sizes suit the room. **Emphasis**: a focal point. **Rhythm**: repetition, e.g. cushion colour repeated in curtains."
+        ]
+      },
+      {
+        "heading": "Floors",
+        "points": [
+          "Selection factors: fitting plus purchase cost, durability for foot traffic, ease of cleaning, slip resistance and comfort.",
+          "Hard: ceramic tiles resist wear and wipe clean but are cold, hard and slippery when wet; textured tiles suit hallways.",
+          "Semi-hard: sheet vinyl is resilient and water-resistant but may dent. Wood strip (e.g. oak) is durable but can scratch.",
+          "Soft: tufted carpet is warm and quiet but absorbs spills and holds dirt."
+        ]
+      },
+      {
+        "heading": "Walls and household materials",
+        "points": [
+          "Wall factors: cost including labour, washability, moisture resistance, durability and light reflected.",
+          "Washable emulsion dries quickly and wipes clean; glazed ceramic tiles resist water behind sinks and in showers; textured wallpaper hides defects.",
+          "**Thermoplastics** soften on heating and reset on cooling, e.g. buckets and bottles.",
+          "**Thermosetting plastics** do not remelt because of permanent cross-links, e.g. electrical plugs and melamine worktops."
+        ]
+      },
+      {
+        "heading": "Kitchen, storage and lighting",
+        "points": [
+          "Keep sink, cooker and fridge close in a compact work triangle; keep children away from hot areas; provide ventilation.",
+          "Lighting: use daylight, even general light, task lights under cabinets and a dimmable dining light.",
+          "Home office: side daylight, no screen glare and an adjustable desk lamp opposite the writing hand.",
+          "Closed storage conceals clutter; wall-secured shelving keeps frequently used items accessible.",
+          "Soft furnishings such as cushions, throws and rugs add colour and texture cheaply."
+        ]
+      },
+      {
+        "heading": "Accessible and open-plan living",
+        "points": [
+          "Wheelchair-friendly kitchen: turning space, knee room under worktops, reachable drawers, lever taps and non-slip floors.",
+          "Open plan: easier supervision and shared daylight, but noise travels and privacy is limited.",
+          "Hiring an interior designer: advice coordinates schemes, but fees reduce the furnishing budget."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marking schemes reward each choice justified by cost, function, safety, comfort or cleaning.",
+          "Give the exact number of factors or properties requested, with one property or reason each.",
+          "Name a specific material or finish, e.g. glazed ceramic tiles, not just tiles.",
+          "In layout questions, label access, furniture, light, heating and ventilation and leave a clear route."
+        ]
+      }
+    ]
+  }
+}

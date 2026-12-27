@@ -26,9 +26,10 @@ const types = {
   deferredmarkingschemes: "Deferred scheme",
 };
 const subjects = Object.keys(archive) as Subject[];
-const bySubject = new Map<string, (typeof catalogue)[keyof typeof catalogue]>(
-  Object.entries(catalogue),
-);
+const bySubject = new Map<
+  string,
+  (typeof catalogue)[keyof typeof catalogue] & { notes: string[] }
+>(Object.entries(catalogue));
 const href = (...parts: string[]) =>
   "#questions/" + parts.map(encodeURIComponent).join("/");
 const pdf = (path: string) =>
@@ -628,7 +629,155 @@ export default function Questions({ route }: { route: string }) {
   const [section, name, topic] = route.split("/").map(decode);
   if (section === "papers")
     return <PaperFinder subject={subjects.find((s) => s === name)} />;
+  if (section === "notes") return <Notes name={name} topic={topic} />;
   return <Topics name={name} topic={topic} />;
+}
+
+type Note = { heading: string; points: string[] };
+const notesHref = (...parts: string[]) =>
+  "#notes/" + parts.map(encodeURIComponent).join("/");
+const noted = [...bySubject].filter(([, data]) => data.notes.length);
+const topicCount = (n: number) => (n === 1 ? "1 topic" : n + " topics");
+
+// Notes mark key terms as **term**.
+function Point({ text }: { text: string }) {
+  return (
+    <li dir="auto">
+      {text
+        .split(/\*\*(.+?)\*\*/)
+        .map((piece, i) =>
+          i % 2 ? <strong key={i}>{piece}</strong> : piece,
+        )}
+    </li>
+  );
+}
+
+function NoteSheet({ file, topic }: { file: string; topic: string }) {
+  const [notes, setNotes] = useState<Record<string, Note[]>>();
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch(`/notes/${file}.json`, { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) throw Error("Missing notes");
+        return response.json();
+      })
+      .then(setNotes)
+      .catch(() => {
+        if (!controller.signal.aborted) setFailed(true);
+      });
+    return () => controller.abort();
+  }, [file]);
+  if (failed)
+    return (
+      <p role="alert">
+        Couldn’t load the notes.{" "}
+        <button onClick={() => location.reload()}>Try again</button>
+      </p>
+    );
+  if (!notes) return <p role="status">Loading notes…</p>;
+  return (
+    <div className="notes">
+      {notes[topic]?.map((note) => (
+        <section key={note.heading}>
+          <h2>{note.heading}</h2>
+          <ul>
+            {note.points.map((point) => (
+              <Point key={point} text={point} />
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  );
+}
+
+function Notes({ name, topic }: { name: string; topic: string }) {
+  const subject = noted.find(([s]) => s === name);
+  const [, data] = subject ?? [];
+  const topics = data
+    ? [...data.notes].sort((a, b) =>
+        name === "English"
+          ? englishOrder.indexOf(a) - englishOrder.indexOf(b)
+          : a.localeCompare(b, "en-IE", { numeric: true }),
+      )
+    : [];
+  const selected = topics.find((t) => t === topic);
+  const next = selected && topics[topics.indexOf(selected) + 1];
+  const [query, search] = useState("");
+  const title = selected ?? (subject ? name : "notes");
+  useEffect(() => {
+    document.title = (selected ? `${title} notes` : title) + " · studyfree";
+  }, [selected, title]);
+  return (
+    <div className="question-browser">
+      {subject && (
+        <div className="crumbs">
+          <a href="#notes">all notes</a>
+          {selected && (
+            <>
+              {" "}
+              / <a href={notesHref(name)}>{name}</a>
+            </>
+          )}
+        </div>
+      )}
+      <h1>{title}</h1>
+      {!subject ? (
+        <>
+          <div className="tools">
+            <Search label="Search subjects" onChange={search} />
+          </div>
+          <div className="index-list">
+            {noted
+              .filter(([s]) =>
+                fold(s + (s === "Mathematics" ? " maths" : "")).includes(query),
+              )
+              .map(([s, d]) => (
+                <IndexLink
+                  key={s}
+                  url={notesHref(s)}
+                  title={s}
+                  description={topicCount(d.notes.length)}
+                />
+              ))}
+          </div>
+        </>
+      ) : selected && data ? (
+        <>
+          <NoteSheet file={data.file} topic={selected} />
+          <div className="tools note-links">
+            <a href={href(name, selected)}>practise questions</a>
+            {next && <a href={notesHref(name, next)}>next: {next}</a>}
+          </div>
+        </>
+      ) : (
+        <>
+          <div className="tools">
+            <Search label="Search topics" onChange={search} />
+            <a href={href(name)}>questions</a>
+          </div>
+          {!topics.some((t) => fold(t).includes(query)) && empty}
+          <div className="index-list">
+            {topics
+              .filter((t) => fold(t).includes(query))
+              .map((t) => (
+                <IndexLink
+                  key={t}
+                  url={notesHref(name, t)}
+                  title={t}
+                  description="notes"
+                />
+              ))}
+          </div>
+        </>
+      )}
+      <footer>
+        Simplified revision notes condensed from past exam questions and
+        marking schemes. Unofficial: check details against your textbook.
+      </footer>
+    </div>
+  );
 }
 
 const englishOrder = [
@@ -733,12 +882,22 @@ function Topics({ name, topic }: { name: string; topic: string }) {
           <Papers subject={subject} />
         </>
       ) : selected && data ? (
-        <SectionQuestions file={data.file} section={selected} />
+        <>
+          {data.notes.includes(selected) && (
+            <a className="topic-link" href={notesHref(subject, selected)}>
+              read the notes
+            </a>
+          )}
+          <SectionQuestions file={data.file} section={selected} />
+        </>
       ) : (
         <>
           <div className="tools">
             <Search label="Search topics" onChange={search} />
             <a href={href(subject, "all")}>all questions</a>
+            {data?.notes.length ? (
+              <a href={notesHref(subject)}>notes</a>
+            ) : null}
             <a href={"#papers/" + encodeURIComponent(subject)}>
               papers &amp; marking schemes
             </a>

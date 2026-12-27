@@ -1,0 +1,263 @@
+{
+  "subject": "Arabic",
+  "sections": {
+    "Grammar": [
+      {
+        "heading": "Exam format",
+        "points": [
+          "Tasks: complete a sentence (**الإكمال**), vocalise a word ending with a reason (**الضبط والتعليل**), parse (**الإعراب**), extract from a text (**الاستخراج**), and make your own example (**إنشاء جمل**).",
+          "Always name the case or mood, the sign (**علامة**) and the reason. A bare vowel earns little.",
+          "Parsing pattern: word class, role, case or mood, sign. Example: **مبتدأ مرفوع وعلامة رفعه الضمة**.",
+          "Extraction answers give the exact word from the passage, plus its case if asked."
+        ]
+      },
+      {
+        "heading": "Verb moods",
+        "points": [
+          "**لن** + present gives the subjunctive (**منصوب**): fatḥa on a sound final letter (لن تسافرَ).",
+          "The five verbs (**الأفعال الخمسة**) drop the final ن in the subjunctive and jussive: لن يحصلوا، لم يغادروا.",
+          "**لم** and conditional particles give the jussive (**مجزوم**) with sukūn: إن تحرصوا على عملكم تنجحوا.",
+          "**أن** also governs the subjunctive: أريد أن أشتريَ.",
+          "Imperative is built on sukūn: ارجعْ. Past verbs with the subject ending تُ take sukūn: كتبتُ."
+        ]
+      },
+      {
+        "heading": "Nouns and case endings",
+        "points": [
+          "**The five nouns** (أب، أخ، حم، فو، ذو): waw in the nominative, alif in the accusative, yā' in the genitive: جاء أبو سعيدٍ، قابلت أخاك، مع أبي.",
+          "**Sound masculine plural**: waw (nominative), yā' (accusative/genitive). The ن drops in iḍāfa: معلّمو المدرسةِ.",
+          "**Dual**: alif or yā' plus ن; ن drops in iḍāfa: معلّما الصفّ.",
+          "**Sound feminine plural**: kasra for accusative and genitive: المنتجاتِ.",
+          "**Diptotes** (ممنوع من الصرف) take no tanwīn and fatḥa for the genitive: بين مصرَ وأوربا.",
+          "**Iḍāfa**: the second noun is always genitive: حقائب السفرِ."
+        ]
+      },
+      {
+        "heading": "Accusative roles",
+        "points": [
+          "**حال** (state): indefinite accusative: جاء القائد مسرورًا.",
+          "**ظرف زمان**: ظهرًا، مساءً، ليلًا، أمسِ. It answers متى؟",
+          "**مفعول لأجله** (purpose): حبًّا، شكرًا. **مفعول مطلق** (cognate): خدمةً، سيرًا. **تمييز**: after numbers and كم.",
+          "**مفعول معه**: noun after واو المعية is accusative: جلستُ وضوءَ القمرِ.",
+          "Two-object verbs such as منح and أعطى: منحتُ الفائزَ جائزةً. Both objects are accusative."
+        ]
+      },
+      {
+        "heading": "Special constructions",
+        "points": [
+          "**الاستثناء**: after a complete negative with a stated group, the excepted word is accusative. With no stated group (**مفرّغ**), it takes the case its role needs: لم يأت إلا زائرٌ.",
+          "**ما عدا**: عدا acts as a verb, so the excepted noun is its accusative object.",
+          "**كاد، أوشك** (verbs of imminence): the predicate is a present verb, often with أن: كاد أن يفوزَ.",
+          "**لو** is a non-jussive conditional; **إنْ، متى** jussive both clauses.",
+          "**Vocative**: a single proper noun is built on ḍamma (يا منيرُ); a construct is accusative (يا طالبَ العلمِ).",
+          "**التعجب**: ما أروعَ الغروبَ! **كم** الخبرية: كم من كتابٍ قرأتُ."
+        ]
+      },
+      {
+        "heading": "Numbers and word forms",
+        "points": [
+          "Compound numbers 11–19 keep both parts on fatḥa (**مبني**) and take a singular accusative noun: خمسةَ عشرَ كتابًا، أحدَ عشرَ مديرًا.",
+          "**Broken plurals**: مطعم → مطاعم، دكان → دكاكين. A non-human plural takes a feminine singular adjective: مطاعم كثيرة.",
+          "**اسم المكان** (مَلْعَب) and **اسم الآلة** (مِفتاح) come from fixed patterns.",
+          "**Passive verbs**: يُروى، وُضِعَ. The doer is not named."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Ask what job the word does (subject, object, the word describing a state) before choosing the vowel.",
+          "Check for a preceding particle: لن، لم، إلا، يا, إلى. It usually decides the ending.",
+          "When asked for your own example, keep the sentence short and put the target word clearly in the required role.",
+          "Always give a short reason; the mark is for the reason as well as the vowel."
+        ]
+      }
+    ],
+    "Reading Comprehension": [
+      {
+        "heading": "What to expect",
+        "points": [
+          "A passage in Arabic with multiple choice, short Arabic answers and a 40-word summary or opinion.",
+          "Topics have included Arab women's journalism, Naguib Mahfouz, public institutions in Arab cities, friendship, the family table and ancient monuments.",
+          "Answers are in Arabic. Marks reward understanding of the text and clear, correct writing."
+        ]
+      },
+      {
+        "heading": "Multiple choice",
+        "points": [
+          "Find the sentence in the text that answers the question, then pick the option that matches it.",
+          "Choose the most complete option when one gathers several details (books, translation and articles together).",
+          "Beware options that sound true but are not in the text, or that limit the idea too narrowly.",
+          "For vocabulary questions, test each option in the sentence."
+        ]
+      },
+      {
+        "heading": "Short Arabic answers",
+        "points": [
+          "Answer with a full sentence in your own words, and use details from the text.",
+          "Quote or paraphrase the evidence, not the whole paragraph.",
+          "Match the number of points asked for.",
+          "Explain irony by naming the exaggeration and what the author really criticises."
+        ]
+      },
+      {
+        "heading": "Summary and opinion (about 40 words)",
+        "points": [
+          "Open with the main idea, add two or three supporting details, and end with the result or importance.",
+          "Include figures or names that the text gives (for example Hind Nawfal's journal, الفتاة, 1892).",
+          "For an opinion question, state your view and justify it with one example from the text.",
+          "Stay near the word limit. Write connected sentences, not a list."
+        ]
+      },
+      {
+        "heading": "Content to know",
+        "points": [
+          "**Arab women's press**: began in the 19th century, with الفتاة (1892) by Hind Nawfal; later journals discussed education and women's rights.",
+          "**Naguib Mahfouz**: first Arab writer to win the Nobel Prize in Literature; wrote historical and social novels and short stories.",
+          "**Arab civilisation**: public drinking fountains (**الأسبلة**) for travellers, caravanserais (**الخانات**), baths and markets as social and cultural centres.",
+          "**Friendship** is a very old human bond; true friends show themselves in hard times."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Read the whole passage once, then the questions, then return to the text for evidence.",
+          "Use the question's own key words to find the right paragraph.",
+          "Check spelling, hamza and case endings in your Arabic answers.",
+          "Leave time for the longer summary or opinion; it carries the most marks."
+        ]
+      }
+    ],
+    "Literature & Prescribed Texts": [
+      {
+        "heading": "Qur'an passages",
+        "points": [
+          "**Al-Anfal 20–29**: obey and respond with understanding. Those who hear but do not use their minds are compared to the deaf and dumb; fear of God brings the ability to tell right from wrong (**فرقان**).",
+          "**Al-Anfal 24–28**: warnings about delaying the response to God, a trial (**فتنة**) that can harm everyone, betraying trusts, and being distracted by wealth and children.",
+          "**Al-An'am 151–153**: do not associate partners with God; be good to parents; protect orphans' property; give full measure and weight; speak justly even about a relative; keep promises.",
+          "**Al-Kahf (Musa and al-Khidr)**: Musa promises patience, then objects when the ship is damaged. The explanation follows: the boat belonged to poor men and a king was seizing sound ships.",
+          "**Al-Tawba**: a mosque founded on piety (such as Quba) is better than the mosque of harm (**مسجد الضرار**) built to divide believers. The image of a building on sound ground versus a crumbling bank contrasts sincerity and hypocrisy.",
+          "**Unity**: hold fast to God's rope (**حبل الله**), do not divide, remember the unity God created after enmity, and let a group call to good."
+        ]
+      },
+      {
+        "heading": "Explaining the Qur'an",
+        "points": [
+          "Say what each command or prohibition protects: life, property, trust, fair trade, honest speech.",
+          "Link a verse to a daily action: returning a trust, speaking the truth, giving full measure.",
+          "In interpretation answers, move from the command to its image or condition, then to the result.",
+          "Show how an exception such as **إلا** limits a rule (killing only 'with right', orphan's property only 'in the best way')."
+        ]
+      },
+      {
+        "heading": "Poetry: wisdom and heroism",
+        "points": [
+          "**Zuhayr ibn Abi Sulma**: tired of long life, admits he knows the past and present but not tomorrow. Death strikes like a blind she-camel. He advises tact with people, putting kindness in the right place, and says character shows in time.",
+          "**Al-Shanfara (لامية العرب)**: he leaves his tribe and finds loyal 'family' among wild animals. He is first to danger but last to reach for food, showing courage and self-restraint.",
+          "**Hassan ibn Thabit**: praise of the Prophet. He is a lamp in the darkness of idolatry, his light is like a polished sword, and he warns of the fire and promises paradise.",
+          "Support points with the poet's images and contrasts, not general praise."
+        ]
+      },
+      {
+        "heading": "Poetry: elegy and love",
+        "points": [
+          "**Rithā'** is verse mourning the dead and listing their virtues. **Jarir** (Umayyad, Banu Tamim, famous for his flytings with al-Farazdaq) mourned his wife, addressing her directly.",
+          "**Al-Khansa** mourns her brother Sakhr: her tears flow whenever his memory returns, and his death is a loss to the whole tribe. He leads, feeds the hungry and frees captives.",
+          "**Umar ibn Abi Rabi'a** (ghazal): Hind keeps delaying and does not keep her promises, yet asks neighbours about her beauty.",
+          "**Ibn al-Khatib** (muwashshah): nostalgia for Andalusia, days of union passing like a dream, varied rhyme with a returning refrain, and the heart as a prisoner."
+        ]
+      },
+      {
+        "heading": "Taha Hussein: Al-Ayyam",
+        "points": [
+          "An autobiography narrated in the third person about a blind boy.",
+          "The memory passage shows odd memory: tiny sensations remain, but big changes such as the vanished canal are forgotten.",
+          "The little sister plays alone, giving each toy a personality, while the family watches quietly.",
+          "The boy arrives in Cairo for al-Azhar: thin, poorly dressed, yet cheerful and eager to learn.",
+          "He moves from thinking his own suffering is worst to understanding the pain of loss."
+        ]
+      },
+      {
+        "heading": "Tayeb Salih and other prose",
+        "points": [
+          "**The Wedding of Zein (عرس الزين)**: Zein is cheerful, naive and kind. He is loved by the village and befriends the outcast: al-Haneen, Ashma, Musa and Bakhit.",
+          "Seif al-Din harms Zein and nearly ruins his sister's wedding, but changes after al-Haneen's influence.",
+          "**A Palm Tree by the Stream (نخلة على الجدول)**: the village in winter and summer; compare insect swarms like a dark cloud with large cattle flies.",
+          "**Umar's testament (وصية)**: short, direct advice with commands and prohibitions, unlike a sermon aimed at persuasion.",
+          "**Prophetic report**: emphasis builds from إنّ to an oath to an oath with إنّ and لام."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Quote or paraphrase specific lines. Give a reason for each judgement.",
+          "For comparison, name both sides, for example winter versus summer or two characters.",
+          "For 'apply to modern life', give a concrete example (school fund, market, courtroom).",
+          "Follow the number asked for: four sayings, five insights, three commands. Write in Arabic unless told otherwise."
+        ]
+      }
+    ],
+    "Written Composition": [
+      {
+        "heading": "What to expect",
+        "points": [
+          "A piece of 300–400 words (Higher and Ordinary) in Arabic: story, article for the school magazine, letter, report, speech or picture-based writing.",
+          "Choices often include a story from an opening line or proverb, a discursive essay, and a description inspired by a photograph."
+        ]
+      },
+      {
+        "heading": "Planning and structure",
+        "points": [
+          "Plan quickly: opening, two or three developed points, ending.",
+          "Open with a scene, question or short personal anecdote, then relate it to the title.",
+          "Develop each point with an example, then return to the opening image at the end.",
+          "Keep a clear line of argument; do not just list ideas."
+        ]
+      },
+      {
+        "heading": "Narrative",
+        "points": [
+          "Use a hook and a turning point: a surprise, a reversal or a discovery.",
+          "Build the story from specific objects and actions (a letter, a map, a paper train).",
+          "Show feelings before and after the event.",
+          "For a proverb, let the ending prove the saying; do not just quote it."
+        ]
+      },
+      {
+        "heading": "Articles, essays and speeches",
+        "points": [
+          "**Article for the magazine**: address readers directly (يا زملائي) and use a catchy title.",
+          "**Discursive essay**: give both sides with examples, then your balanced view (**لكن**، **ومع ذلك**).",
+          "**Speech**: begin with a greeting such as **زميلاتي وزملائي الأعزاء، السلام عليكم ورحمة الله وبركاته**, ask a question, give examples, and end with a call to action.",
+          "Offer a practical suggestion, not only a complaint."
+        ]
+      },
+      {
+        "heading": "Letters and reports",
+        "points": [
+          "**Informal letter**: place and date, then **صديقي العزيز…**, news and advice, a closing question.",
+          "**Formal letter**: **السيد مدير المدرسة المحترم، تحية طيبة وبعد**, state your idea and request, close with **وتفضلوا بقبول الاحترام**.",
+          "**Report**: state who it is for and why, give events in order, then recommendations.",
+          "Keep the register correct: friendly for friends, formal for officials."
+        ]
+      },
+      {
+        "heading": "Picture description",
+        "points": [
+          "Describe what you see: people, clothes, posture, objects, light and background.",
+          "Then say what you imagine, clearly marked with words like **أتخيل** or **يبدو**.",
+          "Add feelings and a possible event before or after the picture.",
+          "Do not state invented details as if visible."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write the required length and stay on the title. Check the instruction and the number of words.",
+          "Use varied connectors: **لكن**، **لذلك**، **عندئذ**، **ومع ذلك**.",
+          "Check hamza, case endings, agreement of adjectives and verbs.",
+          "A concrete example in every paragraph is rewarded more than general statements."
+        ]
+      }
+    ]
+  }
+}

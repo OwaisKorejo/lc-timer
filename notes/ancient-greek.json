@@ -1,0 +1,396 @@
+{
+  "subject": "Ancient Greek",
+  "sections": {
+    "Prose Composition": [
+      {
+        "heading": "The task",
+        "points": [
+          "**Prose composition**: translate a short English story into Attic Greek, usually an anecdote about a king, philosopher, oracle or battle.",
+          "Stories involve a sequence of past events with reported speech, such as Alexander and Philip, Codros and the oracle, or Pheidippides.",
+          "Use simple, correct Attic. Accuracy of forms and constructions matters more than elegant vocabulary."
+        ]
+      },
+      {
+        "heading": "Purpose and result",
+        "points": [
+          "**Purpose after a past verb**: **ἵνα** with the optative, such as **ἵνα αὐτὸν σώσειεν** (so that he might save him). Negative: **ἵνα μή**.",
+          "**Result**: **ὥστε** with the indicative states an actual result, such as **οὕτως ἐφίλει τὴν ἀλήθειαν ὥστε οὐδέποτε ἐψεύσατο**.",
+          "**Future participle** for purpose after verbs of motion: **ἦλθε ἐρησόμενος** (went to ask)."
+        ]
+      },
+      {
+        "heading": "Participles",
+        "points": [
+          "**Genitive absolute**: noun and participle both in the genitive when the subject differs, such as **τούτου ἡγουμένου** (he leading).",
+          "**Participle with verbs of perceiving**: **εἶδε κλέπτην εἰσιόντα** (saw a thief entering).",
+          "**λανθάνω** with a participle: **ἔλαθεν εἰσελθών** (he entered secretly).",
+          "**καίπερ** with a participle gives concession (although)."
+        ]
+      },
+      {
+        "heading": "Reported speech",
+        "points": [
+          "After **ἔφη**, **ἐνόμιζε** and similar verbs, use accusative and infinitive: **ἔφη αὐτὸν ἀσεβεῖν**.",
+          "After a past verb, **ὅτι** can take the optative; use the future infinitive for expected action.",
+          "Commands: **κελεύω** takes accusative and infinitive; prohibitions use **μή** with the infinitive.",
+          "Conditions: **ἐάν** with the subjunctive and a future main verb for future conditions."
+        ]
+      },
+      {
+        "heading": "Useful agreement and cases",
+        "points": [
+          "**Dative of possession** and **dative with verbs of giving**: **χάριν ἐδίδου τῇ θυγατρί**.",
+          "**Genitive** with adjectives of fullness: **πλήρης οἴνου**; comparative genitive for 'than'.",
+          "**Accusative of duration**: **ἕνα μῆνα**. **μέν ... δέ** contrasts two groups or actions.",
+          "Participles agree with the noun in gender, number and case, as **καθεύδουσαν** with the girl found asleep."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Translate every part of the English. Missing out a phrase loses marks even if the rest is correct.",
+          "Mark accents and breathings; they are taken seriously in the marking.",
+          "Use constructions you know well. A simple correct sentence is better than an ambitious wrong one.",
+          "Check each verb for tense and mood after past tense main verbs, and check agreement before finishing."
+        ]
+      }
+    ],
+    "Prose Comprehension": [
+      {
+        "heading": "The task",
+        "points": [
+          "**Prose comprehension**: a Greek passage, usually Xenophon or similar, with questions answered in English.",
+          "Typical passages: Cyrus in battle, Socrates and justice, Agesilaus in Egypt, the Athenians seeking peace, and the myth of souls choosing new lives.",
+          "Many questions ask for one or two facts. Sometimes a question quotes a Greek phrase and asks you to explain it."
+        ]
+      },
+      {
+        "heading": "Question types",
+        "points": [
+          "Who, what, why and how many: answer with the fact from the text.",
+          "Explain a quoted phrase: translate it, then say what it shows, such as a motive or contrast.",
+          "Give two facts or reasons: make two clear points, each marked separately.",
+          "Describe a sequence, such as how Jason was killed or how Cyrus looked at the battlefield."
+        ]
+      },
+      {
+        "heading": "Key constructions",
+        "points": [
+          "**μέν ... δέ** separates two groups, such as the victors and the defeated, or two sources of horses.",
+          "**Participles** give motive, time or manner: **δείσας** (having feared), **ἀναβάντες** (having mounted).",
+          "**Fear clauses**: **μή** with the optative or subjunctive means fear that something may happen, as **φοβεῖσθαι μὴ τύραννος γένοιτο**.",
+          "**ἐάν** introduces a possible event; **ὡς** with a participle shows an alleged reason or pretence."
+        ]
+      },
+      {
+        "heading": "Reading closely",
+        "points": [
+          "Words such as **μόνος** (alone), **παντελῶς** (completely) and **πολύ** (much) matter. They change the meaning of the answer.",
+          "Comparatives carry meaning: **μείζω** (greater) shows enlargement; **ἧττον** (less) weakens a description.",
+          "Lists matter: the king took gold, silver and ornaments of every kind, so include them all.",
+          "Negatives such as **οὐδέτερος** (neither) show that both outcomes are covered."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Answer with full facts from the passage, not guesses. Use the Greek words to check names, numbers and relations.",
+          "Give a short English sentence for each mark. Write two points when two are asked for.",
+          "Do not mix up people, such as who was killed and who escaped.",
+          "Check what the question asks: the cause, the result or the description."
+        ]
+      }
+    ],
+    "Unseen Translation": [
+      {
+        "heading": "The task",
+        "points": [
+          "**Unseen translation**: translate a passage you have not studied from Greek into English. There is usually prose and verse.",
+          "Prose authors: **Xenophon** (the march of the Ten Thousand, Socrates), **Herodotus** (stories of kings), **Thucydides** (war narrative, speeches) and **Plato** (dialogues with Socrates).",
+          "Verse authors: **Homer** (epic, dactylic hexameter), **Euripides** and **Sophocles** (tragedy, dialogue and speeches).",
+          "Aim for accurate, natural English that follows the Greek closely, with every word accounted for."
+        ]
+      },
+      {
+        "heading": "Participles",
+        "points": [
+          "Participles are everywhere: translate by time, cause, concession or purpose, such as **δείσας** (having feared, because he feared).",
+          "**Genitive absolute**: subject and participle in the genitive set the scene, such as 'when the king returned'.",
+          "**Future participle** often gives purpose: **ἀλλάξων** (in order to repay).",
+          "**τυγχάνω** and **λανθάνω** with a participle mean 'happen to' and 'do secretly'."
+        ]
+      },
+      {
+        "heading": "Clauses",
+        "points": [
+          "**Purpose**: **ἵνα** or **ὅπως** with the subjunctive or optative. **Result**: **ὥστε**.",
+          "**Conditions**: open, future (**ἐάν** with subjunctive) and unreal (past tense with **ἄν**, as in 'would have perished').",
+          "**Indirect speech**: accusative and infinitive, or **ὅτι**. Indirect questions often use the optative after past verbs.",
+          "**Fear clauses**: **μή** with the subjunctive or optative means fearing that something may happen."
+        ]
+      },
+      {
+        "heading": "Small words",
+        "points": [
+          "**μέν ... δέ** sets two things against each other, such as the two sides in a battle. **ἀλλά** means but, **γάρ** means for, **οὖν** means so.",
+          "**ἄν** with the optative gives a possibility; with a past indicative it marks 'would have'.",
+          "**οὐ μή** can be a strong denial; **μή** with the subjunctive can be a prohibition.",
+          "Repeated words such as **πάντες** and the paired negatives are emphatic, so keep the emphasis."
+        ]
+      },
+      {
+        "heading": "Verse",
+        "points": [
+          "Poetry uses word order and forms that differ from prose. Check each case ending to find subject and object.",
+          "**Homer**: epithets such as 'swift-footed' and patronymics (son of Tydeus) identify heroes. Keep them in your translation.",
+          "**Tragedy**: the dialogue alternates line by line (stichomythia). Mark speakers clearly: Electra, Orestes, Creon, Haemon.",
+          "Imperatives and optatives often express wishes, orders and threats."
+        ]
+      },
+      {
+        "heading": "Method",
+        "points": [
+          "First read the whole passage and the introduction. Note who is speaking and what is happening.",
+          "Find the main verb of each sentence, then the subject, then attach the participles and subordinate clauses.",
+          "Check the tense of each verb. Imperfect means continuing or repeated action; aorist means a completed event.",
+          "Reread your English for sense. If it does not make sense, recheck the cases and the verb."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks are given for each small section of the Greek. Translate everything, and do not leave gaps.",
+          "Accuracy of tense, case and mood is rewarded. Do not drop particles or small words.",
+          "If stuck on a word, use the context and the vocabulary help to make a sensible guess.",
+          "Check names and patronymics, and keep the same identity of speakers throughout."
+        ]
+      }
+    ],
+    "Prescribed Texts": [
+      {
+        "heading": "The texts",
+        "points": [
+          "Prescribed prose and verse are set in pairs: translation passages plus short essay-style questions.",
+          "Plato's **Apology**: Socrates' defence at his trial. Plato's **Phaedo** gives his final scene.",
+          "Homer's **Iliad XXII**: the death of Hektor. Thucydides: the **Sicilian expedition**. Sophocles: **Oedipus Tyrannus**. Euripides: **Medea**. Herodotus: Xerxes, Thermopylae and the Persian invasion.",
+          "Translation passages are marked on small sections of the Greek, so accuracy on every word counts."
+        ]
+      },
+      {
+        "heading": "Plato: Apology",
+        "points": [
+          "Socrates traces the old rumours against him to his testing of supposedly wise men after the **Delphic oracle** called him the wisest.",
+          "He took no fees and claimed no expertise, unlike the **Sophists**. He used questions to test claims about virtue.",
+          "He tests **Meletus**: if he corrupts the young deliberately he harms himself, and if unknowingly he needs teaching, not prosecution.",
+          "His **daimonion** is a divine sign that checks him from acting and never urges him on. Its silence at the trial suggests the outcome is not bad.",
+          "He shows his justice with **Leon of Salamis**: he refused to help the Thirty arrest an innocent man, even at risk to himself.",
+          "Death: he claims not to know if it is an evil. It may be a dreamless sleep or a journey to meet heroes. Doing wrong is certainly worse."
+        ]
+      },
+      {
+        "heading": "Homer: Iliad XXII",
+        "points": [
+          "**Achilles** refuses Hektor's proposal to return the loser's body: lions and men, wolves and lambs have no oaths between them.",
+          "**Zeus** weighs the fates and Hektor's sinks. **Apollo** abandons him and **Athena** impersonates **Deiphobos** to make him stand.",
+          "Hektor is ashamed of ignoring advice to withdraw, flees in fear, then chooses to fight and die with glory.",
+          "Lament: his mother tears her hair and his father groans. The city mourns as if all Troy were burning.",
+          "Apollo rescues **Agenor** and takes his shape to lure Achilles away while the Trojans reach the city."
+        ]
+      },
+      {
+        "heading": "Thucydides: Sicily",
+        "points": [
+          "Athens sailed to Sicily after **Egesta** asked for help and offered money. **Alcibiades** urged the expedition, **Nicias** opposed it, and **Lamachus** was the third commander.",
+          "Alcibiades was recalled over the mutilation of the **herms** and mocking the Mysteries. The **Salaminia** was sent for him and he escaped at Thurii.",
+          "Nicias was cautious and respected divination. An eclipse delayed the retreat with disastrous results.",
+          "The **Great Harbour** battle: the crowded harbour took away Athens' skill at manoeuvring, and the fleet retreated.",
+          "The retreat to the **Assinarus**: the army was driven by cavalry attacks and thirst. This was the greatest reversal ever experienced by a Greek army."
+        ]
+      },
+      {
+        "heading": "Sophocles: Oedipus",
+        "points": [
+          "**Teiresias**, goaded by Oedipus, names the king as the source of pollution and predicts his blindness and exile.",
+          "**Dramatic irony**: Oedipus curses the unknown killer of Laius and mocks the blind seer who sees the truth.",
+          "His **quick temper** causes the killing at the crossroads and then accusations of a plot with Creon.",
+          "The Corinthian **messenger** reassures him about Polybus but reveals his adoption. **Jocasta** understands first and takes her life.",
+          "The shepherd reveals the child's origin only under threat."
+        ]
+      },
+      {
+        "heading": "Euripides and Herodotus",
+        "points": [
+          "**Medea**: Jason dismisses the wife who won him the fleece, defending his royal marriage as security. Medea has betrayed her father and her country for him.",
+          "She sends a poisoned robe and crown through the children. Kreon dies with his daughter. Medea decides to kill her own children to punish Jason.",
+          "Her speech on women: they must marry unfamiliar husbands, and have no honour when divorced.",
+          "**Herodotus**: Xerxes consults **Artabanos**, his uncle. **Demaratos** says Spartans are free but obey law. Leonidas and the three hundred die at Thermopylae.",
+          "Xerxes punished the Hellespont after a storm broke his bridges."
+        ]
+      },
+      {
+        "heading": "Language and metre",
+        "points": [
+          "**Dactylic hexameter** (Homer): five dactyls then a final heavy syllable. The first foot may be a spondee.",
+          "**Iambic trimeter** (tragic dialogue): three metra of short-long pairs.",
+          "**Homeric dialect**: **ἔμεναι** for Attic εἶναι, **ἔσσονται** for ἔσονται, **ἀλλήλοισιν** for ἀλλήλοις. Formulae such as **πόδας ὠκὺς Ἀχιλλεύς** fit the metre.",
+          "Grammar questions: identify the case or form and say why. For example, **πείθομαι** takes the dative."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Translate every word accurately. Translation marks are given for each section of the Greek.",
+          "For argument questions, take a clear side, give specific evidence from the text and name the speaker or scene.",
+          "Use the right names and facts: who said what, to whom, and in what situation.",
+          "Scansion: mark long and short syllables carefully and name the metre."
+        ]
+      }
+    ],
+    "Greek History": [
+      {
+        "heading": "Athens and Sparta",
+        "points": [
+          "**Athens**: the **Ecclesia** (assembly of adult male citizens, meeting on the Pnyx, voting by show of hands, electing generals); the **Boule** of 500, fifty from each of ten tribes by lot, preparing business.",
+          "**Archons**: nine officials (eponymous, basileus, polemarch, six thesmothetai) with religious and judicial duties. **Strategoi**: ten elected generals who could be re-elected.",
+          "**Sparta**: two hereditary kings, the **Gerousia** (28 elders over sixty plus the kings), five annual **ephors** who supervised the kings, and the **Apella** (citizen assembly).",
+          "The **agoge** was the Spartan state training from age seven. **Helots** were unfree farmers, **perioikoi** free non-citizens.",
+          "Compare: Athens spread participation widely among male citizens; Sparta emphasised discipline and a restricted assembly. Both excluded women and the enslaved."
+        ]
+      },
+      {
+        "heading": "Early reforms",
+        "points": [
+          "**Solon** (about 594 BC): cancelled debts (**seisachtheia**), ended debt slavery for Athenians and graded offices by wealth in four classes. He did not redistribute land.",
+          "**Peisistratus**: seized power with a bodyguard around 561 BC, was expelled twice, and ruled as a tyrant in the Greek sense of a sole ruler outside the constitution.",
+          "**Cleisthenes**: organised demes into ten tribes, each sending fifty to the Council of 500. This weakened regional aristocratic factions."
+        ]
+      },
+      {
+        "heading": "Peloponnesian War",
+        "points": [
+          "**Pylos and Sphacteria** (425 BC): **Demosthenes** fortified Pylos, and **Cleon** helped force the surrender of Spartans on Sphacteria.",
+          "**Amphipolis** (422 BC): **Brasidas** beat **Cleon**; both died. Removing two war leaders helped bring the **Peace of Nicias** (421).",
+          "**Sicilian expedition** (415 to 413): Alcibiades was recalled, Gylippus reinforced Syracuse, Nicias delayed after an eclipse and the army surrendered.",
+          "**Alcibiades**: urged the expedition, defected to Sparta and advised occupying **Decelea**, then helped win at **Cyzicus** but lost command after **Notium**.",
+          "**Arginusae** (406 BC): Athenian victory, but six generals were executed after the storm hindered rescue. **Aegospotami** (405 BC): **Lysander**, backed by Persian money, destroyed the beached fleet; Athens surrendered in 404."
+        ]
+      },
+      {
+        "heading": "After 404 BC",
+        "points": [
+          "Sparta backed oligarchies. The **Thirty Tyrants** in Athens, led by **Critias**, killed opponents until **Thrasybulus** helped restore democracy in 403.",
+          "**Corinthian War**: Corinth, Thebes, Athens and Argos fought Sparta with Persian support. **Agesilaus** was recalled from Asia and won at Coronea (394).",
+          "**Cunaxa** (401 BC): Cyrus the Younger was killed fighting his brother Artaxerxes II. The Greek mercenaries, the **Ten Thousand**, marched home.",
+          "**Tissaphernes**: Persian satrap who negotiated with Sparta, then fought against Cyrus."
+        ]
+      },
+      {
+        "heading": "Theban power",
+        "points": [
+          "**Leuctra** (371 BC): **Epaminondas** massed the Theban left against the elite Spartan right and killed King Cleombrotus. Sparta lost its reputation for invincibility.",
+          "He invaded the Peloponnese and helped found an independent **Messenia**, depriving Sparta of land and labour.",
+          "**Pelopidas** led the **Sacred Band** and died fighting in Thessaly (364). **Jason of Pherae** united Thessaly and was assassinated in 370.",
+          "**Mantinea** (362 BC): Theban tactical victory, but Epaminondas was mortally wounded. Theban dominance faded."
+        ]
+      },
+      {
+        "heading": "Philip II",
+        "points": [
+          "Took power in 359 BC and made the **sarissa** phalanx with cavalry, funded by mines near Mount Pangaion.",
+          "Gained influence in Thessaly and a seat on the Amphictyonic Council through the **Sacred War**.",
+          "**Chaeronea** (338 BC): beat Athens and Thebes; Alexander commanded a wing and the Sacred Band was destroyed. Philip organised the **League of Corinth**."
+        ]
+      },
+      {
+        "heading": "Alexander",
+        "points": [
+          "**Granicus** (334): defeated Persian satraps, opening Asia Minor. **Issus** (333): narrow ground cancelled Persia's numbers and Darius fled, leaving his family.",
+          "**Gaugamela** (331): Alexander drew Persian forces sideways and charged a gap. This opened Babylon, Susa and Persepolis.",
+          "**Hydaspes** (326): crossed upstream, beat Porus and kept him as an ally. The army refused to go further at the Hyphasis.",
+          "**Parmenio** led the left wing at Issus and Gaugamela and was killed after his son Philotas was implicated in a plot. Alexander destroyed **Thebes** in 335."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give date, commanders, course and result for battle notes. State why it mattered.",
+          "Assess people with a clear judgement and evidence: for example, Alcibiades' damage outweighed his recoveries.",
+          "For comparisons, use set points: assemblies, councils, officials, education and who was excluded.",
+          "Link causes to consequences. For instance, Amphipolis led to the Peace of Nicias, and Aegospotami to Athens' surrender."
+        ]
+      }
+    ],
+    "Greek Literature & Art": [
+      {
+        "heading": "Authors: historians",
+        "points": [
+          "**Herodotus**: born at Halicarnassus, travelled widely, linked with Thurii. His **Histories** (nine books) trace the Greek–Persian conflict from Croesus and Persian expansion to Marathon and Salamis. He reports rival stories and customs; his method is comparative but based on oral testimony.",
+          "**Thucydides**: Athenian general who was exiled after failing to save **Amphipolis** (424 BC). He survived the plague and wrote the unfinished **History of the Peloponnesian War**, which breaks off in 411.",
+          "His strengths are eyewitness checking and causal analysis, separating immediate grievances from Sparta's fear of Athens. His speeches are reconstructions, not transcripts.",
+          "**Xenophon**: associate of Socrates who helped lead the Ten Thousand home. **Anabasis** (the retreat), **Hellenica** (continues Thucydides) and **Memorabilia** (defends Socrates). His Spartan sympathies call for care."
+        ]
+      },
+      {
+        "heading": "Authors: tragedians",
+        "points": [
+          "**Aeschylus**: fought at Marathon, died in Sicily about 456 BC. He added the **second actor**. **Agamemnon**: the king returns on costly fabrics with Cassandra; Clytemnestra kills both and cites Iphigenia's sacrifice. Part of the **Oresteia**.",
+          "**Sophocles**: from Colonus, general and festival winner, seven complete plays survive. He added the **third actor**, allowing scenes such as Jocasta between Oedipus and Creon. **Antigone** sets family duty against state.",
+          "**Oedipus the King**: a plague sends Oedipus to find Laius' killer, and he finds himself. Jocasta dies and Oedipus blinds himself.",
+          "**Euripides**: about 480 to 406 BC, died in Macedonia. His characters have human, divided motives, as in **Medea**, where Jason's new marriage leads her to kill his bride and her own children."
+        ]
+      },
+      {
+        "heading": "Homer and Plato",
+        "points": [
+          "**Homer**: the Iliad and Odyssey were shaped in oral performance, with **dactylic hexameter**, formulas ('swift-footed Achilles'), set scenes and long similes. Later **rhapsodes** recited at festivals.",
+          "Themes: honour and anger (Achilles and Briseis), Hector's farewell to Andromache, Priam's appeal to Achilles. The poems are not literal records of Mycenaean life.",
+          "**Plato**: aristocratic Athenian, follower of Socrates, visited Syracuse and founded the **Academy**. **Apology** gives Socrates' defence; **Republic** asks what justice is and distinguishes changing appearances from the **Forms**. Aristotle studied at the Academy."
+        ]
+      },
+      {
+        "heading": "Theatre",
+        "points": [
+          "**Theatron**: rising seats on a hillside giving clear sight lines. **Orchestra**: circular space for the chorus to sing and dance.",
+          "**Skene**: building behind the acting area for changing and scenery. Side passages (**parodoi**) let the chorus enter.",
+          "In the **Theatre of Dionysus** at Athens, spectators watched masked actors and a chorus in daylight. **Epidaurus** is a well-preserved example."
+        ]
+      },
+      {
+        "heading": "Architecture",
+        "points": [
+          "**Doric order**: plain cushion capitals, no base, **triglyphs** and **metopes** alternating in the frieze. **Ionic order**: slender columns on bases, scroll (**volute**) capitals and a continuous frieze.",
+          "**Parthenon**: Doric, eight columns by seventeen, 92 sculpted metopes, an Ionic frieze of the Panathenaic procession round the cella and pediments showing Athena's birth and her contest with Poseidon. It housed the gold and ivory statue of Athena.",
+          "**Erechtheion**: Ionic, with an asymmetrical plan for uneven ground and several cults, and the south **Porch of the Caryatids** (six draped female figures).",
+          "Nike temple and Propylaea also stand on the Acropolis."
+        ]
+      },
+      {
+        "heading": "Vases",
+        "points": [
+          "**Geometric** (8th century BC): bands of meanders and triangles, angular figures, funeral scenes on large grave markers.",
+          "**Black-figure**: dark silhouettes on reddish clay, with details incised. **Exekias** painted Achilles and Ajax playing a board game.",
+          "**Red-figure** (from about 530 BC, Athens): figures left in the clay colour against a black background, with details painted in fine brush lines. It allows better anatomy and overlapping limbs.",
+          "The **Niobid Painter**'s vase shows Apollo and Artemis at the centre with victims scattered on different levels."
+        ]
+      },
+      {
+        "heading": "Sculpture",
+        "points": [
+          "**Archaic**: the **kouros** (nude youth) and **kore** (clothed girl) stand frontal and symmetrical, with the 'Archaic smile', patterned hair and drapery.",
+          "**Severe style**: the **Artemision bronze** (Zeus or Poseidon) shows a wide stance and balanced movement with a calm face.",
+          "**Classical**: **Polykleitos'** Doryphoros uses **contrapposto** (weight on one leg). **Myron's** Discus Thrower coils with energy before release.",
+          "**Apelles** (4th century painter) painted Alexander with a thunderbolt and an Aphrodite rising from the sea."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For author notes, give dates, home, main works, innovations and a short plot of one play.",
+          "For art identification, name the technique, order or period and give the features that prove it, such as triglyphs for Doric or the clay-coloured figures for red-figure.",
+          "Link each feature to its purpose: seating for sight lines, a frieze for religious procession.",
+          "Give a clear personal choice when asked, and justify it with specific details."
+        ]
+      }
+    ]
+  }
+}

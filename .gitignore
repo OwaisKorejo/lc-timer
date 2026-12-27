@@ -42,4 +42,5 @@ next-env.d.ts
 
 # Generated subject bundles
 /public/practice/
+/public/notes/
 /app/questions/catalogue.json
