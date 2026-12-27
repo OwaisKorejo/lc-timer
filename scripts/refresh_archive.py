@@ -43,6 +43,11 @@ for name, years in sorted(subjects.items()):
             }:
                 details = 'Ordinary Level (EV)'
             elif path in {
+                'markingschemes/2008/LC017AP000EV.pdf',
+                'markingschemes/2008/LC554LCP000EV.pdf',
+            }:
+                details = 'Higher Level (EV)'
+            elif path in {
                 'markingschemes/2009/LC462ALP000EV.pdf',
                 'markingschemes/2010/LC462CCLP000EV.pdf',
             }:
@@ -51,6 +56,7 @@ for name, years in sorted(subjects.items()):
                 details = 'Common Level (IV)'
             elif path in {
                 'exampapers/2007/LC029CLP029EV.pdf',
+                'exampapers/2008/LC029CLP029EV.pdf',
                 'exampapers/2010/LC029CLP029EV.pdf',
             }:
                 details = 'Practical Test / Common Level (EV)'

@@ -1,0 +1,2562 @@
+{
+  "year": 2013,
+  "complete": false,
+  "rows": 5228,
+  "images": 2013,
+  "notes": [
+    "Exam Finder catalogue at 460de94. The ash12321/exam-papers LC dataset begins in 2016; 2013 PDFs sourced from https://exam-papers.stikleaf.com/{folder}/2013/lc/{numeric subject code}/{filename}.",
+    "Spanish Higher A1(a) 5: additional context for the novel from https://es.literaturasm.com/sites/default/files/migracion/docs/la_aventura_de_said.pdf and https://studylib.es/doc/6404900/la-aventura-de-sa%C3%ADd--joseph-lorman.",
+    "Counts are practice references, not proof of exhaustive subpart coverage. Physical PDF page numbers include covers. One source page per side; passages, attachments, continuations and audio may require the original materials.",
+    "Open responses, essays and drawing tasks use illustrative examples or outlines. Translations are not separate practice sets.",
+    "Common practical rubrics are appended to Higher schemes: Engineering LC027ALP000EV.pdf p.22 (rotated upright; part 1 drawing specifies R14 rather than the rubric’s 10 mm), Construction Studies LC029ALP000EV.pdf pp.38–40. Entries break the single artefact in each paper into assessed features."
+  ],
+  "files": [
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2013/LC032ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 48
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2013/LC032ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2013/LC032GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 35
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2013/LC032GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2013/LC032ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 48
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2013/LC032ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2013/LC032GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 35
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2013/LC032GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2013/LC026ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 48
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2013/LC026ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2013/LC026GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 45
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2013/LC026GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "markingschemes/2013/LC026ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 48
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "markingschemes/2013/LC026ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "markingschemes/2013/LC026GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 45
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "markingschemes/2013/LC026GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2013/LC024ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 44,
+      "gap": "Q3 both options, Q4 and Q5 excluded: paper p3 and scheme p7 share Q4(b) microbial culture content."
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2013/LC024ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2013/LC024GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 89
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2013/LC024GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2013/LC024ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 44
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2013/LC024ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2013/LC024GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 89
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2013/LC024GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2013/LC007ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 38
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2013/LC007ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2013/LC007GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 0,
+      "gap": "Entire Ordinary paper: no corresponding scheme indexed; LC007ALP000EV.pdf covers Higher only."
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2013/LC007GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "markingschemes/2013/LC007ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 38
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2013/LC020ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 34
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2013/LC020ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2013/LC020GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 38
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2013/LC020GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2013/LC020ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 34
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2013/LC020ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2013/LC020GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 38
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2013/LC020GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Arabic",
+      "path": "exampapers/2013/LC059ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 39
+    },
+    {
+      "subject": "Arabic",
+      "path": "exampapers/2013/LC059GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 39
+    },
+    {
+      "subject": "Arabic",
+      "path": "markingschemes/2013/LC059ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 39
+    },
+    {
+      "subject": "Arabic",
+      "path": "markingschemes/2013/LC059GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 39
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALP009EV.pdf",
+      "label": "Imaginative Composition / Higher Level (EV)",
+      "rows": 12
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALP009IV.pdf",
+      "label": "Imaginative Composition / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALP010EV.pdf",
+      "label": "Design / Higher Level (EV)",
+      "rows": 33
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALP010IV.pdf",
+      "label": "Design / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALP011EV.pdf",
+      "label": "Craftwork / Higher Level (EV)",
+      "rows": 41
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALP011IV.pdf",
+      "label": "Craftwork / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALP012EV.pdf",
+      "label": "Life Sketching / Higher Level (EV)",
+      "rows": 2
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALP012IV.pdf",
+      "label": "Life Sketching / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALP013EV.pdf",
+      "label": "History and Appreciation / Higher Level (EV)",
+      "rows": 43
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALP013IV.pdf",
+      "label": "History and Appreciation / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALPC00EV.pdf",
+      "label": "Source Paper / Higher Level (EV)",
+      "rows": 0,
+      "gap": "Illustration sheet for history and appreciation; no independent questions."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014ALPC00IV.pdf",
+      "label": "Source Paper / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLP009EV.pdf",
+      "label": "Imaginative Composition / Ordinary Level (EV)",
+      "rows": 15
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLP009IV.pdf",
+      "label": "Imaginative Composition / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLP010EV.pdf",
+      "label": "Design / Ordinary Level (EV)",
+      "rows": 33
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLP010IV.pdf",
+      "label": "Design / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLP011EV.pdf",
+      "label": "Craftwork / Ordinary Level (EV)",
+      "rows": 42
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLP011IV.pdf",
+      "label": "Craftwork / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLP012EV.pdf",
+      "label": "Life Sketching / Ordinary Level (EV)",
+      "rows": 2
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLP012IV.pdf",
+      "label": "Life Sketching / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLP013EV.pdf",
+      "label": "History and Appreciation / Ordinary Level (EV)",
+      "rows": 56
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLP013IV.pdf",
+      "label": "History and Appreciation / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLPC00EV.pdf",
+      "label": "Source Paper / Ordinary Level (EV)",
+      "rows": 0,
+      "gap": "Illustration sheet for history and appreciation; no independent questions."
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2013/LC014GLPC00IV.pdf",
+      "label": "Source Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2013/LC014ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 131
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2013/LC014ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2013/LC014GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 148
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2013/LC014GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2013/LC025ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 132
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2013/LC025ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2013/LC025GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 124,
+      "gap": "Q13 omitted: paper p11 and scheme p12 share a practical on controlling yeast fermentation conditions."
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2013/LC025GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2013/LC025ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 132
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2013/LC025ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2013/LC025GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 124
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2013/LC025GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Bulgarian",
+      "path": "exampapers/2013/LC559ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Bulgarian",
+      "path": "markingschemes/2013/LC559ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2013/LC033ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 44
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2013/LC033ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2013/LC033GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 58
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2013/LC033GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2013/LC033ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 44
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2013/LC033ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2013/LC033GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 58
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2013/LC033GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2013/LC022ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 12,
+      "gap": "Q1: p2 concentrated acid procedure. Q4–5: exclude shared paper p4 and scheme pp9–10 as a precaution; Q4(g) scheme p9 identifies hazardous nitrate-test reagents. Q6–8: p5 includes quantities for a sulfur dioxide releasing experiment. Q9–10: p6 includes thermite quantities; Q10(c) also misstates the half-life of Cs-137. Q11: p7 depicts molten lead bromide electrolysis releasing bromine."
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2013/LC022ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2013/LC022GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 51,
+      "gap": "Q1: paper p2 describes hot caustic reflux and distillation. Q3: scheme p6 includes hazardous nitrate test. Q4–5: paper p4 depicts ethyne generation. Q8: scheme p11 includes heated flammable gas preparation."
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2013/LC022GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2013/LC022ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 12
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2013/LC022ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2013/LC022GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 51
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2013/LC022GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2013/LC008ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 86
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2013/LC008ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2013/LC008ALP004EV.pdf",
+      "label": "Picture/Illustration / Higher Level (EV)",
+      "rows": 0,
+      "gap": "Illustration insert only; questions appear on the main paper."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2013/LC008ALP004IV.pdf",
+      "label": "Picture/Illustration / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2013/LC008GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 96
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2013/LC008GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2013/LC008GLP004EV.pdf",
+      "label": "Picture/Illustration / Ordinary Level (EV)",
+      "rows": 0,
+      "gap": "Illustration insert only; questions appear on the main paper."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2013/LC008GLP004IV.pdf",
+      "label": "Picture/Illustration / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "markingschemes/2013/LC008ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 86
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "markingschemes/2013/LC008ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "markingschemes/2013/LC008GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 96
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "markingschemes/2013/LC008GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2013/LC029ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 29
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2013/LC029ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2013/LC029CLP018EV.pdf",
+      "label": "Practical Paper / Common Level (EV)",
+      "rows": 7
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2013/LC029CLP018IV.pdf",
+      "label": "Practical Paper / Common Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2013/LC029GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 27
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2013/LC029GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2013/LC029ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 36
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2013/LC029ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2013/LC029GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 27
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2013/LC029GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Czech",
+      "path": "exampapers/2013/LC547ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Czech",
+      "path": "markingschemes/2013/LC547ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2013/LC562ALP014EV.pdf",
+      "label": "Section A / Higher Level (EV)",
+      "rows": 8
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2013/LC562ALP014IV.pdf",
+      "label": "Section A / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2013/LC562ALP015EV.pdf",
+      "label": "Section B / Higher Level (EV)",
+      "rows": 28
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2013/LC562ALP015IV.pdf",
+      "label": "Section B / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2013/LC562GLP014EV.pdf",
+      "label": "Section A / Ordinary Level (EV)",
+      "rows": 6
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2013/LC562GLP014IV.pdf",
+      "label": "Section A / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2013/LC562GLP015EV.pdf",
+      "label": "Section B / Ordinary Level (EV)",
+      "rows": 18
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "exampapers/2013/LC562GLP015IV.pdf",
+      "label": "Section B / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "markingschemes/2013/LC562ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 36
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "markingschemes/2013/LC562ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "markingschemes/2013/LC562GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 24
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "path": "markingschemes/2013/LC562GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Dutch",
+      "path": "exampapers/2013/LC017ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 12,
+      "gap": "Part II omitted: the published scheme on PDF p.6 gives a different commentary prompt from the paper."
+    },
+    {
+      "subject": "Dutch",
+      "path": "markingschemes/2013/LC017ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 12
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2013/LC034ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 57
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2013/LC034ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2013/LC034GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 73
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2013/LC034GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2013/LC034ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 57
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2013/LC034ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2013/LC034GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 73
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2013/LC034GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2013/LC027ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 86
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2013/LC027ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2013/LC027CLP018EV.pdf",
+      "label": "Practical Paper / Common Level (EV)",
+      "rows": 7
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2013/LC027CLP018IV.pdf",
+      "label": "Practical Paper / Common Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2013/LC027GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 53,
+      "gap": "Q3(b)–(d), including alternative: scheme p11 contains an unsafe molten-lead procedure; excluded entire scheme page."
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2013/LC027GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2013/LC027ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 93
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2013/LC027ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2013/LC027GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 53
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2013/LC027GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2013/LC002ALP100EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "rows": 19
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2013/LC002ALP200EV.pdf",
+      "label": "Paper Two / Higher Level (EV)",
+      "rows": 23
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2013/LC002GLP100EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "rows": 22
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2013/LC002GLP200EV.pdf",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "rows": 90
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2013/LC002ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 42
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2013/LC002GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 112
+    },
+    {
+      "subject": "Estonian",
+      "path": "exampapers/2013/LC552ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Estonian",
+      "path": "markingschemes/2013/LC552ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Finnish",
+      "path": "exampapers/2013/LC049ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Finnish",
+      "path": "markingschemes/2013/LC049ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2013/LC010ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 32
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2013/LC010ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2013/LC010ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "rows": 28
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2013/LC010ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2013/LC010GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 64
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2013/LC010GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2013/LC010GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "rows": 20
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2013/LC010GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2013/LC010ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 60
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2013/LC010ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2013/LC010GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 84
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2013/LC010GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2013/LC005ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 106
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2013/LC005ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2013/LC005CLP003EV.pdf",
+      "label": "Map / Common Level (EV)",
+      "rows": 0,
+      "gap": "Supporting map, illustration or source insert. Questions are indexed on the Higher and Ordinary papers."
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2013/LC005CLP004EV.pdf",
+      "label": "Picture/Illustration / Common Level (EV)",
+      "rows": 0,
+      "gap": "Supporting map, illustration or source insert. Questions are indexed on the Higher and Ordinary papers."
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2013/LC005CLPC00EV.pdf",
+      "label": "Source Paper / Common Level (EV)",
+      "rows": 0,
+      "gap": "Supporting map, illustration or source insert. Questions are indexed on the Higher and Ordinary papers."
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2013/LC005GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 96
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2013/LC005GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2013/LC005GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2013/LC005ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 106
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2013/LC005ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2013/LC005GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 96
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2013/LC011ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 54
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2013/LC011ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2013/LC011ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "rows": 25
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2013/LC011ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2013/LC011GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 85
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2013/LC011GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2013/LC011GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "rows": 22
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2013/LC011GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2013/LC011ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 79
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2013/LC011ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2013/LC011GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 107
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2013/LC011GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "markingschemes/2013/LC009ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 0,
+      "gap": "Scheme only; no corresponding 2013 exam paper in the catalogue."
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "markingschemes/2013/LC009GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 0,
+      "gap": "Scheme only; no corresponding 2013 exam paper in the catalogue."
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2013/LC004ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 53
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2013/LC004ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2013/LC004GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 153
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2013/LC004GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2013/LC004ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 106
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2013/LC004ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2013/LC004GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 305
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2013/LC004GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2013/LC096ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 53
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2013/LC096ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2013/LC096GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 152
+    },
+    {
+      "subject": "History (Early Modern)",
+      "path": "exampapers/2013/LC096GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2013/LC098ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 42,
+      "gap": "Section B Q2 and Q3 (paper p7): excluded entire page because Q3(b) asks about growth of food-poisoning bacteria; scheme p11 also excluded."
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2013/LC098ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2013/LC098GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 50
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2013/LC098GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2013/LC098ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 42
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2013/LC098ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2013/LC098GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 50
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2013/LC098GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Hungarian",
+      "path": "exampapers/2013/LC551ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Hungarian",
+      "path": "markingschemes/2013/LC551ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2013/LC001ALP100IV.pdf",
+      "label": "Paper One / Higher Level (IV)",
+      "rows": 39
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2013/LC001ALP200IV.pdf",
+      "label": "Paper Two / Higher Level (IV)",
+      "rows": 53,
+      "gap": "Q4 E Canary Wharf – Saineolaí Teicneolaí: the scheme restates the task but gives no textual evidence for Ultan’s behaviour. Could not verify the original story; omitted rather than extrapolating from its screen adaptation."
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2013/LC001BLP000IV.pdf",
+      "label": "Foundation Level (IV)",
+      "rows": 58
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2013/LC001GLP100IV.pdf",
+      "label": "Paper One / Ordinary Level (IV)",
+      "rows": 29
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2013/LC001GLP200IV.pdf",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "rows": 52
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2013/LC001ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 92
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2013/LC001BLP000IV.pdf",
+      "label": "Foundation Level (IV)",
+      "rows": 58
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2013/LC001GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 81
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2013/LC013ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 43
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2013/LC013ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2013/LC013ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "rows": 26
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2013/LC013ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2013/LC013GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 59
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2013/LC013GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2013/LC013GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "rows": 27
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2013/LC013GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2013/LC013ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 69
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2013/LC013ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2013/LC013GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 86
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2013/LC013GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2013/LC058ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 82
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2013/LC058ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2013/LC058ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "rows": 34
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2013/LC058ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2013/LC058GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 71
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2013/LC058GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2013/LC058GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "rows": 33
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2013/LC058GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Japanese",
+      "path": "markingschemes/2013/LC058ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 116
+    },
+    {
+      "subject": "Japanese",
+      "path": "markingschemes/2013/LC058ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Japanese",
+      "path": "markingschemes/2013/LC058GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 104
+    },
+    {
+      "subject": "Japanese",
+      "path": "markingschemes/2013/LC058GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2013/LC006ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 43
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2013/LC006ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2013/LC006GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 44
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2013/LC006GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2013/LC006ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 43
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2013/LC006ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2013/LC006GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 44
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2013/LC006GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Latvian",
+      "path": "exampapers/2013/LC549ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Latvian",
+      "path": "markingschemes/2013/LC549ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2013/LC462CLP000EV.pdf",
+      "label": "Common Level (EV)",
+      "rows": 38
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2013/LC462CLP000IV.pdf",
+      "label": "Common Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2013/LC462CLP016EV.pdf",
+      "label": "Case Study / Common Level (EV)",
+      "rows": 0,
+      "gap": "Case study only; Axel Computers questions appear in LC462CLP000EV.pdf, Section B."
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2013/LC462CLP016IV.pdf",
+      "label": "Case Study / Common Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Link Modules",
+      "path": "markingschemes/2013/LC462CLP000EV.pdf",
+      "label": "Common Level (EV)",
+      "rows": 38
+    },
+    {
+      "subject": "Link Modules",
+      "path": "markingschemes/2013/LC462CLP000IV.pdf",
+      "label": "Common Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Lithuanian",
+      "path": "exampapers/2013/LC550ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Lithuanian",
+      "path": "markingschemes/2013/LC550ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003ALP100EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "rows": 34
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003ALP100IV.pdf",
+      "label": "Paper One / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003ALP130EV.pdf",
+      "label": "Paper One: Project Maths / Higher Level (EV)",
+      "rows": 34
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003ALP130IV.pdf",
+      "label": "Paper One: Project Maths / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003ALP200EV.pdf",
+      "label": "Paper Two / Higher Level (EV)",
+      "rows": 47
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003ALP200IV.pdf",
+      "label": "Paper Two / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003ALP230EV.pdf",
+      "label": "Paper Two: Project Maths / Higher Level (EV)",
+      "rows": 47
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003ALP230IV.pdf",
+      "label": "Paper Two: Project Maths / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003BLP100EV.pdf",
+      "label": "Paper One / Foundation Level (EV)",
+      "rows": 40
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003BLP100IV.pdf",
+      "label": "Paper One / Foundation Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003BLP130EV.pdf",
+      "label": "Paper One: Project Maths / Foundation Level (EV)",
+      "rows": 42
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003BLP130IV.pdf",
+      "label": "Paper One: Project Maths / Foundation Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003BLP200EV.pdf",
+      "label": "Paper Two / Foundation Level (EV)",
+      "rows": 49
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003BLP200IV.pdf",
+      "label": "Paper Two / Foundation Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003BLP230EV.pdf",
+      "label": "Paper Two: Project Maths / Foundation Level (EV)",
+      "rows": 49
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003BLP230IV.pdf",
+      "label": "Paper Two: Project Maths / Foundation Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003GLP100EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "rows": 41
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003GLP100IV.pdf",
+      "label": "Paper One / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003GLP130EV.pdf",
+      "label": "Paper One: Project Maths / Ordinary Level (EV)",
+      "rows": 41
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003GLP130IV.pdf",
+      "label": "Paper One: Project Maths / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003GLP200EV.pdf",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "rows": 41
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003GLP200IV.pdf",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003GLP230EV.pdf",
+      "label": "Paper Two: Project Maths / Ordinary Level (EV)",
+      "rows": 41
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2013/LC003GLP230IV.pdf",
+      "label": "Paper Two: Project Maths / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 81
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003ALP030EV.pdf",
+      "label": "Project Maths / Higher Level (EV)",
+      "rows": 81
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003ALP030IV.pdf",
+      "label": "Project Maths / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003BLP000EV.pdf",
+      "label": "Foundation Level (EV)",
+      "rows": 89
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003BLP000IV.pdf",
+      "label": "Foundation Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003BLP030EV.pdf",
+      "label": "Project Maths / Foundation Level (EV)",
+      "rows": 91
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003BLP030IV.pdf",
+      "label": "Project Maths / Foundation Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 82
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003GLP030EV.pdf",
+      "label": "Project Maths / Ordinary Level (EV)",
+      "rows": 82
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2013/LC003GLP030IV.pdf",
+      "label": "Project Maths / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Modern Greek",
+      "path": "exampapers/2013/LC019ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Modern Greek",
+      "path": "markingschemes/2013/LC019ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067ALP006EV.pdf",
+      "label": "Composing / Higher Level (EV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067ALP006IV.pdf",
+      "label": "Composing / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067ALP007EV.pdf",
+      "label": "Elective / Higher Level (EV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067ALP007IV.pdf",
+      "label": "Elective / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067ALP008EV.pdf",
+      "label": "Listening / Higher Level (EV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067ALP008IV.pdf",
+      "label": "Listening / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067ALPU00EV.pdf",
+      "label": "Unprepared Tests / Higher Level (EV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067GLP006EV.pdf",
+      "label": "Composing / Ordinary Level (EV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067GLP006IV.pdf",
+      "label": "Composing / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067GLP008EV.pdf",
+      "label": "Listening / Ordinary Level (EV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067GLP008IV.pdf",
+      "label": "Listening / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2013/LC067GLPU00EV.pdf",
+      "label": "Unprepared Tests / Ordinary Level (EV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2013/LC067ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2013/LC067ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2013/LC067GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2013/LC067GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Excluded music materials; no scores or recordings imported."
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2013/LC021ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 107
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2013/LC021ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2013/LC021GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 92,
+      "gap": "Q12(a–b): shared marking-scheme page 15 includes an unsafe pressure-can demonstration; omit both parts and affected images."
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2013/LC021GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2013/LC021ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 107
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2013/LC021ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2013/LC021GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 92
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2013/LC021GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2013/LC023ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 90,
+      "gap": "Q10–11: paper p8 includes ethyne generation apparatus."
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2013/LC023ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2013/LC023GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 82
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2013/LC023GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2013/LC023ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 90
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2013/LC023ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2013/LC023GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 82
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2013/LC023GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Polish",
+      "path": "exampapers/2013/LC548ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 15
+    },
+    {
+      "subject": "Polish",
+      "path": "markingschemes/2013/LC548ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 15
+    },
+    {
+      "subject": "Portuguese",
+      "path": "exampapers/2013/LC018ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Portuguese",
+      "path": "markingschemes/2013/LC018ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Religious Education",
+      "path": "markingschemes/2013/LC223ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 0,
+      "gap": "Scheme only; no corresponding 2013 exam paper in the catalogue."
+    },
+    {
+      "subject": "Religious Education",
+      "path": "markingschemes/2013/LC223ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Scheme only; no corresponding 2013 exam paper in the catalogue."
+    },
+    {
+      "subject": "Religious Education",
+      "path": "markingschemes/2013/LC223GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 0,
+      "gap": "Scheme only; no corresponding 2013 exam paper in the catalogue."
+    },
+    {
+      "subject": "Religious Education",
+      "path": "markingschemes/2013/LC223GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Scheme only; no corresponding 2013 exam paper in the catalogue."
+    },
+    {
+      "subject": "Romanian",
+      "path": "exampapers/2013/LC553ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Romanian",
+      "path": "markingschemes/2013/LC553ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2013/LC099ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 63
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2013/LC099ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2013/LC099ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "rows": 19
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2013/LC099ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2013/LC099GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 67
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2013/LC099GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "rows": 18
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2013/LC099GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Russian",
+      "path": "markingschemes/2013/LC099ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 82
+    },
+    {
+      "subject": "Russian",
+      "path": "markingschemes/2013/LC099ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Russian",
+      "path": "markingschemes/2013/LC099GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 85
+    },
+    {
+      "subject": "Russian",
+      "path": "markingschemes/2013/LC099GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Slovakian",
+      "path": "exampapers/2013/LC554ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Slovakian",
+      "path": "markingschemes/2013/LC554ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2013/LC012ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 54
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2013/LC012ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2013/LC012ALP015EV.pdf",
+      "label": "Section B / Higher Level (EV)",
+      "rows": 0,
+      "gap": "Section B reading insert only. Questions indexed on LC012ALP000EV.pdf pp. 8–9."
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2013/LC012ALP015IV.pdf",
+      "label": "Section B / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2013/LC012ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "rows": 29
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2013/LC012ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2013/LC012GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 35
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2013/LC012GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2013/LC012GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "rows": 22
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2013/LC012GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2013/LC012ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 83
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2013/LC012ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2013/LC012GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 57
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2013/LC012GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Swedish",
+      "path": "exampapers/2013/LC039ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Swedish",
+      "path": "markingschemes/2013/LC039ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 13
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2013/LC065ALP014EV.pdf",
+      "label": "Section A / Higher Level (EV)",
+      "rows": 21
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2013/LC065ALP014IV.pdf",
+      "label": "Section A / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2013/LC065ALP015EV.pdf",
+      "label": "Section B / Higher Level (EV)",
+      "rows": 63
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2013/LC065ALP015IV.pdf",
+      "label": "Section B / Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2013/LC065GLP014EV.pdf",
+      "label": "Section A / Ordinary Level (EV)",
+      "rows": 16
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2013/LC065GLP014IV.pdf",
+      "label": "Section A / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2013/LC065GLP015EV.pdf",
+      "label": "Section B / Ordinary Level (EV)",
+      "rows": 63
+    },
+    {
+      "subject": "Technology",
+      "path": "exampapers/2013/LC065GLP015IV.pdf",
+      "label": "Section B / Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Technology",
+      "path": "markingschemes/2013/LC065ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "rows": 84
+    },
+    {
+      "subject": "Technology",
+      "path": "markingschemes/2013/LC065ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    },
+    {
+      "subject": "Technology",
+      "path": "markingschemes/2013/LC065GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "rows": 79
+    },
+    {
+      "subject": "Technology",
+      "path": "markingschemes/2013/LC065GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "rows": 0,
+      "gap": "Irish translation not indexed separately."
+    }
+  ]
+}
