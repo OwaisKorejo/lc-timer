@@ -1,0 +1,440 @@
+{
+  "Design & Communication Graphics": {
+    "Intersecting Planes & Laminar Planes": [
+      "A lamina is a flat shape with negligible thickness. Two non-parallel planes meet along a straight line.",
+      "Find two points common to both planes, then join them. Look along this line to see the true angle between the planes.",
+      "For two triangular sheets, only the part of the line inside both triangles is shared."
+    ],
+    "Conic Sections": [
+      "A conic is a curve formed where a plane cuts a cone. An ellipse has two fixed points called foci.",
+      "The distances from any point on an ellipse to its two foci add up to the major axis length.",
+      "If the major axis measures 100 mm and one distance is 35 mm, the other is 65 mm."
+    ],
+    "The Oblique Plane": [
+      "An oblique plane is tilted to both the horizontal and vertical planes of projection. Neither the plan nor the front elevation shows its true shape.",
+      "Find a horizontal line in the plane. Look along that line in an auxiliary view to see the plane edge-on.",
+      "The angle between that edge view and the horizontal gives the plane’s true inclination to the horizontal."
+    ],
+    "Developments & Envelopments": [
+      "A development shows a surface laid flat without stretching. Envelopment takes a feature on the flat pattern back onto the solid.",
+      "Match each marked line on the pattern to the same generator, or straight surface line, on the solid.",
+      "A point halfway across a cylinder’s rectangular pattern lies opposite the seam, not halfway across the projected diameter."
+    ],
+    "Skew Lines": [
+      "Skew lines are straight lines in space that neither meet nor run parallel. Their shortest connector is perpendicular to both.",
+      "Project one line in true length, then look along it. Draw a perpendicular from its point view to the other line.",
+      "Two flight paths may cross in plan but pass at different heights. That crossing alone does not prove a collision."
+    ],
+    "Axo, Di & Trimetric Projection": [
+      "An axonometric view shows three dimensions together. The amount each axis appears shortened determines the type of projection.",
+      "Isometric has three equal axis scales, dimetric has two equal scales and trimetric has three different scales.",
+      "A cube can have three different projected edge lengths in a trimetric view even though all its real edges are equal."
+    ],
+    "Perspective": [
+      "Perspective shows how an object appears from a fixed viewing point, called the station point. The horizon represents eye level.",
+      "Parallel horizontal edges receding in the same direction lead to a common vanishing point on the horizon.",
+      "In a street view, the tops and bottoms of parallel walls converge towards the same point, even if the walls differ in height."
+    ],
+    "Geological Geometry": [
+      "Strike is the compass direction of a horizontal line in a rock layer. True dip is its steepest downward slope.",
+      "Join points of equal elevation on the layer. Measure the horizontal distance perpendicular to successive strike lines to find the run.",
+      "A fall of 10 m over a run of 20 m gives a dip of about 26.6°, not 50°."
+    ],
+    "Structural Forms": [
+      "A ruled surface can be formed by moving a straight line called a generator. Its overall shape may still look curved.",
+      "For a saddle roof with two straight opposite edges, divide each into matching intervals and join corresponding points in the specified direction.",
+      "A straight roof beam can lie entirely on the saddle, although a diagonal section may be curved."
+    ],
+    "Surface Geometry": [
+      "Surface geometry describes how points, lines and curves sit on a three-dimensional form. A generator helps locate points in different views.",
+      "To locate a point on a cone, draw a line from the apex through the point to the base. Transfer both ends to the other view.",
+      "A plan position alone may be ambiguous on a sphere: check which hemisphere is intended."
+    ],
+    "Dynamic Mechanisms": [
+      "A cycloid is the path traced by a point on the rim of a wheel rolling along a straight line without slipping.",
+      "Divide the wheel and one circumference of travel into equal numbers of steps. At each centre position, apply the matching rotation.",
+      "After half a turn the initial contact point is at the top, one diameter above the ground."
+    ],
+    "Assemblies": [
+      "An assembly drawing shows how parts fit and move together. A sectional view reveals internal features such as pins and holes.",
+      "Align mating parts by their common centre lines. Vary the angle or spacing of hatching to distinguish neighbouring cut components.",
+      "In a hinge, both leaves rotate about the same pin axis. A gap between the axes would prevent assembly."
+    ],
+    "Solids in Contact": [
+      "For two spheres touching externally, the point of contact lies on the straight line joining their centres.",
+      "Their true centre distance equals the sum of the radii. Divide the true-length line in the ratio of those radii to locate contact.",
+      "Spheres of radii 20 mm and 30 mm have centres 50 mm apart, though their plan distance may be shorter."
+    ],
+    "Orthographic & Auxiliary Projection": [
+      "Orthographic views show the same object from perpendicular directions. An auxiliary view looks from a new direction to reveal hidden geometry or true size.",
+      "To show a face in true shape, draw the new reference line parallel to its edge view and project at right angles.",
+      "An inclined circular face can appear elliptical in plan but circular in the correct auxiliary view."
+    ],
+    "Axonometric Projection": [
+      "An axonometric projection combines width, depth and height in a single view. Parallel edges stay parallel rather than meeting at vanishing points.",
+      "Locate a corner by transferring its three coordinates from a common origin, using the correct scale along each projected axis.",
+      "To draw a sloping edge, plot both ends first. The edge itself rarely follows an axis scale."
+    ],
+    "Interpenetration": [
+      "Interpenetration is the intersection of two solids. The line where their surfaces meet can pass from one face to another.",
+      "Find where each edge of one solid enters or leaves a face of the other. Join points that share the same pair of faces.",
+      "Where a prism passes through a pyramid, the intersection can change direction at a pyramid edge."
+    ],
+    "Structural Forms & Developments": [
+      "A flat pattern for a folded structure must preserve the real lengths of its folds and boundaries, not their shortened projected lengths.",
+      "Split an irregular face into triangles. Use true lengths for the sides and a shared diagonal to locate the corners.",
+      "Two quadrilaterals can have identical side lengths but different angles. The diagonal fixes the intended shape."
+    ],
+    "Tetrahedron": [
+      "A regular tetrahedron has four equilateral triangular faces, six equal edges and four vertices. Three faces meet at each vertex.",
+      "With one face horizontal, the opposite vertex lies directly above the intersection of that triangle’s medians.",
+      "Each face angle is 60°, but the internal angle between faces is about 70.5°. Look along their shared edge to see it."
+    ],
+    "Rotation & Inclination of Solids": [
+      "Rotating a solid changes its orientation but preserves its dimensions. Each moving vertex traces a circular arc about the rotation axis.",
+      "Look along the axis so the arcs appear as circles. Rotate each point by the same angle, keeping its own radius.",
+      "When a block tilts about a bottom edge, the two corners on that edge remain fixed."
+    ],
+    "Orthographic & Auxiliary Projection Plus": [
+      "A sloping flight path has a horizontal distance in plan and a vertical change in height. Together they determine its true length.",
+      "Use the plan distance and height change as the perpendicular sides of a right-angled triangle. The hypotenuse is the distance travelled.",
+      "A straight climb of 300 m over 400 m horizontally covers 500 m, not 700 m."
+    ]
+  },
+  "Technical Drawing": {
+    "Conic Sections": [
+      "A parabola consists of points equally distant from a fixed point, the focus, and a fixed straight line, the directrix.",
+      "Draw a parallel to the directrix at a chosen distance. An arc centred on the focus with that radius locates points on the curve.",
+      "The vertex lies halfway between the focus and directrix along the perpendicular axis."
+    ],
+    "Intersecting Planes": [
+      "Two non-parallel planes intersect in a line. The dihedral angle measures how far one plane opens away from the other.",
+      "Find two shared points to establish the intersection. A section perpendicular to this line reveals the true angle between the planes.",
+      "The angle between two roof slopes in elevation is reliable only if the ridge is seen end-on."
+    ],
+    "Skew Lines": [
+      "Skew lines do not lie in a single plane. Unlike intersecting lines, they have a non-zero shortest distance between them.",
+      "Take an auxiliary view along one line. The perpendicular distance from its point view to the other projected line is the shortest distance.",
+      "A vertical gap measured at a plan crossing may be longer than the true shortest connector."
+    ],
+    "Loci & Spirals": [
+      "A locus is the path of a point obeying a rule. A spiral winds around a centre while its radius changes.",
+      "For an Archimedean spiral, equal angular steps give equal changes in radius. For a logarithmic spiral, equal angular steps multiply the radius by a constant.",
+      "Radii of 5, 10, 20 and 40 mm at successive quarter turns follow the logarithmic rule."
+    ],
+    "Solids in Contact": [
+      "A sphere touches a flat surface at one point. Its radius to the contact point is perpendicular to the surface.",
+      "View the plane edge-on and offset it by the sphere’s radius to find the possible centre positions. Drop a perpendicular back to locate contact.",
+      "A ball touching two inclined faces has its centre on an angle bisector in the perpendicular section."
+    ],
+    "Plane Geometry & Areas": [
+      "Triangles with the same base and equal perpendicular heights have equal areas, even when their sloping sides differ.",
+      "To change the shape without changing the area, move the opposite vertex along a line parallel to the base.",
+      "A triangle with base 80 mm and height 30 mm has area 1,200 mm². An equal-area rectangle on that base is 15 mm high."
+    ],
+    "Interpenetration": [
+      "The intersection of two curved surfaces is the set of points lying on both. Auxiliary cutting planes help reveal those points.",
+      "Choose a slice that gives simple sections through both solids. Mark where the sections cross and transfer those points to the other views.",
+      "A horizontal slice through two upright cones gives circles. Each crossing of the circles belongs to the intersection."
+    ],
+    "Sections of Solids": [
+      "A section shows the shape exposed when an imaginary plane cuts a solid. Only material touched by the plane is hatched.",
+      "Mark each edge crossed by the cutting plane, then connect points on the same face. View perpendicular to the plane for true shape.",
+      "A cut across a hollow tube leaves an unhatched opening. Hatching the whole outline would show a solid bar."
+    ],
+    "Orthographic & Auxiliary Projection": [
+      "Orthographic projection uses parallel sight lines perpendicular to the drawing plane. Related views share dimensions, so points can be transferred accurately.",
+      "In first-angle projection the plan sits below the front elevation and the right-hand view sits to its left.",
+      "A hole’s centre must line up across views. Its circular end appears in true shape only when viewed along its axis."
+    ],
+    "Developments & Envelopments": [
+      "Development unfolds a surface into a flat pattern. Envelopment wraps a pattern back around the corresponding solid.",
+      "For a right cone, use a sector whose radius equals the slant height and whose curved edge equals the base circumference.",
+      "A cone with base radius 30 mm and slant height 90 mm needs a 120° sector, one third of a full circle."
+    ],
+    "Assembly Drawings": [
+      "An assembly drawing explains the relationship between components. A parts list links each item number to a name and quantity.",
+      "Use centre lines to align shafts and bearings. In a longitudinal section, shafts and standard fasteners are normally shown unhatched when cut along their axes.",
+      "A bolt through two plates can stay unhatched while the two plates have contrasting hatch directions."
+    ],
+    "Sheet Metal Developments": [
+      "A sheet metal development gives the flat outline of a formed part. A cylindrical pipe opens into a rectangle before joint allowances.",
+      "Divide the end circle into equal parts and mark corresponding intervals along the circumference on the pattern. Transfer cut heights to matching lines.",
+      "A 100 mm diameter cylinder unwraps to about 314 mm around, before any seam or thickness allowance."
+    ],
+    "Cams & Mechanisms": [
+      "A cam converts rotary motion into a prescribed movement of a follower. A displacement diagram plots follower travel against cam angle.",
+      "Mark the rise, dwell and return intervals. During a dwell the cam keeps rotating but the follower stays at the same height.",
+      "For a roller follower, the roller centre traces the pitch curve. The cam profile touches the roller outlines, not their centres."
+    ],
+    "Working Drawings & Machine Components": [
+      "A working drawing gives the dimensions, materials and other details needed to define an individual machine part accurately.",
+      "Dimension related features from a common reference surface, or datum, to avoid carrying small errors from one dimension into the next.",
+      "On a stepped shaft, Ø20 means a diameter of 20 mm. R20 specifies a radius of 20 mm, giving a diameter of 40 mm."
+    ],
+    "Isometric Drawing": [
+      "An isometric drawing shows three principal directions 120° apart. The usual layout has one vertical axis and two axes at 30° to the horizontal.",
+      "Use full lengths along these axes for an isometric drawing. A true isometric projection uses a shortened scale.",
+      "A circular hole on a principal face appears elliptical. Start with the isometric outline of its enclosing square."
+    ],
+    "Computer-Aided Design": [
+      "Computer-aided design stores geometry as editable objects. Layers separate information such as outlines, centre lines, dimensions and hidden detail.",
+      "Draw the model at actual size, then choose a suitable print scale. Object snaps locate exact points such as endpoints and centres.",
+      "At 1:5 a 100 mm part prints 20 mm long, but its dimension should still read 100 mm."
+    ],
+    "Perspective": [
+      "In perspective, apparent size decreases with distance from the viewer. The picture plane is the imaginary surface carrying the drawing.",
+      "Find a vanishing point by drawing a line from the station point parallel to a receding direction in plan, then projecting its picture-plane crossing to the horizon.",
+      "Edges parallel to the picture plane stay parallel in the drawing."
+    ],
+    "Roof Geometry": [
+      "A ridge is the upper meeting line of roof slopes. A hip forms an outward corner and a valley forms an inward one.",
+      "For roof planes of equal pitch starting at level eaves, their meeting line bisects the angle between the eaves in plan.",
+      "At a right-angled corner this gives 45°. Unequal pitches generally move the line away from the bisector."
+    ],
+    "Shadows & Shade": [
+      "Shade is the part of an object facing away from the light. A cast shadow falls where the object blocks light reaching another surface.",
+      "Trace a light ray through a corner in plan and elevation. Its intersection with the receiving surface gives the corner’s shadow.",
+      "Sun rays are treated as parallel. Rays from a nearby lamp instead spread from one point."
+    ],
+    "Structural Forms": [
+      "A hyperbolic paraboloid is a saddle-shaped surface that curves upwards in one direction and downwards in another. It contains two families of straight lines.",
+      "A model can be represented by joining corresponding divisions on opposite skew edges of a four-sided frame.",
+      "Straight structural members can therefore form a curved canopy. The members need not bend to follow the outline."
+    ],
+    "Contours & Geological Geometry": [
+      "A contour joins points of equal elevation. A ground profile shows how the land rises and falls along a selected line.",
+      "Mark each contour crossing along the line. Transfer its distance and height to the profile, checking both horizontal and vertical scales.",
+      "Closely spaced contours indicate steep ground for a fixed contour interval. An exaggerated vertical scale makes slopes look steeper."
+    ],
+    "Gears & Machine Components": [
+      "Meshing gears transfer rotary motion through their teeth. For a simple pair, speed is inversely proportional to the number of teeth.",
+      "Multiply the driver speed by the driver tooth count and divide by the driven tooth count to find output speed.",
+      "If a 20-tooth driver turns at 900 rpm, a meshing 60-tooth external gear turns at 300 rpm in the opposite direction."
+    ],
+    "Geological Geometry": [
+      "A planar rock bed has parallel structure contours, each joining points at the same elevation on the bed. Their direction is the strike.",
+      "The outcrop follows points where a structure contour meets a ground contour of equal height. True dip runs perpendicular to strike towards lower levels.",
+      "A 60 m bed contour crossing a 50 m ground contour is not an outcrop point."
+    ],
+    "Earthworks": [
+      "Earthworks change ground levels to suit a road or platform. Cut removes material above the proposed level; fill raises ground below it.",
+      "Compare existing and proposed heights at each position. For a side slope of 1 vertical to 2 horizontal, double the height difference for the horizontal run.",
+      "A 3 m bank on that slope extends 6 m horizontally."
+    ],
+    "Helices": [
+      "A cylindrical helix is the path of a point moving uniformly around a cylinder while advancing uniformly along its axis.",
+      "The pitch is the axial advance in one revolution. Divide the circular view and one pitch into the same number of equal steps, then match the divisions.",
+      "With a 48 mm pitch, a quarter turn advances 12 mm along the axis."
+    ]
+  },
+  "Construction Studies": {
+    "Condensation & Airtightness": [
+      "Condensation forms when moist air cools to its dew point. Airtightness reduces uncontrolled air leakage through gaps in the building fabric.",
+      "Insulation keeps internal surfaces warmer, while planned ventilation removes moisture from cooking, washing and breathing.",
+      "Black mould around a cold window reveal can signal repeated condensation. Sealing gaps alone does not remove indoor moisture."
+    ],
+    "Conservation & Restoration": [
+      "Conservation protects the character and original fabric of an older building. Restoration returns a feature to an earlier state supported by evidence.",
+      "Retain sound original material and choose compatible repairs. Traditional solid walls often need to release moisture through permeable finishes.",
+      "Hard cement pointing can trap moisture in soft stonework. Compatible lime mortar allows the joint to dry more readily."
+    ],
+    "Heat & U-Value Calculations": [
+      "A U-value measures heat flow through one square metre for each degree of temperature difference. Lower values mean better insulation.",
+      "For a uniform layer, thermal resistance equals thickness in metres divided by thermal conductivity. Add the layer and surface resistances, then take the reciprocal.",
+      "A total resistance of 5 m²K/W gives a U-value of 0.20 W/m²K."
+    ],
+    "Hot Water & Space Heating": [
+      "Space heating warms rooms, while domestic hot water supplies taps and showers. An indirect cylinder transfers heat between separate water circuits.",
+      "Hot water from a heating source passes through a coil. Heat crosses the coil wall without the two water supplies mixing.",
+      "A solar thermal collector heats a fluid for a cylinder. A photovoltaic panel produces electricity instead."
+    ],
+    "Planning & Design": [
+      "Site planning relates a building to its surroundings, including sun, access, drainage, neighbours and existing landscape features.",
+      "A site plan shows the building footprint, boundaries, orientation and access. A floor plan shows rooms, openings and circulation inside the building.",
+      "A south-facing living room may receive useful winter sun, but a tall neighbouring building can block it."
+    ],
+    "Site Safety": [
+      "A hazard is something that could cause harm. Risk combines the likelihood of harm with how serious the consequences could be.",
+      "Eliminating a hazard takes priority over relying on personal protective equipment. Collective protection benefits everyone exposed to the hazard.",
+      "An unprotected floor opening is a fall hazard. A hard hat does not prevent a person falling through it."
+    ],
+    "Drainage": [
+      "Foul drainage carries wastewater from toilets, sinks and appliances. Surface water drainage deals with rainfall from roofs and paved areas.",
+      "A trap holds a water seal that blocks drain gases. Ventilation limits pressure changes that could disturb that seal.",
+      "An unused sink may develop an odour when its trap dries out, even if the waste pipe is clear."
+    ],
+    "Question 1 – Drawing Questions": [
+      "A construction section is an imaginary cut through a building junction. It shows how materials meet and how loads, water and heat move through the detail.",
+      "Convert real dimensions using the stated scale and distinguish cut materials from features beyond the section.",
+      "At 1:5, a 100 mm insulation layer measures 20 mm on paper. The dimension label still says 100 mm."
+    ],
+    "Roofs": [
+      "A pitched roof sheds rain and transfers loads to supporting walls. Rafters carry the sloping roof covering, while a wall plate spreads their reactions.",
+      "In a traditional coupled roof, a tie between the feet of opposing rafters resists the outward thrust on the walls.",
+      "A ridge board aligns the rafters. It is not necessarily a structural ridge beam carrying roof loads."
+    ],
+    "Stairs": [
+      "The rise is the vertical step height. The going is the horizontal distance between successive nosings, the projecting edges of the treads.",
+      "Divide the finished floor-to-floor height by the number of equal rises. In a single straight flight the upper floor usually serves as the final landing.",
+      "A 2,800 mm height with 16 rises gives 175 mm per rise and usually 15 goings."
+    ],
+    "Windows & Light": [
+      "Windows admit daylight and offer views, but glazing also affects heat loss, glare and solar gain.",
+      "A higher window head lets daylight reach further into a room. Light-coloured internal surfaces reflect more of that light into shaded areas.",
+      "A large west-facing window can cause late afternoon glare. More glass does not automatically mean better lighting."
+    ],
+    "Doors": [
+      "An external door separates indoor and outdoor conditions. The head is at the top, the jambs form the sides and the threshold is at floor level.",
+      "Weather seals limit draughts around the leaf. A projecting drip breaks the path of rainwater running back underneath an edge.",
+      "A low threshold improves access, but the detail must still direct rain away from the doorway."
+    ],
+    "Floors": [
+      "A ground floor carries loads while resisting heat loss and ground moisture. A suspended timber floor spans between supports rather than resting directly on soil.",
+      "In a solid ground floor, the damp-proof membrane links with the wall damp-proof course to maintain a continuous moisture barrier.",
+      "A gap at the floor edge can admit damp even if the middle of the slab is protected."
+    ],
+    "Heat Loss & Insulation": [
+      "Heat flows from warmer to cooler areas. Insulation slows this transfer, but gaps or highly conductive materials can create thermal bridges.",
+      "Heat loss in watts through a building element equals its U-value multiplied by area and the temperature difference across it.",
+      "A 10 m² wall with U-value 0.25 W/m²K loses 50 W when the temperature difference is 20°C."
+    ],
+    "Construction Terms & Sketches": [
+      "A construction sketch explains the function and arrangement of building parts. A section shows a cut through them, while an elevation shows the outside face.",
+      "At an opening, a lintel carries masonry above, a sill forms the base and reveals are the side surfaces.",
+      "A projecting sill with a groove underneath interrupts water travelling back towards the wall. That groove is the drip."
+    ],
+    "Concrete": [
+      "Concrete combines cement, water and aggregates. Cement reacts with water to form a hardened paste that binds the sand and stone together.",
+      "Concrete resists compression well but is relatively weak in tension. Steel reinforcement carries tensile forces where bending stretches the concrete.",
+      "A simply supported beam under a downward central load compresses at the top and stretches at the bottom near midspan."
+    ],
+    "Foundations": [
+      "Foundations transfer building loads to suitable ground and limit uneven settlement. A strip foundation supports a continuous wall, while a pad supports a concentrated load.",
+      "Average bearing pressure equals load divided by contact area. Spreading the same load over a larger area reduces pressure.",
+      "A 100 kN load spread evenly over 2 m² produces a pressure of 50 kN/m²."
+    ],
+    "Sound": [
+      "Airborne sound travels through air, while impact sound begins as vibration in a structure. Sound absorption reduces reflections within a room.",
+      "Heavy, airtight barriers limit airborne transmission. Resilient layers reduce the transfer of vibration between connected building parts.",
+      "A soft floor covering reduces footstep noise downstairs. An acoustic ceiling panel mainly reduces echoes in the room where it is fitted."
+    ],
+    "Walls": [
+      "A cavity wall has two leaves separated by a gap. The outer leaf resists weather, while the inner leaf commonly carries floor and roof loads.",
+      "Wall ties connect the leaves for stability. A cavity tray intercepts moisture above an opening and directs it out through weep holes.",
+      "Mortar bridging the cavity can carry rainwater towards the inner leaf."
+    ],
+    "Services – Water, Gas & Electricity": [
+      "Domestic services distribute water, gas and electricity. Potable water is safe to drink, while harvested rainwater is normally reserved for non-drinking uses.",
+      "Keeping supplies separate prevents contamination. A water meter measures volume in cubic metres, while an electricity meter records energy in kilowatt-hours.",
+      "A rainwater tank supplying toilet cisterns can reduce mains demand. One cubic metre equals 1,000 litres."
+    ],
+    "Project & Practical": [
+      "A design brief sets out what a project must do. Material, joint and finish choices should suit its use and surroundings.",
+      "A mortise and tenon joins a projecting tongue to a matching recess. Its shoulders help keep a frame square and resist twisting.",
+      "For a chair, resistance to sideways movement matters as well as appearance. A decorative finish cannot compensate for a loose joint."
+    ],
+    "Wood Rot & Ventilation": [
+      "Wood rot is fungal decay that weakens damp timber. Ventilation helps control moisture, but it cannot compensate for a persistent water leak.",
+      "Wet rot usually remains near a source of moisture. Dry rot can spread beyond the original damp area but still needs moisture to develop.",
+      "The name dry rot is misleading. A leaking roof can create the damp conditions it needs."
+    ],
+    "Fireplaces & Fire Prevention": [
+      "A fireplace needs air for combustion and a flue to carry combustion gases outside. A chimney is the structure containing one or more flues.",
+      "Fire separation slows the spread of flames and smoke. A fire stop closes a concealed route through a cavity or opening.",
+      "A smoke alarm warns of smoke. It does not replace a carbon monoxide alarm, which detects an invisible, odourless gas."
+    ],
+    "Passive Design": [
+      "Passive design uses orientation, glazing, insulation and shading to keep rooms comfortable with less mechanical heating or cooling.",
+      "In Ireland, south-facing glazing can admit low winter sun. A horizontal overhang can shade the same window when the summer sun is higher.",
+      "An exposed concrete floor can store daytime heat and release it later. Thermal mass stores heat; insulation slows its escape."
+    ],
+    "Sustainability & the Environment": [
+      "A building’s environmental impact includes both embodied carbon from materials and construction and operational carbon from energy used during occupation.",
+      "Compare options over their full useful lives, accounting for maintenance, likely replacements and energy demand as well as initial production.",
+      "Keeping a sound existing wall and improving its insulation can avoid the emissions of demolition and replacement while cutting heating demand."
+    ]
+  },
+  "Engineering": {
+    "Q1 – Short Questions": [
+      "Assistive technology helps people perform tasks that would otherwise be difficult. An electronic aid often combines an input, a controller and an output.",
+      "A sensor detects a physical change. The controller interprets the signal and an actuator produces a physical response.",
+      "In an automatic door, the presence sensor detects the user. The motor moves the door; it does not detect the person."
+    ],
+    "Testing of Materials and Products": [
+      "Materials tests measure different properties. Hardness is resistance to local indentation, while toughness is the energy a material can absorb before fracture.",
+      "A tensile test records how a specimen stretches under load. Engineering stress equals force divided by original cross-sectional area.",
+      "A load of 1,000 N on 20 mm² gives 50 N/mm², equivalent to 50 MPa."
+    ],
+    "Heat Treatment": [
+      "Heat treatment changes a metal’s internal structure and properties without deliberately changing its overall shape. The result depends on composition and thermal history.",
+      "In suitable steels, hardening can produce very hard but brittle martensite. Tempering reduces brittleness, usually with some loss of hardness.",
+      "A spring needs to flex and recover repeatedly. Maximum hardness alone would make it vulnerable to cracking."
+    ],
+    "Structure of Materials & Equilibrium Diagrams": [
+      "An equilibrium diagram shows which phases are stable at different temperatures and compositions. A phase is a region with a uniform structure and composition.",
+      "Above the liquidus an alloy is fully liquid. Below the solidus it is fully solid. Between them, solid and liquid coexist in a typical freezing range.",
+      "A fully solid alloy can still contain two different solid phases."
+    ],
+    "Welding": [
+      "Fusion welding joins materials by melting their adjoining edges. The weld metal solidifies, while nearby material experiences heat without necessarily melting.",
+      "The heat-affected zone is the part of the parent material whose structure or properties change because of the heat.",
+      "A crack beside a weld can lie in the heat-affected zone rather than the weld metal. The two regions may have different hardness."
+    ],
+    "Polymers": [
+      "Polymers consist of long chains of repeating molecular units. The links between chains strongly influence how a plastic responds to heat.",
+      "Thermoplastics soften when heated and can be reshaped. Cured thermosetting plastics have permanent cross-links that prevent them melting back into a mouldable liquid.",
+      "A polyethylene bottle is thermoplastic. A cured epoxy adhesive is a thermoset."
+    ],
+    "Machining & Metrology": [
+      "Machining removes material to produce a shape. Metrology is the science of measurement, used to check whether finished dimensions fall within permitted limits.",
+      "Tolerance is the difference between the largest and smallest acceptable dimensions. Instrument resolution is the smallest change it can display.",
+      "A shaft specified as 20.00 ± 0.05 mm may measure from 19.95 to 20.05 mm. Its total tolerance is 0.10 mm."
+    ],
+    "Mechanisms": [
+      "A mechanism transfers or changes motion and force. A lever turns about a pivot called the fulcrum.",
+      "The turning effect, or moment, equals force multiplied by the perpendicular distance from the pivot to the force’s line of action.",
+      "A 20 N force acting at a perpendicular distance of 0.3 m produces 6 N m, balancing 60 N acting 0.1 m away."
+    ],
+    "Energy, Electronics & Robotics": [
+      "A robot converts electrical energy into controlled motion. A closed-loop system compares its measured output with a target and uses the difference to adjust its response.",
+      "The controller processes feedback from a sensor, while an actuator such as a motor supplies movement.",
+      "A robot arm aiming for 90° but reading 85° has a 5° error. A timer alone cannot detect that error."
+    ],
+    "Pneumatics": [
+      "Pneumatic systems use compressed air to transmit force. A single-acting cylinder uses air in one direction, while a double-acting cylinder uses air in both directions.",
+      "Ideal cylinder force equals pressure difference multiplied by effective piston area. Pressure in pascals times area in square metres gives newtons.",
+      "At equal pressure a single-rod cylinder pulls less than it pushes because the rod reduces the working area."
+    ],
+    "Metallurgy & Material Selection": [
+      "Metallurgy concerns how metals are produced and how their structures affect properties. Alloying combines a metal with other elements to alter its behaviour.",
+      "Compare materials against service demands such as strength, mass, wear and corrosion resistance. Density equals mass divided by volume.",
+      "Aluminium suits lightweight housings, while copper suits electrical conductors. The strongest available metal is not necessarily the best choice."
+    ],
+    "Heat Treatment & Material Properties": [
+      "Hardness resists surface indentation and wear. Toughness helps a component absorb energy without breaking. A part may need both properties in different places.",
+      "Case hardening gives suitable steel a hard outer layer while retaining a tougher core. Through hardening affects much more of the cross-section.",
+      "A gear tooth needs a wear-resistant surface for repeated contact and a tough core to withstand shock loads."
+    ],
+    "Welding & Soldering": [
+      "Fusion welding melts the adjoining parent material. Soldering joins surfaces with a lower-melting filler while the components themselves remain solid.",
+      "A sound soldered joint depends on wetting, where liquid filler spreads over and bonds to the surfaces rather than forming isolated beads.",
+      "A circuit board connection needs electrical continuity. A structural steel frame generally needs much greater joint strength than solder can provide."
+    ],
+    "CNC & Centre Lathe": [
+      "On a centre lathe, the work rotates while a cutting tool moves relative to it. CNC uses programmed coordinates to control machine movements.",
+      "On a conventional CNC lathe, the Z-axis runs along the spindle and the X-axis describes motion across it. Turning changes diameter; facing changes length.",
+      "Reducing a shaft from 24 mm to 20 mm diameter removes 2 mm radially, not 4 mm."
+    ],
+    "Practical Exam": [
+      "A component drawing defines the finished profile, hole positions and permitted variation. A datum is a reference edge, face or centre from which dimensions are taken.",
+      "For a round-ended slot, the end radius equals half the slot width. Overall length includes both semicircular ends.",
+      "A slot 30 mm long overall and 8 mm wide has 4 mm end radii and 22 mm between centres."
+    ],
+    "Q2 – Special Topic": [
+      "A smart factory links sensors, machines and software so production decisions can respond to real conditions. Artificial intelligence can identify patterns in recorded data.",
+      "Predictive maintenance uses changes in measurements such as vibration or temperature to estimate when a machine may need attention.",
+      "An unusual vibration pattern can flag possible bearing wear. It is a warning to investigate, not proof of a particular fault."
+    ]
+  }
+}

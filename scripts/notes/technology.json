@@ -1,0 +1,390 @@
+{
+  "Computer Science": {
+    "Algorithms": [
+      "An algorithm is a finite sequence of clear steps for solving a problem or completing a task.",
+      "Linear search checks items in turn. Binary search compares the target with the middle item and rules out half of a sorted list.",
+      "In [2, 5, 9], looking for 9 means discarding 5 and everything to its left. Unsorted data breaks that reasoning."
+    ],
+    "Logic Gates": [
+      "Logic gates combine binary inputs to produce a single output. A truth table lists every possible input combination.",
+      "AND needs both inputs high. OR needs at least one high. XOR needs exactly one high for two inputs.",
+      "With inputs 1 and 1, AND and OR both output 1, but XOR outputs 0."
+    ],
+    "Computational Thinking": [
+      "Computational thinking means organising a problem so its solution can be described as clear, repeatable steps.",
+      "Decomposition splits a task into parts. Pattern recognition finds similarities, while abstraction keeps only the details needed for the solution.",
+      "A route planner represents towns as points and roads as links. It needs travel times, not house colours."
+    ],
+    "Computer Systems": [
+      "The processor executes instructions, RAM holds active programs and data, and storage keeps files when power is off.",
+      "During the fetch, decode and execute cycle, the processor retrieves an instruction, interprets it and carries it out.",
+      "Opening a file loads data into RAM. Editing it there does not automatically update the saved copy."
+    ],
+    "Computers & Society": [
+      "Computer systems can widen access to services, but their design can also exclude people or reproduce existing inequalities.",
+      "Check who appears in the data, who benefits from a decision and who can challenge a mistake.",
+      "A recruitment tool trained on past hires may favour groups previously hired more often, even when applicants are equally qualified."
+    ],
+    "Data Representation": [
+      "A bit is a 0 or 1. The meaning of a string of bits depends on its encoding.",
+      "For an uncompressed bitmap, multiply width in pixels by height in pixels by bits per pixel. Divide by eight for bytes.",
+      "A 100 by 50 image at 8 bits per pixel needs 5,000 bytes for pixels alone, excluding headers."
+    ],
+    "Embedded Systems": [
+      "An embedded system is a computer built into another device to perform a particular task.",
+      "A sensor provides input, a controller applies a rule and an actuator produces a physical change. Feedback lets the controller check the result.",
+      "A thermostat reads room temperature and switches heating on below a threshold. A timer alone cannot tell whether the room is warm."
+    ],
+    "Communication Protocols, World Wide Web & the Internet": [
+      "The internet connects networks worldwide. The web is one service that uses those networks to deliver linked resources.",
+      "DNS translates a domain name into an IP address. A browser then uses HTTP or HTTPS to request a resource from a server.",
+      "Email also travels over the internet. It does not require a web browser."
+    ],
+    "Number Systems": [
+      "Binary uses two digits, decimal uses ten and hexadecimal uses sixteen, with A to F representing ten to fifteen.",
+      "Read binary place values from right to left as 1, 2, 4, 8 and so on. Add the values under the ones.",
+      "Binary 1011 is 8 + 2 + 1, or decimal 11 and hexadecimal B."
+    ],
+    "Python": [
+      "Python variables refer to values. Assignment uses a single equals sign, while a double equals sign tests equality.",
+      "A for loop visits each item in a sequence. Indentation shows which statements belong to the loop.",
+      "Starting with total = 0 and adding each number in range(1, 4) gives 6. The stopping value 4 is excluded."
+    ],
+    "Software Design & Development": [
+      "Software development turns a user's needs into requirements, a design, working code and tests against those requirements.",
+      "In an iterative approach, build a small version, gather feedback and improve it. Repeat earlier tests after changes to catch new faults.",
+      "For an age limit of 16 or over, test 15, 16 and 17. The middle case catches an incorrect greater-than comparison."
+    ],
+    "User Experience & User Interface": [
+      "The user interface is what people interact with. User experience includes how easily they achieve their goal.",
+      "Sketch a wireframe, watch someone attempt a task and note where they hesitate. Check keyboard navigation, contrast and labels.",
+      "A form that marks errors only in red can exclude users. Add a message explaining what needs fixing."
+    ],
+    "JavaScript": [
+      "JavaScript lets a web page respond to events such as clicks, changes to a field or key presses.",
+      "An event listener runs a function when the event occurs. The function can update text or other elements in the page.",
+      "Form values often arrive as strings. Adding '2' and '3' gives '23'; converting both to numbers first gives 5."
+    ],
+    "Data Analysis": [
+      "Data analysis looks for patterns in observations. Missing values, duplicates and unusual results can distort a summary.",
+      "Sort values to find the median. For an even number of values, average the middle two. The mean uses every value.",
+      "For 2, 3 and 40, the mean is 15 but the median is 3. The largest value pulls the mean upwards."
+    ],
+    "HTML & CSS": [
+      "HTML describes the structure and meaning of page content. CSS controls its appearance and layout.",
+      "A CSS rule pairs a selector with declarations. Each declaration names a property and gives it a value.",
+      "The rule p { color: navy; } makes paragraph text navy. A large font alone does not turn a paragraph into a heading."
+    ],
+    "Modelling & Simulation": [
+      "A model simplifies a real system. A simulation runs that model to explore how it behaves under different conditions.",
+      "Identify inputs, rules and outputs. Compare predictions with observations, then vary one input at a time to see its effect.",
+      "A queue model might add arrivals and subtract customers served each minute. Its queue length should never become negative."
+    ],
+    "Databases": [
+      "A relational database organises data into tables. Each row holds one record and each column describes a field.",
+      "A primary key uniquely identifies a record. A foreign key links a record to a key in another table.",
+      "A loans table stores a book ID to identify the borrowed book. Several books may share a title, so titles make poor keys."
+    ],
+    "Digital & Analogue Input": [
+      "An analogue signal can vary continuously over a range. A digital signal uses distinct levels to represent information.",
+      "An analogue-to-digital converter samples a signal and rounds each reading to an available level. More bits allow finer distinctions over the same range.",
+      "An 8-bit converter has 256 levels, numbered 0 to 255. A simple switch needs only two states."
+    ],
+    "History of Computing": [
+      "Early electronic computers used vacuum tubes as switches. Transistors later made switching circuits smaller and more energy efficient.",
+      "Integrated circuits combine many components on one chip. A microprocessor brings the main processing functions of a computer onto a chip.",
+      "The move from room-sized machines to personal computers depended on fitting more components into less space at lower cost."
+    ],
+    "Pseudocode & Flowcharts": [
+      "Pseudocode expresses an algorithm in plain structured steps. A flowchart shows the same logic using symbols and arrows.",
+      "Use a rectangle for processing, a parallelogram for input or output and a diamond for a decision. Label each branch.",
+      "A loop testing whether a counter is below ten must update the counter or it may never stop."
+    ],
+    "Machine Learning & Artificial Intelligence": [
+      "Artificial intelligence covers systems that perform tasks such as recognising images. Machine learning learns patterns from examples rather than relying entirely on written rules.",
+      "In supervised learning, train on labelled examples and test on separate, unseen data to measure how well the model generalises.",
+      "A model that memorises training photos but fails on new ones is overfitting."
+    ]
+  },
+  "Technology": {
+    "Information and Communications Technology": [
+      "Information and communications technology covers devices and software that collect, process, store and share information.",
+      "A local area network links nearby devices. A switch directs data within a network, while a router passes data between networks.",
+      "School computers can share a network printer locally even when the school's internet connection is down."
+    ],
+    "Electricity & Electronics": [
+      "Voltage is the potential difference across a component. Current is the rate of flow of charge through it.",
+      "Ohm's law for a conductor at constant temperature is V = IR. Measure voltage in volts, current in amperes and resistance in ohms.",
+      "A 100 ohm resistor with 5 V across it carries 0.05 A, equivalent to 50 mA."
+    ],
+    "Energy": [
+      "Energy is the capacity to do work. Power measures how quickly energy is transferred, with one watt equal to one joule per second.",
+      "Efficiency is useful energy output divided by total energy input, multiplied by 100 for a percentage.",
+      "A motor receiving 200 J and delivering 150 J of mechanical work is 75% efficient. The rest transfers mainly as heat and sound."
+    ],
+    "A Process of Design": [
+      "A design brief identifies a need and the intended user. A specification turns that need into measurable requirements.",
+      "Research users, sketch alternatives, compare them against the specification and test a prototype. Use the results to refine the design.",
+      "For a schoolbag, replace 'comfortable' with a test of strap width, adjustment range and fit across different users."
+    ],
+    "Structures & Mechanisms": [
+      "Structures carry loads, while mechanisms transmit or change motion. Gears can change rotational speed, torque and direction.",
+      "For two meshing external gears, driven speed equals driver speed multiplied by driver teeth divided by driven teeth.",
+      "A 12-tooth driver at 90 rpm turns a 36-tooth gear at 30 rpm in the opposite direction."
+    ],
+    "Materials and Production - All Materials": [
+      "Material selection matches a product's function and working conditions to properties such as strength, weight and thermal conductivity.",
+      "Compare how easily each material can be shaped, joined, finished and recycled as well as its initial cost.",
+      "A saucepan benefits from a metal base that transfers heat quickly and a handle made from a poor conductor."
+    ],
+    "Materials - Metal": [
+      "Metals differ in how they respond to forces. Malleability allows shaping into sheets, while ductility allows drawing into wire.",
+      "An alloy combines a metal with other elements to change its properties. Chromium in stainless steel forms a protective surface layer.",
+      "Copper suits electrical wiring because it conducts electricity well and can be drawn into fine strands without breaking."
+    ],
+    "Technology in Society": [
+      "Technology changes how people work, travel and communicate. Benefits and costs can fall on different groups.",
+      "Consider the whole product life cycle, from extracting resources through manufacture and use to repair, reuse or disposal.",
+      "An electric car produces no exhaust emissions while driving, but battery manufacture and electricity generation still affect its overall carbon footprint."
+    ],
+    "Health & Safety": [
+      "A hazard is something that can cause harm. Risk depends on how likely harm is and how serious it could be.",
+      "Eliminating a hazard is preferable to relying on protective equipment. Where elimination is impossible, barriers can separate people from danger.",
+      "A trailing cable is a trip hazard. Removing it from the walkway protects everyone, unlike a warning sign alone."
+    ],
+    "Materials - Plastics": [
+      "Thermoplastics soften when heated and harden when cooled. Thermosetting plastics form permanent links between chains as they cure.",
+      "These cross-links prevent a cured thermoset from melting back into a shapeable liquid. Thermoplastics can often be remoulded.",
+      "A polyethylene bottle is thermoplastic. A cured epoxy adhesive cannot be melted down and reshaped in the same way."
+    ],
+    "Materials - Fabrics": [
+      "A fabric's performance depends on its fibres, how they are arranged and any surface finish applied.",
+      "Woven fabrics have interlacing warp and weft yarns. Knitted fabrics use loops that can move, often giving more stretch.",
+      "A woven polyester tent fabric can resist tearing, while a waterproof coating helps keep rain out. Fibre choice alone does not guarantee waterproofing."
+    ],
+    "Communications Graphics & Media": [
+      "Orthographic drawings show separate flat views of an object. Pictorial drawings show several faces together to convey its shape.",
+      "Align corresponding features across views. The front and plan share width, the front and side share height, and the plan and side share depth.",
+      "A circular hole may appear as a circle in one view and two hidden lines in another."
+    ],
+    "Project & Quality Management": [
+      "Project management organises tasks, time and resources. Quality management checks that the finished product meets its specification.",
+      "A Gantt chart places tasks along a timeline. Identify dependencies before deciding which tasks can run together and which must wait.",
+      "A part specified as 20 ± 0.2 mm can measure from 19.8 to 20.2 mm. A 20.3 mm part fails inspection."
+    ],
+    "Option - Applied Control Systems": [
+      "An open-loop controller follows instructions without measuring the result. A closed-loop controller uses feedback to correct its output.",
+      "Compare the measured value with the desired value, called the set point. The difference is the error used by the controller.",
+      "Timed garden watering runs even after rain. A controller that checks soil moisture can stop when the target is reached."
+    ],
+    "Option - Electronics & Control": [
+      "An electronic control system turns a changing input, such as light level, into a decision and an output.",
+      "The resistance of a light-dependent resistor falls as light increases. A potential divider converts that resistance change into a changing voltage.",
+      "A street lamp can switch on at dusk. Whether the sensed voltage rises or falls depends on the resistor's position in the divider."
+    ],
+    "Option - Information & Communications Technology": [
+      "A client requests a service from a server. A shared file server can centralise storage, access rights and backups.",
+      "Authentication checks who a user is. Authorisation determines what that user may read or change after signing in.",
+      "A pupil may view a shared assignment but only the teacher can edit it. Both users have valid accounts with different permissions."
+    ],
+    "Option - Manufacturing Systems": [
+      "Lean manufacturing aims to reduce work, stock and movement that add no value for the customer.",
+      "Just-in-time production schedules deliveries close to when parts are needed. This reduces storage costs but depends on reliable supply.",
+      "A bicycle factory holding very few tyres saves warehouse space, but one late tyre delivery could delay completed orders."
+    ],
+    "Option - Materials Technology": [
+      "A composite combines materials that retain distinct roles. Reinforcement adds strength or stiffness, while the matrix holds it in place and transfers loads.",
+      "Fibre direction matters because continuous fibres resist tension particularly well along their length. Layers can face different directions to carry different loads.",
+      "A carbon fibre bicycle frame uses fibres in resin. The resin alone would not provide the same stiffness."
+    ],
+    "Materials & Production": [
+      "Production methods depend on the material, shape, quantity and finish required. Tooling costs can outweigh material costs for short runs.",
+      "Divide fixed tooling cost by the number of units, then add the variable cost per unit to estimate average unit cost.",
+      "A €1,000 mould adds €10 to each of 100 parts but only €1 to each of 1,000 parts."
+    ],
+    "Option 1 - Applied Control Systems": [
+      "Pneumatic systems use compressed air to move actuators. A cylinder converts air pressure into straight-line movement.",
+      "Ideal cylinder force equals pressure multiplied by effective piston area. Use pascals and square metres to obtain newtons.",
+      "At equal pressure, doubling piston area doubles ideal force. Doubling piston diameter instead gives four times the area and therefore four times the force."
+    ],
+    "Option 2 - Electronics & Control": [
+      "A diode conducts mainly in one direction. A light-emitting diode gives out light when forward current passes through it.",
+      "For a series resistor, subtract the LED's forward voltage from the supply voltage and divide by the desired current in amperes.",
+      "With a 5 V supply, a 2 V LED drop and 10 mA current, the calculated resistance is 3 divided by 0.01, or 300 ohms."
+    ],
+    "Option 3 - Information & Communications Technology": [
+      "Bandwidth describes how much data a connection can carry per second. Latency describes the delay before data reaches its destination.",
+      "Estimate transfer time by dividing file size in bits by the transfer rate in bits per second. A byte contains eight bits.",
+      "A 10 MB file contains 80 megabits. At 20 megabits per second, transfer takes at least four seconds, ignoring overheads."
+    ],
+    "Option 4 - Manufacturing Systems": [
+      "A manufacturing system combines people, materials, machines and processes to turn inputs into products. Defect records help identify where to improve it.",
+      "A Pareto chart ranks fault categories by frequency. A cumulative percentage line shows how much of the total the leading categories explain.",
+      "If scratches account for 60 of 100 faults, halving scratches removes 30% of all faults, assuming other counts stay constant."
+    ],
+    "Option 5 - Materials Technology": [
+      "Strength measures resistance to failure, stiffness measures resistance to elastic deformation and toughness describes energy absorbed before fracture.",
+      "Match the property to the load. A shelf should resist bending under steady weight, while protective equipment must cope with sudden impacts.",
+      "Glass resists scratching but can fracture on impact. High hardness does not guarantee high toughness."
+    ],
+    "Materials - Smart": [
+      "Smart materials respond to a stimulus such as temperature, light or stress by changing a property in a useful way.",
+      "Thermochromic pigments change colour with temperature. Photochromic materials change colour in response to light, often ultraviolet radiation.",
+      "A colour-changing temperature strip is thermochromic. Spectacle lenses that darken outdoors in sunlight are usually photochromic."
+    ],
+    "Materials - Wood": [
+      "Timber has a grain direction, so its strength and movement vary with the direction of the fibres.",
+      "Seasoning reduces moisture content and helps limit later shrinkage. Plywood uses thin layers with alternating grain directions to improve stability.",
+      "Hardwood and softwood describe tree groups rather than actual hardness. Balsa is a lightweight, relatively soft hardwood."
+    ]
+  },
+  "Home Economics S & S": {
+    "Nutrition: Protein": [
+      "Proteins are chains of amino acids used for growth, tissue repair and making substances such as enzymes.",
+      "Essential amino acids must come from food. Different plant proteins can complement one another by supplying amino acids that the other contains in smaller amounts.",
+      "Beans on wholemeal toast combine a pulse and a cereal. Both contribute protein as well as fibre."
+    ],
+    "Nutrition: Carbohydrates": [
+      "Carbohydrates include sugars, starch and fibre. Digestible carbohydrate supplies about 4 kcal per gram, while fibre supports bowel health.",
+      "During gelatinisation, starch granules heated in liquid absorb water and swell. Some starch escapes into the liquid, thickening the mixture.",
+      "A white sauce thickens as starch gelatinises. This is different from caramelisation, where heated sugar turns brown."
+    ],
+    "Foods: Meat, Fish, Cereals, Fruit, Vegetables, Dairy & Eggs": [
+      "Different food groups supply different nutrients. Meat provides iron, oily fish supplies omega-3 fats, eggs provide protein and dairy foods supply calcium.",
+      "Wholegrain cereals provide fibre. Fruit and vegetables add vitamins, minerals and fibre, with the balance varying by type.",
+      "Porridge with milk and berries combines starchy carbohydrate, calcium and vitamin C. Fruit juice lacks much of the whole fruit's fibre."
+    ],
+    "Consumer Studies": [
+      "In Ireland, goods sold by a business must match their description, be fit for purpose and meet expected quality standards.",
+      "For faulty goods, the Consumer Rights Act 2022 generally allows a short-term right to end the contract within 30 days of delivery and obtain a refund.",
+      "A faulty zip is different from changing your mind about the colour of a coat bought in a shop."
+    ],
+    "Meal Planning & Preparation": [
+      "Meal planning balances nutritional needs with budget, time, available equipment and individual preferences or dietary restrictions.",
+      "Build a main meal around vegetables, a wholegrain or other starchy food and a protein source. Compare cost per portion rather than pack price alone.",
+      "Lentil and vegetable curry with brown rice provides protein and fibre. Adding peppers supplies vitamin C, helping absorption of the lentils' iron."
+    ],
+    "Diet & Health": [
+      "Energy requirements vary with age, body size, activity and life stage. The balance between energy intake and expenditure matters over time.",
+      "Consider how a condition changes food choices. For coeliac disease, gluten triggers an immune reaction that damages the small intestine.",
+      "Rice and potatoes are naturally gluten-free. Ordinary spelt bread is not suitable because spelt is a type of wheat."
+    ],
+    "Food Industry & Packaging": [
+      "Packaging protects food, helps transport it and carries information such as ingredients, allergens, storage instructions and date marks.",
+      "A use-by date concerns safety. A best-before date concerns quality, provided the food has been stored correctly and the packaging remains intact.",
+      "Biscuits may lose crispness after their best-before date. A fresh smell does not show that chilled food past its use-by date is safe."
+    ],
+    "Food Spoilage & Safety": [
+      "Food spoilage changes quality, while food poisoning can occur even when food looks and smells normal.",
+      "Chilling slows microbial growth. Freezing makes much of the water unavailable for growth but does not reliably destroy all harmful microorganisms.",
+      "Raw meat juices reaching a ready-to-eat salad are an example of cross-contamination. The salad need not show any visible change."
+    ],
+    "Household Finances": [
+      "A household budget compares take-home income with planned spending and savings over the same period.",
+      "Separate fixed commitments such as rent from variable costs such as groceries. Spread occasional bills across the year to estimate a regular saving amount.",
+      "An annual insurance premium of €600 needs a monthly provision of €50. Counting it only in the month due can hide a shortfall."
+    ],
+    "Nutrition: Lipids": [
+      "Most dietary fats are triglycerides, made from glycerol and three fatty acids. Fat provides about 9 kcal per gram.",
+      "Saturated fatty acids have no carbon-to-carbon double bonds. Monounsaturated fatty acids have one, and polyunsaturated fatty acids have more than one.",
+      "Replacing some butter with rapeseed oil changes the balance towards unsaturated fats. Both remain concentrated sources of energy."
+    ],
+    "Nutrition: Vitamins & Minerals": [
+      "Vitamins and minerals are needed in small quantities for normal body functions. They do not themselves provide energy.",
+      "Vitamin D helps calcium absorption for healthy bones. Iron is needed to make haemoglobin, which carries oxygen in red blood cells.",
+      "Adding strawberries to iron-fortified cereal supplies vitamin C, helping the body absorb non-haem iron. Low iron intake can contribute to anaemia."
+    ],
+    "Household Appliances": [
+      "A refrigerator transfers heat from its interior to the surrounding room rather than producing cold.",
+      "Refrigerant evaporates inside the cooling system, absorbing heat. The compressor raises its pressure and temperature, and the condenser releases heat into the room.",
+      "The outside coils can feel warm while the inside stays cold. A poor door seal lets warm air in and increases running time."
+    ],
+    "Textiles": [
+      "Household textiles should suit their purpose, expected wear, cleaning needs and appearance. Fibre type and fabric construction both affect performance.",
+      "A finish changes properties after fabric production. A stain-resistant finish can make upholstery easier to maintain but may wear away over time.",
+      "Cotton towels absorb water well, and their looped pile increases surface area. A smooth cotton sheet behaves differently despite using the same fibre."
+    ],
+    "Energy": [
+      "Household electricity consumption is measured in kilowatt-hours. A kilowatt measures power, not the amount of energy used.",
+      "Multiply appliance power in kilowatts by hours of use, then multiply by the unit price to estimate the energy charge.",
+      "A 2 kW heater running continuously for half an hour uses 1 kWh. At 30 cent per unit, that costs 30 cent before standing charges."
+    ],
+    "The Family": [
+      "Families can provide care, emotional support, financial support and early socialisation. These functions occur across many different family structures.",
+      "Primary socialisation is how children first learn values, language and expected behaviour through interaction with people who care for them.",
+      "A child who sees adults sharing household jobs learns about cooperation through example, even without being directly told to share."
+    ],
+    "Older Persons": [
+      "Older people can give and receive practical, emotional and financial support. Needs vary with health, income, housing and social connections.",
+      "Support for independent living works best when it addresses specific barriers while respecting the person's choices and existing abilities.",
+      "Accessible transport may help someone continue shopping and meeting friends. A grandparent may also provide childcare that enables a parent to work."
+    ],
+    "Marriage & Family Law": [
+      "In Ireland, separation leaves a marriage legally intact. Divorce ends it and allows former spouses to remarry.",
+      "For divorce, spouses must have lived apart for at least two of the previous three years, with no reasonable prospect of reconciliation.",
+      "Time apart alone does not guarantee divorce. The court must also be satisfied that proper provision exists for spouses and dependent family members."
+    ],
+    "Elective 1: Irish Housing": [
+      "Housing tenure describes the basis on which a household occupies its home, such as owner-occupation, private renting or social renting.",
+      "Compare initial costs, ongoing affordability, security and flexibility. Ownership usually brings repair costs, while renting may make moving for work easier.",
+      "A lower monthly mortgage repayment than rent does not automatically make buying cheaper. A deposit, insurance and maintenance also affect affordability."
+    ],
+    "Elective 1: Housing, Planning & Building": [
+      "Housing design balances site conditions, household needs, accessibility and cost. A floor plan shows room sizes, positions and connections.",
+      "Planning permission concerns whether a proposed development is acceptable. Building regulations set standards for matters including structure, fire safety and energy performance.",
+      "An extension exempt from planning permission may still have to meet building regulations. The two requirements serve different purposes."
+    ],
+    "Elective 1: Heating, Water & Lighting": [
+      "Heating, water supply and lighting should suit how each room is used. Ventilation removes moisture and helps maintain indoor air quality.",
+      "Insulating hot water pipes reduces heat loss. Task lighting directs light onto a work area, while general lighting illuminates the room.",
+      "In a kitchen, a ceiling light behind the cook can cast a shadow on the worktop. Under-cabinet lighting reduces that shadow."
+    ],
+    "Elective 1: Energy & Emissions": [
+      "Operational emissions come from energy used to run a home. Embodied emissions arise from materials, construction and other stages of the building's life.",
+      "Insulation slows heat transfer through walls and roofs. A lower U-value means less heat escapes through the same area for a given temperature difference.",
+      "Halving a wall's U-value halves heat loss through that wall under identical conditions, not through the entire house."
+    ],
+    "Elective 2: Patterns & Fashion": [
+      "A garment pattern provides shapes for fabric pieces and markings showing how those pieces fit together.",
+      "Compare body measurements with the pattern size chart. Allow for ease, the extra room for movement or style, and check whether seam allowances are included.",
+      "A loose jacket needs space over other clothes. Seam allowance is used in joining pieces and does not provide that wearing ease."
+    ],
+    "Elective 2: Fabrics": [
+      "A fibre is a basic strand, yarn is a continuous length of fibres or filaments, and fabric is the material made from them.",
+      "Cotton absorbs moisture and can crease. Polyester dries quickly and resists creasing. A blend can combine useful features of each fibre.",
+      "A cotton-polyester school shirt may need less ironing than pure cotton, but a higher polyester content generally reduces moisture absorption."
+    ],
+    "Elective 3: Education in Ireland": [
+      "Education in Ireland includes primary, post-primary, further and higher education. Lifelong learning allows people to return to study at different ages.",
+      "Access depends on more than fees. Transport, childcare, previous qualifications and the availability of flexible courses can affect participation.",
+      "An Education and Training Board evening course can help a working adult gain qualifications without giving up daytime employment."
+    ],
+    "Elective 3: Family Life & Leisure": [
+      "Leisure is time available beyond work and essential responsibilities. Shared activities can strengthen family relationships and support physical and mental wellbeing.",
+      "Access to leisure depends on disposable income, transport, facilities and caring duties. Unequal sharing of unpaid work can limit one person's free time.",
+      "A free sports club may still be inaccessible if the last bus leaves before training ends."
+    ],
+    "Elective 3: Employment, Unemployment & Poverty": [
+      "Unemployment means being without work while available for and seeking it. Poverty concerns inadequate resources and can also affect people in paid work.",
+      "Ireland's at-risk-of-poverty measure uses an income threshold of 60% of median disposable income adjusted for household size and composition.",
+      "Consistent poverty combines being below that income threshold with enforced deprivation. A low income alone does not establish both conditions."
+    ],
+    "Environment": [
+      "Households affect the environment through what they buy, how they use resources and how they dispose of waste.",
+      "The waste hierarchy puts prevention first, followed by preparing items for reuse, recycling, other recovery and finally disposal.",
+      "Planning portions to avoid surplus food prevents waste. Composting unwanted food recycles nutrients but cannot recover all the resources used to produce it."
+    ],
+    "Elective 1: Interior Design": [
+      "Interior design combines appearance with practical needs such as movement, comfort, safety and ease of maintenance.",
+      "Scale relates furnishings to room size. Balance distributes visual weight, while a focal point draws attention to one part of the room.",
+      "A large sofa may fit along a wall yet block the route to a door. A scale plan should include circulation space."
+    ]
+  },
+  "Music": {
+    "Composing – To a Given Dance Rhythm or Metre": [
+      "Metre groups beats into bars. A dance rhythm gives those beats a characteristic pattern of accents and note lengths.",
+      "In 3/4 there are three crotchet beats per bar. In 6/8 there are usually two dotted crotchet beats, each dividing into three quavers.",
+      "Both bars hold six quavers. Count a waltz in three and a double jig in two to feel the difference."
+    ]
+  }
+}
