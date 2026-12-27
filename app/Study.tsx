@@ -235,9 +235,26 @@ export default function Home({ route = "" }: { route?: string }) {
       className={`flex flex-1 flex-col items-center gap-10 ${browsing ? "fixed inset-0 overflow-y-auto overscroll-contain px-4 pt-[calc(44px+2.15rem)] pb-10" : "relative justify-center px-5 py-24 select-none"}`}
     >
       <InitialIcon />
-      <Appearance showHome={tab !== "home"} />
+      <Appearance />
       <header className="corners">
         <div>
+          {tab !== "home" && (
+            <Link href="/" className="icon-link" aria-label="Home" title="Home">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden
+              >
+                <path d="M3 10 12 3l9 7v10H15v-7H9v7H3z" />
+              </svg>
+            </Link>
+          )}
           <button
             type="button"
             className="icon-link"
@@ -259,14 +276,16 @@ export default function Home({ route = "" }: { route?: string }) {
               <circle cx="15.5" cy="17" r="2.5" />
             </svg>
           </button>
-          <a
-            className="credit"
-            href="https://owaiskorejo.com"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            made by <span>Owais</span>
-          </a>
+          <span className="credit">
+            made by{" "}
+            <a
+              href="https://owaiskorejo.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Owais
+            </a>
+          </span>
         </div>
         <div className="corner-clock">
           {!hidden &&

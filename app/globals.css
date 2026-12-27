@@ -157,15 +157,17 @@ main:has(.question-browser) .backdrop {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.7rem clamp(0.5rem, 2vw, 2rem);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) 0
+    env(safe-area-inset-left);
+  pointer-events: none;
   font-size: 0.9rem;
   > div {
     display: flex;
     align-items: center;
-    gap: 0.3rem;
+    pointer-events: auto;
   }
-  a,
-  button {
+  .corner-clock a,
+  .icon-link {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
@@ -181,10 +183,10 @@ main:has(.question-browser) .backdrop {
       monospace;
     font-variant-numeric: tabular-nums;
   }
-  .corner-clock a:last-child {
-    padding-right: 0.75rem;
+  .corner-clock a:only-child {
+    margin-right: 0.5rem;
   }
-  a:hover {
+  .corner-clock a:hover {
     text-decoration: underline;
     text-underline-offset: 4px;
   }
@@ -291,33 +293,22 @@ main:has(.question-browser) .backdrop {
 }
 
 .corners {
-  pointer-events: none;
-  > div {
-    pointer-events: auto;
-    border-radius: 1rem;
-    background: color-mix(in srgb, var(--background) 82%, transparent);
-    backdrop-filter: blur(12px);
-  }
   .credit {
-    padding-right: 0.85rem;
-    font-size: clamp(1rem, 1.35vw, 1.125rem);
-    letter-spacing: -0.025em;
+    font-size: 1rem;
     white-space: nowrap;
-    gap: 0.25em;
-    text-decoration: none;
-    span {
-      font-weight: 600;
-      border-bottom: 1px solid currentColor;
-      line-height: 1.35;
-    }
-    &:hover span {
-      border-bottom-width: 2px;
+    a {
+      font: inherit;
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+      &:hover {
+        text-decoration-thickness: 2px;
+      }
     }
   }
 }
 
 @media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
-  .corners .credit span {
+  .corners .credit a {
     background: linear-gradient(
         110deg,
         var(--foreground) 40%,
@@ -342,9 +333,6 @@ main:has(.question-browser) .backdrop {
 
 @media (max-width: 23rem) {
   .corners {
-    .credit {
-      padding-right: 0.4rem;
-    }
     .icon-link {
       width: 34px;
     }
