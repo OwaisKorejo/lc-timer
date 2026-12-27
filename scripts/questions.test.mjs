@@ -69,6 +69,16 @@ test("every subject with a paper has practice and every question has cited sourc
     if (schemePath === "markingschemes/2001/LC032ALP1EV.pdf") {
       const [first, last] = q.level === "Ordinary" ? [23, 34] : [3, 22];
       assert.ok(q.schemePage >= first && q.schemePage <= last, key);
+    } else if ([2007, 2010].includes(q.year) && q.paper === "LC029CLP029EV.pdf") {
+      // The common woodwork test rubric is included after the Higher theory scheme.
+      assert.equal(q.level, "Common", key);
+      if (q.year === 2007) {
+        assert.equal(q.scheme, "LC029ALPO00EV.pdf", key);
+        assert.equal(q.schemePage, 38, key);
+      } else {
+        assert.equal(q.scheme, "LC029ALP000EV.pdf", key);
+        assert.ok(q.schemePage >= 36 && q.schemePage <= 38, key);
+      }
     } else {
       assert.ok(schemes.get(schemePath).includes(q.level), key);
     }
