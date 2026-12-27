@@ -1,0 +1,407 @@
+{
+  "Accounting": {
+    "Costing – Job, Product, Stock Valuation & Overhead Apportionment": [
+      "Job costing adds direct materials, direct labour and a fair share of factory overheads to each job.",
+      "Apportion shared rent by floor area. Under FIFO, the oldest stock costs go to production first.",
+      "A workshop occupying 30% of the factory takes €900 of a €3,000 rent bill."
+    ],
+    "Costing – Marginal": [
+      "Contribution is the amount each sale leaves to cover fixed costs and then earn profit.",
+      "Subtract variable cost per unit from selling price. Divide total fixed costs by that contribution to find break-even units.",
+      "At €12 selling price and €7 variable cost, selling 200 units covers €1,000 fixed costs exactly."
+    ],
+    "Costing – Absorption": [
+      "Absorption costing includes both fixed and variable production overheads in the cost of each unit made.",
+      "Divide budgeted factory overheads by budgeted machine hours to find the overhead rate per machine hour.",
+      "With €24,000 overheads and 6,000 hours, a job using three hours absorbs €12 on top of direct costs."
+    ],
+    "Cash Flow Statements": [
+      "A cash flow statement explains the change in cash through operating, investing and financing activities.",
+      "When reconciling operating profit to cash, add back depreciation and deduct increases in stock and trade debtors.",
+      "A €500 credit sale raises revenue before the customer pays. The extra €500 in debtors cancels that sale in the reconciliation."
+    ],
+    "Correction of Errors & Suspense": [
+      "A suspense account temporarily holds a difference between the debit and credit totals of the trial balance.",
+      "Compare the entries actually made with the correct double entry. Use suspense only for the unmatched amount.",
+      "If a €90 cash purchase was credited to cash only, debit purchases and credit suspense by €90."
+    ],
+    "Budgeting – Cash": [
+      "A cash budget predicts when money will enter and leave the business, regardless of when sales occur.",
+      "Opening cash plus receipts less payments gives closing cash. Carry that figure forward as the next opening balance.",
+      "If customers pay one month later, €2,000 of March credit sales appears in April receipts."
+    ],
+    "Revaluation of Fixed Assets": [
+      "Revaluation updates the carrying amount of a fixed asset to reflect its revised value.",
+      "Deduct accumulated depreciation from cost before comparing the result with the valuation. A first upward revaluation normally increases the revaluation reserve.",
+      "A building costing €150,000 with €30,000 accumulated depreciation, now valued at €140,000, gains €20,000."
+    ],
+    "Tabular Statements": [
+      "A tabular statement shows how each transaction changes assets, liabilities and the owner’s capital.",
+      "After each row, assets must equal capital plus liabilities. Income increases capital while expenses and drawings reduce it.",
+      "Buying equipment for €800 cash increases equipment and reduces bank by €800. Total assets and capital stay unchanged."
+    ],
+    "Interpretation of Accounts": [
+      "Profitability measures earnings, while liquidity measures the ability to meet bills falling due soon.",
+      "Calculate gross profit margin as gross profit divided by sales times 100. Compare it with previous years and similar businesses.",
+      "A fall from 40% to 32% could reflect higher purchase prices even if sales revenue rose."
+    ],
+    "Ledger Accounts": [
+      "A ledger groups entries by account so that each balance shows what the business owns, owes, earns or spends.",
+      "For an expense, add closing amounts owed to payments and subtract closing prepayments, reversing any opening adjustments.",
+      "With no opening adjustments, €1,200 insurance paid includes €200 for next year. This year’s expense is €1,000."
+    ],
+    "Budgeting – Flexible": [
+      "A flexible budget shows what costs should have been at the actual level of output.",
+      "Multiply variable cost per unit by actual units and add fixed costs, provided output stays within the relevant range.",
+      "At €3 per unit plus €500 rent, 400 units should cost €1,700. Actual costs of €1,800 are €100 adverse."
+    ],
+    "Budgeting – Production": [
+      "A production budget works out how many units the factory must make to meet sales and stock targets.",
+      "Start with forecast sales units, add desired closing finished stock and subtract opening finished stock.",
+      "To sell 900 units and finish with 150 when 100 are already available, make 950 units."
+    ],
+    "Club Accounts": [
+      "A club’s income and expenditure account measures the year’s surplus or deficit rather than the movement in cash.",
+      "Include only subscriptions due for this year. Exclude advance payments for next year and add unpaid current subscriptions.",
+      "Of €4,000 received, €300 relates to next year. With no other adjustments, subscription income is €3,700."
+    ],
+    "Control Accounts": [
+      "A debtors control account summarises all customers’ credit transactions and checks the total of individual balances.",
+      "Debit credit sales. Credit cash received, sales returns, discounts allowed and bad debts written off.",
+      "A customer settling a €500 debt with €480 cash and €20 discount reduces debtors by the full €500."
+    ],
+    "Incomplete Records – Control Account": [
+      "A control account can reconstruct missing credit sales or purchases from opening and closing balances and known transactions.",
+      "For credit sales, add receipts from debtors, returns inwards, discounts allowed, bad debts and closing debtors, then subtract opening debtors.",
+      "Keep cash sales separate because those customers never owed the business money."
+    ],
+    "Final Accounts – Manufacturing": [
+      "The manufacturing account calculates the cost of goods completed in the factory during the year.",
+      "Add direct materials used, direct labour and direct expenses to get prime cost. Add factory overheads and opening work in progress, then deduct closing work in progress.",
+      "Factory rent belongs here. Showroom rent is a selling expense."
+    ],
+    "Farm Accounts": [
+      "Farm accounts track livestock, crops and other farm activities separately from the farmer’s household spending.",
+      "Calculate livestock trading profit by adding closing livestock to sales, then subtracting opening livestock and purchases before other farm costs.",
+      "Calves still on the farm at year end count as closing stock even though no cash has changed hands."
+    ],
+    "Final Accounts – Company": [
+      "Company accounts show the company’s profit for the year and its assets, liabilities and shareholders’ funds at year end.",
+      "Deduct cost of sales from turnover for gross profit, then deduct operating expenses for operating profit.",
+      "An issue of 1,000 €1 shares at €1.40 raises €1,400: €1,000 share capital and €400 share premium, not sales."
+    ],
+    "Final Accounts – Sole Trader": [
+      "A sole trader’s accounts separate the results of the business from the owner’s personal finances.",
+      "Closing capital equals opening capital plus new capital introduced and net profit, less drawings.",
+      "If the owner takes goods costing €150 for home use, record €150 drawings and reduce purchases. It is not a business expense."
+    ],
+    "Incomplete Records – Net Worth": [
+      "When records are incomplete, compare opening and closing net worth to estimate the profit earned during the year.",
+      "Net worth equals assets less liabilities. Take closing net worth less opening net worth, add drawings and subtract fresh capital introduced.",
+      "A €6,000 increase with €2,000 drawings and €1,000 new capital means €7,000 profit."
+    ],
+    "Published Accounts": [
+      "Published accounts give shareholders and other outside readers financial statements supported by explanatory notes.",
+      "Group expenses by function, such as cost of sales, distribution and administration. Check the notes for accounting policies and asset movements.",
+      "Delivery to customers is a distribution cost. Transport paid to bring purchases into stock forms part of their cost."
+    ],
+    "Service Firms": [
+      "A service firm earns fees for work done rather than mainly making a margin on goods sold.",
+      "Recognise fees earned during the year, including amounts still owed by clients. Defer payments for work not yet performed.",
+      "A solicitor receiving €900 in December for work due entirely in January records a liability at year end."
+    ],
+    "Company Profit & Loss": [
+      "A company’s profit and loss account measures earnings. Appropriations show what happens to profit after tax.",
+      "Add profit after tax to opening retained earnings and subtract dividends recognised for the year and transfers to other reserves.",
+      "Debenture interest reduces profit before tax. Ordinary dividends distribute profit and are not an operating expense."
+    ],
+    "Bank Reconciliation Statement": [
+      "Bank reconciliation explains why the updated cash book and bank statement show different balances on the same date.",
+      "Enter charges and direct debits missing from the cash book first. Then reconcile timing differences such as unpresented cheques.",
+      "From a positive €900 statement balance, deduct a €120 unpresented cheque to reach €780 in the cash book."
+    ],
+    "Depreciation of Fixed Assets": [
+      "Depreciation spreads the cost of a fixed asset, less its expected residual value, over its useful life.",
+      "Straight line charges the same amount each full year. Reducing balance applies a fixed percentage to the opening carrying amount.",
+      "A €10,000 van worth €2,000 after four years costs €2,000 a year under straight line."
+    ],
+    "Fixed Assets – Depreciation & Revaluation": [
+      "After a revaluation, future depreciation reflects the revised carrying amount rather than the original purchase cost.",
+      "Charge depreciation up to the revaluation date. Then spread the new value less residual value over the remaining useful life for straight line depreciation.",
+      "A machine revalued to €18,000 with six years left and no residual value costs €3,000 annually."
+    ],
+    "Final Accounts – Departmental": [
+      "Departmental accounts reveal how much each part of a business contributes to overall profit.",
+      "Charge direct costs to the department that incurred them. Divide shared expenses using a suitable basis, such as floor area for rent.",
+      "A department using one quarter of the premises takes €3,000 of €12,000 rent, regardless of its sales."
+    ]
+  },
+  "Business": {
+    "5.4 Marketing Mix: The 4 Ps": [
+      "The marketing mix combines product, price, place and promotion to meet a target customer’s needs.",
+      "Product covers design and features, price sets what customers pay, place determines availability and promotion communicates the offer.",
+      "A student lunch deal could combine a filling wrap, a €5 price, a campus kiosk and posters near lectures."
+    ],
+    "5.2 Getting Started in Business": [
+      "A business plan explains what a start-up will sell, who will buy it and how it will finance operations.",
+      "Test viability by dividing fixed costs by the selling price less variable cost per unit to find break-even sales volume.",
+      "With €600 monthly rent as the only fixed cost and €3 contribution per sandwich, sell 200 to break even."
+    ],
+    "What Do These Initials Stand For?": [
+      "Business initials often identify a legal structure, a meeting or a planning tool. AGM means annual general meeting.",
+      "SWOT stands for strengths, weaknesses, opportunities and threats. The first two are internal; the last two come from outside the business.",
+      "A trained workforce is a strength. A nearby rival closing is an opportunity."
+    ],
+    "3.2 Communication & ICT": [
+      "Effective communication means the receiver understands the message as intended and can give feedback.",
+      "Choose the channel to suit urgency, confidentiality and the need for a permanent record. ICT means information and communications technology.",
+      "Discuss a sensitive performance issue in a private meeting, then confirm agreed actions in a secure written record."
+    ],
+    "6.1 Categories of Industry": [
+      "The primary sector extracts or grows raw materials, the secondary sector processes them and the tertiary sector provides services.",
+      "Classify the activity by what it does rather than by the product it handles.",
+      "A dairy farmer produces milk, a creamery makes cheese and a supermarket sells it. These are three different sectors."
+    ],
+    "4.3 Taxation": [
+      "Direct taxes apply to income or profits, while indirect taxes such as VAT apply to spending.",
+      "Under Pay As You Earn (PAYE), employers deduct income tax from wages. Tax credits reduce the tax bill, not taxable income.",
+      "If income tax is €400 before credits, a €150 credit leaves €250 income tax due."
+    ],
+    "6.5 Business Ethics & Social Responsibility": [
+      "Business ethics concerns what is right or fair. Social responsibility considers the effects of decisions on people and the environment.",
+      "Identify the stakeholders affected and weigh short-term savings against possible long-term harm to trust, staff or the community.",
+      "Paying small suppliers promptly protects their cash flow even when a longer credit period is available."
+    ],
+    "5.5 Business Expansion": [
+      "Organic growth comes from expanding a firm’s own activities. External growth involves joining with or buying another business.",
+      "Horizontal integration combines firms at the same production stage. Vertical integration links different stages of the supply chain.",
+      "A bakery buying another bakery grows horizontally. Buying its flour mill is backward vertical integration."
+    ],
+    "6.4 Community Development": [
+      "Community development uses local skills and resources to improve employment, services and quality of life.",
+      "A local group can identify unmet needs, organise volunteers and seek support. Local Enterprise Offices offer advice and mentoring to small businesses.",
+      "Converting an unused building into shared workspaces can reduce start-up costs and bring trade to nearby cafés."
+    ],
+    "4.1 Household & Business Finance and Cash Flow": [
+      "Cash flow tracks when money arrives and when bills must be paid. A profitable business can still run short of cash.",
+      "Match the finance period to the need. An overdraft can cover a temporary gap, while a term loan can fund equipment.",
+      "A shop paying suppliers in November before Christmas sales may need short-term credit."
+    ],
+    "6.2 Ownership Structures": [
+      "A sole trader owns the business personally, while a limited company has a separate legal identity from its shareholders.",
+      "With unlimited liability, personal assets may be at risk. In a company limited by shares, shareholders generally owe only unpaid amounts on their shares.",
+      "A personal guarantee can still make a director liable for a company loan."
+    ],
+    "5.3 Market Research & Segmentation": [
+      "Market research gathers information about customers and competitors. Segmentation divides a market into groups with similar needs.",
+      "Desk research uses existing information such as CSO figures. Field research collects fresh information through surveys, interviews or observation.",
+      "A gym could survey commuters about early classes. Asking only current members might miss potential customers."
+    ],
+    "4.2 Insurance": [
+      "Insurance transfers specified financial risks to an insurer in return for a premium.",
+      "Indemnity aims to restore the insured person’s previous financial position. An average clause can reduce compensation if property is insured below its full value.",
+      "With 75% cover, a €4,000 partial loss could yield just €3,000 before any excess."
+    ],
+    "3.3 Planning, Organising & Controlling": [
+      "Planning sets objectives, organising assigns resources and responsibilities, and controlling checks whether results match the plan.",
+      "Set a measurable target, compare actual performance with it, investigate the gap and take corrective action.",
+      "A café targeting 5% food waste records 9%. Its manager reduces batch sizes and checks waste again next week."
+    ],
+    "7.1 International Trade": [
+      "International trade involves selling exports abroad and buying imports from other countries.",
+      "The balance of trade in goods equals goods exports less goods imports. A stronger euro makes euro-priced goods dearer for buyers using weaker currencies.",
+      "An Irish hotel hosting a visitor from France earns a service export, not a goods export."
+    ],
+    "7.2 European Union": [
+      "The EU single market supports free movement of goods, services, people and capital between member states.",
+      "The European Commission usually proposes legislation. The European Parliament and Council of the EU jointly adopt laws under the ordinary legislative procedure.",
+      "An EU regulation applies directly. A directive generally requires national measures to achieve its stated result."
+    ],
+    "2.1 Enterprise": [
+      "Enterprise means spotting a need and taking initiative to meet it despite uncertainty.",
+      "An entrepreneur starts a venture and takes financial risks. An intrapreneur develops new ideas within an existing organisation using its resources.",
+      "A supermarket employee who designs a new click-and-collect service for the chain is acting as an intrapreneur."
+    ],
+    "3.1 Leadership & Motivation": [
+      "Leadership guides people towards a shared goal. Motivation is what encourages them to put effort into achieving it.",
+      "A democratic leader consults staff before deciding. An autocratic leader decides alone, which can save time in an emergency.",
+      "Letting staff help design a new rota can increase commitment because their preferences influence the outcome."
+    ],
+    "1.1 People in Business & Contract Law": [
+      "A contract is a legally enforceable agreement. Parties must have capacity, consent freely and intend legal consequences.",
+      "Look for a clear offer, unconditional acceptance, consideration exchanged by the parties and a lawful purpose.",
+      "If a supplier offers stock for €500 and the buyer replies with €450 instead, that is a counteroffer, not acceptance."
+    ],
+    "1.2 Consumer Protection": [
+      "Irish consumer law requires goods sold by a trader to match their description, be fit for purpose and meet quality standards.",
+      "Under the Consumer Rights Act 2022, faulty goods generally carry a short-term right to end the contract within 30 days of receipt.",
+      "For a faulty kettle, contact the retailer. A manufacturer’s guarantee does not replace statutory rights."
+    ],
+    "1.3 Industrial Relations": [
+      "Industrial relations describes how employers, employees and their representatives manage workplace issues and disagreements.",
+      "A trade union can negotiate collectively with management. If talks fail, Workplace Relations Commission conciliation can help both sides reach their own agreement.",
+      "In a pay dispute, a conciliator helps negotiations rather than imposing a wage increase."
+    ],
+    "6.3 Business, Government & the Economy": [
+      "Government influences business through taxation, public spending, regulation and support for enterprise.",
+      "Higher household taxes can reduce disposable income and demand. Investment in transport can lower delivery costs and widen access to markets.",
+      "A new road may cut a haulier’s fuel costs while diverting passing trade from shops in a town."
+    ],
+    "7.3 Global Business": [
+      "A multinational operates in more than one country. Overseas investment can create jobs, training opportunities and demand for local suppliers.",
+      "Standardised marketing uses the same approach across countries to save costs. Adaptation changes the offer to suit local needs.",
+      "A food brand might keep its logo worldwide but adjust flavours and packaging for each market."
+    ],
+    "4.5 Human Resource Management": [
+      "Human resource management covers recruiting, developing, rewarding and retaining employees.",
+      "A job description outlines duties and responsibilities. A person specification lists the skills, experience and qualifications needed to perform them.",
+      "For a receptionist, handling bookings is a duty. Fluency in Irish could be a required skill for a Gaeltacht role."
+    ],
+    "5.1 Identifying Opportunities": [
+      "A business opportunity arises when a customer need is not being met and a workable solution could earn a return.",
+      "Screen ideas for demand, cost and available skills. Test a prototype with potential customers before committing to full production.",
+      "A cyclist noticing soggy schoolbags could trial a waterproof cover and check what families would pay."
+    ],
+    "4.4 Ratio Analysis & Business Performance": [
+      "Ratios compare figures from accounts to assess profitability, liquidity and financial risk.",
+      "The current ratio divides current assets by current liabilities. The acid test first removes stock because it may take time to sell.",
+      "With €30,000 current assets, including €12,000 stock, and €15,000 current liabilities, the ratios are 2:1 and 1.2:1 respectively."
+    ],
+    "ABQ": [
+      "The Applied Business Question (ABQ) connects business theory to decisions and events in a particular firm.",
+      "Name the relevant concept, explain how it works and link a specific detail from the case to its effect on the firm.",
+      "If staff choose their own shifts within agreed limits, delegation gives them responsibility and may improve motivation."
+    ],
+    "4.6 Managing Change & TQM": [
+      "Total quality management (TQM) makes everyone responsible for continually improving quality rather than leaving checks until the end.",
+      "Involve staff in identifying causes of defects, train them in the revised process and measure whether the change works.",
+      "A packing team redesigns labels after repeated errors and tracks the number of incorrect deliveries each week."
+    ]
+  },
+  "Economics": {
+    "2.4 Government Intervention": [
+      "Governments can intervene in markets through taxes, subsidies, regulations or legal limits on prices.",
+      "A maximum price below equilibrium creates excess demand. A minimum price above equilibrium creates excess supply, other things being equal.",
+      "At a rent ceiling below the market rent, more households may seek homes than landlords offer."
+    ],
+    "4.2 Fiscal Policy and the Budget Framework": [
+      "Fiscal policy uses government spending and taxation to influence demand, employment and economic activity.",
+      "A budget deficit occurs when spending exceeds revenue over a period. Public debt is the outstanding amount owed at a point in time.",
+      "A government can reduce its annual deficit and still add to total debt by borrowing."
+    ],
+    "1.2 Scarcity and Choice": [
+      "Scarcity arises because resources are limited but people have competing wants, so choices must be made.",
+      "Opportunity cost is the value of the next best alternative forgone. A production possibility curve shows the maximum combinations achievable with existing resources and technology.",
+      "If funding a library rules out a playground, the playground is the opportunity cost."
+    ],
+    "3.2 The Labour Market": [
+      "Demand for labour is derived from demand for the goods or services workers produce.",
+      "Marginal revenue product measures the extra revenue earned by hiring one more worker. Compare this with the extra cost of employing them.",
+      "If an extra worker adds €150 daily revenue and costs €120 daily, profit rises €30 with other costs unchanged."
+    ],
+    "2.3 Costs of Production, Revenue & Profit": [
+      "Economic profit is total revenue less all costs, including the opportunity cost of the owner’s resources.",
+      "Marginal cost is the change in total cost divided by the change in output. Marginal revenue measures the extra revenue per additional unit.",
+      "Selling one extra unit for €20 when it costs €14 more to produce adds €6 to profit."
+    ],
+    "5.3 International Trade and Competitiveness": [
+      "Comparative advantage means producing something at a lower opportunity cost than another producer, even if that producer is faster at everything.",
+      "Compare how many units of one good each country sacrifices to make an extra unit of another.",
+      "Giving up two tonnes of wheat per car beats giving up five, so the first country has comparative advantage in cars."
+    ],
+    "2.1 The Market Economy": [
+      "Market equilibrium occurs at the price where the quantity buyers demand equals the quantity sellers supply.",
+      "A change in the good’s own price causes movement along a curve. Other factors, such as production costs, can shift a whole curve.",
+      "Higher flour costs shift bread supply left, raising equilibrium price and reducing quantity if demand stays unchanged."
+    ],
+    "1.1 Economic Concepts": [
+      "Positive economic statements make claims that evidence can test. Normative statements express value judgements about what should happen.",
+      "Cost-benefit analysis compares expected social benefits and costs, including effects that do not have a market price.",
+      "Saying a bus route will cut traffic is testable. Saying the council should prioritise buses expresses a judgement."
+    ],
+    "4.4 Monetary Policy and Price Level": [
+      "Monetary policy influences borrowing and spending. The European Central Bank sets key interest rates for the euro area.",
+      "Higher rates can raise borrowing costs, restrain spending and ease inflationary pressure over time.",
+      "If inflation falls from 6% to 3%, the general price level is still rising, just more slowly. Falling prices would mean deflation."
+    ],
+    "2.2 Elasticity": [
+      "Price elasticity of demand measures how strongly quantity demanded responds to a change in price.",
+      "Divide percentage change in quantity demanded by percentage change in price. An absolute value above one means elastic demand.",
+      "A 10% price rise causing a 20% fall in quantity gives −2. Total revenue falls because sales volume drops proportionately more."
+    ],
+    "4.3 Employment": [
+      "The labour force includes people in employment and unemployed people actively seeking and available for work.",
+      "Calculate the unemployment rate by dividing the number unemployed by the labour force and multiplying by 100.",
+      "With 950 employed and 50 unemployed, the rate is 5%. People outside the labour force are not in the denominator."
+    ],
+    "4.5 The Financial Sector": [
+      "Banks provide payment services, accept deposits and extend credit to households and firms.",
+      "Liquidity means being able to meet payments as they fall due. Solvency concerns whether the value of assets covers the value of liabilities.",
+      "A bank with valuable long-term loans may struggle to meet sudden withdrawals because loans cannot immediately be turned into cash."
+    ],
+    "6.1 Topical Questions and Statistics": [
+      "Economic statistics describe a particular population and time period. Check the source, units and dates before comparing figures.",
+      "For percentage change, divide the difference between new and old values by the old value and multiply by 100.",
+      "A vacancy rate rising from 4% to 5% increases by one percentage point, or 25% relative to its original level."
+    ],
+    "3.1 Market Structures": [
+      "Market structure depends on the number of firms, barriers to entry and how different their products are.",
+      "Perfectly competitive firms take the market price. In an oligopoly, a few large firms consider rivals’ likely reactions before changing prices.",
+      "A mobile network cutting monthly charges may gain few customers if its main rivals immediately match the cut."
+    ],
+    "4.1 National Income": [
+      "Gross domestic product (GDP) measures the value of final goods and services produced within a country during a period.",
+      "Using expenditure, add consumption, investment, government purchases and exports, then subtract imports. Add net primary income from abroad to GDP to obtain GNI.",
+      "Profits earned in Ireland but payable to overseas owners can make Irish GNI lower than GDP."
+    ],
+    "3.3 Market Failure": [
+      "Market failure occurs when market decisions do not allocate resources efficiently from society’s point of view.",
+      "A negative externality imposes costs on outsiders. Marginal social cost equals marginal private cost plus the marginal external cost.",
+      "If each extra delivery costs a firm €8 and causes €2 of congestion for others, society bears €10."
+    ],
+    "5.1 Economic Growth and Development": [
+      "Economic growth means rising real output. Development also considers improvements in health, education and living standards.",
+      "Real GDP per person adjusts output for price changes and population size. The Human Development Index combines health, education and income measures.",
+      "If real output grows by 2% while population grows by 3%, output per person falls."
+    ],
+    "1.3 Sustainability": [
+      "Sustainability means meeting present needs without undermining the ability of future generations to meet theirs.",
+      "A carbon tax increases the cost of activities that emit carbon dioxide, encouraging users to conserve energy or switch to cleaner alternatives.",
+      "A rural household without public transport may struggle to switch, so investment in alternatives can make the tax more effective."
+    ],
+    "5.2 Globalisation": [
+      "Globalisation connects national economies through trade, investment, technology and the movement of people.",
+      "Foreign direct investment involves a lasting interest and significant influence in an overseas enterprise. It can bring skills and jobs but increases exposure to decisions made abroad.",
+      "An overseas firm opening an Irish plant creates local employment, while relocation could hit nearby suppliers too."
+    ]
+  },
+  "Agricultural Economics": {
+    "Part 1 – Short Questions": [
+      "Farm output measures the value of production, while farm income depends on the costs of producing it.",
+      "Calculate an enterprise’s gross margin by subtracting its variable costs, such as feed and fertiliser, from its output value.",
+      "A dairy enterprise with €80,000 output and €48,000 variable costs leaves €32,000 to cover fixed costs and profit."
+    ],
+    "Part 2 – Long Questions": [
+      "Agricultural supply depends on output prices, input costs, weather and the time needed to change production.",
+      "A higher selling price encourages movement along the supply curve. Higher input costs shift the curve left because producing each quantity is less profitable.",
+      "Even when beef prices rise, farmers cannot expand herds overnight, so short-run supply tends to be inelastic."
+    ]
+  },
+  "Link Modules": {
+    "Section C: General Questions": [
+      "Enterprise projects require a clear objective, assigned responsibilities, resources and a way to evaluate results.",
+      "Prepare an action plan showing who will do each task and by when. Estimate receipts and expenses, then compare actual results with the budget.",
+      "An event raising €700 after costs beats a €600 fundraising target by €100."
+    ],
+    "Section A: Audio-Visual": [
+      "Workplace footage can reveal employability skills, job responsibilities and how a business serves its community.",
+      "Distinguish the action you observe from the skill it demonstrates. Explain how that skill benefits a colleague, customer or employer.",
+      "An apprentice repeating a customer’s order back shows active listening and reduces the risk of preparing the wrong item."
+    ],
+    "Section B: Case Study": [
+      "A case study describes a real or realistic enterprise facing a decision, problem or opportunity.",
+      "Identify the main constraint, compare possible responses using the available resources and explain how the proposed action would address that constraint.",
+      "A community café unsure about evening demand could trial one late opening and compare extra sales with staffing costs."
+    ]
+  }
+}

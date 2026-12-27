@@ -36,6 +36,8 @@ const bySubject = new Map<string, (typeof catalogue)[keyof typeof catalogue]>(
 );
 const href = (...parts: string[]) =>
   "#questions/" + parts.map(encodeURIComponent).join("/");
+const notesHref = (...parts: string[]) =>
+  "#notes/" + parts.map(encodeURIComponent).join("/");
 const pdf = (path: string) =>
   "https://www.examinations.ie/archive/" +
   path.split("/").map(encodeURIComponent).join("/");
@@ -700,6 +702,7 @@ function Practice({
 
 export default function Questions({ route }: { route: string }) {
   const [section, name, topic] = route.split("/").map(decode);
+  if (section === "notes") return <Notes name={name} topic={topic} />;
   if (section === "papers")
     return <PaperFinder subject={subjects.find((s) => s === name)} />;
   return <Topics name={name} topic={topic} />;
@@ -714,6 +717,35 @@ const englishOrder = [
   "Prescribed Poetry",
 ];
 
+function useBundle<T>(file?: string) {
+  const [data, setData] = useState<T>();
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    if (!file) return;
+    const controller = new AbortController();
+    fetch(`/practice/${file}.json`, { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) throw Error("Missing subject");
+        return response.json();
+      })
+      .then(setData)
+      .catch(() => {
+        if (!controller.signal.aborted) setFailed(true);
+      });
+    return () => controller.abort();
+  }, [file]);
+  return { data, failed };
+}
+
+function Retry({ label }: { label: string }) {
+  return (
+    <p role="alert">
+      Couldn’t load the {label}.{" "}
+      <button onClick={() => location.reload()}>Try again</button>
+    </p>
+  );
+}
+
 function SectionQuestions({
   file,
   section,
@@ -721,36 +753,129 @@ function SectionQuestions({
   file: string;
   section: string;
 }) {
-  const [rows, setRows] = useState<Question[]>();
-  const [failed, setFailed] = useState(false);
+  const { data, failed } = useBundle<Question[]>(file);
+  if (failed) return <Retry label="questions" />;
+  if (!data) return <Loading>Loading questions…</Loading>;
+  const allTopics = section === "all";
+  return (
+    <Practice
+      rows={allTopics ? data : data.filter((q) => q.section === section)}
+      allTopics={allTopics}
+    />
+  );
+}
+
+function topicOrder(subject: string, a: string, b: string) {
+  return subject === "English"
+    ? englishOrder.indexOf(a) - englishOrder.indexOf(b)
+    : a.localeCompare(b, "en-IE", { numeric: true });
+}
+
+function Notes({ name, topic }: { name: string; topic: string }) {
+  const subject = bySubject.get(name);
+  const { data, failed } = useBundle<Record<string, string[]>>(
+    subject && subject.file + ".notes",
+  );
+  const [query, search] = useState("");
+  const sections = [...(subject?.sections ?? [])].sort((a, b) =>
+    topicOrder(name, a.name, b.name),
+  );
+  const index = sections.findIndex((t) => t.name === topic);
+  const current = sections[index];
+  const title = current?.name ?? (subject ? name : "Revision notes");
   useEffect(() => {
-    const controller = new AbortController();
-    fetch(`/practice/${file}.json`, { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) throw Error("Missing subject");
-        return response.json();
-      })
-      .then((questions: Question[]) =>
-        setRows(
-          section === "all"
-            ? questions
-            : questions.filter((q) => q.section === section),
-        ),
-      )
-      .catch(() => {
-        if (!controller.signal.aborted) setFailed(true);
-      });
-    return () => controller.abort();
-  }, [file, section]);
-  if (failed)
-    return (
-      <p role="alert">
-        Couldn’t load the questions.{" "}
-        <button onClick={() => location.reload()}>Try again</button>
-      </p>
-    );
-  if (!rows) return <Loading>Loading questions…</Loading>;
-  return <Practice rows={rows} allTopics={section === "all"} />;
+    document.title = title + " · studyfree";
+  }, [title]);
+
+  const items = subject
+    ? sections
+        .filter((t) =>
+          [t.name, ...t.tags, ...(data?.[t.name] ?? [])].some((text) =>
+            fold(text).includes(query),
+          ),
+        )
+        .map((t) => ({
+          title: t.name,
+          url: notesHref(name, t.name),
+          description: "→",
+        }))
+    : subjects
+        .filter(
+          (s) =>
+            bySubject.has(s) &&
+            fold(s === "Mathematics" ? "Mathematics maths" : s).includes(query),
+        )
+        .map((s) => {
+          const n = bySubject.get(s)!.sections.length;
+          return {
+            title: s,
+            url: notesHref(s),
+            description: n === 1 ? "1 topic" : n + " topics",
+          };
+        });
+  return (
+    <div className="question-browser">
+      {subject && (
+        <nav className="crumbs">
+          <a href="#notes">all notes</a>
+          {current && (
+            <>
+              {" "}
+              / <a href={notesHref(name)}>{name}</a>
+            </>
+          )}
+        </nav>
+      )}
+      <h1>{title}</h1>
+      {failed ? (
+        <Retry label="notes" />
+      ) : subject && !data ? (
+        <Loading>Loading notes…</Loading>
+      ) : current && data ? (
+        <div className="revision">
+          <ol>
+            {data[current.name].map((point, i) => (
+              <li key={i}>
+                <small aria-hidden="true">0{i + 1}</small>
+                <p dir="auto">{point}</p>
+              </li>
+            ))}
+          </ol>
+          <a className="practice-topic" href={href(name, current.name)}>
+            practise this topic ↗
+          </a>
+          <nav className="row" aria-label="More notes">
+            {index > 0 && (
+              <a href={notesHref(name, sections[index - 1].name)}>
+                ← {sections[index - 1].name}
+              </a>
+            )}
+            {index + 1 < sections.length && (
+              <a href={notesHref(name, sections[index + 1].name)}>
+                {sections[index + 1].name} →
+              </a>
+            )}
+          </nav>
+        </div>
+      ) : (
+        <>
+          <div className="tools">
+            <Search
+              label={subject ? "Search notes" : "Search subjects"}
+              onChange={search}
+            />
+            <a href={subject ? href(name) : "#questions"}>questions by topic</a>
+          </div>
+          {!items.length && empty}
+          <div className="index-list">
+            {items.map((item) => (
+              <IndexLink key={item.url} {...item} />
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
 }
 
 function Topics({ name, topic }: { name: string; topic: string }) {
@@ -770,11 +895,7 @@ function Topics({ name, topic }: { name: string; topic: string }) {
         fold(t.name).includes(query) ||
         t.tags.some((tag) => fold(tag).includes(query)),
     )
-    .sort((a, b) =>
-      subject === "English"
-        ? englishOrder.indexOf(a.name) - englishOrder.indexOf(b.name)
-        : a.name.localeCompare(b.name, "en-IE", { numeric: true }),
-    );
+    .sort((a, b) => topicOrder(name, a.name, b.name));
   const papers = subject && (topic === "papers" || !data);
   const title = !subject
     ? "Study by question"
@@ -796,6 +917,12 @@ function Topics({ name, topic }: { name: string; topic: string }) {
           {(papers || selected) && (
             <> / {data ? <a href={href(subject)}>{subject}</a> : subject}</>
           )}
+          {selected && !allTopics && (
+            <>
+              {" "}
+              / <a href={notesHref(subject, selected)}>topic notes</a>
+            </>
+          )}
         </div>
       )}
       <h1>{title}</h1>
@@ -813,6 +940,7 @@ function Topics({ name, topic }: { name: string; topic: string }) {
           <div className="tools">
             <Search label="Search topics" onChange={search} />
             <a href={href(subject, "all")}>all questions</a>
+            <a href={notesHref(subject)}>notes</a>
             <a href={"#papers/" + encodeURIComponent(subject)}>
               papers &amp; marking schemes
             </a>

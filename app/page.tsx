@@ -9,7 +9,14 @@ import { memo, useEffect, useRef, useState } from "react";
 const TARGET = Date.parse("2027-06-09T09:30:00+01:00");
 const DAY = 86_400_000;
 
-const PAGES = ["home", "countdown", "study", "questions", "papers"] as const;
+const PAGES = [
+  "home",
+  "countdown",
+  "study",
+  "questions",
+  "notes",
+  "papers",
+] as const;
 const Questions = memo(
   dynamic(() => import("./questions/Questions"), {
     loading: () => <Loading>Loading…</Loading>,
@@ -170,7 +177,7 @@ export default function Home() {
   const main = useRef<HTMLElement>(null);
   const [route, setRoute] = useState("");
   const tab = PAGES.find((t) => t === route.split("/")[0]) ?? "home";
-  const browsing = tab === "questions" || tab === "papers";
+  const browsing = tab === "questions" || tab === "notes" || tab === "papers";
   const study = useStudy();
   const [daysHidden, setDaysHidden] = useState(false);
   const hidden = study.session ? !study.rest && study.focusHidden : daysHidden;
@@ -274,6 +281,12 @@ export default function Home() {
                 <path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14" />
               </svg>
               questions by topic
+            </a>
+            <a href="#notes">
+              <svg aria-hidden viewBox="0 0 24 24">
+                <path d="M6 3h13a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1ZM3 7h4M3 12h4M3 17h4M10 8h6M10 12h5" />
+              </svg>
+              notes
             </a>
             <a href="#papers">
               <svg aria-hidden viewBox="0 0 24 24">

@@ -338,3 +338,33 @@
   text-transform: none;
   color: var(--foreground);
 }
+
+.question-browser .revision {
+  max-width: 38rem;
+  margin: 3rem auto;
+  li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: baseline;
+    gap: 1.25rem;
+    margin-bottom: 1.6rem;
+    line-height: 1.65;
+    text-wrap: pretty;
+  }
+  li:first-child p {
+    font-size: 1.2rem;
+    line-height: 1.55;
+  }
+  .practice-topic {
+    display: inline-block;
+    margin: 0.5rem 0 2.75rem 2.2rem;
+    text-decoration: underline;
+  }
+  nav a {
+    max-width: 46%;
+    padding-block: 0.75rem;
+  }
+  nav a:last-child:not(:first-child) {
+    text-align: right;
+  }
+}
