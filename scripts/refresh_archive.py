@@ -35,7 +35,11 @@ for name, years in sorted(subjects.items()):
             if path in seen:
                 raise ValueError(path)
             seen.add(path)
-            files.append([path,row['details']])
+            details = row['details']
+            # The index omits the level printed on the scheme cover.
+            if path == 'markingschemes/2007/LC003GPO00EV.pdf':
+                details = 'Ordinary Level (EV)'
+            files.append([path, details])
     if files:
         archive[name] = files
 if len(seen) < 9649:
