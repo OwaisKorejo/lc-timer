@@ -2,13 +2,15 @@
 
 import { useEffect, useState, useRef } from "react";
 import archive from "./archive.json";
-import bank from "./questions.json";
-import regions from "./regions.json";
+import catalogue from "./catalogue.json";
 import { examOrder } from "./order.mjs";
 import "./questions.css";
 
 type Subject = keyof typeof archive;
-type Question = (typeof bank)[number];
+type Question = (typeof import("./questions.json"))[number] & {
+  section: string;
+  crops: number[][];
+};
 const types = {
   exampapers: "Exam paper",
   markingschemes: "Marking scheme",
@@ -16,7 +18,9 @@ const types = {
   deferredmarkingschemes: "Deferred scheme",
 };
 const subjects = Object.keys(archive) as Subject[];
-const bySubject = Map.groupBy(bank, (q) => q.subject);
+const bySubject = new Map<string, (typeof catalogue)[keyof typeof catalogue]>(
+  Object.entries(catalogue),
+);
 const href = (...parts: string[]) =>
   "#questions/" + parts.map(encodeURIComponent).join("/");
 const pdf = (path: string) =>
@@ -128,7 +132,7 @@ function Subjects() {
               {!ready && <h2>archive only</h2>}
               <div className="index-list">
                 {group.map((name) => {
-                  const n = bySubject.get(name)?.length;
+                  const n = bySubject.get(name)?.count;
                   const files = archive[name].length;
                   return (
                     <IndexLink
@@ -301,8 +305,6 @@ function paperLabel(q: Question) {
   return label.replace("Paper One", "Paper 1").replace("Paper Two", "Paper 2");
 }
 
-const crops: Record<string, number[][]> = regions;
-
 async function croppedPNG(
   image: HTMLImageElement,
   width: number,
@@ -337,8 +339,7 @@ function SourceImage({ q, scheme = false }: { q: Question; scheme?: boolean }) {
     return () => window.clearTimeout(timer);
   }, [status]);
   const [failed, setFailed] = useState(false);
-  const [width, height, top, bottom] =
-    crops[`${q.year}/${q.paper}/${q.ref}`][scheme ? 1 : 0];
+  const [width, height, top, bottom] = q.crops[scheme ? 1 : 0];
   const file = (scheme ? q.scheme : q.paper).replace(/\.pdf$/i, "");
   const page = scheme ? q.schemePage : q.page;
   const folder = scheme ? "markingschemes" : "exampapers";
@@ -485,9 +486,10 @@ function Practice({
       (q) =>
         (!year || String(q.year) === year) &&
         (!level || q.level === level) &&
-        fold([q.topic, paperLabel(q), q.ref, q.question].join(" ")).includes(
-          query,
-        ),
+        (!query ||
+          fold(
+            [q.section, q.topic, paperLabel(q), q.ref, q.question].join(" "),
+          ).includes(query)),
     )
     .sort(examOrder(oldest));
   return (
@@ -531,8 +533,8 @@ function Practice({
             </a>
           </div>
           {allTopics && (
-            <a className="topic-link" href={href(q.subject, q.topic)}>
-              {q.topic}
+            <a className="topic-link" href={href(q.subject, q.section)}>
+              {q.section}
             </a>
           )}
           <h2 className="sr-only" dir="auto">
@@ -562,17 +564,77 @@ export default function Questions({ route }: { route: string }) {
   return <Topics name={name} topic={topic} />;
 }
 
+const englishOrder = [
+  "Reading Comprehension",
+  "Composition",
+  "Single Text",
+  "Comparative Study",
+  "Unseen Poetry",
+  "Prescribed Poetry",
+];
+
+function SectionQuestions({
+  file,
+  section,
+}: {
+  file: string;
+  section: string;
+}) {
+  const [rows, setRows] = useState<Question[]>();
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch(`/practice/${file}.json`, { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) throw Error("Missing subject");
+        return response.json();
+      })
+      .then((questions: Question[]) =>
+        setRows(
+          section === "all"
+            ? questions
+            : questions.filter((q) => q.section === section),
+        ),
+      )
+      .catch(() => {
+        if (!controller.signal.aborted) setFailed(true);
+      });
+    return () => controller.abort();
+  }, [file, section]);
+  if (failed)
+    return (
+      <p role="alert">
+        Couldn’t load the questions.{" "}
+        <button onClick={() => location.reload()}>Try again</button>
+      </p>
+    );
+  if (!rows) return <p role="status">Loading questions…</p>;
+  return <Practice rows={rows} allTopics={section === "all"} />;
+}
+
 function Topics({ name, topic }: { name: string; topic: string }) {
   const subject = subjects.find((s) => s === name);
-  const rows = subject ? (bySubject.get(subject) ?? []) : [];
-  const topics = Map.groupBy(rows, (q) => q.topic);
-  const allTopics = topic === "all" && rows.length > 0;
-  const selected = allTopics ? rows : topics.get(topic);
+  const data = bySubject.get(name);
+  const topics = data?.sections ?? [];
+  const allTopics = topic === "all" && !!data;
+  const selected = allTopics
+    ? "all"
+    : (topics.find((t) => t.name === topic)?.name ??
+      topics.find((t) => t.tags.includes(topic))?.name);
   const [query, search] = useState("");
-  const visibleTopics = Array.from(topics.keys())
-    .filter((t) => fold(t).includes(query))
-    .sort();
-  const papers = subject && (topic === "papers" || !rows.length);
+  const visibleTopics = topics
+    .filter(
+      (t) =>
+        !query ||
+        fold(t.name).includes(query) ||
+        t.tags.some((tag) => fold(tag).includes(query)),
+    )
+    .sort((a, b) =>
+      subject === "English"
+        ? englishOrder.indexOf(a.name) - englishOrder.indexOf(b.name)
+        : a.name.localeCompare(b.name, "en-IE", { numeric: true }),
+    );
+  const papers = subject && (topic === "papers" || !data);
   const title = !subject
     ? "Study by question"
     : papers
@@ -580,7 +642,7 @@ function Topics({ name, topic }: { name: string; topic: string }) {
       : selected
         ? allTopics
           ? "All questions"
-          : topic
+          : selected
         : subject;
   useEffect(() => {
     document.title = title + " · studyfree";
@@ -591,10 +653,7 @@ function Topics({ name, topic }: { name: string; topic: string }) {
         <div className="crumbs">
           <a href="#questions">all subjects</a>
           {(papers || selected) && (
-            <>
-              {" "}
-              / {rows.length ? <a href={href(subject)}>{subject}</a> : subject}
-            </>
+            <> / {data ? <a href={href(subject)}>{subject}</a> : subject}</>
           )}
         </div>
       )}
@@ -603,11 +662,11 @@ function Topics({ name, topic }: { name: string; topic: string }) {
         <Subjects />
       ) : papers ? (
         <>
-          {!rows.length && <p>No worked questions yet.</p>}
+          {!data && <p>No worked questions yet.</p>}
           <Papers subject={subject} />
         </>
-      ) : selected ? (
-        <Practice rows={selected} allTopics={allTopics} />
+      ) : selected && data ? (
+        <SectionQuestions file={data.file} section={selected} />
       ) : (
         <>
           <div className="tools">
@@ -621,10 +680,10 @@ function Topics({ name, topic }: { name: string; topic: string }) {
           <div className="index-list">
             {visibleTopics.map((t) => (
               <IndexLink
-                key={t}
-                url={href(subject, t)}
-                title={t}
-                description={count(topics.get(t)!.length)}
+                key={t.name}
+                url={href(subject, t.name)}
+                title={t.name}
+                description={count(t.count)}
               />
             ))}
           </div>

@@ -206,3 +206,59 @@ test("both 2009 Link Modules schemes appear under Common level", () => {
     );
   }
 });
+
+import { sectionFor } from "./sections/index.mjs";
+
+test("all practice entries belong to a subject section, not a list of prompt tags", () => {
+  for (const [subject, rows] of Map.groupBy(questions, (q) => q.subject)) {
+    const sections = new Set(rows.map(sectionFor));
+    for (const section of sections) {
+      assert.ok(section?.trim() && !/undefined|null/.test(section), subject);
+    }
+    if (rows.length > 100) {
+      assert.ok(
+        sections.size < new Set(rows.map((q) => q.topic)).size,
+        subject,
+      );
+    }
+  }
+});
+
+test("English sections follow the paper, not the title or writing genre", () => {
+  const english = questions.filter((q) => q.subject === "English");
+  assert.deepEqual(
+    new Set(english.map(sectionFor)),
+    new Set([
+      "Reading Comprehension",
+      "Composition",
+      "Single Text",
+      "Comparative Study",
+      "Unseen Poetry",
+      "Prescribed Poetry",
+    ]),
+  );
+  for (const q of english) {
+    if (/^(Section )?II\b/.test(q.ref)) {
+      assert.equal(
+        sectionFor(q),
+        q.paper.includes("LP1") ? "Composition" : "Comparative Study",
+        q.ref,
+      );
+    }
+  }
+});
+
+test("Business has a single list of syllabus units, ABQ and initials", () => {
+  const business = questions.filter((q) => q.subject === "Business");
+  const sections = new Set(business.map(sectionFor));
+  assert.equal(sections.size, 28);
+  assert.equal([...sections].filter((s) => /^[1-7]\.\d /.test(s)).length, 26);
+  for (const q of business) {
+    if (/^ABQ\b/.test(q.ref)) assert.equal(sectionFor(q), "ABQ");
+    else if (
+      ["Gearing", "Liquidity", "Profitability"].includes(q.topic) &&
+      sectionFor(q) !== "ABQ"
+    )
+      assert.match(sectionFor(q), /^4\.4 /);
+  }
+});

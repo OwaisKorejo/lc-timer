@@ -43,7 +43,9 @@ Use the top-left appearance control to select a theme or a local background. Bac
 The home screen links to topic practice and the [past paper finder](http://localhost:3000/#papers). The finder filters the Leaving Cert archive by subject, year, level, language and document type. The copy icon writes just the visible question or marking-scheme crop to the clipboard as PNG. Clipboard access requires HTTPS or localhost and a browser that permits image writes.
 
 Open the **questions** tab or link directly to `/#questions/Mathematics/Algebra`.
-The timer stays mounted while you practise. The archive and worked examples load only when this tab opens.
+The timer stays mounted while you practise. Selecting an exam section loads just that subject’s questions and crops. Search also matches the original, more detailed topic tags.
+
+The dev and build scripts run `node scripts/build-subjects.mjs` to generate the section index and per-subject JSON. Rerun it after editing data or section rules during development. Section names follow the [Studyclix Leaving Cert index](https://www.studyclix.ie/sitemap.xml) where available, with related choices grouped under their exam section. For subjects without a matching index, follow the structure of the paper.
 
 - `python3 scripts/refresh_archive.py` refreshes the public [Exam Finder](https://examfinder.ie/) Leaving Cert PDF index. It does not rehost SEC files or create new worked questions.
 - `app/questions/questions.json` contains selected, adapted practice questions, not an exhaustive transcription. Before adding an entry, check the subject, level, year, paper variant, question part and answer against the paper and marking scheme. Use one-based PDF pages (including covers), not printed page numbers. Use original explanations and identify sample responses for open-ended questions.
