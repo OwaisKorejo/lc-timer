@@ -40,7 +40,7 @@ Use the top-left appearance control to select a theme or a local background. Bac
 
 ## Study by question
 
-The home screen links to topic practice and the [past paper finder](http://localhost:3000/#papers). The finder filters the Leaving Cert archive by subject, year, level, language and document type. The copy icon writes the selected paper or marking-scheme page to the clipboard as PNG. Clipboard access requires HTTPS or localhost and a browser that permits image writes.
+The home screen links to topic practice and the [past paper finder](http://localhost:3000/papers). The finder filters the Leaving Cert archive by subject, year, level, language and document type. The copy icon writes the selected paper or marking-scheme page to the clipboard as PNG. Clipboard access requires HTTPS or localhost and a browser that permits image writes.
 
 Open the **questions** tab or link directly to `/#questions/Mathematics/Algebra`.
 The timer stays mounted while you practise. Selecting an exam section loads just that subject’s questions and page references. Search also matches the original, more detailed topic tags.
@@ -73,4 +73,4 @@ Expanded answers link directly to public [Studyclix Ireland](https://www.youtube
 
 ### Revision notes
 
-Open `#notes` to browse the indexed subjects or use **topic notes** in a practice topic. The short, unofficial revision points in `scripts/notes/` use the exact subject and section names from the practice catalogue. Each section has three points. The build writes one small notes file per subject, separate from the worked answers. When adding or renaming a section, update the corresponding notes and run `node --test scripts/*.test.mjs`.
+Open `/notes` to browse the indexed subjects or use **topic notes** in a practice topic. The short, unofficial revision points in `scripts/notes/` use the exact subject and section names from the practice catalogue. Each section has three points. The build writes one small notes file per subject, separate from the worked answers. When adding or renaming a section, update the corresponding notes and run `node --test scripts/*.test.mjs`.

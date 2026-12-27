@@ -1,6 +1,9 @@
 "use client";
 
 import { useEffect, useState, useRef } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { slug } from "../paths";
 import Loading from "../Loading";
 import archive from "./archive.json";
 import catalogue from "./catalogue.json";
@@ -34,10 +37,8 @@ const subjects = Object.keys(archive) as Subject[];
 const bySubject = new Map<string, (typeof catalogue)[keyof typeof catalogue]>(
   Object.entries(catalogue),
 );
-const href = (...parts: string[]) =>
-  "#questions/" + parts.map(encodeURIComponent).join("/");
-const notesHref = (...parts: string[]) =>
-  "#notes/" + parts.map(encodeURIComponent).join("/");
+const href = (...parts: string[]) => "/questions/" + parts.map(slug).join("/");
+const notesHref = (...parts: string[]) => "/notes/" + parts.map(slug).join("/");
 const pdf = (path: string) =>
   "https://www.examinations.ie/archive/" +
   path.split("/").map(encodeURIComponent).join("/");
@@ -110,10 +111,10 @@ function IndexLink({
   description: string;
 }) {
   return (
-    <a className="index-link" href={url}>
+    <Link prefetch={false} className="index-link" href={url}>
       <span>{title}</span>
       <small>{description}</small>
-    </a>
+    </Link>
   );
 }
 const empty = (
@@ -152,7 +153,7 @@ function Subjects() {
                   return (
                     <IndexLink
                       key={name}
-                      url={href(name)}
+                      url={n ? href(name) : "/papers/" + slug(name)}
                       title={name}
                       description={
                         n ? count(n) : files + (files === 1 ? " PDF" : " PDFs")
@@ -170,9 +171,7 @@ function Subjects() {
 }
 
 function PaperFinder({ subject }: { subject?: Subject }) {
-  useEffect(() => {
-    document.title = "Past paper finder · studyfree";
-  }, []);
+  const router = useRouter();
   return (
     <div className="question-browser">
       <h1>past paper finder</h1>
@@ -181,8 +180,11 @@ function PaperFinder({ subject }: { subject?: Subject }) {
           aria-label="Subject"
           value={subject ?? ""}
           onChange={(event) => {
-            window.location.hash =
-              "papers/" + encodeURIComponent(event.target.value);
+            router.push(
+              event.target.value
+                ? "/papers/" + slug(event.target.value)
+                : "/papers",
+            );
           }}
         >
           <option value="">choose a subject</option>
@@ -216,7 +218,7 @@ function PaperSubjects() {
           <IndexLink
             key={name}
             title={name}
-            url={"#papers/" + encodeURIComponent(name)}
+            url={"/papers/" + slug(name)}
             description={
               archive[name].length === 1
                 ? "1 PDF"
@@ -665,9 +667,13 @@ function Practice({
             {q.sitting === "Deferred" && " Deferred"} · {q.level} · {q.ref}
           </h2>
           {allTopics && (
-            <a className="topic-link" href={href(q.subject, q.section)}>
+            <Link
+              prefetch={false}
+              className="topic-link"
+              href={href(q.subject, q.section)}
+            >
               {q.section}
-            </a>
+            </Link>
           )}
           {q.parts.length > 1 && q.subject !== "Accounting" && (
             <p className="part-list">
@@ -783,9 +789,6 @@ function Notes({ name, topic }: { name: string; topic: string }) {
   const index = sections.findIndex((t) => t.name === topic);
   const current = sections[index];
   const title = current?.name ?? (subject ? name : "Revision notes");
-  useEffect(() => {
-    document.title = title + " · studyfree";
-  }, [title]);
 
   const items = subject
     ? sections
@@ -817,11 +820,16 @@ function Notes({ name, topic }: { name: string; topic: string }) {
     <div className="question-browser">
       {subject && (
         <nav className="crumbs">
-          <a href="#notes">all notes</a>
+          <Link prefetch={false} href="/notes">
+            all notes
+          </Link>
           {current && (
             <>
               {" "}
-              / <a href={notesHref(name)}>{name}</a>
+              /{" "}
+              <Link prefetch={false} href={notesHref(name)}>
+                {name}
+              </Link>
             </>
           )}
         </nav>
@@ -841,19 +849,29 @@ function Notes({ name, topic }: { name: string; topic: string }) {
               </li>
             ))}
           </ol>
-          <a className="practice-topic" href={href(name, current.name)}>
+          <Link
+            prefetch={false}
+            className="practice-topic"
+            href={href(name, current.name)}
+          >
             practise this topic ↗
-          </a>
+          </Link>
           <nav className="row" aria-label="More notes">
             {index > 0 && (
-              <a href={notesHref(name, sections[index - 1].name)}>
+              <Link
+                prefetch={false}
+                href={notesHref(name, sections[index - 1].name)}
+              >
                 ← {sections[index - 1].name}
-              </a>
+              </Link>
             )}
             {index + 1 < sections.length && (
-              <a href={notesHref(name, sections[index + 1].name)}>
+              <Link
+                prefetch={false}
+                href={notesHref(name, sections[index + 1].name)}
+              >
                 {sections[index + 1].name} →
-              </a>
+              </Link>
             )}
           </nav>
         </div>
@@ -864,7 +882,9 @@ function Notes({ name, topic }: { name: string; topic: string }) {
               label={subject ? "Search notes" : "Search subjects"}
               onChange={search}
             />
-            <a href={subject ? href(name) : "#questions"}>questions by topic</a>
+            <Link prefetch={false} href={subject ? href(name) : "/questions"}>
+              questions by topic
+            </Link>
           </div>
           {!items.length && empty}
           <div className="index-list">
@@ -906,21 +926,34 @@ function Topics({ name, topic }: { name: string; topic: string }) {
           ? "All questions"
           : selected
         : subject;
-  useEffect(() => {
-    document.title = title + " · studyfree";
-  }, [title]);
+
   return (
     <div className="question-browser">
       {subject && (
         <div className="crumbs">
-          <a href="#questions">all subjects</a>
+          <Link prefetch={false} href="/questions">
+            all subjects
+          </Link>
           {(papers || selected) && (
-            <> / {data ? <a href={href(subject)}>{subject}</a> : subject}</>
+            <>
+              {" "}
+              /{" "}
+              {data ? (
+                <Link prefetch={false} href={href(subject)}>
+                  {subject}
+                </Link>
+              ) : (
+                subject
+              )}
+            </>
           )}
           {selected && !allTopics && (
             <>
               {" "}
-              / <a href={notesHref(subject, selected)}>topic notes</a>
+              /{" "}
+              <Link prefetch={false} href={notesHref(subject, selected)}>
+                topic notes
+              </Link>
             </>
           )}
         </div>
@@ -939,11 +972,15 @@ function Topics({ name, topic }: { name: string; topic: string }) {
         <>
           <div className="tools">
             <Search label="Search topics" onChange={search} />
-            <a href={href(subject, "all")}>all questions</a>
-            <a href={notesHref(subject)}>notes</a>
-            <a href={"#papers/" + encodeURIComponent(subject)}>
+            <Link prefetch={false} href={href(subject, "all")}>
+              all questions
+            </Link>
+            <Link prefetch={false} href={notesHref(subject)}>
+              notes
+            </Link>
+            <Link prefetch={false} href={"/papers/" + slug(subject)}>
               papers &amp; marking schemes
-            </a>
+            </Link>
           </div>
           {!visibleTopics.length && empty}
           <div className="index-list">

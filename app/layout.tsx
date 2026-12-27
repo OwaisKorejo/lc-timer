@@ -3,6 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
+import { TimerProvider } from "./Study";
+import { origin } from "./site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,15 +17,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "studyfree",
-  description:
-    "Practise Leaving Cert questions by topic, find past papers and run a study timer.",
+  metadataBase: new URL(origin),
+  applicationName: "studyfree",
+  icons: {
+    icon: { url: "/studyfree.svg", type: "image/svg+xml" },
+    apple: "/apple-icon.png",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
+      lang="en-IE"
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
@@ -32,7 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Script id="theme" strategy="beforeInteractive">
           {`try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}`}
         </Script>
-        {children}
+        <TimerProvider>{children}</TimerProvider>
         <Analytics />
       </body>
     </html>

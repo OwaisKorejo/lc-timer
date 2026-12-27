@@ -1,23 +1,30 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
+
+function showLoader() {
+  const icon = document.createElement("link");
+  icon.rel = "icon";
+  icon.type = "image/svg+xml";
+  icon.href = "/loading.svg";
+  document.head.append(icon);
+  return () => icon.remove();
+}
 
 export function InitialIcon() {
-  const [loading, setLoading] = useState(true);
   useEffect(() => {
-    const ready = () => setLoading(false);
-    if (document.readyState === "complete") ready();
-    else window.addEventListener("load", ready);
-    return () => window.removeEventListener("load", ready);
+    if (document.readyState === "complete") return;
+    const restore = showLoader();
+    window.addEventListener("load", restore);
+    return () => {
+      window.removeEventListener("load", restore);
+      restore();
+    };
   }, []);
-  return loading ? <link rel="icon" href="/loading.svg" /> : null;
+  return null;
 }
 
 export default function Loading({ children }: { children: string }) {
-  return (
-    <>
-      <link rel="icon" href="/loading.svg" />
-      <p role="status">{children}</p>
-    </>
-  );
+  useEffect(showLoader, []);
+  return <p role="status">{children}</p>;
 }
