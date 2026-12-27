@@ -150,11 +150,20 @@
     margin-block: 3.5rem;
     white-space: pre-line;
   }
-  article h2 {
-    margin-top: 0.8rem;
-    font-size: 1.125rem;
-    line-height: 1.6;
-    font-weight: 400;
+  .source-image {
+    position: relative;
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    margin-top: 0.75rem;
+    cursor: zoom-in;
+    background: white;
+  }
+  .source-image img {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    left: 0;
   }
   summary {
     list-style: none;
@@ -171,7 +180,7 @@
     display: none;
   }
   .answer {
-    margin: 0.5rem 0 1.25rem;
+    margin: 1.25rem 0;
     font-weight: 500;
   }
   details strong,

@@ -46,3 +46,17 @@ The timer stays mounted while you practise. The archive and worked examples load
 - `node --test scripts/questions.test.mjs` checks catalogue integrity, source references and required fields. It does not verify the content of external PDFs or the accuracy of solutions.
 
 Source documents: State Examinations Commission, including copies in the [Irish State Exam Papers dataset](https://huggingface.co/datasets/ash12321/exam-papers) and the [2008 Technical Drawing paper](https://exam-papers.stikleaf.com/exampapers/2008/lc/28/LC028ALP100EV.pdf) and [marking scheme](https://exam-papers.stikleaf.com/markingschemes/2008/lc/28/LC028ALP000EV.pdf). The archive links to the SEC originals.
+
+### Source screenshots
+
+The browser uses static WebP images generated from the original exam and marking-scheme PDFs, not screenshots of the adapted text. Each cited page is stored once. Questions and answers use independent regions; if labels are ambiguous or the page is scanned, the viewer can show the full page. Select the image to see the full-resolution source. Marking schemes may provide a rubric rather than a model answer.
+
+To add questions, keep the source PDFs outside Git under `<archive>/{exampapers,markingschemes}/<year>/<filename>`. Run the following from the repository root with Python 3.12, PyMuPDF 2.3 and Pillow 13.0.0 in a virtual environment:
+
+```sh
+python scripts/render_pages.py <archive>
+python scripts/page_regions.py <archive>
+node --test scripts/questions.test.mjs
+```
+
+The renderer skips existing images. Remove an affected WebP before rebuilding if a source changes. Check the question and scheme crops visually, especially scans, tables and multi-page tasks. Commit the generated images and region index alongside the entries. No Python runtime or source PDFs are needed for deployment.

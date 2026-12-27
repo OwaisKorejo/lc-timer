@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import archive from "./archive.json";
 import bank from "./questions.json";
+import regions from "./regions.json";
 import { examOrder } from "./order.mjs";
 import "./questions.css";
 
@@ -213,6 +214,82 @@ function paperLabel(q: Question) {
   return label.replace("Paper One", "Paper 1").replace("Paper Two", "Paper 2");
 }
 
+const crops: Record<string, number[][]> = regions;
+
+function SourceImage({ q, scheme = false }: { q: Question; scheme?: boolean }) {
+  const [failed, setFailed] = useState(false);
+  const [width, height, top, bottom] =
+    crops[`${q.year}/${q.paper}/${q.ref}`][scheme ? 1 : 0];
+  const file = (scheme ? q.scheme : q.paper).replace(/\.pdf$/i, "");
+  const page = scheme ? q.schemePage : q.page;
+  const folder = scheme ? "markingschemes" : "exampapers";
+  const src = `/papers/${folder}/${q.year}/${encodeURIComponent(file)}/${page}.webp`;
+  const label = scheme ? "marking scheme" : "question";
+  if (failed)
+    return (
+      <p role="status">
+        Image unavailable. Open the {label} PDF for page {page}.
+      </p>
+    );
+  return (
+    <a
+      className="source-image"
+      href={src}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`Enlarge ${label} for ${q.ref}, page ${page}`}
+      style={{ aspectRatio: `${width} / ${bottom - top}` }}
+    >
+      <img
+        loading="lazy"
+        decoding="async"
+        src={src}
+        width={width}
+        height={height}
+        style={{ top: `${(-100 * top) / (bottom - top)}%` }}
+        alt={`${q.year} ${q.subject} ${q.level} ${q.ref} — ${label} page ${page}`}
+        onError={() => setFailed(true)}
+      />
+    </a>
+  );
+}
+
+function Answer({ q }: { q: Question }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <details onToggle={(event) => setOpen(event.currentTarget.open)}>
+      <summary>
+        <span className="show">show answer</span>
+        <span className="hide">hide answer</span>
+      </summary>
+      {open && (
+        <>
+          <div className="row">
+            <span>marking scheme</span>
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href={
+                pdf(`markingschemes/${q.year}/${q.scheme}`) +
+                "#page=" +
+                q.schemePage
+              }
+            >
+              p. {q.schemePage} ↗
+            </a>
+          </div>
+          <SourceImage q={q} scheme />
+          <div className="answer" dir="auto">
+            {q.answer}
+          </div>
+          <strong>why this works</strong>
+          <p dir="auto">{q.why}</p>
+        </>
+      )}
+    </details>
+  );
+}
+
 function Practice({
   rows,
   allTopics,
@@ -280,29 +357,11 @@ function Practice({
               {q.topic}
             </a>
           )}
-          <h2 dir="auto">{q.question}</h2>
-          <details>
-            <summary>
-              <span className="show">show answer</span>
-              <span className="hide">hide answer</span>
-            </summary>
-            <div dir="auto" className="answer">
-              {q.answer}
-            </div>
-            <strong>why this works</strong>
-            <p dir="auto">{q.why}</p>
-            <a
-              target="_blank"
-              rel="noopener noreferrer"
-              href={
-                pdf(`markingschemes/${q.year}/${q.scheme}`) +
-                "#page=" +
-                q.schemePage
-              }
-            >
-              marking scheme p. {q.schemePage} ↗
-            </a>
-          </details>
+          <h2 className="sr-only" dir="auto">
+            {q.question}
+          </h2>
+          <SourceImage q={q} />
+          <Answer q={q} />
         </article>
       ))}
       {matches.length > limit && (
@@ -387,8 +446,8 @@ export default function Questions({ route }: { route: string }) {
       )}
       <footer>
         Past papers and marking schemes © State Examinations Commission · Index
-        from <a href="https://examfinder.ie/">Exam Finder</a>. Practice
-        questions are adapted and explanations are unofficial.
+        from <a href="https://examfinder.ie/">Exam Finder</a>. Open an image to
+        enlarge it. Answers and explanations below each scheme are unofficial.
       </footer>
     </div>
   );

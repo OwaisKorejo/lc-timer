@@ -96,3 +96,26 @@ test("changing year order keeps level, paper, question and subpart order", () =>
   assert.deepEqual(mixed.slice().sort(examOrder()), [...recent, oldest]);
   assert.deepEqual(mixed.slice().sort(examOrder(true)), [oldest, ...recent]);
 });
+
+test("every question and answer has a source image with valid crop bounds", () => {
+  const regions = read("regions");
+  const checked = new Set();
+  for (const q of questions) {
+    const key = [q.year, q.paper, q.ref].join("/");
+    const pair = regions[key];
+    assert.equal(pair?.length, 2, key);
+    for (const [index, folder, file, page] of [
+      [0, "exampapers", q.paper, q.page],
+      [1, "markingschemes", q.scheme, q.schemePage],
+    ]) {
+      const [width, height, top, bottom] = pair[index];
+      assert.ok(width > 0 && top >= 0 && top < bottom && bottom <= height, key);
+      const path = `../public/papers/${folder}/${q.year}/${file.replace(/\.pdf$/i, "")}/${page}.webp`;
+      if (checked.has(path)) continue;
+      const bytes = readFileSync(new URL(path, import.meta.url));
+      assert.equal(bytes.toString("ascii", 8, 12), "WEBP", path);
+      checked.add(path);
+    }
+  }
+  assert.equal(Object.keys(regions).length, questions.length);
+});
