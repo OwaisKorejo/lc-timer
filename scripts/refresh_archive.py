@@ -45,6 +45,7 @@ for name, years in sorted(subjects.items()):
             elif path in {
                 'markingschemes/2008/LC017AP000EV.pdf',
                 'markingschemes/2008/LC554LCP000EV.pdf',
+                'exampapers/2017/LC038AP000EV.pdf',
             }:
                 details = 'Higher Level (EV)'
             elif path in {
