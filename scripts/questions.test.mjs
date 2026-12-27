@@ -54,6 +54,18 @@ const sharedSchemes = new Map([
   ["2018/LC029CLP034EV.pdf", ["Common", "LC029ALP000EV.pdf", 40, 43]],
   ["2018/LC029CLP035EV.pdf", ["Common", "LC029ALP000EV.pdf", 46, 49]],
   ["2018/LC029CLP036EV.pdf", ["Common", "LC029ALP000EV.pdf", 52, 55]],
+  ["2019/LC027CLP034BV.pdf", ["Common", "LC027ALP000EV.pdf", 26, 26]],
+  ["2019/LC027CLP035BV.pdf", ["Common", "LC027ALP000EV.pdf", 27, 27]],
+  ["2019/LC027CLP036BV.pdf", ["Common", "LC027ALP000EV.pdf", 28, 28]],
+  ["2019/LC029CLP034EV.pdf", ["Common", "LC029ALP000EV.pdf", 44, 47]],
+  ["2019/LC029CLP035EV.pdf", ["Common", "LC029ALP000EV.pdf", 50, 53]],
+  ["2019/LC029CLP036EV.pdf", ["Common", "LC029ALP000EV.pdf", 56, 59]],
+  ["2022/LC027CLP034BV.pdf", ["Common", "LC027ALP000EV.pdf", 30, 30]],
+  ["2022/LC027CLP035BV.pdf", ["Common", "LC027ALP000EV.pdf", 31, 31]],
+  ["2022/LC027CLP036BV.pdf", ["Common", "LC027ALP000EV.pdf", 32, 32]],
+  ["2022/LC029CLP034EV.pdf", ["Common", "LC029ALP000EV.pdf", 41, 44]],
+  ["2022/LC029CLP035EV.pdf", ["Common", "LC029ALP000EV.pdf", 46, 49]],
+  ["2022/LC029CLP036EV.pdf", ["Common", "LC029ALP000EV.pdf", 51, 54]],
 ]);
 
 test("every subject with a paper has practice and every question has cited sources", () => {
