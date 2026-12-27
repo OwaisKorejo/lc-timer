@@ -152,7 +152,7 @@ function Subjects() {
 
 function PaperFinder({ subject }: { subject?: Subject }) {
   useEffect(() => {
-    document.title = "Past paper finder · LC Timer";
+    document.title = "Past paper finder · LC Central";
   }, []);
   return (
     <div className="question-browser">
@@ -583,7 +583,7 @@ function Topics({ name, topic }: { name: string; topic: string }) {
           : topic
         : subject;
   useEffect(() => {
-    document.title = title + " · LC Timer";
+    document.title = title + " · LC Central";
   }, [title]);
   return (
     <div className="question-browser">

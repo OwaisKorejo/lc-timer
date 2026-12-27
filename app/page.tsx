@@ -1,16 +1,26 @@
 "use client";
 
+import Appearance from "./Appearance";
 import dynamic from "next/dynamic";
-import { useEffect, useRef, useState } from "react";
+import { memo, useEffect, useState } from "react";
 
 // English Paper 1, Wednesday 9 June 2027, 9:30am Irish time
 const TARGET = Date.parse("2027-06-09T09:30:00+01:00");
 const DAY = 86_400_000;
-const UNITS = ["h", "m", "s", "ms"];
-const TABS = ["home", "countdown", "study", "questions", "papers"] as const;
-const Questions = dynamic(() => import("./questions/Questions"), {
-  loading: () => <p role="status">Loading…</p>,
-});
+
+const PAGES = [
+  "home",
+  "countdown",
+  "study",
+  "questions",
+  "papers",
+  "settings",
+] as const;
+const Questions = memo(
+  dynamic(() => import("./questions/Questions"), {
+    loading: () => <p role="status">Loading…</p>,
+  }),
+);
 // [focus, break] in minutes
 const PRESETS = [
   [25, 5],
@@ -18,47 +28,6 @@ const PRESETS = [
   [90, 20],
 ];
 const MIN = 60_000;
-
-const toggleTheme = (e: React.MouseEvent) => {
-  const root = document.documentElement;
-  const dark =
-    root.dataset.theme === "dark" ||
-    (!root.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
-  const apply = () => {
-    root.dataset.theme = dark ? "light" : "dark";
-    try {
-      localStorage.setItem("theme", root.dataset.theme);
-    } catch {}
-  };
-
-  if (
-    !document.startViewTransition ||
-    matchMedia("(prefers-reduced-motion: reduce)").matches
-  )
-    return apply();
-
-  // new theme splashes outward from the click until it covers the far corner
-  const { clientX: x, clientY: y } = e;
-  const radius = Math.hypot(
-    Math.max(x, innerWidth - x),
-    Math.max(y, innerHeight - y),
-  );
-  document.startViewTransition(apply).ready.then(() =>
-    root.animate(
-      {
-        clipPath: [
-          `circle(0px at ${x}px ${y}px)`,
-          `circle(${radius}px at ${x}px ${y}px)`,
-        ],
-      },
-      {
-        duration: 700,
-        easing: "cubic-bezier(0.65, 0, 0.35, 1)",
-        pseudoElement: "::view-transition-new(root)",
-      },
-    ),
-  );
-};
 
 const beep = () => {
   try {
@@ -75,170 +44,153 @@ const beep = () => {
   } catch {}
 };
 
-function Countdown() {
-  const [days, setDays] = useState<number | null>(null);
-  const [done, setDone] = useState(false);
-  const parts = useRef<(HTMLSpanElement | null)[]>([]);
+const pad = (value: number) => String(value).padStart(2, "0");
 
+function ExamClock({ full }: { full: boolean }) {
+  const [remaining, setRemaining] = useState<number | null>(null);
   useEffect(() => {
-    let id = 0;
-    const tick = () => {
-      const left = TARGET - Date.now();
-      if (left <= 0) {
-        setDone(true);
-        setDays(0);
-        return;
-      }
-      setDays(Math.floor(left / DAY));
-      // written straight to the DOM so React doesn't re-render every frame
-      const millis = Math.floor(left % DAY);
-      const secs = Math.floor(millis / 1000);
-      [
-        [Math.floor(secs / 3600), 2],
-        [Math.floor(secs / 60) % 60, 2],
-        [secs % 60, 2],
-        [millis % 1000, 3],
-      ].forEach(([value, width], i) => {
-        const el = parts.current[i];
-        if (el) el.textContent = String(value).padStart(width, "0");
-      });
-      id = requestAnimationFrame(tick);
-    };
+    const tick = () => setRemaining(Math.max(0, TARGET - Date.now()));
     tick();
-    return () => cancelAnimationFrame(id);
-  }, []);
-
-  useEffect(() => {
-    if (days !== null) document.title = `${days}d · lc`;
-  }, [days]);
-
+    const id = setInterval(tick, full ? 1000 : 30000);
+    return () => clearInterval(id);
+  }, [full]);
+  if (remaining === null) return null;
+  const days = Math.floor(remaining / DAY);
+  const seconds = Math.floor((remaining % DAY) / 1000);
+  const unit = days === 1 ? "day" : "days";
+  if (!full)
+    return (
+      <a href="#countdown" title="Leaving Cert countdown">
+        {remaining ? `${days} ${unit}` : "now"}
+      </a>
+    );
   return (
     <>
-      <p className="text-xs tracking-wide text-muted">wed 9 june 2027 · 9:30</p>
-
-      <div
-        className={`flex flex-col items-center gap-4 font-mono font-light tabular-nums transition-opacity duration-700 ${
-          days === null ? "opacity-0" : "opacity-100"
-        }`}
-      >
-        <h1 className="flex items-baseline gap-3">
+      <p className="text-xs tracking-wide">wed 9 june 2027 · 9:30</p>
+      <div className="text-center font-mono font-light tabular-nums">
+        <h1 className="flex items-baseline justify-center gap-3">
           <span className="text-[28vw] leading-none tracking-tighter sm:text-[13rem]">
-            {done ? "now" : days}
+            {remaining ? days : "now"}
           </span>
-          {!done && (
-            <span className="text-xl text-muted sm:text-3xl">
-              {days === 1 ? "day" : "days"}
-            </span>
-          )}
+          {remaining > 0 && <span className="text-xl sm:text-3xl">{unit}</span>}
         </h1>
-        <p
-          className={`flex gap-3 text-lg sm:gap-4 sm:text-2xl ${done ? "invisible" : ""}`}
-        >
-          {UNITS.map((unit, i) => (
-            <span key={unit}>
-              <span
-                ref={(el) => {
-                  parts.current[i] = el;
-                }}
-              />
-              <span className="text-muted">{unit}</span>
-            </span>
-          ))}
-        </p>
+        {remaining > 0 && (
+          <p className="mt-4 text-lg sm:text-2xl">
+            {pad(Math.floor(seconds / 3600))}h{" "}
+            {pad(Math.floor(seconds / 60) % 60)}m {pad(seconds % 60)}s
+          </p>
+        )}
       </div>
-
-      <p className="text-sm tracking-wide text-muted">till the leaving cert</p>
+      <p className="text-sm tracking-wide">till the leaving cert</p>
     </>
   );
 }
 
-function Study({ active }: { active: boolean }) {
+type Session = { rest: boolean; remaining: number; deadline: number | null };
+
+function useStudy() {
   const [preset, setPreset] = useState(0);
-  const [onBreak, setOnBreak] = useState(false);
-  const [left, setLeft] = useState(PRESETS[0][0] * MIN);
-  const [running, setRunning] = useState(false);
-  const endAt = useRef(0);
+  const [session, setSession] = useState<Session | null>(null);
+  const [focusHidden, setFocusHidden] = useState(false);
+  const deadline = session?.deadline;
+  const rest = session?.rest ?? false;
+  const [focusMinutes, restMinutes] = PRESETS[preset];
 
   useEffect(() => {
-    if (!running) return;
-    const id = setInterval(() => {
-      const ms = endAt.current - Date.now();
-      if (ms > 0) return setLeft(ms);
+    if (!deadline) return;
+    const tick = () => {
+      const now = Date.now();
+      if (now < deadline) {
+        setSession({ rest, remaining: deadline - now, deadline });
+        return;
+      }
+      // Keep phase boundaries anchored even after a backgrounded tab wakes up.
+      const cycle = (focusMinutes + restMinutes) * MIN;
+      const elapsed = (now - deadline) % cycle;
+      const nextDuration = (rest ? focusMinutes : restMinutes) * MIN;
+      const nextRest = elapsed < nextDuration ? !rest : rest;
+      const remaining =
+        (elapsed < nextDuration ? nextDuration : cycle) - elapsed;
+      setSession({ rest: nextRest, remaining, deadline: now + remaining });
       beep();
-      const next = PRESETS[preset][onBreak ? 0 : 1] * MIN;
-      endAt.current = Date.now() + next;
-      setOnBreak(!onBreak);
-      setLeft(next);
-    }, 200);
-    return () => clearInterval(id);
-  }, [running, preset, onBreak]);
+    };
+    const id = setInterval(tick, 500);
+    document.addEventListener("visibilitychange", tick);
+    return () => {
+      clearInterval(id);
+      document.removeEventListener("visibilitychange", tick);
+    };
+  }, [deadline, rest, focusMinutes, restMinutes]);
 
-  const reset = (i = preset) => {
-    setPreset(i);
-    setRunning(false);
-    setOnBreak(false);
-    setLeft(PRESETS[i][0] * MIN);
+  function start() {
+    const remaining = focusMinutes * MIN;
+    setFocusHidden(false);
+    setSession({ rest: false, remaining, deadline: Date.now() + remaining });
+  }
+  function pauseOrResume() {
+    if (!session) return;
+    const now = Date.now();
+    setSession(
+      deadline
+        ? { rest, remaining: Math.max(0, deadline - now), deadline: null }
+        : { ...session, deadline: now + session.remaining },
+    );
+  }
+  const seconds = Math.ceil((session?.remaining ?? focusMinutes * MIN) / 1000);
+  const time = pad(Math.floor(seconds / 60)) + ":" + pad(seconds % 60);
+  return {
+    preset,
+    setPreset,
+    session,
+    rest,
+    focusHidden,
+    setFocusHidden,
+    start,
+    pauseOrResume,
+    time,
+    end: () => setSession(null),
   };
+}
 
-  const toggle = () => {
-    endAt.current = Date.now() + left;
-    setRunning(!running);
-  };
-
-  const secs = Math.ceil(left / 1000);
-  const time = `${String(Math.floor(secs / 60)).padStart(2, "0")}:${String(secs % 60).padStart(2, "0")}`;
-  const phase = onBreak ? "break" : "focus";
-
-  useEffect(() => {
-    if (active) document.title = `${time} · ${phase}`;
-  }, [active, time, phase]);
-
+function Eye({ hidden }: { hidden: boolean }) {
   return (
-    <div className={active ? "contents" : "hidden"}>
-      <p className="flex gap-5 font-mono text-xs tracking-wide">
-        {PRESETS.map(([focus, rest], i) => (
-          <button
-            key={focus}
-            onClick={() => reset(i)}
-            className={`cursor-pointer transition-colors duration-300 hover:text-foreground ${
-              preset === i ? "text-foreground" : "text-muted"
-            }`}
-          >
-            {focus}/{rest}
-          </button>
-        ))}
-      </p>
-
-      <h1 className="font-mono text-[22vw] leading-none font-light tracking-tighter tabular-nums sm:text-[11rem]">
-        {time}
-      </h1>
-
-      <p className="flex gap-5 text-sm tracking-wide">
-        <button
-          onClick={toggle}
-          className="cursor-pointer underline underline-offset-4"
-        >
-          {running ? "pause" : "start"}
-        </button>
-        <button
-          onClick={() => reset()}
-          className="cursor-pointer text-muted transition-colors duration-300 hover:text-foreground"
-        >
-          reset
-        </button>
-      </p>
-    </div>
+    <svg
+      width="19"
+      height="19"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden
+    >
+      <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+      <circle cx="12" cy="12" r="3" />
+      {hidden && <path d="M3 3l18 18" />}
+    </svg>
   );
 }
 
 export default function Home() {
   const [route, setRoute] = useState("");
-  const tab = TABS.find((t) => t === route.split("/")[0]) ?? "home";
+  const tab = PAGES.find((t) => t === route.split("/")[0]) ?? "home";
   const browsing = tab === "questions" || tab === "papers";
-
+  const study = useStudy();
+  const [daysHidden, setDaysHidden] = useState(false);
+  const hidden = study.session ? !study.rest && study.focusHidden : daysHidden;
+  const phase = study.rest ? "break" : "focus";
   useEffect(() => {
-    if (tab === "home") document.title = "lc timer";
-  }, [tab]);
+    if (!browsing)
+      document.title =
+        tab === "home"
+          ? "LC Central"
+          : (tab === "settings"
+              ? "Appearance"
+              : tab === "study"
+                ? "Study session"
+                : "Countdown") + " · LC Central";
+  }, [tab, browsing]);
 
   useEffect(() => {
     const sync = () => {
@@ -252,44 +204,71 @@ export default function Home() {
 
   return (
     <main
-      className={`relative flex flex-1 flex-col items-center gap-10 ${browsing ? "px-4 pt-20 pb-10" : "justify-center px-6 select-none"}`}
+      className={`relative flex flex-1 flex-col items-center gap-10 ${browsing ? "px-4 pt-20 pb-10" : "justify-center px-5 py-24 select-none"}`}
     >
-      <button
-        onClick={toggleTheme}
-        aria-label="toggle dark mode"
-        className="absolute top-5 right-3 cursor-pointer p-1 sm:right-5 text-muted transition-colors duration-300 hover:text-foreground"
-      >
-        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden>
-          <circle
-            cx="8"
-            cy="8"
-            r="6.5"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.25"
-          />
-          <path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor" />
-        </svg>
-      </button>
-
-      <nav className="absolute top-5 flex min-h-6 items-center gap-3 text-xs tracking-wide max-[420px]:left-4 max-[350px]:gap-2 max-[350px]:text-[11px] sm:gap-5 sm:text-sm">
-        {TABS.map((t) => (
+      <Appearance settings={tab === "settings"} />
+      <header className="corners">
+        <div>
           <a
-            key={t}
-            href={`#${t}`}
-            aria-current={tab === t ? "page" : undefined}
-            className={`cursor-pointer transition-colors duration-300 hover:text-foreground ${
-              tab === t ? "text-foreground" : "text-muted"
-            }`}
+            className="icon-link"
+            href={tab === "settings" ? "#home" : "#settings"}
+            aria-label={tab === "settings" ? "Close settings" : "Settings"}
           >
-            {t}
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.6"
+              strokeLinecap="round"
+              aria-hidden
+            >
+              {tab === "settings" ? (
+                <path d="M5 5l14 14M5 19 19 5" />
+              ) : (
+                <>
+                  <path d="M3 7h3m5 0h10M3 17h10m5 0h3" />
+                  <circle cx="8.5" cy="7" r="2.5" />
+                  <circle cx="15.5" cy="17" r="2.5" />
+                </>
+              )}
+            </svg>
           </a>
-        ))}
-      </nav>
-
+          {tab !== "home" && (
+            <a href="#home" className="home-link">
+              LC Central
+            </a>
+          )}
+        </div>
+        <div className="corner-clock">
+          {!hidden &&
+            (study.session ? (
+              <a href="#study">
+                {phase} {study.time}
+                {!study.session.deadline ? " · paused" : ""}
+              </a>
+            ) : (
+              <ExamClock full={false} />
+            ))}
+          {!study.rest && (
+            <button
+              className="icon-link"
+              aria-label={`${hidden ? "Show" : "Hide"} ${study.session ? "focus timer" : "countdown"}`}
+              onClick={() =>
+                study.session
+                  ? study.setFocusHidden(!hidden)
+                  : setDaysHidden(!hidden)
+              }
+            >
+              <Eye hidden={hidden} />
+            </button>
+          )}
+        </div>
+      </header>
       {tab === "home" && (
         <section className="study-home">
-          <h1>lc timer</h1>
+          <h1>LC Central</h1>
           <div>
             <a href="#questions">
               <svg aria-hidden viewBox="0 0 24 24">
@@ -305,11 +284,64 @@ export default function Home() {
               past paper finder
             </a>
           </div>
+          <a href="#study" className="session-link">
+            {study.session ? "manage study session" : "start study session"}
+          </a>
         </section>
       )}
-      {tab === "countdown" && <Countdown />}
-      {/* stays mounted so a running timer survives switching tabs */}
-      <Study active={tab === "study"} />
+      {tab === "countdown" && <ExamClock full />}
+      {tab === "study" && (
+        <section className="session-controls">
+          {study.session ? (
+            <p>{phase}</p>
+          ) : (
+            <div className="presets">
+              {PRESETS.map(([focus, rest], i) => (
+                <button
+                  key={focus}
+                  aria-pressed={study.preset === i}
+                  onClick={() => study.setPreset(i)}
+                >
+                  {focus}/{rest}
+                </button>
+              ))}
+            </div>
+          )}
+          <h1>{study.time}</h1>
+          {!study.session && (
+            <p>
+              {PRESETS[study.preset][0]} min focus · {PRESETS[study.preset][1]}{" "}
+              min break
+            </p>
+          )}
+          <div>
+            {study.session ? (
+              <>
+                <button onClick={study.pauseOrResume}>
+                  {study.session.deadline ? "pause" : "resume"}
+                </button>
+                <button
+                  onClick={() => {
+                    study.end();
+                    window.location.hash = "home";
+                  }}
+                >
+                  end session
+                </button>
+              </>
+            ) : (
+              <button
+                onClick={() => {
+                  study.start();
+                  window.location.hash = "home";
+                }}
+              >
+                start
+              </button>
+            )}
+          </div>
+        </section>
+      )}
 
       {browsing && <Questions key={route} route={route} />}
 
