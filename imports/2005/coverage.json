@@ -1,0 +1,1803 @@
+{
+  "year": 2005,
+  "complete": false,
+  "rows": 40,
+  "scope": "Only the individual references in questions.json are indexed. No other parts or language variants are included.",
+  "notes": {
+    "LC003ALP100EV.pdf": "Q1–8, including the separate roots request in Q1(c)."
+  },
+  "files": [
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2005/LC032ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2005/LC032ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2005/LC032GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2005/LC032GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2005/LC032ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2005/LC032GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2005/LC026ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2005/LC026ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2005/LC026GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2005/LC026GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "markingschemes/2005/LC026ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "markingschemes/2005/LC026GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2005/LC024ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2005/LC024ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2005/LC024GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2005/LC024GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2005/LC024ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2005/LC024GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2005/LC007ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2005/LC007ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2005/LC007GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2005/LC007GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2005/LC020ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2005/LC020ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2005/LC020GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2005/LC020GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2005/LC020ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2005/LC020GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Arabic",
+      "path": "exampapers/2005/LC059ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Arabic",
+      "path": "exampapers/2005/LC059GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Arabic",
+      "path": "markingschemes/2005/LC059ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Arabic",
+      "path": "markingschemes/2005/LC059GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2005/LC014ALPO04EV.pdf",
+      "level": "Picture/Illustration / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2005/LC014ALPO13EV.pdf",
+      "level": "History and Appreciation / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2005/LC014ALPO13IV.pdf",
+      "level": "History and Appreciation / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2005/LC014GLPO04EV.pdf",
+      "level": "Picture/Illustration / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2005/LC014GLPO13EV.pdf",
+      "level": "History and Appreciation / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2005/LC014GLPO13IV.pdf",
+      "level": "History and Appreciation / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2005/LC014ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2005/LC014GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2005/LC025ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2005/LC025ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2005/LC025GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2005/LC025GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2005/LC025ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2005/LC025GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2005/LC033ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2005/LC033ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2005/LC033GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2005/LC033GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2005/LC033ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2005/LC033GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2005/LC022ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2005/LC022ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2005/LC022GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2005/LC022GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2005/LC022ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2005/LC022GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2005/LC008ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2005/LC008ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2005/LC008ALPO04EV.pdf",
+      "level": "Picture/Illustration / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2005/LC008ALPO04IV.pdf",
+      "level": "Picture/Illustration / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2005/LC008GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2005/LC008GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2005/LC008GLPO04EV.pdf",
+      "level": "Picture/Illustration / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2005/LC008GLPO04IV.pdf",
+      "level": "Picture/Illustration / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "markingschemes/2005/LC008ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "markingschemes/2005/LC008GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2005/LC029ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2005/LC029ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2005/LC029CLP029EV.pdf",
+      "level": "Project / Common Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2005/LC029GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2005/LC029GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2005/LC029ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2005/LC029GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Czech",
+      "path": "exampapers/2005/LC547ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Danish",
+      "path": "exampapers/2005/LC038HLPO00EV.pdf",
+      "level": "Unknown Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Dutch",
+      "path": "exampapers/2005/LC017ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2005/LC034ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2005/LC034ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2005/LC034GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2005/LC034ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2005/LC034GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2005/LC027ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2005/LC027ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2005/LC027GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2005/LC027GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2005/LC027ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2005/LC027GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2005/LC002ALP100EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2005/LC002ALP200EV.pdf",
+      "level": "Paper Two / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2005/LC002GLP100EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2005/LC002GLP200EV.pdf",
+      "level": "Paper Two / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2005/LC002ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2005/LC002ALP2EV.pdf",
+      "level": "Paper Two / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2005/LC002GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2005/LC002GLP2EV.pdf",
+      "level": "Paper Two / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Finnish",
+      "path": "exampapers/2005/LC049ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2005/LC010ALP000IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2005/LC010ALPA00EV.pdf",
+      "level": "Aural Paper / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2005/LC010ALPA00IV.pdf",
+      "level": "Aural Paper / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2005/LC010ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2005/LC010GLPA00EV.pdf",
+      "level": "Aural Paper / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2005/LC010GLPA00IV.pdf",
+      "level": "Aural Paper / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2005/LC010GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2005/LC010GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2005/LC010ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2005/LC010GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2005/LC005ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2005/LC005ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2005/LC005GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2005/LC005GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2005/LC005ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2005/LC005GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2005/LC011ALPA00EV.pdf",
+      "level": "Aural Paper / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2005/LC011ALPA00IV.pdf",
+      "level": "Aural Paper / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2005/LC011ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2005/LC011ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2005/LC011GLPA08EV.pdf",
+      "level": "Aural Paper: Listening / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2005/LC011GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2005/LC011ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2005/LC011GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "markingschemes/2005/LC009ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "markingschemes/2005/LC009GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2005/LC004ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2005/LC004ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2005/LC004GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2005/LC004GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2005/LC004ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2005/LC004GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2005/LC098ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2005/LC098ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2005/LC098GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2005/LC098GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2005/LC098ALP000EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2005/LC098ALP018EV.pdf",
+      "level": "Practical Paper / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "markingschemes/2005/LC098GLP000EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2005/LC001ALP100IV.pdf",
+      "level": "Paper One / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2005/LC001ALP200IV.pdf",
+      "level": "Paper Two / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2005/LC001ALPA00IV.pdf",
+      "level": "Aural Paper / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2005/LC001BLPA00IV.pdf",
+      "level": "Aural Paper / Foundation Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2005/LC001BLPO00IV.pdf",
+      "level": "Foundation Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2005/LC001GLP100IV.pdf",
+      "level": "Paper One / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2005/LC001GLP200IV.pdf",
+      "level": "Paper Two / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2005/LC001GLPA00IV.pdf",
+      "level": "Aural Paper / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2005/LC001ALP1IV.pdf",
+      "level": "Paper One / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2005/LC001BLP1IV.pdf",
+      "level": "Paper One / Foundation Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2005/LC001GLP1IV.pdf",
+      "level": "Paper One / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2005/LC013ALPA08EV.pdf",
+      "level": "Aural Paper: Listening / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2005/LC013ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2005/LC013GLPA08EV.pdf",
+      "level": "Aural Paper: Listening / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2005/LC013GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2005/LC013ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2005/LC013GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2005/LC058ALPA08EV.pdf",
+      "level": "Aural Paper: Listening / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2005/LC058ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2005/LC058GLPA08EV.pdf",
+      "level": "Aural Paper: Listening / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Japanese",
+      "path": "exampapers/2005/LC058GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Japanese",
+      "path": "markingschemes/2005/LC058ALP000EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Japanese",
+      "path": "markingschemes/2005/LC058GLP000EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2005/LC006ALP000EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2005/LC006ALP000IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2005/LC006GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2005/LC006GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2005/LC006ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2005/LC006GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Link Modules",
+      "path": "markingschemes/2005/LC462CLP1EV.pdf",
+      "level": "Paper One / Common Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Link Modules",
+      "path": "markingschemes/2005/LC462CLP1IV.pdf",
+      "level": "Paper One / Common Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Link Modules",
+      "path": "markingschemes/2005/LC462CLPCEV.pdf",
+      "level": "Paper Insert / Common Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Link Modules",
+      "path": "markingschemes/2005/LC462CLPCIV.pdf",
+      "level": "Paper Insert / Common Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2005/LC003ALP100EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "rows": 40
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2005/LC003ALP200EV.pdf",
+      "level": "Paper Two / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2005/LC003ALP200IV.pdf",
+      "level": "Paper Two / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2005/LC003BLP100EV.pdf",
+      "level": "Paper One / Foundation Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2005/LC003BLP200EV.pdf",
+      "level": "Paper Two / Foundation Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2005/LC003BLP200IV.pdf",
+      "level": "Paper Two / Foundation Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2005/LC003GLP100EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2005/LC003GLP200EV.pdf",
+      "level": "Paper Two / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2005/LC003GLP200IV.pdf",
+      "level": "Paper Two / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2005/LC003ALP100IV.pdf",
+      "level": "Paper One / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2005/LC003ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "rows": 40
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2005/LC003ALP2EV.pdf",
+      "level": "Paper Two / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2005/LC003BLP1EV.pdf",
+      "level": "Paper One / Foundation Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2005/LC003GLP100EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2005/LC003GLP200EV.pdf",
+      "level": "Paper Two / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Modern Greek",
+      "path": "exampapers/2005/LC019ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2005/LC067ALPA07EV.pdf",
+      "level": "Aural Paper: Elective / Higher Level (EV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2005/LC067ALPA07IV.pdf",
+      "level": "Aural Paper: Elective / Higher Level (IV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2005/LC067ALPA08EV.pdf",
+      "level": "Aural Paper: Listening / Higher Level (EV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2005/LC067ALPA08IV.pdf",
+      "level": "Aural Paper: Listening / Higher Level (IV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2005/LC067ALPO06IV.pdf",
+      "level": "Composing / Higher Level (IV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2005/LC067GLPO06EV.pdf",
+      "level": "Composing / Ordinary Level (EV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2005/LC067GLPO06IV.pdf",
+      "level": "Composing / Ordinary Level (IV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2005/LC067GLPO08EV.pdf",
+      "level": "Listening / Ordinary Level (EV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2005/LC067GLPO08IV.pdf",
+      "level": "Listening / Ordinary Level (IV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2005/LC067PO06EV.pdf",
+      "level": "/ (EV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2005/LC067ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2005/LC067ALPO18EV.pdf",
+      "level": "Practical Paper / Higher Level (EV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2005/LC067GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2005/LC067GLPO18EV.pdf",
+      "level": "Practical Paper / Ordinary Level (EV)",
+      "status": "excluded: music",
+      "rows": 0
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2005/LC021ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2005/LC021ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2005/LC021GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2005/LC021GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2005/LC021ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2005/LC021GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2005/LC023ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2005/LC023ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2005/LC023GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2005/LC023GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2005/LC023ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2005/LC023GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Polish",
+      "path": "exampapers/2005/LC548ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Portuguese",
+      "path": "exampapers/2005/LC018ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Religious Education",
+      "path": "exampapers/2005/LC223ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Religious Education",
+      "path": "exampapers/2005/LC223ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Religious Education",
+      "path": "exampapers/2005/LC223GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Religious Education",
+      "path": "exampapers/2005/LC223GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Religious Education",
+      "path": "markingschemes/2005/LC223ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Religious Education",
+      "path": "markingschemes/2005/LC223GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2005/LC099ALPA08EV.pdf",
+      "level": "Aural Paper: Listening / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2005/LC099ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2005/LC099GLPA08EV.pdf",
+      "level": "Aural Paper: Listening / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Russian",
+      "path": "exampapers/2005/LC099GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Russian",
+      "path": "markingschemes/2005/LC099ALP000EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Russian",
+      "path": "markingschemes/2005/LC099GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2005/LC012ALPA08EV.pdf",
+      "level": "Aural Paper: Listening / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2005/LC012ALPA08IV.pdf",
+      "level": "Aural Paper: Listening / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2005/LC012ALPC00EV.pdf",
+      "level": "Source Paper / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2005/LC012ALPC00IV.pdf",
+      "level": "Source Paper / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2005/LC012ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2005/LC012ALPO00IV.pdf",
+      "level": "Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2005/LC012GLPA08EV.pdf",
+      "level": "Aural Paper: Listening / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2005/LC012GLPO00EV.pdf",
+      "level": "Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2005/LC012GLPO00IV.pdf",
+      "level": "Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2005/LC012ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2005/LC012GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Swedish",
+      "path": "exampapers/2005/LC039ALPO00EV.pdf",
+      "level": "Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028ALP100EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028ALP100IV.pdf",
+      "level": "Paper One / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028ALP214EV.pdf",
+      "level": "Paper Two: Section A / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028ALP214IV.pdf",
+      "level": "Paper Two: Section A / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028ALP215EV.pdf",
+      "level": "Paper Two: Section B / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028ALP215IV.pdf",
+      "level": "Paper Two: Section B / Higher Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028ALPC05EV.pdf",
+      "level": "Source Paper: Diagram / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028GLP100EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028GLP100IV.pdf",
+      "level": "Paper One / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028GLP214EV.pdf",
+      "level": "Paper Two: Section A / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028GLP214IV.pdf",
+      "level": "Paper Two: Section A / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028GLP215EV.pdf",
+      "level": "Paper Two: Section B / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028GLP215IV.pdf",
+      "level": "Paper Two: Section B / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028GLPC05EV.pdf",
+      "level": "Source Paper: Diagram / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2005/LC028GLPC05IV.pdf",
+      "level": "Source Paper: Diagram / Ordinary Level (IV)",
+      "status": "not indexed: other language version",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "markingschemes/2005/LC028ALP1EV.pdf",
+      "level": "Paper One / Higher Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "markingschemes/2005/LC028GLP0EV.pdf",
+      "level": "/ Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "markingschemes/2005/LC028GLP1EV.pdf",
+      "level": "Paper One / Ordinary Level (EV)",
+      "status": "not indexed",
+      "rows": 0
+    }
+  ]
+}
