@@ -79,7 +79,7 @@ export default function Appearance() {
 
   return (
     <>
-      <Dither photo={background} dark={theme === "dark"} />
+      <Dither photo={background} />
       <section
         id="appearance"
         className="appearance"

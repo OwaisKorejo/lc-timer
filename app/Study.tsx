@@ -283,7 +283,7 @@ export default function Home({ route = "" }: { route?: string }) {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Owais
+              owais
             </a>
           </span>
         </div>
