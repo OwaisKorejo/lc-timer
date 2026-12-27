@@ -328,3 +328,13 @@
     padding-right: 44px;
   }
 }
+
+.question-browser details .solution-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: fit-content;
+  padding: 0.35rem 0 1rem;
+  text-transform: none;
+  color: var(--foreground);
+}

@@ -273,6 +273,10 @@ const context = JSON.parse(
 );
 test("practice keeps all parts and original pages together within their own papers", () => {
   const unclaimed = new Set(Object.keys(context));
+  const videos = JSON.parse(
+    readFileSync(new URL("./studyclix.json", import.meta.url)),
+  );
+  const unmatched = new Set(Object.keys(videos));
   const files = new Set();
   for (const [subject, rows] of Map.groupBy(questions, (q) => q.subject)) {
     const cards = practiceQuestions(rows, context, inserts);
@@ -281,6 +285,13 @@ test("practice keeps all parts and original pages together within their own pape
       rows.map((q) => [[q.year, q.paper, q.ref].join("/"), q]),
     );
     for (const card of cards) {
+      const number = card.ref.match(/^Q\d+\b/)?.[0];
+      const source = `${card.year}/${card.paper}/${number}`;
+      assert.equal(card.video, videos[source], source);
+      if (card.video) {
+        assert.match(card.video, /^[a-zA-Z0-9_-]{11}$/);
+        unmatched.delete(source);
+      }
       const key = [card.year, card.paper, card.section, card.ref].join("/");
       assert.ok(!seen.has(key), key);
       seen.add(key);
@@ -322,6 +333,7 @@ test("practice keeps all parts and original pages together within their own pape
     assert.equal(byRef.size, 0, subject);
   }
   assert.equal(unclaimed.size, 0);
+  assert.deepEqual([...unmatched], []);
   for (const path of files)
     assert.ok(existsSync(new URL(path, import.meta.url)), path);
 });

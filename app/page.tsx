@@ -1,5 +1,6 @@
 "use client";
 
+import Loading, { InitialIcon } from "./Loading";
 import Appearance from "./Appearance";
 import dynamic from "next/dynamic";
 import { memo, useEffect, useRef, useState } from "react";
@@ -11,7 +12,7 @@ const DAY = 86_400_000;
 const PAGES = ["home", "countdown", "study", "questions", "papers"] as const;
 const Questions = memo(
   dynamic(() => import("./questions/Questions"), {
-    loading: () => <p role="status">Loading…</p>,
+    loading: () => <Loading>Loading…</Loading>,
   }),
 );
 // [focus, break] in minutes
@@ -196,8 +197,9 @@ export default function Home() {
   return (
     <main
       ref={main}
-      className={`flex flex-1 flex-col items-center gap-10 ${browsing ? "fixed inset-x-0 bottom-0 top-[calc(44px+1.4rem)] overflow-y-auto px-4 pt-3 pb-10" : "relative justify-center px-5 py-24 select-none"}`}
+      className={`flex flex-1 flex-col items-center gap-10 ${browsing ? "fixed inset-0 overflow-y-auto overscroll-contain px-4 pt-[calc(44px+2.15rem)] pb-10" : "relative justify-center px-5 py-24 select-none"}`}
     >
+      <InitialIcon />
       <Appearance />
       <header className="corners">
         <div>
@@ -222,11 +224,21 @@ export default function Home() {
               <circle cx="15.5" cy="17" r="2.5" />
             </svg>
           </button>
-          {tab !== "home" && (
-            <a href="#home" className="home-link">
-              studyfree
+          <div className="brand">
+            {tab !== "home" && (
+              <a href="#home" className="home-link">
+                studyfree
+              </a>
+            )}
+            <a
+              className="credit"
+              href="https://owaiskorejo.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              made by owais ↗
             </a>
-          )}
+          </div>
         </div>
         <div className="corner-clock">
           {!hidden &&
@@ -331,32 +343,6 @@ export default function Home() {
       )}
 
       {browsing && <Questions key={route} route={route} />}
-
-      <a
-        href="https://owaiskorejo.com"
-        target="_blank"
-        rel="noopener noreferrer"
-        className={`group flex items-center gap-1.5 text-base tracking-wide text-foreground ${browsing ? "" : "absolute bottom-6"}`}
-      >
-        <span>
-          made for fun by{" "}
-          <span className="underline underline-offset-4">owais</span>
-        </span>
-        <svg
-          width="10"
-          height="10"
-          viewBox="0 0 10 10"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden
-          className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-        >
-          <path d="M2 8 8 2M3.5 2H8v4.5" />
-        </svg>
-      </a>
     </main>
   );
 }
