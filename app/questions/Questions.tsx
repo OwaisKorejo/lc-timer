@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, useRef } from "react";
+import Loading from "../Loading";
 import archive from "./archive.json";
 import catalogue from "./catalogue.json";
 import { examOrder } from "./order.mjs";
@@ -18,6 +19,7 @@ type Question = Pick<
   schemePages: number[];
   sitting: "Main" | "Deferred";
   inserts?: { paper: string; pages: number[]; label: string }[];
+  video?: string;
   insert?: string;
   extraScheme?: { file: string; page: number };
   parts: Pick<Part, "ref" | "topic" | "question" | "answer" | "why">[];
@@ -459,6 +461,48 @@ function SourceImage({
   );
 }
 
+function SolutionLink({ q }: { q: Question }) {
+  const paper = paperLabel(q);
+  const query = [
+    q.year,
+    q.sitting === "Deferred" && "Deferred",
+    q.level,
+    q.subject === "Mathematics" ? "Maths" : q.subject,
+    paper !== "paper" && paper,
+    q.ref,
+  ]
+    .filter(Boolean)
+    .join(" ");
+  const url = q.video
+    ? `https://www.youtube.com/watch?v=${q.video}`
+    : `https://www.youtube.com/@studyclixireland/search?query=${encodeURIComponent(query)}`;
+  return (
+    <a
+      className="solution-link"
+      href={url}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <svg viewBox="0 0 20 16" width="18" height="15" aria-hidden="true">
+        <rect
+          x="1"
+          y="1"
+          width="18"
+          height="14"
+          rx="4"
+          fill="none"
+          stroke="currentColor"
+        />
+        <path d="M8 5v6l5-3z" fill="currentColor" />
+      </svg>
+      {q.video
+        ? "Watch Studyclix solution on YouTube"
+        : "Search Studyclix on YouTube"}{" "}
+      ↗
+    </a>
+  );
+}
+
 function Answer({ q }: { q: Question }) {
   const [open, setOpen] = useState(false);
   return (
@@ -469,6 +513,7 @@ function Answer({ q }: { q: Question }) {
       </summary>
       {open && (
         <>
+          <SolutionLink q={q} />
           {q.schemePages.map((page) => (
             <SourceImage
               key={page}
@@ -704,7 +749,7 @@ function SectionQuestions({
         <button onClick={() => location.reload()}>Try again</button>
       </p>
     );
-  if (!rows) return <p role="status">Loading questions…</p>;
+  if (!rows) return <Loading>Loading questions…</Loading>;
   return <Practice rows={rows} allTopics={section === "all"} />;
 }
 

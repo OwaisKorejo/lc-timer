@@ -292,3 +292,28 @@ main:has(.question-browser) .backdrop {
     font-family: var(--font-geist-mono), monospace;
   }
 }
+
+.corners {
+  pointer-events: none;
+  > div {
+    pointer-events: auto;
+    border-radius: 1rem;
+    background: color-mix(in srgb, var(--background) 82%, transparent);
+    backdrop-filter: blur(12px);
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+    padding-right: 0.8rem;
+    a {
+      min-height: 22px;
+    }
+  }
+  .credit {
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+  .home-link + .credit {
+    opacity: 0.8;
+  }
+}

@@ -66,3 +66,7 @@ node --test scripts/questions.test.mjs
 ```
 
 The renderer skips existing images. Remove an affected WebP before rebuilding if a source changes. Check the question and scheme pages visually, especially scans, tables and multi-page tasks. Commit the generated images and region index alongside the entries. No Python runtime or source PDFs are needed for deployment.
+
+### Studyclix solutions
+
+Expanded answers link directly to public [Studyclix Ireland](https://www.youtube.com/@studyclixireland) uploads when the title or official solution playlist identifies the Leaving Cert level, year, paper and question. `scripts/studyclix.json` maps main-sitting year, SEC filename and whole question number to YouTube video ID. Check the topic against the paper before adding a match; exclude mocks, ambiguous titles and general revision videos. Related parts share the numbered solution. Deferred papers never inherit main-sitting matches. Other answers offer a labelled search of the channel, not a promise that a video exists. Videos aren't embedded or downloaded.
