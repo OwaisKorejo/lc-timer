@@ -184,12 +184,12 @@ export default function Home() {
     if (!browsing)
       document.title =
         tab === "home"
-          ? "LC Central"
+          ? "studyfree"
           : (tab === "settings"
               ? "Appearance"
               : tab === "study"
                 ? "Study session"
-                : "Countdown") + " · LC Central";
+                : "Countdown") + " · studyfree";
   }, [tab, browsing]);
 
   useEffect(() => {
@@ -237,7 +237,7 @@ export default function Home() {
           </a>
           {tab !== "home" && (
             <a href="#home" className="home-link">
-              LC Central
+              studyfree
             </a>
           )}
         </div>
@@ -268,7 +268,7 @@ export default function Home() {
       </header>
       {tab === "home" && (
         <section className="study-home">
-          <h1>LC Central</h1>
+          <h1>studyfree</h1>
           <div>
             <a href="#questions">
               <svg aria-hidden viewBox="0 0 24 24">

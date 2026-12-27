@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "LC Central",
+  title: "studyfree",
   description:
     "Practise Leaving Cert questions by topic, find past papers and run a study timer.",
 };

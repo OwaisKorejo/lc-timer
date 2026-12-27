@@ -39,9 +39,9 @@ body {
   text-align: center;
   h1 {
     font:
-      300 clamp(2.75rem, 12.5vw, 7rem)/1.1 var(--font-geist-mono),
-      monospace;
-    letter-spacing: -0.075em;
+      450 clamp(3.5rem, 15vw, 7rem)/1.1 var(--font-geist-sans),
+      sans-serif;
+    letter-spacing: -0.065em;
   }
   div {
     display: flex;
