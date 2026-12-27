@@ -1,0 +1,3333 @@
+{
+  "year": 2023,
+  "entries": 3092,
+  "images": 2465,
+  "citedImages": 2687,
+  "notes": [
+    "Regular LC archive only. Primary English or bilingual editions and Irish for Gaeilge. Excludes deferred examinations and duplicate translations.",
+    "Counts refer to additions only. Previously indexed items stay in the baseline; related subparts may be grouped. Page numbers are PDF positions. Model responses and verbal diagram solutions are not facsimiles.",
+    "Source catalogue: Exam Finder LC index via app/questions/archive.json; PDF mirror: exam-papers.stikleaf.com. No PDF files included."
+  ],
+  "files": {
+    "exampapers/2023/LC032ALP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (EV)",
+      "entries": 26,
+      "baseline": 17,
+      "status": "All written questions Q1(A)–9 including Q1(B) and baseline (all Q8). Condensed statements: Q1 trial balances pp2,4 and workings scheme pp5,8; Q2 workings scheme p10; Q4 opening p8; Q5 data p10 and prospects scheme p17; Q6 data p12; Q7 data p14 and workings scheme p26.",
+      "cached": true
+    },
+    "exampapers/2023/LC032ALP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC032GLP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (EV)",
+      "entries": 37,
+      "baseline": 0,
+      "status": "Written Q1(A)–9 including Q1(B). Statements condensed to worked figures; Q1 trial balances pp2,4, Q5 data p10 and Q6 data p12 precede requirements. Q7 uses paper lettering and 2022 date despite scheme pp16–18 label/date slips.",
+      "cached": true
+    },
+    "exampapers/2023/LC032GLP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC032ALP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (EV)",
+      "entries": 26,
+      "baseline": 17,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC032ALP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC032GLP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (EV)",
+      "entries": 37,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC032GLP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC024ALP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "baseline": 13,
+      "status": "Q1–18 including existing references except Q6(c) veterinary treatment, Q17(c) and Q18(a)(i–iv) sharing treatment sources (scheme 27, paper 37). No standalone investigative-study paper listed.",
+      "cached": true
+    },
+    "exampapers/2023/LC024ALP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC024GLP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "status": "Q1–18 except Q8 (veterinary treatment page), Q15(c) and Q16(a)(i–ii) sharing microbial practical scheme p21, Q18(b)(i–ii) gene-editing diagram. Diagram responses described.",
+      "cached": true
+    },
+    "exampapers/2023/LC024GLP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC024ALP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "baseline": 13,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC024ALP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC024GLP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC024GLP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC007ALP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "status": "Q1–4 including both composition/comprehension choices, all translations, both set texts and all history choices. Select-two lists use sample selections. Q4(viii) prompts p9, photographs pp9–11.",
+      "cached": true
+    },
+    "exampapers/2023/LC007ALP000IV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC007GLP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Ordinary Level (EV)",
+      "entries": 21,
+      "baseline": 0,
+      "status": "Q1–3 all passages and options; sample choices for any-two lists. Q2(ii)(f) context checked against Cambridge Reading Greek sections 16–17.",
+      "cached": true
+    },
+    "exampapers/2023/LC007GLP000IV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC007ALP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC007GLP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Ordinary Level (EV)",
+      "entries": 21,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC020ALP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 31,
+      "baseline": 6,
+      "status": "All written questions and subparts covered including baseline. Project rubric (scheme pp. 19–21) has no corresponding project brief in the supplied archive.",
+      "cached": true
+    },
+    "exampapers/2023/LC020ALP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC020GLP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 36,
+      "baseline": 0,
+      "status": "All written questions and subparts covered including baseline. Project rubric (scheme pp. 19–21) has no corresponding project brief in the supplied archive.",
+      "cached": true
+    },
+    "exampapers/2023/LC020GLP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC020ALP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 31,
+      "baseline": 6,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC020ALP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC020GLP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 36,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC020GLP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC059ALP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Higher Level (EV)",
+      "entries": 25,
+      "baseline": 0,
+      "status": "Q1–15 including all optional literature and writing prompts. Q11(d) and Q12(e) note discrepancies between the printed key and standard case agreement. Q12(c) omitted: scheme gives عند but its classification as indeclinable is doubtful. Q15 models are compact developments, not full 300–400 word compositions; option 6 photo on p13.",
+      "cached": true
+    },
+    "exampapers/2023/LC059GLP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Ordinary Level (EV)",
+      "entries": 24,
+      "baseline": 0,
+      "status": "Q1–15 including all options; Q11(e) distinguishes the printed key from the complete conditional result. Q15 answers are compact models, not full 300–400 word compositions; option 6 photo on p12.",
+      "cached": true
+    },
+    "markingschemes/2023/LC059ALP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Higher Level (EV)",
+      "entries": 25,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC059GLP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Ordinary Level (EV)",
+      "entries": 24,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC014ALP000EV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (EV)",
+      "entries": 17,
+      "baseline": 4,
+      "status": "Visual Studies Q1–19; baseline Q1(b), Q3 and Q5 excluded. Shared long-answer rubric p21, descriptors pp22–25. No separate practical paper listed.",
+      "cached": true
+    },
+    "exampapers/2023/LC014ALP000IV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC014ALP004BV.pdf": {
+      "subject": "Art",
+      "label": "Picture/Illustration / Higher Level (BV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Illustration supplement only; associated questions under matching written level.",
+      "cached": true
+    },
+    "exampapers/2023/LC014GLP000EV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (EV)",
+      "entries": 19,
+      "baseline": 0,
+      "status": "Visual Studies Q1–19. Long answers use common Section B/C criteria p21 and descriptors pp22–25. No separate practical paper listed.",
+      "cached": true
+    },
+    "exampapers/2023/LC014GLP000IV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC014GLP004BV.pdf": {
+      "subject": "Art",
+      "label": "Picture/Illustration / Ordinary Level (BV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Illustration supplement only; associated questions under matching written level.",
+      "cached": true
+    },
+    "markingschemes/2023/LC014ALP000EV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (EV)",
+      "entries": 17,
+      "baseline": 4,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC014ALP000IV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC014GLP000EV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (EV)",
+      "entries": 19,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC014GLP000IV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC025ALP038EV.pdf": {
+      "subject": "Biology",
+      "label": "Section A&B / Higher Level (EV)",
+      "entries": 13,
+      "baseline": 15,
+      "status": "Q1–8 including existing rows. Omitted Q9–10 and associated sources for microbial practicals.",
+      "cached": true
+    },
+    "exampapers/2023/LC025ALP038IV.pdf": {
+      "subject": "Biology",
+      "label": "Section A&B / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC025ALP040EV.pdf": {
+      "subject": "Biology",
+      "label": "Section C / Higher Level (EV)",
+      "entries": 20,
+      "baseline": 0,
+      "status": "Q11–17 except Q16(a–c); omitted shared sources for genetic engineering and adjacent tasks. Diagram answers given in words.",
+      "cached": true
+    },
+    "exampapers/2023/LC025ALP040IV.pdf": {
+      "subject": "Biology",
+      "label": "Section C / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC025GLP038EV.pdf": {
+      "subject": "Biology",
+      "label": "Section A&B / Ordinary Level (EV)",
+      "entries": 16,
+      "baseline": 14,
+      "status": "Q1–9 including existing rows; Q10 and associated microbial practical sources omitted.",
+      "cached": true
+    },
+    "exampapers/2023/LC025GLP038IV.pdf": {
+      "subject": "Biology",
+      "label": "Section A&B / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC025GLP040EV.pdf": {
+      "subject": "Biology",
+      "label": "Section C / Ordinary Level (EV)",
+      "entries": 23,
+      "baseline": 0,
+      "status": "Q11–17 including all options, with diagram layouts described.",
+      "cached": true
+    },
+    "exampapers/2023/LC025GLP040IV.pdf": {
+      "subject": "Biology",
+      "label": "Section C / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC025ALP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (EV)",
+      "entries": 33,
+      "baseline": 15,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC025ALP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC025GLP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (EV)",
+      "entries": 39,
+      "baseline": 14,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC025GLP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC559ALP000EV.pdf": {
+      "subject": "Bulgarian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC559ALP000EV.pdf": {
+      "subject": "Bulgarian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC033ALP032EV.pdf": {
+      "subject": "Business",
+      "label": "Section 1 / Higher Level (EV)",
+      "entries": 4,
+      "baseline": 14,
+      "status": "Section 1 Q1–12 complete with baseline.",
+      "cached": true
+    },
+    "exampapers/2023/LC033ALP032IV.pdf": {
+      "subject": "Business",
+      "label": "Section 1 / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC033ALP041EV.pdf": {
+      "subject": "Business",
+      "label": "Section 2 & 3 / Higher Level (EV)",
+      "entries": 36,
+      "baseline": 0,
+      "status": "Section 2 ABQ A–C and Section 3 Q1–8 complete. Related calculations grouped; chart given as plotting coordinates.",
+      "cached": true
+    },
+    "exampapers/2023/LC033ALP041IV.pdf": {
+      "subject": "Business",
+      "label": "Section 2 & 3 / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC033GLP032EV.pdf": {
+      "subject": "Business",
+      "label": "Section 1 / Ordinary Level (EV)",
+      "entries": 4,
+      "baseline": 11,
+      "status": "Section 1 Q1–15 complete with baseline.",
+      "cached": true
+    },
+    "exampapers/2023/LC033GLP032IV.pdf": {
+      "subject": "Business",
+      "label": "Section 1 / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC033GLP033EV.pdf": {
+      "subject": "Business",
+      "label": "Section 2 / Ordinary Level (EV)",
+      "entries": 45,
+      "baseline": 0,
+      "status": "Section 2 Q1–9 complete; all options in Q1E and Q9D explained.",
+      "cached": true
+    },
+    "exampapers/2023/LC033GLP033IV.pdf": {
+      "subject": "Business",
+      "label": "Section 2 / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC033ALP000EV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (EV)",
+      "entries": 40,
+      "baseline": 14,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC033ALP000IV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC033GLP000EV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (EV)",
+      "entries": 49,
+      "baseline": 11,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC033GLP000IV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC022ALP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 22,
+      "baseline": 28,
+      "status": "Q1,3–6,8–11 including alternatives, net of baseline. Omit Q2 (ethyne preparation/ignition; paper 3/scheme 8–9) and Q7(d)(ii) (concentrated acid test, scheme 15). Q7 otherwise in baseline; no image added here for that page.",
+      "cached": true
+    },
+    "exampapers/2023/LC022ALP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC022GLP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 25,
+      "baseline": 22,
+      "status": "Q2, Q4–11 including alternatives, net of baseline. Omit Q1 (ethyne preparation; paper 2/scheme 6), Q3 (concentrated acid layering on paper 4; scheme 8) including their images.",
+      "cached": true
+    },
+    "exampapers/2023/LC022GLP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC022ALP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 22,
+      "baseline": 28,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC022ALP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC022GLP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 25,
+      "baseline": 22,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC022GLP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC008ALP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (EV)",
+      "entries": 21,
+      "baseline": 4,
+      "status": "Q1–16 including all extended choices; Q4 and Q7 already covered in baseline. Paper X supplements Q1–6.",
+      "cached": true
+    },
+    "exampapers/2023/LC008ALP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC008ALP004BV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Higher Level (BV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Illustration supplement only; associated questions under matching written level.",
+      "cached": true
+    },
+    "exampapers/2023/LC008GLP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 26,
+      "baseline": 0,
+      "status": "Q1–16 including both diagram choices and all essays. Paper X supplements Q1–8.",
+      "cached": true
+    },
+    "exampapers/2023/LC008GLP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC008GLP004BV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Ordinary Level (BV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Illustration supplement only; associated questions under matching written level.",
+      "cached": true
+    },
+    "markingschemes/2023/LC008ALP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (EV)",
+      "entries": 21,
+      "baseline": 4,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC008ALP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC008GLP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 26,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC008GLP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC219ALP038EV.pdf": {
+      "subject": "Computer Science",
+      "label": "Section A&B / Higher Level (EV)",
+      "entries": 40,
+      "baseline": 8,
+      "status": "All numbered tasks, with existing entries retained separately.",
+      "cached": true
+    },
+    "exampapers/2023/LC219ALP038IV.pdf": {
+      "subject": "Computer Science",
+      "label": "Section A&B / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC219ALP040EV.pdf": {
+      "subject": "Computer Science",
+      "label": "Section C / Higher Level (EV)",
+      "entries": 7,
+      "baseline": 0,
+      "status": "All numbered tasks, with existing entries retained separately.",
+      "cached": true
+    },
+    "exampapers/2023/LC219ALP040IV.pdf": {
+      "subject": "Computer Science",
+      "label": "Section C / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC219GLP038EV.pdf": {
+      "subject": "Computer Science",
+      "label": "Section A&B / Ordinary Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "status": "All numbered tasks, with existing entries retained separately.",
+      "cached": true
+    },
+    "exampapers/2023/LC219GLP038IV.pdf": {
+      "subject": "Computer Science",
+      "label": "Section A&B / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC219GLP040EV.pdf": {
+      "subject": "Computer Science",
+      "label": "Section C / Ordinary Level (EV)",
+      "entries": 7,
+      "baseline": 0,
+      "status": "All numbered tasks, with existing entries retained separately.",
+      "cached": true
+    },
+    "exampapers/2023/LC219GLP040IV.pdf": {
+      "subject": "Computer Science",
+      "label": "Section C / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC219ALP000EV.pdf": {
+      "subject": "Computer Science",
+      "label": "Higher Level (EV)",
+      "entries": 47,
+      "baseline": 8,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC219ALP000IV.pdf": {
+      "subject": "Computer Science",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC219GLP000EV.pdf": {
+      "subject": "Computer Science",
+      "label": "Ordinary Level (EV)",
+      "entries": 41,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC219GLP000IV.pdf": {
+      "subject": "Computer Science",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC029ALP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (EV)",
+      "entries": 24,
+      "baseline": 6,
+      "status": "Q1–10 including both Q10 choices, except existing Q2(a,c), Q4(c), Q5(a), Q8(a,c). Q5(b) notes arithmetic discrepancy in scheme.",
+      "cached": true
+    },
+    "exampapers/2023/LC029ALP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC029CLP034EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Practical Test Day 1 / Common Level (EV)",
+      "entries": 4,
+      "baseline": 0,
+      "status": "Common Day 1, drawing p2 → LC029ALP000EV.pdf pp45–48 (Day 1 cover p44); rubric i–x grouped by page.",
+      "cached": true
+    },
+    "exampapers/2023/LC029CLP035EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Practical Test Day 2 / Common Level (EV)",
+      "entries": 4,
+      "baseline": 0,
+      "status": "Common Day 2, drawing p2 → LC029ALP000EV.pdf pp50–53 (Day 2 cover p49); rubric i–x grouped by page.",
+      "cached": true
+    },
+    "exampapers/2023/LC029CLP036EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Practical Test Day 3 / Common Level (EV)",
+      "entries": 4,
+      "baseline": 0,
+      "status": "Common Day 3, drawing p2 → LC029ALP000EV.pdf pp55–58 (Day 3 cover p54); rubric i–x grouped by page.",
+      "cached": true
+    },
+    "exampapers/2023/LC029GLP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 15,
+      "baseline": 0,
+      "status": "All numbered tasks, grouping related subparts and describing drawing solutions in words.",
+      "cached": true
+    },
+    "exampapers/2023/LC029GLP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC029ALP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (EV)",
+      "entries": 36,
+      "baseline": 6,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC029ALP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC029GLP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 15,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC029GLP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC567ALP000EV.pdf": {
+      "subject": "Croatian",
+      "label": "Higher Level (EV)",
+      "entries": 9,
+      "baseline": 4,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions. Q1(e) on paper p3 corresponds to scheme p4 item (d); paper order used.",
+      "cached": true
+    },
+    "markingschemes/2023/LC567ALP000EV.pdf": {
+      "subject": "Croatian",
+      "label": "Higher Level (EV)",
+      "entries": 9,
+      "baseline": 4,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC547ALP000EV.pdf": {
+      "subject": "Czech",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC547ALP000EV.pdf": {
+      "subject": "Czech",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC038ALP000EV.pdf": {
+      "subject": "Danish",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC038ALP000EV.pdf": {
+      "subject": "Danish",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC562ALP014EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Higher Level (EV)",
+      "entries": 2,
+      "baseline": 6,
+      "status": "A-3 added; A-1, A-2 and A-4 already covered. Map p3 belongs to C-1.",
+      "cached": true
+    },
+    "exampapers/2023/LC562ALP014IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC562ALP039EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B&C / Higher Level (EV)",
+      "entries": 12,
+      "baseline": 0,
+      "status": "All numbered tasks, grouping related subparts and describing drawing solutions in words.",
+      "cached": true
+    },
+    "exampapers/2023/LC562ALP039IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B&C / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC562GLP014EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Ordinary Level (EV)",
+      "entries": 4,
+      "baseline": 0,
+      "status": "All numbered tasks, grouping related subparts and describing drawing solutions in words.",
+      "cached": true
+    },
+    "exampapers/2023/LC562GLP014IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC562GLP039EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B&C / Ordinary Level (EV)",
+      "entries": 9,
+      "baseline": 0,
+      "status": "All numbered tasks, grouping related subparts and describing drawing solutions in words.",
+      "cached": true
+    },
+    "exampapers/2023/LC562GLP039IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B&C / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC562ALP000EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Higher Level (EV)",
+      "entries": 14,
+      "baseline": 6,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC562ALP000IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC562GLP000EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Ordinary Level (EV)",
+      "entries": 13,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC562GLP000IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC017ALP000EV.pdf": {
+      "subject": "Dutch",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC017ALP000EV.pdf": {
+      "subject": "Dutch",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC034ALP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (EV)",
+      "entries": 53,
+      "baseline": 14,
+      "status": "Written Q1–16 including alternatives and baseline. Diagrams described by axes, curves and labels. Separate student research assessment rubric pp40–43 has no matching task in this paper.",
+      "cached": true
+    },
+    "exampapers/2023/LC034ALP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC034GLP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 37,
+      "baseline": 0,
+      "status": "Written Q1–16 with all alternatives. Diagram answers use plotting instructions. Q8 asks about eighth place (scheme p10 says second); no ranking assumed. Separate research rubric pp29–31 has no matching question in this paper.",
+      "cached": true
+    },
+    "exampapers/2023/LC034GLP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC034ALP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (EV)",
+      "entries": 53,
+      "baseline": 14,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC034ALP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC034GLP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 37,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC034GLP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC027ALP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (EV)",
+      "entries": 48,
+      "baseline": 10,
+      "status": "Q1(f,g,k) complete existing Q1; Q2–9 with alternatives except Q3(c)(ii), Q4(a)(i): excluded scheme p14 containing hazardous pack treatment. Q3(a) standard Vickers formula; Q5(c) counts shared atoms fractionally.",
+      "cached": true
+    },
+    "exampapers/2023/LC027ALP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC027CLP034BV.pdf": {
+      "subject": "Engineering",
+      "label": "Practical Test Day 1 / Common Level (BV)",
+      "entries": 4,
+      "baseline": 0,
+      "status": "Common Day 1, detail p3 and assembly p4 (brief p1) → LC027ALP000EV.pdf p29 (Day 1 rubric, sections 1–5). Drawings are image-only; Part 8 chain dimensions from p3.",
+      "cached": true
+    },
+    "exampapers/2023/LC027CLP035BV.pdf": {
+      "subject": "Engineering",
+      "label": "Practical Test Day 2 / Common Level (BV)",
+      "entries": 4,
+      "baseline": 0,
+      "status": "Common Day 2, detail p3 and assembly p4 (brief p1) → LC027ALP000EV.pdf p30 (Day 2 rubric, sections 1–5). Drawings are image-only; Part 8 chain dimensions from p3. The rubric gives 65 mm for the last section, but the Day 2 drawing labels it 70 mm.",
+      "cached": true
+    },
+    "exampapers/2023/LC027CLP036BV.pdf": {
+      "subject": "Engineering",
+      "label": "Practical Test Day 3 / Common Level (BV)",
+      "entries": 4,
+      "baseline": 0,
+      "status": "Common Day 3, detail p3 and assembly p4 (brief p1) → LC027ALP000EV.pdf p31 (Day 3 rubric, sections 1–5). Drawings are image-only; Part 8 chain dimensions from p3.",
+      "cached": true
+    },
+    "exampapers/2023/LC027GLP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (EV)",
+      "entries": 41,
+      "baseline": 0,
+      "status": "Q1–7 and alternatives except Q3(a–c): excluded scheme p15 with hazardous hot-metal treatment instructions. Conceptual process descriptions only.",
+      "cached": true
+    },
+    "exampapers/2023/LC027GLP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC027ALP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (EV)",
+      "entries": 60,
+      "baseline": 10,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC027ALP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC027GLP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (EV)",
+      "entries": 41,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC027GLP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC002ALP100EV.pdf": {
+      "subject": "English",
+      "label": "Paper One / Higher Level (EV)",
+      "entries": 15,
+      "baseline": 4,
+      "status": "All distinct QA prompts and seven composition choices. Baseline includes Text 2 QA(i) and all QB. Compositions are miniature models, not full-length scripts.",
+      "cached": true
+    },
+    "exampapers/2023/LC002ALP200EV.pdf": {
+      "subject": "English",
+      "label": "Paper Two / Higher Level (EV)",
+      "entries": 27,
+      "baseline": 0,
+      "status": "All single-text alternatives, comparative modes and poetry choices. Concise model arguments; comparative and poetry selections checked against Department circular 0004/2021.",
+      "cached": true
+    },
+    "exampapers/2023/LC002GLP100EV.pdf": {
+      "subject": "English",
+      "label": "Paper One / Ordinary Level (EV)",
+      "entries": 15,
+      "baseline": 5,
+      "status": "All distinct QA prompts and seven compositions; all QB, Text 1 QA(iii)(a) and Text 3 QA(iii)(b) in baseline. Texts 2 and 3 QA(iii)(a) repeat Text 1 exactly, omitted as semantic duplicates.",
+      "cached": true
+    },
+    "exampapers/2023/LC002GLP200EV.pdf": {
+      "subject": "English",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "entries": 95,
+      "baseline": 0,
+      "status": "All nine single-text sets, all comparative choices (identical part b shared within each mode), both unseen tasks and all six prescribed poems including every alternative. Concise model responses. Scheme prints Single Text A4 as a second 3 on p21.",
+      "cached": true
+    },
+    "markingschemes/2023/LC002ALP000EV.pdf": {
+      "subject": "English",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "baseline": 4,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC002GLP000EV.pdf": {
+      "subject": "English",
+      "label": "Ordinary Level (EV)",
+      "entries": 110,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC552ALP000EV.pdf": {
+      "subject": "Estonian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC552ALP000EV.pdf": {
+      "subject": "Estonian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC049ALP000EV.pdf": {
+      "subject": "Finnish",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC049ALP000EV.pdf": {
+      "subject": "Finnish",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC010ALP000BV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (BV)",
+      "entries": 24,
+      "baseline": 3,
+      "status": "A Q1–2 and B Q1–6 including choices. Existing A Q1 2(a,b) and Q2 4(b) retained separately. Extended writing uses model extracts.",
+      "cached": true
+    },
+    "exampapers/2023/LC010ALPA00BV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Higher Level (BV)",
+      "entries": 9,
+      "baseline": 0,
+      "status": "Listening A–E all items.",
+      "cached": true
+    },
+    "exampapers/2023/LC010GLP000BV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (BV)",
+      "entries": 24,
+      "baseline": 0,
+      "status": "Sections A Q1–4 and B Q1–3, including all options.",
+      "cached": true
+    },
+    "exampapers/2023/LC010GLPA00BV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Ordinary Level (BV)",
+      "entries": 5,
+      "baseline": 0,
+      "status": "Listening A–E all items.",
+      "cached": true
+    },
+    "markingschemes/2023/LC010ALP000EV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (EV)",
+      "entries": 33,
+      "baseline": 3,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC010ALP000IV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC010GLP000EV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (EV)",
+      "entries": 29,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC010GLP000IV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC005ALP042EV.pdf": {
+      "subject": "Geography",
+      "label": "Part 1 / Higher Level (EV)",
+      "entries": 15,
+      "baseline": 10,
+      "status": "All short parts including ten baseline entries. Q8–9 positions verified from scheme p.4, not a separately supplied full aerial.",
+      "cached": true
+    },
+    "exampapers/2023/LC005ALP042IV.pdf": {
+      "subject": "Geography",
+      "label": "Part 1 / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC005ALP043EV.pdf": {
+      "subject": "Geography",
+      "label": "Part 2 / Higher Level (EV)",
+      "entries": 55,
+      "baseline": 0,
+      "status": "All structured and essay options except Q7A and Q10A: scheme pp.26/35 confirms 12.7 × 8.4 cm sketches but full aerial not supplied. Graph and map tasks give plotting directions; essay rows are concise outlines.",
+      "cached": true
+    },
+    "exampapers/2023/LC005ALP043IV.pdf": {
+      "subject": "Geography",
+      "label": "Part 2 / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC005CLP003EV.pdf": {
+      "subject": "Geography",
+      "label": "Map / Common Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Common OS map p.1, stimulus for both levels, no standalone questions or practical.",
+      "cached": true
+    },
+    "exampapers/2023/LC005CLPC00EV.pdf": {
+      "subject": "Geography",
+      "label": "Source Paper / Common Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Common OS legend p.1, stimulus only. Full Cavan aerial photograph not present in supplied PDFs.",
+      "cached": true
+    },
+    "exampapers/2023/LC005GLP042EV.pdf": {
+      "subject": "Geography",
+      "label": "Part 1 / Ordinary Level (EV)",
+      "entries": 15,
+      "baseline": 0,
+      "status": "All twelve short questions. Q8 uses the scheme and four photograph details; full aerial unavailable.",
+      "cached": true
+    },
+    "exampapers/2023/LC005GLP042IV.pdf": {
+      "subject": "Geography",
+      "label": "Part 1 / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC005GLP043EV.pdf": {
+      "subject": "Geography",
+      "label": "Part 2 / Ordinary Level (EV)",
+      "entries": 43,
+      "baseline": 0,
+      "status": "All structured choices except Q7A and Q10A: the required full aerial is absent; map and legend are not substitutes. Drawing questions give plotting instructions.",
+      "cached": true
+    },
+    "exampapers/2023/LC005GLP043IV.pdf": {
+      "subject": "Geography",
+      "label": "Part 2 / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC005ALP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (EV)",
+      "entries": 70,
+      "baseline": 10,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC005ALP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC005GLP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (EV)",
+      "entries": 58,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC005GLP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC011ALP000BV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (BV)",
+      "entries": 19,
+      "baseline": 10,
+      "status": "Texts I and II, both short and both long writing options. Text I grammar Q1–2 all ten items in baseline. Writing models include optional points.",
+      "cached": true
+    },
+    "exampapers/2023/LC011ALPA00BV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Higher Level (BV)",
+      "entries": 11,
+      "baseline": 0,
+      "status": "All four listening parts, including note, language evidence and news.",
+      "cached": true
+    },
+    "exampapers/2023/LC011GLP000BV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (BV)",
+      "entries": 28,
+      "baseline": 0,
+      "status": "Texts I–III, both grammar options, both short and both extended writing choices including picture sequence.",
+      "cached": true
+    },
+    "exampapers/2023/LC011GLPA00BV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Ordinary Level (BV)",
+      "entries": 6,
+      "baseline": 0,
+      "status": "All four listening parts.",
+      "cached": true
+    },
+    "markingschemes/2023/LC011ALP000EV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (EV)",
+      "entries": 30,
+      "baseline": 10,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC011ALP000IV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC011GLP000EV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC011GLP000IV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC004ALP000EV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (EV)",
+      "entries": 47,
+      "baseline": 6,
+      "status": "All documents and 44 essay choices, including six baseline items. Essays are concise arguments with one permitted selection per prompt, not full scripts.",
+      "cached": true
+    },
+    "exampapers/2023/LC004ALP000IV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC004GLP000EV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (EV)",
+      "entries": 106,
+      "baseline": 0,
+      "status": "Document questions, each topic A1–5 grouped, all B and C options as paragraph outlines and alternative A.",
+      "cached": true
+    },
+    "exampapers/2023/LC004GLP000IV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC004ALP000EV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (EV)",
+      "entries": 100,
+      "baseline": 6,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC004ALP000IV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC004GLP000EV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (EV)",
+      "entries": 212,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC004GLP000IV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC096ALP000EV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Higher Level (EV)",
+      "entries": 53,
+      "baseline": 0,
+      "status": "All document parts and 44 essay options as concise arguments. Combined Higher History scheme pp.23–26 and 30–33.",
+      "cached": true
+    },
+    "exampapers/2023/LC096GLP000EV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Ordinary Level (EV)",
+      "entries": 106,
+      "baseline": 0,
+      "status": "Document questions, each topic A1–5 grouped, all B and C options as paragraph outlines and alternative A. Combined Ordinary History scheme pp.20–27.",
+      "cached": true
+    },
+    "exampapers/2023/LC098ALP014EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Section A / Higher Level (EV)",
+      "entries": 7,
+      "baseline": 7,
+      "status": "Q1–7 existing; Q8–14 added. Written paper only; no separate Common coursework paper in supplied index.",
+      "cached": true
+    },
+    "exampapers/2023/LC098ALP014IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC098ALP039EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Section B&C / Higher Level (EV)",
+      "entries": 32,
+      "baseline": 0,
+      "status": "Section B Q1–5 and C Q1–4 all options. Q2(b) textile scheme spans pp21–22; sketch described. No standalone Common practical listed.",
+      "cached": true
+    },
+    "exampapers/2023/LC098ALP039IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Section B&C / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC098GLP014EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Section A / Ordinary Level (EV)",
+      "entries": 14,
+      "baseline": 0,
+      "status": "All Section A Q1–14; scheme p9 stray 15 belongs to Q14 symbols. No separate Common practical supplied.",
+      "cached": true
+    },
+    "exampapers/2023/LC098GLP014IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC098GLP039EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Section B&C / Ordinary Level (EV)",
+      "entries": 30,
+      "baseline": 0,
+      "status": "Section B Q1–5 and C Q1–4 including all options. No standalone Common practical listed.",
+      "cached": true
+    },
+    "exampapers/2023/LC098GLP039IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Section B&C / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC098ALP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (EV)",
+      "entries": 39,
+      "baseline": 7,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC098ALP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC098GLP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (EV)",
+      "entries": 44,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC098GLP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC551ALP000EV.pdf": {
+      "subject": "Hungarian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC551ALP000EV.pdf": {
+      "subject": "Hungarian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC001ALP100IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper One / Higher Level (IV)",
+      "entries": 18,
+      "baseline": 8,
+      "status": "Listening A–C except existing A Fógra 1 Q1(b),2,3; Fógra 2 Q1; B Comhrá 2 Dara Mír Q1–2; C Píosa 1 Q2–3. All nine compositions covered by model extracts, not full essays.",
+      "cached": true
+    },
+    "exampapers/2023/LC001ALP200IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper Two / Higher Level (IV)",
+      "entries": 32,
+      "baseline": 0,
+      "status": "Both Q1 comprehensions, all prescribed Q2A and Q3A options and all Q4 choices A–F, concise model analyses. Q2B (p8, scheme 31) and Q3B (p11, scheme 36–38) require independently studied non-prescribed works; scheme supplies no text-specific evidence.",
+      "cached": true
+    },
+    "exampapers/2023/LC001BLP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Foundation Level (IV)",
+      "entries": 16,
+      "baseline": 0,
+      "status": "All listening, matching, reading and writing options. Scheme accepts alternative choices in listening Q5(b) and Q6(a).",
+      "cached": true
+    },
+    "exampapers/2023/LC001GLP100IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper One / Ordinary Level (IV)",
+      "entries": 14,
+      "baseline": 0,
+      "status": "Listening A–C complete. All nine composition choices represented by concise model extracts.",
+      "cached": true
+    },
+    "exampapers/2023/LC001GLP200IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "entries": 23,
+      "baseline": 0,
+      "status": "Both Q1 comprehensions and all prescribed Q2A and Q3A options including both Q2A(c) choices. Q2B (p9, scheme 25–26) and Q3B (p13, scheme 31–32) require non-prescribed works independently studied; no text-specific answers verifiable from scheme.",
+      "cached": true
+    },
+    "markingschemes/2023/LC001ALP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Higher Level (IV)",
+      "entries": 50,
+      "baseline": 8,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC001BLP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Foundation Level (IV)",
+      "entries": 16,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC001GLP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Ordinary Level (IV)",
+      "entries": 37,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC013ALP000BV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (BV)",
+      "entries": 26,
+      "baseline": 3,
+      "status": "All numbered tasks, related subparts grouped. Writing: concise model responses, not full-length compositions. Baseline retained: A Q4(b), B Q1 4(b), B Q2B 4(b).",
+      "cached": true
+    },
+    "exampapers/2023/LC013ALPA00BV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Higher Level (BV)",
+      "entries": 7,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC013GLP000BV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (BV)",
+      "entries": 20,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped. Writing: concise model responses, not full-length compositions.",
+      "cached": true
+    },
+    "exampapers/2023/LC013GLPA00BV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Ordinary Level (BV)",
+      "entries": 7,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped.",
+      "cached": true
+    },
+    "markingschemes/2023/LC013ALP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (EV)",
+      "entries": 33,
+      "baseline": 3,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC013ALP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC013GLP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (EV)",
+      "entries": 27,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC013GLP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC058ALP000BV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (BV)",
+      "entries": 21,
+      "baseline": 0,
+      "status": "Q1–5, all writing options, related items grouped. Q1 A1(vi) follows paper’s request ranking (correct link 6, scheme mislabels it news). Q3 C/D follow paper labels rather than scheme B/C.",
+      "cached": true
+    },
+    "exampapers/2023/LC058ALPA00BV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Higher Level (BV)",
+      "entries": 11,
+      "baseline": 0,
+      "status": "A–D all listening tasks; related items grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC058GLP000BV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (BV)",
+      "entries": 16,
+      "baseline": 0,
+      "status": "Q1–5 including optional items. Q4(ix) uses トレーニング from the actual box, not the scheme’s unavailable 四年生. Q5(vii–viii) follow the actual hobby prompts; scheme p10 mislists these.",
+      "cached": true
+    },
+    "exampapers/2023/LC058GLPA00BV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Ordinary Level (BV)",
+      "entries": 7,
+      "baseline": 0,
+      "status": "A–D all listening tasks, related items grouped.",
+      "cached": true
+    },
+    "markingschemes/2023/LC058ALP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (EV)",
+      "entries": 32,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC058ALP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC058GLP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (EV)",
+      "entries": 23,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC058GLP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC006ALP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (EV)",
+      "entries": 33,
+      "baseline": 0,
+      "status": "Q1–5 all options and passages, sample selections for any-two lists. Q5(vi) prompts p7, photographs pp7–9.",
+      "cached": true
+    },
+    "exampapers/2023/LC006GLP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "status": "Q1–5 all options and passages; sample selections for any-two lists.",
+      "cached": true
+    },
+    "markingschemes/2023/LC006ALP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (EV)",
+      "entries": 33,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC006ALP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC006GLP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC006GLP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC549ALP000EV.pdf": {
+      "subject": "Latvian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC549ALP000EV.pdf": {
+      "subject": "Latvian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC462CLP000EV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (EV)",
+      "entries": 29,
+      "baseline": 14,
+      "status": "All written questions A1–8, B1–3, C1–7 including baseline. A6 awarded automatically (scheme p5); career details from rubric, not DVD. Portfolio scheme LC462CLP044EV.pdf has no matching question paper.",
+      "cached": true
+    },
+    "exampapers/2023/LC462CLP000IV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC462CLP000EV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (EV)",
+      "entries": 29,
+      "baseline": 14,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC462CLP000IV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC462CLP044EV.pdf": {
+      "subject": "Link Modules",
+      "label": "Portfolio / Common Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new citations.",
+      "cached": true
+    },
+    "markingschemes/2023/LC462CLP044IV.pdf": {
+      "subject": "Link Modules",
+      "label": "Portfolio / Common Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC550ALP000EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Higher Level (EV)",
+      "entries": 19,
+      "baseline": 3,
+      "status": "Q1–5 all options; baseline Q1(h),(i), Q2(h) excluded. Writing models are condensed responses rather than full-length essays.",
+      "cached": true
+    },
+    "exampapers/2023/LC550ALP000IV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC550ALPA00EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 9,
+      "baseline": 0,
+      "status": "A–E complete; related items grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC550ALPA00IV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC550GLP000EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Ordinary Level (EV)",
+      "entries": 22,
+      "baseline": 0,
+      "status": "Q1–5, all writing options and related reading items grouped; writing models condensed.",
+      "cached": true
+    },
+    "exampapers/2023/LC550GLP000IV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC550GLPA00EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 6,
+      "baseline": 0,
+      "status": "A–E complete; related items grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC550GLPA00IV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC550ALP000EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Higher Level (EV)",
+      "entries": 28,
+      "baseline": 3,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC550ALP000IV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC550GLP000EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Ordinary Level (EV)",
+      "entries": 28,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC550GLP000IV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC557ALP000EV.pdf": {
+      "subject": "Maltese",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 4,
+      "status": "Q1(d) omitted: paper p4 asks impjieg but scheme p3 defines qofol. All other reading items including baseline; Part II and both Part III options as outlines.",
+      "cached": true
+    },
+    "markingschemes/2023/LC557ALP000EV.pdf": {
+      "subject": "Maltese",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 4,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC566ALP000EV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Higher Level (EV)",
+      "entries": 17,
+      "baseline": 0,
+      "status": "Q1–6 including all writing options; related table and comprehension items grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC566ALP000IV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC566ALPA00EV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 13,
+      "baseline": 0,
+      "status": "All listening sections A–F, related items grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC566ALPA00IV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC566GLP000EV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Ordinary Level (EV)",
+      "entries": 13,
+      "baseline": 0,
+      "status": "Q1–6, all choices including nine personal responses; related items grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC566GLP000IV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC566GLPA00EV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 8,
+      "baseline": 0,
+      "status": "All listening sections A–F, related items grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC566GLPA00IV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC566ALP000EV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Higher Level (EV)",
+      "entries": 30,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC566ALP000IV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC566GLP000EV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Ordinary Level (EV)",
+      "entries": 21,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC566GLP000IV.pdf": {
+      "subject": "Mandarin Chinese",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC003ALP100EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Higher Level (EV)",
+      "entries": 16,
+      "baseline": 32,
+      "status": "All written questions and subparts covered including baseline.",
+      "cached": true
+    },
+    "exampapers/2023/LC003ALP100IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC003ALP200EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Higher Level (EV)",
+      "entries": 37,
+      "baseline": 0,
+      "status": "All written questions and subparts covered including baseline.",
+      "cached": true
+    },
+    "exampapers/2023/LC003ALP200IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC003BLP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Foundation Level (EV)",
+      "entries": 26,
+      "baseline": 15,
+      "status": "All written questions and subparts covered including baseline.",
+      "cached": true
+    },
+    "exampapers/2023/LC003BLP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Foundation Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC003GLP100EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Ordinary Level (EV)",
+      "entries": 29,
+      "baseline": 13,
+      "status": "All written questions and subparts covered including baseline.",
+      "cached": true
+    },
+    "exampapers/2023/LC003GLP100IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC003GLP200EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "entries": 33,
+      "baseline": 0,
+      "status": "All written questions and subparts covered including baseline.",
+      "cached": true
+    },
+    "exampapers/2023/LC003GLP200IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC003ALP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 53,
+      "baseline": 32,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC003ALP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC003BLP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Foundation Level (EV)",
+      "entries": 26,
+      "baseline": 15,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC003BLP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Foundation Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC003GLP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 62,
+      "baseline": 13,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC003GLP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC019ALP000EV.pdf": {
+      "subject": "Modern Greek",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC019ALP000EV.pdf": {
+      "subject": "Modern Greek",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC067ALP006EV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Higher Level (EV)",
+      "entries": 0,
+      "baseline": 1,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "exampapers/2023/LC067ALP006IV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "exampapers/2023/LC067ALP007EV.pdf": {
+      "subject": "Music",
+      "label": "Elective / Higher Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "exampapers/2023/LC067ALP007IV.pdf": {
+      "subject": "Music",
+      "label": "Elective / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "exampapers/2023/LC067ALP008EV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Higher Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "exampapers/2023/LC067ALP008IV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "exampapers/2023/LC067GLP006EV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Ordinary Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "exampapers/2023/LC067GLP006IV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "exampapers/2023/LC067GLP008EV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Ordinary Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "exampapers/2023/LC067GLP008IV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "markingschemes/2023/LC067ALP000EV.pdf": {
+      "subject": "Music",
+      "label": "Higher Level (EV)",
+      "entries": 0,
+      "baseline": 1,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "markingschemes/2023/LC067ALP000IV.pdf": {
+      "subject": "Music",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "markingschemes/2023/LC067GLP000EV.pdf": {
+      "subject": "Music",
+      "label": "Ordinary Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "markingschemes/2023/LC067GLP000IV.pdf": {
+      "subject": "Music",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "No new music pages or exercises; score and audio material excluded.",
+      "cached": false
+    },
+    "exampapers/2023/LC225ALP000EV.pdf": {
+      "subject": "Physical Education",
+      "label": "Higher Level (EV)",
+      "entries": 35,
+      "baseline": 6,
+      "status": "All written Q1–18 with existing Q1, Q3(a), Q7 and Q8. No separate Common project/performance paper listed.",
+      "cached": true
+    },
+    "exampapers/2023/LC225ALP000IV.pdf": {
+      "subject": "Physical Education",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC225GLP000EV.pdf": {
+      "subject": "Physical Education",
+      "label": "Ordinary Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "status": "All written Q1–18 including case study and choices. No separate Common project/performance paper listed.",
+      "cached": true
+    },
+    "exampapers/2023/LC225GLP000IV.pdf": {
+      "subject": "Physical Education",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC225ALP000EV.pdf": {
+      "subject": "Physical Education",
+      "label": "Higher Level (EV)",
+      "entries": 35,
+      "baseline": 6,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC225ALP000IV.pdf": {
+      "subject": "Physical Education",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC225GLP000EV.pdf": {
+      "subject": "Physical Education",
+      "label": "Ordinary Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC225GLP000IV.pdf": {
+      "subject": "Physical Education",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC021ALP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (EV)",
+      "entries": 36,
+      "baseline": 16,
+      "status": "Q1–14 including both options; baseline covers Q6 except (e), Q8 (i),(ii),(iv),(v),(vii). Diagrams described in words.",
+      "cached": true
+    },
+    "exampapers/2023/LC021ALP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC021GLP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (EV)",
+      "entries": 28,
+      "baseline": 14,
+      "status": "Q1–14 including options; baseline supplies Q6 (a)–(c),(f),(h)–(l), Q7 (iii),(v),(vi), Q11 (v),(vi). Graphs and diagrams specified verbally.",
+      "cached": true
+    },
+    "exampapers/2023/LC021GLP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC021ALP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (EV)",
+      "entries": 36,
+      "baseline": 16,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC021ALP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC021GLP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (EV)",
+      "entries": 28,
+      "baseline": 14,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC021GLP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC023ALP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 54,
+      "baseline": 0,
+      "status": "Q1–12 including alternatives except Q11(a) (flammable gas preparation and associated scheme page 30 omitted). Q11(b) uses non-procedural paper p10, scheme p31. No Common paper.",
+      "cached": true
+    },
+    "exampapers/2023/LC023ALP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC023GLP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 47,
+      "baseline": 0,
+      "status": "Q1–12 including alternatives. Diagrams described; no separate practical paper.",
+      "cached": true
+    },
+    "exampapers/2023/LC023GLP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC023ALP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 54,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC023ALP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC023GLP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 47,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC023GLP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC548ALP000EV.pdf": {
+      "subject": "Polish",
+      "label": "Higher Level (EV)",
+      "entries": 20,
+      "baseline": 4,
+      "status": "All numbered tasks, related subparts grouped. Writing: concise model responses, not full-length compositions. Baseline retained: Q1 (d)(i), Q1 (d)(ii), Q2 (f)(i), Q2 (f)(ii).",
+      "cached": true
+    },
+    "exampapers/2023/LC548ALP000IV.pdf": {
+      "subject": "Polish",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC548ALPA00EV.pdf": {
+      "subject": "Polish",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 8,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC548ALPA00IV.pdf": {
+      "subject": "Polish",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC548GLP000EV.pdf": {
+      "subject": "Polish",
+      "label": "Ordinary Level (EV)",
+      "entries": 18,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped. Writing: concise model responses, not full-length compositions.",
+      "cached": true
+    },
+    "exampapers/2023/LC548GLP000IV.pdf": {
+      "subject": "Polish",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC548GLPA00EV.pdf": {
+      "subject": "Polish",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 7,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC548GLPA00IV.pdf": {
+      "subject": "Polish",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC548ALP000EV.pdf": {
+      "subject": "Polish",
+      "label": "Higher Level (EV)",
+      "entries": 28,
+      "baseline": 4,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC548ALP000IV.pdf": {
+      "subject": "Polish",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC548GLP000EV.pdf": {
+      "subject": "Polish",
+      "label": "Ordinary Level (EV)",
+      "entries": 25,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC548GLP000IV.pdf": {
+      "subject": "Polish",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC568ALP000EV.pdf": {
+      "subject": "Politics and Society",
+      "label": "Higher Level (EV)",
+      "entries": 21,
+      "baseline": 7,
+      "status": "All written questions including seven baseline items. Q3–7 use general discursive essay criteria p.12; project excluded.",
+      "cached": true
+    },
+    "exampapers/2023/LC568ALP000IV.pdf": {
+      "subject": "Politics and Society",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC568GLP000EV.pdf": {
+      "subject": "Politics and Society",
+      "label": "Ordinary Level (EV)",
+      "entries": 42,
+      "baseline": 0,
+      "status": "All written questions. Q5–10 use general discursive essay rubric p.16; project excluded.",
+      "cached": true
+    },
+    "exampapers/2023/LC568GLP000IV.pdf": {
+      "subject": "Politics and Society",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC568ALP000EV.pdf": {
+      "subject": "Politics and Society",
+      "label": "Higher Level (EV)",
+      "entries": 21,
+      "baseline": 7,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC568ALP000IV.pdf": {
+      "subject": "Politics and Society",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC568GLP000EV.pdf": {
+      "subject": "Politics and Society",
+      "label": "Ordinary Level (EV)",
+      "entries": 42,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC568GLP000IV.pdf": {
+      "subject": "Politics and Society",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC018ALP000EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Higher Level (EV)",
+      "entries": 18,
+      "baseline": 4,
+      "status": "All numbered tasks, related subparts grouped. Writing: concise model responses, not full-length compositions. Baseline retained: Q2 (f) (i), Q2 (f) (ii), Q2 (f) (iii), Q2 (f) (iv).",
+      "cached": true
+    },
+    "exampapers/2023/LC018ALP000IV.pdf": {
+      "subject": "Portuguese",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC018ALPA00EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 10,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC018ALPA00IV.pdf": {
+      "subject": "Portuguese",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC018GLP000EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Ordinary Level (EV)",
+      "entries": 16,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped. Writing: concise model responses, not full-length compositions.",
+      "cached": true
+    },
+    "exampapers/2023/LC018GLP000IV.pdf": {
+      "subject": "Portuguese",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC018GLPA00EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 9,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC018GLPA00IV.pdf": {
+      "subject": "Portuguese",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC018ALP000EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Higher Level (EV)",
+      "entries": 28,
+      "baseline": 4,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC018ALP000IV.pdf": {
+      "subject": "Portuguese",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC018GLP000EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Ordinary Level (EV)",
+      "entries": 25,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC018GLP000IV.pdf": {
+      "subject": "Portuguese",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC223ALP000EV.pdf": {
+      "subject": "Religious Education",
+      "label": "Higher Level (EV)",
+      "entries": 26,
+      "baseline": 5,
+      "status": "All written sections A–H; illustrative choices, not coursework. Five A parts in baseline.",
+      "cached": true
+    },
+    "exampapers/2023/LC223ALP000IV.pdf": {
+      "subject": "Religious Education",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC223GLP000EV.pdf": {
+      "subject": "Religious Education",
+      "label": "Ordinary Level (EV)",
+      "entries": 27,
+      "baseline": 0,
+      "status": "All written sections A–H; illustrative choices, not coursework.",
+      "cached": true
+    },
+    "exampapers/2023/LC223GLP000IV.pdf": {
+      "subject": "Religious Education",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC223ALP000EV.pdf": {
+      "subject": "Religious Education",
+      "label": "Higher Level (EV)",
+      "entries": 26,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC223ALP000IV.pdf": {
+      "subject": "Religious Education",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC223GLP000EV.pdf": {
+      "subject": "Religious Education",
+      "label": "Ordinary Level (EV)",
+      "entries": 27,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC223GLP000IV.pdf": {
+      "subject": "Religious Education",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC553ALP000EV.pdf": {
+      "subject": "Romanian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC553ALP000EV.pdf": {
+      "subject": "Romanian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC099ALP000BV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (BV)",
+      "entries": 26,
+      "baseline": 0,
+      "status": "Sections I and II, both language options and all writing choices. Longer prose answers are compact worked models for expansion to target length.",
+      "cached": true
+    },
+    "exampapers/2023/LC099ALPA00BV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Higher Level (BV)",
+      "entries": 10,
+      "baseline": 0,
+      "status": "Sections I–IV, all segments; related details grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC099GLP000BV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (BV)",
+      "entries": 22,
+      "baseline": 0,
+      "status": "Section I A–D and II A–B with all writing choices. I A2 cursive excluded: connected handwriting cannot be demonstrated in plain text.",
+      "cached": true
+    },
+    "exampapers/2023/LC099GLPA00BV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Ordinary Level (BV)",
+      "entries": 7,
+      "baseline": 0,
+      "status": "Sections I–IV, all segments, related items grouped.",
+      "cached": true
+    },
+    "markingschemes/2023/LC099ALP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (EV)",
+      "entries": 36,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC099ALP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC099GLP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (EV)",
+      "entries": 29,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC099GLP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC554ALP000EV.pdf": {
+      "subject": "Slovakian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC554ALP000EV.pdf": {
+      "subject": "Slovakian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC558ALP000EV.pdf": {
+      "subject": "Slovenian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC558ALP000EV.pdf": {
+      "subject": "Slovenian",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC012ALP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (EV)",
+      "entries": 21,
+      "baseline": 9,
+      "status": "All numbered tasks, related subparts grouped. Writing: concise model responses, not full-length compositions. Baseline retained: A Q1(b) 3(a), A Q1(b) 3(b), A Q1(b) 3(c), A Q1(a) 2(a), A Q1(a) 2(b), A Q1(a) 2(c), B Q2(a), B Q2(b), B Q2(c).",
+      "cached": true
+    },
+    "exampapers/2023/LC012ALP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC012ALP015EV.pdf": {
+      "subject": "Spanish",
+      "label": "Section B / Higher Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Section B reading insert only (p. 1); questions filed under LC012ALP000EV.pdf pp. 13–14, scheme pp. 8–9.",
+      "cached": true
+    },
+    "exampapers/2023/LC012ALPA00EV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 7,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC012ALPA00IV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC012GLP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (EV)",
+      "entries": 11,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped. Writing: concise model responses, not full-length compositions.",
+      "cached": true
+    },
+    "exampapers/2023/LC012GLP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC012GLPA00EV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 7,
+      "baseline": 0,
+      "status": "All numbered tasks, related subparts grouped.",
+      "cached": true
+    },
+    "exampapers/2023/LC012GLPA00IV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC012ALP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (EV)",
+      "entries": 28,
+      "baseline": 9,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC012ALP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC012GLP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (EV)",
+      "entries": 18,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC012GLP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC039ALP000EV.pdf": {
+      "subject": "Swedish",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "All reading questions including baseline Q1 entries; Part II and both Part III options covered as argument outlines, not full-length compositions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC039ALP000EV.pdf": {
+      "subject": "Swedish",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "exampapers/2023/LC065ALP014EV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Higher Level (EV)",
+      "entries": 8,
+      "baseline": 8,
+      "status": "Q4, Q6(ii), Q8–9, Q12–15 complete Section A alongside baseline.",
+      "cached": true
+    },
+    "exampapers/2023/LC065ALP014IV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC065ALP039EV.pdf": {
+      "subject": "Technology",
+      "label": "Section B&C / Higher Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "status": "B2–3 and C1–5 including alternatives. C2(b)(ii) follows printed comparator polarity, not reversed scheme prose; (iii) conceptual isolation only, no mains installation procedure. C2(d) distinguishes indicator enable from flashing.",
+      "cached": true
+    },
+    "exampapers/2023/LC065ALP039IV.pdf": {
+      "subject": "Technology",
+      "label": "Section B&C / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC065GLP014EV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Ordinary Level (EV)",
+      "entries": 12,
+      "baseline": 0,
+      "status": "All numbered tasks, grouping related subparts and describing drawing solutions in words.",
+      "cached": true
+    },
+    "exampapers/2023/LC065GLP014IV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "exampapers/2023/LC065GLP039EV.pdf": {
+      "subject": "Technology",
+      "label": "Section B&C / Ordinary Level (EV)",
+      "entries": 29,
+      "baseline": 0,
+      "status": "B2–3 and C1–5 including alternatives. C1(b) follows paper’s final lamp-off instruction rather than scheme’s inconsistent final label; sound is only a control signal.",
+      "cached": true
+    },
+    "exampapers/2023/LC065GLP039IV.pdf": {
+      "subject": "Technology",
+      "label": "Section B&C / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC065ALP000EV.pdf": {
+      "subject": "Technology",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "baseline": 8,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC065ALP000IV.pdf": {
+      "subject": "Technology",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    },
+    "markingschemes/2023/LC065GLP000EV.pdf": {
+      "subject": "Technology",
+      "label": "Ordinary Level (EV)",
+      "entries": 41,
+      "baseline": 0,
+      "status": "Cited for listed questions.",
+      "cached": true
+    },
+    "markingschemes/2023/LC065GLP000IV.pdf": {
+      "subject": "Technology",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "status": "Parallel Irish-language edition; corresponding English version used where available.",
+      "cached": false
+    }
+  }
+}

@@ -1,0 +1,2479 @@
+{
+  "year": 2024,
+  "entries": 5597,
+  "images": 2646,
+  "notes": [
+    "New rows only; baseline counts record previously indexed questions. Pages count from the first PDF page.",
+    "Long-form and graphical answers may provide worked outlines or construction steps. Alternative tasks and related subparts may be grouped.",
+    "Main session only; alternate Irish translations are not indexed separately."
+  ],
+  "sharedSchemes": {
+    "LC029CLP034EV.pdf": [
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        48
+      ],
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        49
+      ],
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        50
+      ],
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        51
+      ]
+    ],
+    "LC029CLP035EV.pdf": [
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        53
+      ],
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        54
+      ],
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        55
+      ],
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        56
+      ]
+    ],
+    "LC029CLP036EV.pdf": [
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        58
+      ],
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        59
+      ],
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        60
+      ],
+      [
+        "Common",
+        "LC029ALP000EV.pdf",
+        61
+      ]
+    ],
+    "LC027CLP034BV.pdf": [
+      [
+        "Common",
+        "LC027ALP000EV.pdf",
+        31
+      ]
+    ],
+    "LC027CLP035BV.pdf": [
+      [
+        "Common",
+        "LC027ALP000EV.pdf",
+        32
+      ]
+    ],
+    "LC027CLP036BV.pdf": [
+      [
+        "Common",
+        "LC027ALP000EV.pdf",
+        33
+      ]
+    ]
+  },
+  "papers": [
+    {
+      "subject": "Accounting",
+      "paper": "LC032ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 37,
+      "baseline": 22,
+      "gaps": [
+        "Higher Accounting Q1 A and B, Q2–9 complete including 22 baseline rows (Q2b, Q5a/c, Q6b, Q8 and Q9a/e). 37 new. Same-name Higher scheme pp3–33. Statements summarise account lines, with required pages anchoring multi-page questions. Q1B(a) split across scheme pp6–7, Q3(b) pp13–14, Q6(a)(ii) pp22–23. Q5(b) starts p19 and continues p20. Q1 workings pp5,9; Q3 workings p15; Q4 workings p17."
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "paper": "LC032ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "paper": "LC032GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 39,
+      "baseline": 0,
+      "gaps": [
+        "Ordinary Accounting Q1 A and B, Q2–9 all parts, 39 new. Same-name Ordinary scheme pp3–18. Statements summarise account lines. Q6 uses Davy Ltd per paper pp12–13; scheme p14 mislabels the same figures Rush Ltd. Q9 uses Doyle per paper p16, not Joan as in scheme p18."
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "paper": "LC032GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 72,
+      "baseline": 12,
+      "gaps": [
+        "Higher Agricultural Science Q1–18 complete including alternatives, with 12 existing rows. Scheme LC024ALP000EV.pdf pp12–26. Q4 table grouped. IIS rubric pp7–11 has no distinct 2024 paper here."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 90,
+      "baseline": 0,
+      "gaps": [
+        "Ordinary Agricultural Science Q1–18 including alternatives. The seasonal X in Q14(a)(ii) was checked visually against the graph on scheme p18. IIS rubric pp6–11 has no separate question paper."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "paper": "LC007ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 46,
+      "baseline": 8,
+      "gaps": [
+        "Q1–4 including alternatives; Q1 B (a)–(h) already in baseline. Q4(viii) prompts p9, photos A–B p10 and C p11. A follows the explicit Doric key on scheme p7, not an inference from the photograph credit."
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "paper": "LC007ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 39,
+      "baseline": 7,
+      "gaps": [
+        "Q1–Q10 All written subparts covered in combination with the baseline; no safety exclusions. Scheme pp. 16–18 cover the separate modelling project; no matching project brief in the main paper archive. — LC020ALP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 59,
+      "baseline": 0,
+      "gaps": [
+        "Q1–Q10 All written subparts covered in combination with the baseline; no safety exclusions. Scheme pp. 16–18 cover the separate modelling project; no matching project brief in the main paper archive. — LC020GLP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "paper": "LC059ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 45,
+      "baseline": 0,
+      "gaps": [
+        "All six essay options have condensed models with expansion guidance rather than full 300–400 word essays. Option 6 uses the photograph on p13, prompt on p12 and general rubric on scheme p16."
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "paper": "LC059GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 45,
+      "baseline": 0,
+      "gaps": [
+        "All six essay options have condensed models with expansion guidance rather than full 300–400 word essays. Option 6 uses the photograph on p13, prompt on p12 and general rubric on scheme p16."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 21,
+      "baseline": 5,
+      "gaps": [
+        "Q1–7(a,b), Q8–19 including baseline Q2b,Q3a,b,Q5a,b. Shared B/C rubric pp21–25 (subject knowledge p23) in same-name scheme. Illustration sheet LC014ALP004BV.pdf p1 Q1,7; p2 Q2,4,6."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP004BV.pdf",
+      "details": "Picture/Illustration / Higher Level (BV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Illustration sheet only for LC014ALP000EV.pdf. No independent questions. Page 1 Q1,7; page 2 Q2,4,6."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 26,
+      "baseline": 0,
+      "gaps": [
+        "Q1–7(a,b), Q8–19 complete. Same-name Ordinary scheme B/C pp21–25, subject knowledge p23. Illustration sheet LC014GLP004BV.pdf p1 Q1,7; p2 Q3,4,5."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP004BV.pdf",
+      "details": "Picture/Illustration / Ordinary Level (BV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Illustration sheet only for LC014GLP000EV.pdf. No independent questions. Page 1 Q1,7; page 2 Q3,4,5."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025ALP038EV.pdf",
+      "details": "Section A&B / Higher Level (EV)",
+      "entries": 31,
+      "baseline": 14,
+      "gaps": [
+        "Sections A and B, Q1–6 and Q9–10, including existing rows. No new Q7–8 entries: paper pp9–10 and scheme pp11–12 contain genetic engineering or DNA isolation workflow material. Baseline Q7(a) retained."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025ALP038IV.pdf",
+      "details": "Section A&B / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025ALP040EV.pdf",
+      "details": "Section C / Higher Level (EV)",
+      "entries": 91,
+      "baseline": 0,
+      "gaps": [
+        "Higher Biology C Q11–17 complete including all options. Numbered prompts grouped within their roman subparts. Scheme LC025ALP000EV.pdf pp15–32."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025ALP040IV.pdf",
+      "details": "Section C / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025GLP038EV.pdf",
+      "details": "Section A&B / Ordinary Level (EV)",
+      "entries": 45,
+      "baseline": 12,
+      "gaps": [
+        "Ordinary Biology A/B Q1–10 complete including 12 existing rows. Scheme LC025GLP000EV.pdf pp8–14."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025GLP038IV.pdf",
+      "details": "Section A&B / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025GLP040EV.pdf",
+      "details": "Section C / Ordinary Level (EV)",
+      "entries": 100,
+      "baseline": 0,
+      "gaps": [
+        "Ordinary Biology C Q11–17 complete including all options. Numbered prompts grouped within their roman subparts. Scheme LC025GLP000EV.pdf pp15–32."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025GLP040IV.pdf",
+      "details": "Section C / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Bulgarian",
+      "paper": "LC559ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "gaps": [
+        "Higher, matching scheme LC559ALP000EV.pdf. Part I Q1 (five existing vocabulary rows), Q2–6, Part II and both Part III choices covered in full. Q3 scheme pp3–4; Parts II and III both use p5. No omissions or separate audio/Ordinary paper listed."
+      ]
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033ALP032EV.pdf",
+      "details": "Section 1 / Higher Level (EV)",
+      "entries": 8,
+      "baseline": 11,
+      "gaps": [
+        "Higher Business §1 Q1–12 complete with baseline. Added Q4(i–v), Q7 (all five statements), Q12(i–ii). Scheme LC033ALP000EV.pdf pp16,19,22."
+      ]
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033ALP032IV.pdf",
+      "details": "Section 1 / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language parallel version excluded; English paper LC033ALP032EV.pdf covered."
+      ]
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033ALP041EV.pdf",
+      "details": "Section 2 & 3 / Higher Level (EV)",
+      "entries": 52,
+      "baseline": 0,
+      "gaps": [
+        "Higher Business §2 ABQ A–C and §3 Q1–8 all subparts, including optional alternatives. LC033ALP000EV.pdf pp23–58. Multi-page scheme anchors: ABQ A pp23–25, B(ii) pp26–27 and C pp28–30 cite first relevant page; Q1 C(ii) uses three steps on p33. ASAI expansion follows scheme p57."
+      ]
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033ALP041IV.pdf",
+      "details": "Section 2 & 3 / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language parallel version excluded; English paper LC033ALP041EV.pdf covered."
+      ]
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033GLP032EV.pdf",
+      "details": "Section 1 / Ordinary Level (EV)",
+      "entries": 5,
+      "baseline": 14,
+      "gaps": [
+        "Ordinary Business §1 Q1–15 complete with baseline. Added Q3(i–iv), Q6(i). Scheme LC033GLP000EV.pdf pp7,9."
+      ]
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033GLP032IV.pdf",
+      "details": "Section 1 / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language parallel version excluded; English paper LC033GLP032EV.pdf covered."
+      ]
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033GLP033EV.pdf",
+      "details": "Section 2 / Ordinary Level (EV)",
+      "entries": 69,
+      "baseline": 0,
+      "gaps": [
+        "Ordinary Business §2 Q1–9 all subparts and optional alternatives; LC033GLP000EV.pdf pp12–36. Q1 A cites 1980 Act as specified by scheme rather than presenting it as current retail law."
+      ]
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033GLP033IV.pdf",
+      "details": "Section 2 / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language parallel version excluded; English paper LC033GLP033EV.pdf covered."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 94,
+      "baseline": 30,
+      "gaps": [
+        "Q1–2 and Q4–11 including both Q11(d) options; 30 existing refs retained (Q4, Q5 except b vi, Q7). Omit Q3 throughout: paper p4 and scheme pp8–9 include a sulfur dioxide releasing practical. Same-file scheme LC022ALP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 83,
+      "baseline": 17,
+      "gaps": [
+        "Q2–7 and Q9–11 including both Q4(l) and Q11(d) options; 17 existing refs retained across Q4–6. Omit Q1 (ethyne generation, paper p2 and scheme p6) and Q8 (flammable gas ignition, paper p9 and scheme p13), including all subparts sharing those images. Same-file scheme LC022GLP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 35,
+      "baseline": 2,
+      "gaps": [
+        "Q1–16 including both Q1 matching alternatives and all essay options; baseline Q6(b) and Q10(b) not duplicated. Q11(b)–16 share Higher essay rubric p13; Q14 and Q16 require both parts. Paper X stimuli LC008ALP004BV.pdf pp1–6. Pre-submitted research report not a written question."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008ALP004BV.pdf",
+      "details": "Picture/Illustration / Higher Level (BV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Higher Paper X: stimuli only for LC008ALP000EV.pdf Q1 p1, Q2–3 p2, Q4 p3, Q5–6 p4, Q7 p5 and Q8 p6; no independent questions."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008GLP0004BV.pdf",
+      "details": "/ Ordinary Level (BV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Ordinary Paper X: stimuli only for LC008GLP000EV.pdf Q1 p1, Q2–3 p2, Q4 p3, Q5 p4 and Q6 p5 (Irish p6); no independent questions."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 46,
+      "baseline": 0,
+      "gaps": [
+        "Q1–16 including all Q11 options. Q10(b) begins p14, Caesar answer space p15. Q11(b) common rubric p10; Q12–16 share Ordinary essay rubric p11; Q13 requires both parts. Paper X stimuli LC008GLP0004BV.pdf pp1–5. Pre-submitted research report not a written question."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Computer Science",
+      "paper": "LC219ALP038EV.pdf",
+      "details": "Section A&B / Higher Level (EV)",
+      "entries": 38,
+      "baseline": 7,
+      "gaps": [
+        "Sections A and B, Q1–15 — LC219ALP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Computer Science",
+      "paper": "LC219ALP038IV.pdf",
+      "details": "Section A&B / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Computer Science",
+      "paper": "LC219ALP040EV.pdf",
+      "details": "Section C / Higher Level (EV)",
+      "entries": 8,
+      "baseline": 0,
+      "gaps": [
+        "Section C, Q16 (a) and (b) — LC219ALP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Computer Science",
+      "paper": "LC219ALP040IV.pdf",
+      "details": "Section C / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Computer Science",
+      "paper": "LC219GLP038EV.pdf",
+      "details": "Section A&B / Ordinary Level (EV)",
+      "entries": 37,
+      "baseline": 0,
+      "gaps": [
+        "Sections A and B, Q1–15 — LC219GLP000EV.pdf",
+        "Q15(d)(i) uses inclusive whole-number bands as printed in the question; the sample pseudocode leaves boundary gaps."
+      ]
+    },
+    {
+      "subject": "Computer Science",
+      "paper": "LC219GLP038IV.pdf",
+      "details": "Section A&B / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Computer Science",
+      "paper": "LC219GLP040EV.pdf",
+      "details": "Section C / Ordinary Level (EV)",
+      "entries": 7,
+      "baseline": 0,
+      "gaps": [
+        "Section C, Q16 (a) and (b) — LC219GLP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Computer Science",
+      "paper": "LC219GLP040IV.pdf",
+      "details": "Section C / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 29,
+      "baseline": 4,
+      "gaps": [
+        "Q1–10 including alternative Q10. Existing Q4(a), Q5(a,c), Q8(c) retained. Q1(a) detail list continues p. 5. No omitted subparts. Drawings described in words. IV translation not duplicated."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029CLP034EV.pdf",
+      "details": "Practical Test Day 1 / Common Level (EV)",
+      "entries": 9,
+      "baseline": 0,
+      "gaps": [
+        "Common Day 1 → Higher LC029ALP000EV.pdf pp. 48–51 (day heading p. 47): awards display drawing p. 2, criteria i–ix. No task omissions."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029CLP035EV.pdf",
+      "details": "Practical Test Day 2 / Common Level (EV)",
+      "entries": 9,
+      "baseline": 0,
+      "gaps": [
+        "Common Day 2 → Higher LC029ALP000EV.pdf pp. 53–56 (day heading p. 52): awards display drawing p. 2, criteria i–ix. No task omissions."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029CLP036EV.pdf",
+      "details": "Practical Test Day 3 / Common Level (EV)",
+      "entries": 9,
+      "baseline": 0,
+      "gaps": [
+        "Common Day 3 → Higher LC029ALP000EV.pdf pp. 58–61 (day heading p. 57): awards display drawing p. 2, criteria i–ix. No task omissions."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 30,
+      "baseline": 0,
+      "gaps": [
+        "Q1–9, including all nine terms in Q8. Q1 follows paper truss 200 × 40, not scheme 200 × 50. No omitted subparts. Drawings described in words. IV translation not duplicated."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Croatian",
+      "paper": "LC567ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "gaps": [
+        "Higher: Q1(a–e) in baseline; added Q2–6, Part II and both Part III essay options. Scheme LC567ALP000EV.pdf (Higher); no omissions. Q4 cites the answer on scheme p4; prompt on p3."
+      ]
+    },
+    {
+      "subject": "Czech",
+      "paper": "LC547ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "gaps": [
+        "Higher: Q1(a–e) in baseline; added Q2–6, Part II and both Part III essay options. Scheme LC547ALP000EV.pdf (Higher); no omissions."
+      ]
+    },
+    {
+      "subject": "Danish",
+      "paper": "LC038ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 9,
+      "baseline": 4,
+      "gaps": []
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP014EV.pdf",
+      "details": "Section A / Higher Level (EV)",
+      "entries": 7,
+      "baseline": 1,
+      "gaps": [
+        "A-1 to A-4 — LC562ALP000EV.pdf",
+        "Construction answers paired with full graphical solutions (scheme pp. 15–24); measurements are constructed, not estimated from illustrations."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP014IV.pdf",
+      "details": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP039EV.pdf",
+      "details": "Section B&C / Higher Level (EV)",
+      "entries": 29,
+      "baseline": 0,
+      "gaps": [
+        "B-1 to B-3 and C-1 to C-5; C-1 map on page 3 of LC562ALP014EV.pdf — LC562ALP000EV.pdf",
+        "Construction answers paired with full graphical solutions (scheme pp. 15–24); measurements are constructed, not estimated from illustrations."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP039IV.pdf",
+      "details": "Section B&C / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP014EV.pdf",
+      "details": "Section A / Ordinary Level (EV)",
+      "entries": 8,
+      "baseline": 0,
+      "gaps": [
+        "A-1 to A-4 — LC562GLP000EV.pdf",
+        "Construction answers paired with full graphical solutions (scheme pp. 15–24); measurements are constructed, not estimated from illustrations."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP014IV.pdf",
+      "details": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP039EV.pdf",
+      "details": "Section B&C / Ordinary Level (EV)",
+      "entries": 23,
+      "baseline": 0,
+      "gaps": [
+        "B-1 to B-3 and C-1 to C-5; C-1 map on page 3 of LC562GLP014EV.pdf — LC562GLP000EV.pdf",
+        "Construction answers paired with full graphical solutions (scheme pp. 15–24); measurements are constructed, not estimated from illustrations."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP039IV.pdf",
+      "details": "Section B&C / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Dutch",
+      "paper": "LC017ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "gaps": []
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 61,
+      "baseline": 13,
+      "gaps": [
+        "Higher Economics Q1–16 including all alternatives; 61 new plus 13 baseline rows (Q2a/c, Q3b, Q4a/c, Q7–9 and Q10a(ii)/b). Q10a(i) prefilled, not a task. Same-name Higher scheme pp5–47. Q11b(i) shows unrounded multiplier (scheme p16 truncates). Diagrams described with plotting instructions. Research project rubric pp48–51 not a written exam question."
+      ]
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 60,
+      "baseline": 0,
+      "gaps": [
+        "Ordinary Economics Q1–16 all parts and alternatives, 60 new. Same-name Ordinary scheme pp5–42. Tables completed within relevant subparts; diagrams described with plotting instructions. Research project rubric pp43–45 not a written exam question."
+      ]
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 84,
+      "baseline": 9,
+      "gaps": [
+        "Q1–9 including alternatives. Existing Q1 b,c,f–k,m retained. Q6(c) gas welding rubric continues on p. 22. No omitted subparts. Drawings described in words. IV translation not duplicated."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027CLP034BV.pdf",
+      "details": "Practical Test Day 1 / Common Level (BV)",
+      "entries": 5,
+      "baseline": 0,
+      "gaps": [
+        "Common Day 1 → Higher LC027ALP000EV.pdf p. 31 (Day 1 rubric): assembly, parts 7, 10, 2 left/right and 3, using task on p. 1. No task omissions."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027CLP035BV.pdf",
+      "details": "Practical Test Day 2 / Common Level (BV)",
+      "entries": 5,
+      "baseline": 0,
+      "gaps": [
+        "Common Day 2 → Higher LC027ALP000EV.pdf p. 32 (Day 2 rubric): assembly, parts 7, 10, 2 left/right and 3, using task on p. 1. No task omissions."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027CLP036BV.pdf",
+      "details": "Practical Test Day 3 / Common Level (BV)",
+      "entries": 5,
+      "baseline": 0,
+      "gaps": [
+        "Common Day 3 → Higher LC027ALP000EV.pdf p. 33 (Day 3 rubric): assembly, parts 7, 10, 2 left/right and 3, using task on p. 1. No task omissions."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 87,
+      "baseline": 0,
+      "gaps": [
+        "Q1–7 including alternatives and optional topics. No omitted subparts. Drawings described in words. IV translation not duplicated."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "English",
+      "paper": "LC002ALP100EV.pdf",
+      "details": "Paper One / Higher Level (EV)",
+      "entries": 15,
+      "baseline": 4,
+      "gaps": [
+        "15 new. All Texts 1–3 QA (i)–(iii), QB and compositions 1–7 covered; baseline retains Text 2 QA (i) and all three QB. Compositions are short models. Shared Higher Papers 1 and 2 scheme: LC002ALP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "English",
+      "paper": "LC002ALP200EV.pdf",
+      "details": "Paper Two / Higher Level (EV)",
+      "entries": 27,
+      "baseline": 0,
+      "gaps": [
+        "27 new. Section I A–E both alternatives; II A–C Q1(a,b) and Q2; III A Q1(a,b) and Q2, B Q1–5. No omissions. Comparative examples assume no reuse of the single text. Prescribed works checked against Circular 0013/2022. Shared Higher Papers 1 and 2 scheme: LC002ALP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "English",
+      "paper": "LC002GLP100EV.pdf",
+      "details": "Paper One / Ordinary Level (EV)",
+      "entries": 14,
+      "baseline": 6,
+      "gaps": [
+        "14 new. All Texts 1–3 QA (i), (ii), (iii)(a–b), QB and compositions 1–7 covered. Baseline retains all QB, Text 1 QA (iii)(a), Texts 2 and 3 QA (iii)(b). Texts 2 and 3 QA (iii)(a) (paper pp. 5, 7; scheme pp. 7, 9) repeat Text 1 QA (iii)(a) verbatim and use its baseline entry. Compositions are short models. Shared Ordinary Papers 1 and 2 scheme: LC002GLP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "English",
+      "paper": "LC002GLP200EV.pdf",
+      "details": "Paper Two / Ordinary Level (EV)",
+      "entries": 104,
+      "baseline": 0,
+      "gaps": [
+        "104 new. Section I A–I Q1(a–c), Q2–4; II A–C Q1 and Q2 (a)(i–ii), (b), with distinct paired examples for repeated (b) tasks; III Unseen Q1–2 and A–F Q1(a,b), Q2(i–iii). No omissions. Comparative examples assume no reuse of the single text. Prescribed works checked against Circular 0013/2022. Shared Ordinary Papers 1 and 2 scheme: LC002GLP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "Estonian",
+      "paper": "LC552ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "gaps": [
+        "Higher only. Q1(a–e) already present; Q2–6, Part II and both Part III options added. Paper p4 → same-name scheme pp3–5; shared writing criteria on p5."
+      ]
+    },
+    {
+      "subject": "Finnish",
+      "paper": "LC049ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 7,
+      "baseline": 5,
+      "gaps": [
+        "Higher only. Q1(a–e) already present; Q2–6, Part II and Part III (1) added. Paper p4 → same-name scheme pp3–4. Part III (2) omitted: paper p4 asks about reading and brain health, but scheme p4 instead discusses responsibility for smart-device use. No matching option-specific rubric."
+      ]
+    },
+    {
+      "subject": "French",
+      "paper": "LC010ALP000BV.pdf",
+      "details": "Higher Level (BV)",
+      "entries": 27,
+      "baseline": 3,
+      "gaps": [
+        "A Q1–2 all parts including existing A Q1 3(b), A Q2 3(a), 4(a); B Q1(a–c), Q2–6. LC010ALP000EV.pdf pp5–13; B shared rubric pp14–15 (grid p15). No omissions."
+      ]
+    },
+    {
+      "subject": "French",
+      "paper": "LC010ALPA00BV.pdf",
+      "details": "Aural Paper / Higher Level (BV)",
+      "entries": 21,
+      "baseline": 0,
+      "gaps": [
+        "Listening A–E all parts; LC010ALP000EV.pdf pp16–22, script pp24–28. No omissions."
+      ]
+    },
+    {
+      "subject": "French",
+      "paper": "LC010GLP000BV.pdf",
+      "details": "Ordinary Level (BV)",
+      "entries": 56,
+      "baseline": 0,
+      "gaps": [
+        "A Q1–4 all parts, B Q1(a) all 10 gaps, Q1(b) all 9 fields, Q2(a,b) and Q3(a,b) including alternatives. LC010GLP000EV.pdf pp4–18; formal layout supplement p23. No omissions."
+      ]
+    },
+    {
+      "subject": "French",
+      "paper": "LC010GLPA00BV.pdf",
+      "details": "Aural Paper / Ordinary Level (BV)",
+      "entries": 20,
+      "baseline": 0,
+      "gaps": [
+        "Listening A–E all parts; LC010GLP000EV.pdf pp19–22 (B and C share p20). No omissions."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005ALP042EV.pdf",
+      "details": "Part 1 / Higher Level (EV)",
+      "entries": 14,
+      "baseline": 9,
+      "gaps": [
+        "Q1–12 including nine baseline rows. Related short subparts grouped. Scheme LC005ALP000EV.pdf p4."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005ALP042IV.pdf",
+      "details": "Part 1 / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005ALP043EV.pdf",
+      "details": "Part 2 / Higher Level (EV)",
+      "entries": 64,
+      "baseline": 0,
+      "gaps": [
+        "Q1–24 including both Q2B alternatives. Extended answers are worked outlines; Q1A, Q4A, Q7A, Q12A and graphs give construction guidance, not completed drawings. Q7A requires the OS source for precise point/line placements. Scheme LC005ALP000EV.pdf pp6–54. Investigation rubric pp55–59 has no separate paper."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005ALP043IV.pdf",
+      "details": "Part 2 / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005CLP003EV.pdf",
+      "details": "Map / Common Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Common Bantry mapping material for both levels; no standalone questions or Common rubric."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005CLPC00EV.pdf",
+      "details": "Source Paper / Common Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Common Bantry source/legend for both levels; no standalone questions or Common rubric."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005GLP042EV.pdf",
+      "details": "Part 1 / Ordinary Level (EV)",
+      "entries": 16,
+      "baseline": 0,
+      "gaps": [
+        "Q1–12. Related subparts grouped. Q7(iii) describes the symbol verified against the shared legend. Scheme LC005GLP000EV.pdf pp7–8."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005GLP042IV.pdf",
+      "details": "Part 1 / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005GLP043EV.pdf",
+      "details": "Part 2 / Ordinary Level (EV)",
+      "entries": 63,
+      "baseline": 0,
+      "gaps": [
+        "Q1–12 including both Q2B alternatives. Extended answers are worked outlines. Q1A, Q4A, Q7A, Q10A, graphs and diagrams give construction guidance, not completed drawings. Q1A, Q7A and Q10A require the shared map/photo for exact placements. Bantry town grid reference V 997 488 cross-checked against https://en.wikipedia.org/wiki/Bantry. Scheme LC005GLP000EV.pdf pp10–35. No separate investigation question paper."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005GLP043IV.pdf",
+      "details": "Part 2 / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011ALP000BV.pdf",
+      "details": "Higher Level (BV)",
+      "entries": 29,
+      "baseline": 10,
+      "gaps": [
+        "Text I Q1–4, Text II Q1–4, both Äußerung options (paper p16 headed Text II; scheme pp13–14 labelled Text I), both written options including optional points. Text I Grammatik Q1–2 already indexed (10 rows). Scheme LC011ALP000EV.pdf pp5–17."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011ALPA00BV.pdf",
+      "details": "Aural Paper / Higher Level (BV)",
+      "entries": 25,
+      "baseline": 0,
+      "gaps": [
+        "Parts I–IV, all items. Same-level written scheme LC011ALP000EV.pdf pp20–27 (transcript pp28–31)."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011GLP000BV.pdf",
+      "details": "Ordinary Level (BV)",
+      "entries": 68,
+      "baseline": 0,
+      "gaps": [
+        "Texts I–III all reading questions, both grammar choices, both short writing tasks and both long writing options with openings. Picture story scenes 2–6 grouped. Scheme LC011GLP000EV.pdf pp5–20."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011GLPA00BV.pdf",
+      "details": "Aural Paper / Ordinary Level (BV)",
+      "entries": 23,
+      "baseline": 0,
+      "gaps": [
+        "Parts I–IV, all items. Same-level written scheme LC011GLP000EV.pdf pp21–26 (transcript pp27–30)."
+      ]
+    },
+    {
+      "subject": "History",
+      "paper": "LC004ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 46,
+      "baseline": 7,
+      "gaps": [
+        "All DBQ Q1(a–d), Q2–3(a–b), Q4; all 11 printed topics Q1–4. LC004ALP000EV.pdf Later Modern DBQ pp9–13, essays pp14–19. Baseline Q1(a–c), Q2(a–b), Q3(a–b) not duplicated. DBQ texts on paper p3. Research Study Report is pre-submitted, not a separate question."
+      ]
+    },
+    {
+      "subject": "History",
+      "paper": "LC004ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "History",
+      "paper": "LC004GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 158,
+      "baseline": 0,
+      "gaps": [
+        "All DBQ Q1(a–e), Q2–3(a–b), Q4; all 11 printed topics A1–5, B1–4, C1–4 and alternative A1–5 p15. LC004GLP000EV.pdf Later Modern pp9–16 (general B/C criteria p12, topic notes pp13–16). DBQ texts on paper p3. Research Study Report is pre-submitted, not a separate question."
+      ]
+    },
+    {
+      "subject": "History",
+      "paper": "LC004GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "paper": "LC096ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 53,
+      "baseline": 0,
+      "gaps": [
+        "All DBQ Q1(a–d), Q2–3(a–b), Q4; all 11 printed topics Q1–4. LC004ALP000EV.pdf Early Modern DBQ pp24–27, essays pp28–33. DBQ texts on paper p3. Research Study Report is pre-submitted, not a separate question."
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "paper": "LC096GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 158,
+      "baseline": 0,
+      "gaps": [
+        "All DBQ Q1(a–e), Q2–3(a–b), Q4; all 11 printed topics A1–5, B1–4, C1–4 and alternative A1–5 p15. LC004GLP000EV.pdf Early Modern pp21–28 (general B/C criteria p24, topic notes pp25–28). DBQ texts on paper p3. Research Study Report is pre-submitted, not a separate question."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098ALP014EV.pdf",
+      "details": "Section A / Higher Level (EV)",
+      "entries": 7,
+      "baseline": 7,
+      "gaps": [
+        "Section A Q1–14 complete: Q1–6 and Q12 retained, Q7–11 and Q13–14 new. Paired with LC098ALP000EV.pdf pp6–10. No separate coursework paper in index."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098ALP014IV.pdf",
+      "details": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098ALP039EV.pdf",
+      "details": "Section B&C / Higher Level (EV)",
+      "entries": 42,
+      "baseline": 0,
+      "gaps": [
+        "Section B Q1–5 and Section C Q1–4 complete including all electives and options. Paired with LC098ALP000EV.pdf pp11–29. Coursework rubric not a separate archived paper."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098ALP039IV.pdf",
+      "details": "Section B&C / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098GLP014EV.pdf",
+      "details": "Section A / Ordinary Level (EV)",
+      "entries": 14,
+      "baseline": 0,
+      "gaps": [
+        "Section A Q1–14 complete. Paired with LC098GLP000EV.pdf pp6–9. No separate coursework paper in index."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098GLP014IV.pdf",
+      "details": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098GLP039EV.pdf",
+      "details": "Section B&C / Ordinary Level (EV)",
+      "entries": 43,
+      "baseline": 0,
+      "gaps": [
+        "Section B Q1–5 and Section C Q1–4 complete including all electives and options. Paired with LC098GLP000EV.pdf pp10–25. Coursework rubric not a separate archived paper."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098GLP039IV.pdf",
+      "details": "Section B&C / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Hungarian",
+      "paper": "LC551ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "gaps": [
+        "Higher, matching scheme LC551ALP000EV.pdf. Part I Q1 (five existing vocabulary rows), Q2–6, Part II and both Part III choices covered in full. Q3 scheme pp3–4, Q6 pp4–5. Parts II and III share criteria on p5, commentary pp5–6, essay options p6. No omissions or separate audio/Ordinary paper listed."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001ALP100IV.pdf",
+      "details": "Paper One / Higher Level (IV)",
+      "entries": 25,
+      "baseline": 7,
+      "gaps": [
+        "25 new; paired with LC001ALP000IV.pdf (same level; PDF pages). All listening A–C (16 new; existing A Fógra 1 Q1(b), Q2, Q3; B Comhrá 2 An Dara Mír Q1; C Píosa 1 Q1, Q2 and Píosa 2 Q3 retained), and all 9 composition choices, shared rubric p12. Composition examples condensed, not full 500–600-word submissions."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001ALP200IV.pdf",
+      "details": "Paper Two / Higher Level (IV)",
+      "entries": 60,
+      "baseline": 0,
+      "gaps": [
+        "60 new; paired with LC001ALP000IV.pdf (same level; PDF pages). All 34 reading parts Q1 A/B, all prose Q2 A/B including film and drama alternatives, all poetry Q3 A/B and Q4 A–F including F(i)–(iii). Condensed models; optional works illustrate open rubrics. Multi-page criteria anchored to question start: Q2A pp28–31; Q4 A pp42–43, B pp43–44, C pp44–45, D pp45–46, E pp46–47, F(i) pp47–49, F(iii) pp49–50. F prompts p12, poem p13."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001BLP000IV.pdf",
+      "details": "Foundation Level (IV)",
+      "entries": 60,
+      "baseline": 0,
+      "gaps": [
+        "60 new; paired with LC001BLP000IV.pdf (same level; PDF pages). All listening Q1–8 (scheme key p3, transcript pp17–19), matching 1–10, all 30 reading items Q2–3, writing Q4(a) grouped by picture pairs pp9–10, Q4(b) fields and paragraph pp11–12, Q5(a) p13 and Q5(b) pp14–15 (specific image rubric p15). Q3(a)(2) follows official 2023 key, not an independent historical claim."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001GLP100IV.pdf",
+      "details": "Paper One / Ordinary Level (IV)",
+      "entries": 28,
+      "baseline": 0,
+      "gaps": [
+        "28 new; paired with LC001GLP000IV.pdf (same level; PDF pages). All 19 listening prompts A–C, all 9 composition choices A–D, shared rubric p10; concise models, not full half pages."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001GLP200IV.pdf",
+      "details": "Paper Two / Ordinary Level (IV)",
+      "entries": 57,
+      "baseline": 0,
+      "gaps": [
+        "57 new; paired with LC001GLP000IV.pdf (same level; PDF pages). All Q1 A/B parts, Q2 A/B including both film and drama alternatives and Q3 A/B including separate Q3A(b)(i)(a–d). Condensed models for essays; elective examples use open rubrics. Q2A(c) drama pp23–24; Q3A(a)(iii) pp27–28."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013ALP000BV.pdf",
+      "details": "Higher Level (BV)",
+      "entries": 43,
+      "baseline": 5,
+      "gaps": [
+        "A Q1–5; B Q1, Q2A/B and Q3A/B both options each; C Q1(a–e), Q2 and Q3(a,b). Includes existing A Q3(a,b), B Q1 1(b), 4(b), B Q2B 2(a). LC013ALP000EV.pdf pp9–21; Q3B essay 1 spans pp18–19. C1 and C2 share p20 and C3 alternatives p21; essay and writing descriptors pp22–25. No omissions."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013ALPA00BV.pdf",
+      "details": "Aural Paper / Higher Level (BV)",
+      "entries": 24,
+      "baseline": 0,
+      "gaps": [
+        "Listening A Q1–8 and B dialogues 1–3 all parts; LC013ALP000EV.pdf pp6–8 (dialogues 1 and 2 share p7), script pp27–30. No omissions."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013GLP000BV.pdf",
+      "details": "Ordinary Level (BV)",
+      "entries": 69,
+      "baseline": 0,
+      "gaps": [
+        "A Q1–2, B Q1–5, C Q1(a,b), Q2 all fields including alternatives and Q3 all eight positions. LC013GLP000EV.pdf PDF pp7–16; C Q1(b) and Q2 share p15. A Q1.1 automatic marks for misprint, B Q3 4(b) either answer accepted. No omissions."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013GLPA00BV.pdf",
+      "details": "Aural Paper / Ordinary Level (BV)",
+      "entries": 24,
+      "baseline": 0,
+      "gaps": [
+        "Listening A Q1–8 and B dialogues 1–3 all parts; LC013GLP000EV.pdf PDF pp4–6 (A and dialogue 1 share p4), script pp18–21. No omissions."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058ALP000BV.pdf",
+      "details": "Higher Level (BV)",
+      "entries": 81,
+      "baseline": 0,
+      "gaps": []
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058ALPA00BV.pdf",
+      "details": "Aural Paper / Higher Level (BV)",
+      "entries": 31,
+      "baseline": 0,
+      "gaps": []
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058GLP000BV.pdf",
+      "details": "Ordinary Level (BV)",
+      "entries": 81,
+      "baseline": 0,
+      "gaps": []
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058GLPA00BV.pdf",
+      "details": "Aural Paper / Ordinary Level (BV)",
+      "entries": 30,
+      "baseline": 0,
+      "gaps": []
+    },
+    {
+      "subject": "Latin",
+      "paper": "LC006ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 56,
+      "baseline": 0,
+      "gaps": [
+        "Q1–5 including composition, all translation options and individual choices. Q5(ii) scheme pp8–9. Q5(vi) prompts on p7; supporting photographs B on p8, C–D on p9."
+      ]
+    },
+    {
+      "subject": "Latvian",
+      "paper": "LC549ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "gaps": [
+        "Higher only. Q1(a–e) already present; Q2–6, Part II and both Part III options added. Paper p4 → same-name scheme pp3–5. Q4 prompt on scheme p3, answer on p4. Part III is labelled 40 marks on paper p4 but 30 on scheme p5; both topics match."
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "paper": "LC462CLP000EV.pdf",
+      "details": "Common Level (EV)",
+      "entries": 31,
+      "baseline": 16,
+      "gaps": [
+        "Link Modules Common LC462CLP000EV.pdf: A Q1–8 (AV answers verified via scheme pp2–3; no DVD supplied), B Q1–3 (case p9, questions pp10–12, scheme pp4–5), C Q1–7 complete with baseline. Added C Q2–3, Q4(c,d), Q5(c,d), Q6(d), Q7(a); personal responses are examples. LC462CLP044EV.pdf is a separate portfolio rubric without an exam question paper; excluded."
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "paper": "LC462CLP000IV.pdf",
+      "details": "Common Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language parallel version excluded; English paper LC462CLP000EV.pdf covered."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "paper": "LC550ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 16,
+      "baseline": 14,
+      "gaps": [
+        "Q1–5 all options, including 14 baseline rows. Writing models shortened; shared marking grid p10."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "paper": "LC550ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "paper": "LC550ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "entries": 27,
+      "baseline": 0,
+      "gaps": [
+        "All listening items A–E. Combined LC550ALP000EV.pdf pp. 11–15."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "paper": "LC550ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "paper": "LC550GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 45,
+      "baseline": 0,
+      "gaps": [
+        "Q1–5 all options; Q5a–c each split by page into consecutive response groups. Q4 grid p11, Q5 grid p12."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "paper": "LC550GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "paper": "LC550GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "entries": 29,
+      "baseline": 0,
+      "gaps": [
+        "All listening items A–E. Combined LC550GLP000EV.pdf pp. 13–15."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "paper": "LC550GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Maltese",
+      "paper": "LC557ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 10,
+      "baseline": 2,
+      "gaps": [
+        "Q1(a,c) in baseline; (b,d) added. Q1(d) l-isfida matches scheme p3 item (e); omitted Q1(e) il-ħidma because the scheme substitutes jibqa’ mistgħaġeb and supplies no corresponding answer. Q2–6, II and both III prompts covered; scheme p4 repeats both essay choices without sample answers."
+      ]
+    },
+    {
+      "subject": "Mandarin Chinese",
+      "paper": "LC566ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 35,
+      "baseline": 0,
+      "gaps": []
+    },
+    {
+      "subject": "Mandarin Chinese",
+      "paper": "LC566ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Mandarin Chinese",
+      "paper": "LC566ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "entries": 40,
+      "baseline": 0,
+      "gaps": []
+    },
+    {
+      "subject": "Mandarin Chinese",
+      "paper": "LC566ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Mandarin Chinese",
+      "paper": "LC566GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 58,
+      "baseline": 0,
+      "gaps": []
+    },
+    {
+      "subject": "Mandarin Chinese",
+      "paper": "LC566GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Mandarin Chinese",
+      "paper": "LC566GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "entries": 35,
+      "baseline": 0,
+      "gaps": []
+    },
+    {
+      "subject": "Mandarin Chinese",
+      "paper": "LC566GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP100EV.pdf",
+      "details": "Paper One / Higher Level (EV)",
+      "entries": 20,
+      "baseline": 26,
+      "gaps": [
+        "Q1–Q10 All written subparts covered in combination with the baseline; no safety exclusions. — LC003ALP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP100IV.pdf",
+      "details": "Paper One / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP200EV.pdf",
+      "details": "Paper Two / Higher Level (EV)",
+      "entries": 46,
+      "baseline": 0,
+      "gaps": [
+        "Q1–Q10 All written subparts covered in combination with the baseline; no safety exclusions. Q8(c)(iv) scheme starts p.44, concluding on p.45. Q10(a)(iii) uses the scheme’s rounded angle, with full-precision result also given. — LC003ALP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP200IV.pdf",
+      "details": "Paper Two / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP000EV.pdf",
+      "details": "Foundation Level (EV)",
+      "entries": 38,
+      "baseline": 17,
+      "gaps": [
+        "Q1–Q11 All written subparts covered in combination with the baseline; no safety exclusions. — LC003BLP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP000IV.pdf",
+      "details": "Foundation Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP100EV.pdf",
+      "details": "Paper One / Ordinary Level (EV)",
+      "entries": 39,
+      "baseline": 11,
+      "gaps": [
+        "Q1–Q10 All written subparts covered in combination with the baseline; no safety exclusions. — LC003GLP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP100IV.pdf",
+      "details": "Paper One / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP200EV.pdf",
+      "details": "Paper Two / Ordinary Level (EV)",
+      "entries": 53,
+      "baseline": 0,
+      "gaps": [
+        "Q1–Q10 All written subparts covered in combination with the baseline; no safety exclusions. — LC003GLP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP200IV.pdf",
+      "details": "Paper Two / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Modern Greek",
+      "paper": "LC019ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "gaps": [
+        "Group 1 Q1 all five words already in baseline. Added Q2–6, Group 2 and both Group 3 essays. Scheme Q5 pp4–5, Group 2 pp5–6 and Group 3 first essay pp6–7."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP006EV.pdf",
+      "details": "Composing / Higher Level (EV)",
+      "entries": 0,
+      "baseline": 1,
+      "gaps": [
+        "No new music rows: score, composition and listening material excluded; existing text-only guidance retained where present."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP006IV.pdf",
+      "details": "Composing / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "No new music rows: score, composition and listening material excluded; existing text-only guidance retained where present."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP007EV.pdf",
+      "details": "Elective / Higher Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "No new music rows: score, composition and listening material excluded; existing text-only guidance retained where present."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP007IV.pdf",
+      "details": "Elective / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "No new music rows: score, composition and listening material excluded; existing text-only guidance retained where present."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP008EV.pdf",
+      "details": "Listening / Higher Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "No new music rows: score, composition and listening material excluded; existing text-only guidance retained where present."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP008IV.pdf",
+      "details": "Listening / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "No new music rows: score, composition and listening material excluded; existing text-only guidance retained where present."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP006EV.pdf",
+      "details": "Composing / Ordinary Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "No new music rows: score, composition and listening material excluded; existing text-only guidance retained where present."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP006IV.pdf",
+      "details": "Composing / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "No new music rows: score, composition and listening material excluded; existing text-only guidance retained where present."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP008EV.pdf",
+      "details": "Listening / Ordinary Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "No new music rows: score, composition and listening material excluded; existing text-only guidance retained where present."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP008IV.pdf",
+      "details": "Listening / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "No new music rows: score, composition and listening material excluded; existing text-only guidance retained where present."
+      ]
+    },
+    {
+      "subject": "Physical Education",
+      "paper": "LC225ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 44,
+      "baseline": 9,
+      "gaps": [
+        "Q1–18 including nine baseline rows. Case context p14. Q14(d) and personal plan tasks use illustrative answers, not student records. Scheme LC225ALP000EV.pdf pp4–28. Physical Activity Project and Performance Assessment rubrics pp30–45 have no separate question paper."
+      ]
+    },
+    {
+      "subject": "Physical Education",
+      "paper": "LC225ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Physical Education",
+      "paper": "LC225GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 49,
+      "baseline": 0,
+      "gaps": [
+        "Q1–18 including case study (source pp12–13). Scheme LC225GLP000EV.pdf pp4–22. Physical Activity Project and Performance Assessment rubrics pp24–39 have no separate question paper."
+      ]
+    },
+    {
+      "subject": "Physical Education",
+      "paper": "LC225GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 117,
+      "baseline": 18,
+      "gaps": [
+        "117 new. Q1–14 complete including both Q6(l) options; retain 18 existing Q6(b–l), Q10(a)(i,iii–v) and Q10(b)(i–iii). Q7(vii)(b) uses the stated flight time per scheme p13; Q10(a)(ii) describes observation only. Same-level scheme LC021ALP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 116,
+      "baseline": 12,
+      "gaps": [
+        "116 new. Q1–14 complete; retain 12 existing Q6(a–c,e–g,j–k) and Q7(i–iii,vi). Same-level scheme LC021GLP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 175,
+      "baseline": 0,
+      "gaps": [
+        "175 new. Q1–10 and Q12 including all optional parts except Q6(b)(v) (scheme p16 reverses induction sign) and Q6(c)(iii) (scheme p17 assigns downward force to wire rather than supported magnet so pole inference is disputed). Q6(c)(i) explains downward balance load using action and reaction. Omit all Q11(a–b): paper p13 and scheme p28 share ethyne preparation material. Same-level scheme LC023ALP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 138,
+      "baseline": 0,
+      "gaps": [
+        "138 new. Q1–11 and Q12(c) complete. Omit Q12(a–b) together because paper p13 includes toxic gas preparation; scheme pp27–28 unused. Q10(viii) follows scheme p24 worked 0.107 M rather than its stray 0.1188 M. Same-level scheme LC023GLP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Polish",
+      "paper": "LC548ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 34,
+      "baseline": 4,
+      "gaps": [
+        "Q1–5 including baseline Q1d and Q2f. Condensed writing models including Q5 photo descriptions. Content p10, expression p11."
+      ]
+    },
+    {
+      "subject": "Polish",
+      "paper": "LC548ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Polish",
+      "paper": "LC548ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "entries": 22,
+      "baseline": 0,
+      "gaps": [
+        "All listening items A–E. Combined LC548ALP000EV.pdf pp. 12–16."
+      ]
+    },
+    {
+      "subject": "Polish",
+      "paper": "LC548ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Polish",
+      "paper": "LC548GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 40,
+      "baseline": 0,
+      "gaps": [
+        "All written tasks including picture options on pp17, 19 and 20. Shared writing rubric p10."
+      ]
+    },
+    {
+      "subject": "Polish",
+      "paper": "LC548GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Polish",
+      "paper": "LC548GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "entries": 22,
+      "baseline": 0,
+      "gaps": [
+        "All listening items A–E. Combined LC548GLP000EV.pdf pp. 11–15."
+      ]
+    },
+    {
+      "subject": "Polish",
+      "paper": "LC548GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Politics and Society",
+      "paper": "LC568ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 19,
+      "baseline": 9,
+      "gaps": [
+        "Q1(a–o), Q2(a–g), Q3(a,b), Q4–7 complete including baseline Q1(a–d,g,i–k,m). Q3–7 use shared Section C criteria p12 of same-name Higher scheme. No separate project paper."
+      ]
+    },
+    {
+      "subject": "Politics and Society",
+      "paper": "LC568ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Politics and Society",
+      "paper": "LC568GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 42,
+      "baseline": 0,
+      "gaps": [
+        "Q1(a–t including d i–iii), Q2(a–e), Q3(a–e), Q4(a–d), Q5–10 complete. Q5–10 use shared Section C criteria p14 of same-name Ordinary scheme. No separate project paper."
+      ]
+    },
+    {
+      "subject": "Politics and Society",
+      "paper": "LC568GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "paper": "LC018ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 29,
+      "baseline": 3,
+      "gaps": [
+        "Q1–5 including all image choices p11 and baseline Q1f(i–iii). Shortened models for Q4–5. Shared writing grid p10."
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "paper": "LC018ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "paper": "LC018ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "entries": 34,
+      "baseline": 0,
+      "gaps": [
+        "All listening items A–E. Combined LC018ALP000EV.pdf pp. 11–15."
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "paper": "LC018ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "paper": "LC018GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 29,
+      "baseline": 0,
+      "gaps": [
+        "Q1–5 including all picture choices. Paper Part B pp11–14 has two 30-mark writing tasks, Q4 and Q5. The sole 30-mark writing grid on scheme p9 is labelled Q3 and 4; Q3 comprehension is separately keyed on p8. Q5 uses the general writing criteria, not a picture-specific key."
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "paper": "LC018GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "paper": "LC018GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "entries": 30,
+      "baseline": 0,
+      "gaps": [
+        "All listening items A–E. Combined LC018GLP000EV.pdf pp. 10–14."
+      ]
+    },
+    {
+      "subject": "Portuguese",
+      "paper": "LC018GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Religious Education",
+      "paper": "LC223ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 24,
+      "baseline": 3,
+      "gaps": [
+        "All written items including baseline Q1(a i,ii;b), new Q2(a,b), Sections B–D(a–c), E(a,b), H(a i,ii;b i,ii), I(a–c), J(a i,ii;b). Same-name Higher scheme. Coursework titles p27 onward lack a separate matching exam paper. H(a ii) points on pp18–19 (starts p18)."
+      ]
+    },
+    {
+      "subject": "Religious Education",
+      "paper": "LC223GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 31,
+      "baseline": 0,
+      "gaps": [
+        "Q1–3 including 3b i,ii; Sections B–D(a–c including B b i,ii), E(a i,ii;b), H(a,b i,ii each), I(a;b i,ii), J(a,b i,ii each) complete. Same-name Ordinary scheme. Coursework titles p30 onward lack a separate matching exam paper."
+      ]
+    },
+    {
+      "subject": "Romanian",
+      "paper": "LC553ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "gaps": [
+        "Higher, matching scheme LC553ALP000EV.pdf. Part I Q1 (five existing vocabulary rows), Q2–6, Part II and both Part III choices covered in full. Q3 scheme pp4–5, Q5 pp5–6. Parts II and III share criteria on p7, discussion p7, essay options p8. No omissions or separate audio/Ordinary paper listed."
+      ]
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099ALP000BV.pdf",
+      "details": "Higher Level (BV)",
+      "entries": 68,
+      "baseline": 0,
+      "gaps": []
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099ALPA00BV.pdf",
+      "details": "Aural Paper / Higher Level (BV)",
+      "entries": 24,
+      "baseline": 0,
+      "gaps": []
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099GLP000BV.pdf",
+      "details": "Ordinary Level (BV)",
+      "entries": 64,
+      "baseline": 0,
+      "gaps": [
+        "Section I A Q1 handwriting: all six phrases have spelling and joining guidance, not a rendered cursive specimen."
+      ]
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099GLPA00BV.pdf",
+      "details": "Aural Paper / Ordinary Level (BV)",
+      "entries": 20,
+      "baseline": 0,
+      "gaps": []
+    },
+    {
+      "subject": "Slovakian",
+      "paper": "LC554ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "gaps": [
+        "Higher: Q1(a–e) in baseline; added Q2–6, Part II and both Part III essay options. Scheme LC554ALP000EV.pdf (Higher); no omissions. Q4 guidance spans scheme pp3–4; cited p3."
+      ]
+    },
+    {
+      "subject": "Slovenian",
+      "paper": "LC558ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 8,
+      "baseline": 5,
+      "gaps": [
+        "Higher: Q1(a–e) in baseline; added Q2–6, Part II and both Part III essay options. Scheme LC558ALP000EV.pdf (Higher); no omissions. Q5 and Part II cite model answers on scheme pp6 and 7 respectively. Scheme p5 interchanges Q1(a) and (c); baseline follows paper order."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 47,
+      "baseline": 9,
+      "gaps": [
+        "Sections A–C including literature and journalism, short texts, Section B insert questions and all writing alternatives. A Q1(a) 2(a–c), Q1(b) 3(a–c) and B Q2(a–c) already indexed (9 rows). LC012ALP000EV.pdf scheme pp5–11; extended responses group their optional prompts."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish translation not indexed separately; see LC012ALP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALP015EV.pdf",
+      "details": "Section B / Higher Level (EV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Reading insert only. Section B Q1–5 are on LC012ALP000EV.pdf pp13–14, paired with scheme LC012ALP000EV.pdf pp8–9. No standalone questions."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "entries": 26,
+      "baseline": 0,
+      "gaps": [
+        "Q1–7 all subparts. Same-level written scheme LC012ALP000EV.pdf pp12–14 (transcript pp16–18)."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish translation not indexed separately; see LC012ALPA00EV.pdf."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 31,
+      "baseline": 0,
+      "gaps": [
+        "Section A Q1–5, B Q1 and both Q2 options. Writing prompts grouped per task. Scheme LC012GLP000EV.pdf pp5–8."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish translation not indexed separately; see LC012GLP000EV.pdf."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "entries": 22,
+      "baseline": 0,
+      "gaps": [
+        "Q1–7 all subparts. Same-level written scheme LC012GLP000EV.pdf pp9–10 (transcript pp12–14)."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish translation not indexed separately; see LC012GLPA00EV.pdf."
+      ]
+    },
+    {
+      "subject": "Swedish",
+      "paper": "LC039ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 11,
+      "baseline": 2,
+      "gaps": []
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP014EV.pdf",
+      "details": "Section A / Higher Level (EV)",
+      "entries": 13,
+      "baseline": 7,
+      "gaps": [
+        "Section A, Q1–15 — LC065ALP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP014IV.pdf",
+      "details": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP039EV.pdf",
+      "details": "Section B&C / Higher Level (EV)",
+      "entries": 63,
+      "baseline": 0,
+      "gaps": [
+        "Section B Q2–3 and Section C options 1–5, including both alternatives — LC065ALP000EV.pdf",
+        "B Q3(d)(ii) labelled (iii) in scheme p.13; C Q3(b)(ii) spans scheme pp.18–19, cited at 19."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP039IV.pdf",
+      "details": "Section B&C / Higher Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP014EV.pdf",
+      "details": "Section A / Ordinary Level (EV)",
+      "entries": 20,
+      "baseline": 0,
+      "gaps": [
+        "Section A, Q1–12 — LC065GLP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP014IV.pdf",
+      "details": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP039EV.pdf",
+      "details": "Section B&C / Ordinary Level (EV)",
+      "entries": 63,
+      "baseline": 0,
+      "gaps": [
+        "Section B Q2–3 and Section C options 1–5, including both alternatives — LC065GLP000EV.pdf"
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP039IV.pdf",
+      "details": "Section B&C / Ordinary Level (IV)",
+      "entries": 0,
+      "baseline": 0,
+      "gaps": [
+        "Irish-language version not duplicated."
+      ]
+    }
+  ]
+}
