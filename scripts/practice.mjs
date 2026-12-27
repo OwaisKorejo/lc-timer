@@ -96,6 +96,7 @@ export function practiceQuestions(rows, context, inserts = {}) {
       const schemePages =
         source?.schemePages ?? pages(parts.map((q) => q.schemePage));
       cards.push({
+        sitting: "Main",
         subject,
         year,
         paper,

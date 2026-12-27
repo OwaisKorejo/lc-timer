@@ -4,6 +4,7 @@ import { useEffect, useState, useRef } from "react";
 import archive from "./archive.json";
 import catalogue from "./catalogue.json";
 import { examOrder } from "./order.mjs";
+import { matchesSitting, practiceKey, sourceFolder } from "./sitting.mjs";
 import "./questions.css";
 
 type Subject = keyof typeof archive;
@@ -15,6 +16,8 @@ type Question = Pick<
   section: string;
   pages: number[];
   schemePages: number[];
+  sitting: "Main" | "Deferred";
+  inserts?: { paper: string; pages: number[]; label: string }[];
   insert?: string;
   extraScheme?: { file: string; page: number };
   parts: Pick<Part, "ref" | "topic" | "question" | "answer" | "why">[];
@@ -304,7 +307,7 @@ function Papers({ subject }: { subject: Subject }) {
 }
 
 function paperLabel(q: Question) {
-  const path = `exampapers/${q.year}/${q.paper}`;
+  const path = `${sourceFolder(q)}/${q.year}/${q.paper}`;
   const details = archive[q.subject as Subject].find(
     ([file]) => file === path,
   )?.[1];
@@ -332,11 +335,13 @@ async function pagePNG(image: HTMLImageElement) {
 function SourceImage({
   q,
   scheme = false,
+  caption,
   page,
   filename,
 }: {
   q: Question;
   scheme?: boolean;
+  caption?: string;
   page: number;
   filename: string;
 }) {
@@ -351,9 +356,9 @@ function SourceImage({
   }, [status]);
   const [failed, setFailed] = useState(false);
   const file = filename.replace(/\.pdf$/i, "");
-  const folder = scheme ? "markingschemes" : "exampapers";
+  const folder = sourceFolder(q, scheme);
   const src = `/papers/${folder}/${q.year}/${encodeURIComponent(file)}/${page}.webp`;
-  const label = scheme ? "marking scheme" : "question";
+  const label = scheme ? "marking scheme" : (caption ?? "question");
   async function copy() {
     if (!image.current) return;
     setStatus("copying");
@@ -379,7 +384,7 @@ function SourceImage({
             ? label
             : filename === q.insert
               ? "reading passage"
-              : paperLabel(q)}
+              : (caption ?? paperLabel(q))}
         </span>
         <a
           target="_blank"
@@ -405,7 +410,7 @@ function SourceImage({
               loading="lazy"
               decoding="async"
               src={src}
-              alt={`${q.year} ${q.subject} ${q.level} ${q.ref} — ${label} page ${page}`}
+              alt={`${q.year} ${q.sitting} ${q.subject} ${q.level} ${q.ref} — ${label} page ${page}`}
               onError={() => setFailed(true)}
             />
           </a>
@@ -498,6 +503,20 @@ function Answer({ q }: { q: Question }) {
 }
 
 function Supplements({ q }: { q: Question }) {
+  if (q.sitting === "Deferred")
+    return (
+      q.inserts?.flatMap((insert) =>
+        insert.pages.map((page) => (
+          <SourceImage
+            key={insert.paper + ":" + page}
+            q={q}
+            page={page}
+            filename={insert.paper}
+            caption={insert.label}
+          />
+        )),
+      ) ?? null
+    );
   if (!["Geography", "Classical Studies", "Art"].includes(q.subject))
     return null;
   const supplements = archive[q.subject as Subject].filter(
@@ -532,6 +551,7 @@ function Practice({
   rows: Question[];
   allTopics: boolean;
 }) {
+  const [sitting, setSitting] = useState("");
   const [oldest, setOldest] = useState(false);
   const [limit, setLimit] = useState(12);
   const [year, setYear] = useState("");
@@ -540,6 +560,7 @@ function Practice({
   const matches = rows
     .filter(
       (q) =>
+        matchesSitting(q, sitting) &&
         (!year || String(q.year) === year) &&
         (!level || q.level === level) &&
         (!query ||
@@ -573,6 +594,13 @@ function Practice({
           items={rows.map((q) => q.level)}
           onChange={setLevel}
         />
+        {rows.some((q) => q.sitting === "Deferred") && (
+          <Filter
+            label="All sittings"
+            items={["Main", "Deferred"]}
+            onChange={setSitting}
+          />
+        )}
         <Search label="Search questions" onChange={search} />
         <select
           aria-label="Sort by year"
@@ -584,9 +612,10 @@ function Practice({
       </div>
       {!matches.length && empty}
       {matches.slice(0, limit).map((q) => (
-        <article key={[q.year, q.paper, q.section, q.ref].join(":")}>
+        <article key={practiceKey(q)}>
           <h2 className="row">
-            {q.year} · {q.level} · {q.ref}
+            {q.year}
+            {q.sitting === "Deferred" && " Deferred"} · {q.level} · {q.ref}
           </h2>
           {allTopics && (
             <a className="topic-link" href={href(q.subject, q.section)}>

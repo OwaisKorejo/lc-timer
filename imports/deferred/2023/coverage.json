@@ -1,0 +1,356 @@
+{
+  "year": 2023,
+  "sitting": "deferred",
+  "entries": 682,
+  "parts": 1659,
+  "notes": [
+    "2023 deferred Leaving Certificate only. Paper and scheme filenames are relative to deferredexams/2023 and deferredmarkingschemes/2023 respectively. Page numbers are one-based PDF positions.",
+    "Source catalogue: app/questions/archive.json; SEC PDFs checked via exam-papers.stikleaf.com. English or bilingual copies, and Irish-language papers for Gaeilge. Duplicate translations and Music excluded.",
+    "Each entry groups a related task with its context. Parts summarise the prompt, response and reasoning; open answers are illustrative outlines and graphical solutions may be described in words. Consult the linked pages for original data, diagrams and full marking criteria.",
+    "No replacement main-sitting schemes. Missing question-specific scheme material, unavailable recordings and excluded practical content are noted by paper. Supplements are counted as insert references, not as separate tasks."
+  ],
+  "files": {
+    "deferredexams/2023/LC032ALP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (EV)",
+      "entries": 5,
+      "parts": 31,
+      "status": "Q1A, Q5, Q6, Q8 and Q9. The published deferred scheme omits Q1B, Q2–4 and Q7. Q5 uses the comparative table on the paper; Q6 flags investment income; Q9 follows the paper dates and corrects the February total using the listed payments.",
+      "scheme": "deferredmarkingschemes/2023/LC032ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC024ALP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (EV)",
+      "entries": 14,
+      "parts": 55,
+      "status": "Omitted Q6(b), Q7–10, Q13 and Q15: practical content, shared pages or missing reference material. Q14 includes both answers accepted for the table error. Q18 follows the verified total.",
+      "scheme": "deferredmarkingschemes/2023/LC024ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC020ALP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "parts": 49,
+      "status": "All ten questions covered. The scheme cover identifies the 2023 deferred sitting and its answers match the paper; the internal 2024 heading is inconsistent.",
+      "scheme": "deferredmarkingschemes/2023/LC020ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC014ALP000EV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (EV)",
+      "entries": 19,
+      "parts": 26,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC014ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC014ALP004BV.pdf": {
+      "subject": "Art",
+      "label": "Picture/Illustration / Higher Level (BV)",
+      "entries": 0,
+      "parts": 0,
+      "status": "Source supplement.",
+      "insertReferences": 4
+    },
+    "deferredexams/2023/LC014GLP000EV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (EV)",
+      "entries": 19,
+      "parts": 26,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC014GLP000EV.pdf"
+    },
+    "deferredexams/2023/LC014GLP004BV.pdf": {
+      "subject": "Art",
+      "label": "Picture/Illustration / Ordinary Level (BV)",
+      "entries": 0,
+      "parts": 0,
+      "status": "Source supplement.",
+      "insertReferences": 5
+    },
+    "deferredexams/2023/LC025ALP038EV.pdf": {
+      "subject": "Biology",
+      "label": "Section A&B / Higher Level (EV)",
+      "entries": 7,
+      "parts": 39,
+      "status": "Section A covered. Omitted Section B (Q8–10): practical investigations.",
+      "scheme": "deferredmarkingschemes/2023/LC025ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC025ALP040EV.pdf": {
+      "subject": "Biology",
+      "label": "Section C / Higher Level (EV)",
+      "entries": 17,
+      "parts": 81,
+      "status": "Omitted Q13 and Q15, including shared pages, to exclude microbial growth and practical material.",
+      "scheme": "deferredmarkingschemes/2023/LC025ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC025GLP038EV.pdf": {
+      "subject": "Biology",
+      "label": "Section A&B / Ordinary Level (EV)",
+      "entries": 7,
+      "parts": 36,
+      "status": "Section A covered. Omitted Section B (Q8–10): practical investigations.",
+      "scheme": "deferredmarkingschemes/2023/LC025GLP000EV.pdf"
+    },
+    "deferredexams/2023/LC025GLP040EV.pdf": {
+      "subject": "Biology",
+      "label": "Section C / Ordinary Level (EV)",
+      "entries": 18,
+      "parts": 83,
+      "status": "Omitted Q12 and Q17(c–d), including shared pages, to exclude microbiology material. Q13 and Q15 cover concepts only.",
+      "scheme": "deferredmarkingschemes/2023/LC025GLP000EV.pdf"
+    },
+    "deferredexams/2023/LC033ALP032EV.pdf": {
+      "subject": "Business",
+      "label": "Section 1 / Higher Level (EV)",
+      "entries": 12,
+      "parts": 15,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC033ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC033ALP041EV.pdf": {
+      "subject": "Business",
+      "label": "Section 2 & 3 / Higher Level (EV)",
+      "entries": 22,
+      "parts": 37,
+      "status": "Omitted Section 3 Q3: missing from both the scheme marks table and support notes.",
+      "scheme": "deferredmarkingschemes/2023/LC033ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC022ALP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 8,
+      "parts": 55,
+      "status": "Omitted Q1–5, Q8 and Q11(c–d): practical content, shared pages or missing reference material.",
+      "scheme": "deferredmarkingschemes/2023/LC022ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC562ALP014EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Higher Level (EV)",
+      "entries": 4,
+      "parts": 8,
+      "status": "Section A covered. Page 3 is also the contour map for Section C-1.",
+      "insertReferences": 1,
+      "scheme": "deferredmarkingschemes/2023/LC562ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC562ALP039EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B&C / Higher Level (EV)",
+      "entries": 8,
+      "parts": 24,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC562ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC027ALP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (EV)",
+      "entries": 24,
+      "parts": 49,
+      "status": "Omitted Q3, Q4, Q6 and Q8 as practical exclusions. Q5(b)(ii) flags the apparent reversal of the phase ratio in the scheme.",
+      "scheme": "deferredmarkingschemes/2023/LC027ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC002ALP100EV.pdf": {
+      "subject": "English",
+      "label": "Paper One / Higher Level (EV)",
+      "entries": 11,
+      "parts": 17,
+      "status": "Omitted compositions 2 and 7: no corresponding specific scheme entries.",
+      "scheme": "deferredmarkingschemes/2023/LC002ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC002ALP200EV.pdf": {
+      "subject": "English",
+      "label": "Paper Two / Higher Level (EV)",
+      "entries": 14,
+      "parts": 17,
+      "status": "Omitted Single Text A, B, D and E (both options each) and Comparative Study A1: no corresponding specific scheme entries.",
+      "scheme": "deferredmarkingschemes/2023/LC002ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC010ALP000BV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (BV)",
+      "entries": 10,
+      "parts": 30,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC010ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC010ALPA00BV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Higher Level (BV)",
+      "entries": 0,
+      "parts": 0,
+      "status": "Aural paper excluded: no accompanying recording."
+    },
+    "deferredexams/2023/LC010GLP000BV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (BV)",
+      "entries": 10,
+      "parts": 56,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC010GLP000EV.pdf"
+    },
+    "deferredexams/2023/LC010GLPA00BV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Ordinary Level (BV)",
+      "entries": 0,
+      "parts": 0,
+      "status": "Aural paper excluded: no accompanying recording."
+    },
+    "deferredexams/2023/LC005ALP042EV.pdf": {
+      "subject": "Geography",
+      "label": "Part 1 / Higher Level (EV)",
+      "entries": 10,
+      "parts": 29,
+      "status": "Omitted Q7 and Q8: the Listowel aerial photograph is unavailable. Q6 includes the map and legend.",
+      "scheme": "deferredmarkingschemes/2023/LC005ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC005ALP043EV.pdf": {
+      "subject": "Geography",
+      "label": "Part 2 / Higher Level (EV)",
+      "entries": 46,
+      "parts": 79,
+      "status": "Omitted Q7A and Q10A: the Listowel aerial photograph is unavailable. Q1A, Q8C and Q11B include the map and legend.",
+      "scheme": "deferredmarkingschemes/2023/LC005ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC005CLP003EV.pdf": {
+      "subject": "Geography",
+      "label": "Map / Common Level (EV)",
+      "entries": 0,
+      "parts": 0,
+      "status": "Source supplement.",
+      "insertReferences": 4
+    },
+    "deferredexams/2023/LC005CLPC00EV.pdf": {
+      "subject": "Geography",
+      "label": "Source Paper / Common Level (EV)",
+      "entries": 0,
+      "parts": 0,
+      "status": "Source supplement.",
+      "insertReferences": 4
+    },
+    "deferredexams/2023/LC004ALP000EV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (EV)",
+      "entries": 45,
+      "parts": 53,
+      "status": "Written paper covered. Documents-based Q4 follows the exam wording, which differs in the scheme.",
+      "scheme": "deferredmarkingschemes/2023/LC004ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC004GLP000EV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (EV)",
+      "entries": 101,
+      "parts": 158,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC004GLP000EV.pdf"
+    },
+    "deferredexams/2023/LC098ALP014EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Section A / Higher Level (EV)",
+      "entries": 8,
+      "parts": 14,
+      "status": "Omitted Section A Q4–9 because of shared pages containing excluded practical material.",
+      "scheme": "deferredmarkingschemes/2023/LC098ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC098ALP039EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Section B&C / Higher Level (EV)",
+      "entries": 6,
+      "parts": 37,
+      "status": "Omitted B Q2–3 and C Q4 due to excluded food microbiology or shared pages. B Q5(c) is labelled as a second (b) in the scheme.",
+      "scheme": "deferredmarkingschemes/2023/LC098ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC001ALP100IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper One / Higher Level (IV)",
+      "entries": 9,
+      "parts": 9,
+      "status": "Written options covered. Listening comprehension excluded: recording unavailable.",
+      "scheme": "deferredmarkingschemes/2023/LC001ALP000IV.pdf"
+    },
+    "deferredexams/2023/LC001ALP200IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper Two / Higher Level (IV)",
+      "entries": 16,
+      "parts": 58,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC001ALP000IV.pdf"
+    },
+    "deferredexams/2023/LC001GLP100IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper One / Ordinary Level (IV)",
+      "entries": 9,
+      "parts": 9,
+      "status": "Written options covered. Listening comprehension excluded: recording unavailable.",
+      "scheme": "deferredmarkingschemes/2023/LC001GLP000IV.pdf"
+    },
+    "deferredexams/2023/LC001GLP200IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "entries": 16,
+      "parts": 55,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC001GLP000IV.pdf"
+    },
+    "deferredexams/2023/LC0067GLP008EV.pdf": {
+      "subject": "Latin",
+      "label": "/  (EV)",
+      "entries": 0,
+      "parts": 0,
+      "status": "Excluded: misfiled under Latin; this is an Irish-language Higher Music listening paper, not a Latin pair."
+    },
+    "deferredexams/2023/LC462CLP000EV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (EV)",
+      "entries": 12,
+      "parts": 37,
+      "status": "Omitted Section A Q1–6 because the DVD is unavailable. Q7–8 are standalone opinion questions. Sections B and C covered.",
+      "scheme": "deferredmarkingschemes/2023/LC462CLP000EV.pdf"
+    },
+    "deferredexams/2023/LC003ALP100EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Higher Level (EV)",
+      "entries": 20,
+      "parts": 46,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC003ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC003ALP200EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Higher Level (EV)",
+      "entries": 22,
+      "parts": 47,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC003ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC003GLP100EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One / Ordinary Level (EV)",
+      "entries": 28,
+      "parts": 49,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC003GLP000EV.pdf"
+    },
+    "deferredexams/2023/LC003GLP200EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "entries": 22,
+      "parts": 55,
+      "status": "Written questions covered.",
+      "scheme": "deferredmarkingschemes/2023/LC003GLP000EV.pdf"
+    },
+    "deferredexams/2023/LC225ALP000EV.pdf": {
+      "subject": "Physical Education",
+      "label": "Higher Level (EV)",
+      "entries": 36,
+      "parts": 54,
+      "status": "All questions covered. Q6(b) follows the plane specified by the question and scheme (a), not the inconsistent marking note in (b). Q13(c) follows the paper focus on boys.",
+      "scheme": "deferredmarkingschemes/2023/LC225ALP000EV.pdf"
+    },
+    "deferredexams/2023/LC021ALP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (EV)",
+      "entries": 34,
+      "parts": 136,
+      "status": "All written questions and alternatives included. Q6(f) flags the difference between the calculated angle and the printed scheme.",
+      "scheme": "deferredmarkingschemes/2023/LC021ALP000EV.pdf"
+    }
+  }
+}
