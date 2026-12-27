@@ -1,7 +1,7 @@
 {
   "year": 2007,
-  "rows": 3930,
-  "pages": 1248,
+  "rows": 4310,
+  "pages": 1355,
   "notes": [
     "Coverage is per SEC archive file. Indexed means entries are present, not that every unnumbered instruction is a separate question. Page numbers count PDF pages, including covers.",
     "Biology: Higher Q8(b), Higher Q10(c)(iii), Ordinary Q12(c) excluded; corresponding practical sections masked in page images.",
@@ -13,7 +13,11 @@
     "Extended answers are illustrative examples or outlines where schemes give assessment criteria rather than solutions. Early Modern uses the combined History schemes. Spanish Higher literature A Q1(a) 5 supplies marking guidance only.",
     "Link Modules: Section A uses the published scheme without independent video review. The portfolio rubrics are not additional written questions.",
     "Construction Studies: Common practical LC029CLP029EV.pdf assessed on p38 of the Higher scheme.",
-    "No audio fetched. Aural questions use the printed papers and schemes. Apparent source inconsistencies are noted in the relevant explanations."
+    "No audio fetched. Aural questions use the printed papers and schemes. Apparent source inconsistencies are noted in the relevant explanations.",
+    "Irish Higher Paper II Q1 A(a), Lig Sinn i gCathú, omitted because the scheme does not cover it. Literature rows labelled Treoir give marking guidance.",
+    "Technical Drawing: separate illustration and diagram files supplement question booklets rather than adding assessed prompts.",
+    "Engineering common practical: no matching practical question paper in this archive.",
+    "For subjects other than Irish, translated IV alternatives were not indexed separately; no translated answer matches were inferred."
   ],
   "files": [
     {
@@ -699,8 +703,8 @@
       "subject": "Engineering",
       "path": "exampapers/2007/LC027ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 104
     },
     {
       "subject": "Engineering",
@@ -713,8 +717,8 @@
       "subject": "Engineering",
       "path": "exampapers/2007/LC027GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 92
     },
     {
       "subject": "Engineering",
@@ -727,8 +731,8 @@
       "subject": "Engineering",
       "path": "markingschemes/2007/LC027ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 104
     },
     {
       "subject": "Engineering",
@@ -741,8 +745,8 @@
       "subject": "Engineering",
       "path": "markingschemes/2007/LC027GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 92
     },
     {
       "subject": "English",
@@ -1091,22 +1095,22 @@
       "subject": "Irish",
       "path": "exampapers/2007/LC001ALP100IV.pdf",
       "label": "Paper One / Higher Level (IV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 29
     },
     {
       "subject": "Irish",
       "path": "exampapers/2007/LC001ALP200IV.pdf",
       "label": "Paper Two / Higher Level (IV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 74
     },
     {
       "subject": "Irish",
       "path": "exampapers/2007/LC001ALPA00IV.pdf",
       "label": "Aural Paper / Higher Level (IV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 45
     },
     {
       "subject": "Irish",
@@ -1147,8 +1151,8 @@
       "subject": "Irish",
       "path": "markingschemes/2007/LC001ALPO00IV.pdf",
       "label": "Higher Level (IV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 148
     },
     {
       "subject": "Irish",
@@ -1812,8 +1816,8 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2007/LC028ALP100EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 20
     },
     {
       "subject": "Technical Drawing",
@@ -1868,8 +1872,8 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2007/LC028GLP100EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 16
     },
     {
       "subject": "Technical Drawing",
@@ -1924,15 +1928,15 @@
       "subject": "Technical Drawing",
       "path": "markingschemes/2007/LC028ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 20
     },
     {
       "subject": "Technical Drawing",
       "path": "markingschemes/2007/LC028GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 16
     }
   ]
 }
