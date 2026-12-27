@@ -2,9 +2,9 @@
   "year": 2006,
   "complete": false,
   "source": "https://exam-papers.stikleaf.com/{folder}/2006/lc/{numeric subject code}/{filename}",
-  "rows": 4535,
+  "rows": 5348,
   "notes": {
-    "Scope": "Partial year import. The file list covers every 2006 archive path. Rows count references, not whole questions. Uncited papers have no imported entries. Question and scheme numbers are physical PDF pages. One page per side is displayed: longer passages, exhibits, continuations and multi-page rubrics may require the original PDF. No audio or video is included. Essay and writing responses are outlines or illustrative examples, not official model essays.",
+    "Scope": "Partial year import. The file list covers every 2006 archive path. Rows count references, not whole questions. Uncited papers have no imported entries. Question and scheme numbers are physical PDF pages. One page per side is displayed: longer passages, exhibits, continuations and multi-page rubrics may require the original PDF. No audio or video is included. Essay and writing responses are outlines or illustrative examples, not official model essays. No standalone 2006 schemes in the archive for Czech, Danish, Dutch, Estonian, Finnish, Hungarian, Latvian, Lithuanian, Modern Greek, Polish, Portuguese, Slovakian or Swedish. Arabic has schemes only. Music excluded; parallel Irish translations of other subjects not separately indexed.",
     "Mathematics": "Both English-version papers at all three levels including optional questions. Ordinary Paper 1 Q3(c) and Paper 2 Q11(b)(i) split by separately marked tasks.",
     "Applied Mathematics": "Higher and Ordinary English-version Q1–10 and Q1–9 respectively. Ordinary Q9(a) follows the scheme’s subdivisions.",
     "Physics": "Both English-version papers Q1–12. Higher Q8 uses the speed of light from the scheme rather than the misprinted exponent.",
@@ -32,7 +32,12 @@
     "Religious Education": "Both written papers including choices. Paired tasks use example pairings, not every permutation. No separate coursework assessment.",
     "Home Economics S & S": "Both levels including all electives. Omitted and masked: Higher Section A Q4(i–ii), Q7(i–v), Section B Q2(b); Ordinary Section B Q2(c).",
     "Hebrew Studies": "Sections A–D, questions 1 and 2, all (c) essay options at both levels. Parts (a) and (b) for each excluded: the two archived papers lack the Hebrew source passages.",
-    "Latin": "Both levels. Ordinary Q2 B follows the paper’s printed (iii), not the scheme’s (ii). Higher Q5 B(iii) questions are on page 6 and refer to photographs on page 7; the single citation displays page 6."
+    "Latin": "Both levels. Ordinary Q2 B follows the paper’s printed (iii), not the scheme’s (ii). Higher Q5 B(iii) questions are on page 6 and refer to photographs on page 7; the single citation displays page 6.",
+    "Classical Studies": "Both levels, all ten topics. Paper X files LC008ALPO04EV and LC008GLPO04EV are illustration supplements, not separate prompts. The single-image citations show the questions.",
+    "Technical Drawing": "Both levels and both Paper II options; 39 main questions. Separate diagram sheets are not additional prompts and cannot appear alongside the question in the single-page citation. Engineering uses LC028ALP205EV pp. 2–6 and LC028GLP205EV pp. 2–3. Building Q7 uses LC028ALP204EV and LC028GLP204EV p. 1. Ordinary Building Applications cites marking criteria rather than finished drawings.",
+    "Agricultural Science": "Both levels. Omitted and masked: Higher Q3 Option Two (a)(ii), (b)(i–iii), Q4(b–d), Q6(a)(ii); Ordinary Q8(b)(i),(iv), Q10(a–d)(iii), Q13(vi) for both crop choices. Pre-filled matching examples are not counted.",
+    "Physics & Chemistry": "Both levels. Omitted Higher Q7(m), Q10(b) electrode material, Q11(iii) reagents, Q11(v), Q12(b)(i–ii); Ordinary Q11 unsaturation test, Q12(b) catalyst and gas test. Shared-page masks interrupt Higher figures 11 and Ordinary figure 14; individual retained prompts and answer lines remain.",
+    "Ancient Greek": "Both levels. The damaged Greek text layer necessitated normalised readings; character-level fidelity of the 11 translation passages is not verified. Repeated Ordinary PDF pages 3–4 counted once. Higher Q3B repeated (c) resolved by scheme (e); Q2C corrects the attribution of Andromache. Higher photograph prompts page 6 refer to page 7."
   },
   "files": [
     {
@@ -123,8 +128,8 @@
       "subject": "Agricultural Science",
       "path": "exampapers/2006/LC024ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 76
     },
     {
       "subject": "Agricultural Science",
@@ -137,8 +142,8 @@
       "subject": "Agricultural Science",
       "path": "exampapers/2006/LC024GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 89
     },
     {
       "subject": "Agricultural Science",
@@ -151,43 +156,43 @@
       "subject": "Agricultural Science",
       "path": "markingschemes/2006/LC024GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 89
     },
     {
       "subject": "Agricultural Science",
       "path": "markingschemes/2006/LC024ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 76
     },
     {
       "subject": "Ancient Greek",
       "path": "exampapers/2006/LC007ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 45
     },
     {
       "subject": "Ancient Greek",
       "path": "exampapers/2006/LC007GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 27
     },
     {
       "subject": "Ancient Greek",
       "path": "markingschemes/2006/LC007ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 45
     },
     {
       "subject": "Ancient Greek",
       "path": "markingschemes/2006/LC007GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 27
     },
     {
       "subject": "Applied Mathematics",
@@ -564,8 +569,8 @@
       "subject": "Classical Studies",
       "path": "exampapers/2006/LC008ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 85
     },
     {
       "subject": "Classical Studies",
@@ -592,8 +597,8 @@
       "subject": "Classical Studies",
       "path": "exampapers/2006/LC008GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 83
     },
     {
       "subject": "Classical Studies",
@@ -620,15 +625,15 @@
       "subject": "Classical Studies",
       "path": "markingschemes/2006/LC008ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 85
     },
     {
       "subject": "Classical Studies",
       "path": "markingschemes/2006/LC008GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 83
     },
     {
       "subject": "Construction Studies",
@@ -1656,15 +1661,15 @@
       "subject": "Physics & Chemistry",
       "path": "exampapers/2006/LC023ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 147
     },
     {
       "subject": "Physics & Chemistry",
       "path": "exampapers/2006/LC023GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 140
     },
     {
       "subject": "Physics & Chemistry",
@@ -1677,15 +1682,15 @@
       "subject": "Physics & Chemistry",
       "path": "markingschemes/2006/LC023ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 147
     },
     {
       "subject": "Physics & Chemistry",
       "path": "markingschemes/2006/LC023GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 140
     },
     {
       "subject": "Polish",
@@ -1880,8 +1885,8 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2006/LC028ALP100EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 20
     },
     {
       "subject": "Technical Drawing",
@@ -1894,22 +1899,22 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2006/LC028ALP204EV.pdf",
       "label": "Paper Two: Picture/Illustration / Higher Level (EV)",
-      "status": "cached; not indexed",
+      "status": "diagram supplement; see Technical Drawing note",
       "rows": 0
     },
     {
       "subject": "Technical Drawing",
       "path": "exampapers/2006/LC028ALP205EV.pdf",
       "label": "Paper Two: Diagram / Higher Level (EV)",
-      "status": "cached; not indexed",
+      "status": "diagram supplement; see Technical Drawing note",
       "rows": 0
     },
     {
       "subject": "Technical Drawing",
       "path": "exampapers/2006/LC028ALP214EV.pdf",
       "label": "Paper Two: Section A / Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 34
     },
     {
       "subject": "Technical Drawing",
@@ -1922,8 +1927,8 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2006/LC028ALP215EV.pdf",
       "label": "Paper Two: Section B / Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 13
     },
     {
       "subject": "Technical Drawing",
@@ -1936,8 +1941,8 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2006/LC028GLP100EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 15
     },
     {
       "subject": "Technical Drawing",
@@ -1950,22 +1955,22 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2006/LC028GLP204EV.pdf",
       "label": "Paper Two: Picture/Illustration / Ordinary Level (EV)",
-      "status": "cached; not indexed",
+      "status": "diagram supplement; see Technical Drawing note",
       "rows": 0
     },
     {
       "subject": "Technical Drawing",
       "path": "exampapers/2006/LC028GLP205EV.pdf",
       "label": "Paper Two: Diagram / Ordinary Level (EV)",
-      "status": "cached; not indexed",
+      "status": "diagram supplement; see Technical Drawing note",
       "rows": 0
     },
     {
       "subject": "Technical Drawing",
       "path": "exampapers/2006/LC028GLP214EV.pdf",
       "label": "Paper Two: Section A / Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 25
     },
     {
       "subject": "Technical Drawing",
@@ -1978,8 +1983,8 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2006/LC028GLP215EV.pdf",
       "label": "Paper Two: Section B / Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 14
     },
     {
       "subject": "Technical Drawing",
@@ -1992,43 +1997,43 @@
       "subject": "Technical Drawing",
       "path": "markingschemes/2006/LC028ALP100EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 20
     },
     {
       "subject": "Technical Drawing",
       "path": "markingschemes/2006/LC028ALP214EV.pdf",
       "label": "Paper Two: Section A / Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 34
     },
     {
       "subject": "Technical Drawing",
       "path": "markingschemes/2006/LC028ALP215EV.pdf",
       "label": "Paper Two: Section B / Higher Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 13
     },
     {
       "subject": "Technical Drawing",
       "path": "markingschemes/2006/LC028GLP100EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 15
     },
     {
       "subject": "Technical Drawing",
       "path": "markingschemes/2006/LC028GLP214EV.pdf",
       "label": "Paper Two: Section A / Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 25
     },
     {
       "subject": "Technical Drawing",
       "path": "markingschemes/2006/LC028GLP215EV.pdf",
       "label": "Paper Two: Section B / Ordinary Level (EV)",
-      "status": "cached; not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 14
     }
   ]
 }
