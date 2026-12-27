@@ -1,7 +1,7 @@
 {
   "year": 2007,
-  "rows": 4310,
-  "pages": 1355,
+  "rows": 4670,
+  "pages": 1445,
   "notes": [
     "Coverage is per SEC archive file. Indexed means entries are present, not that every unnumbered instruction is a separate question. Page numbers count PDF pages, including covers.",
     "Biology: Higher Q8(b), Higher Q10(c)(iii), Ordinary Q12(c) excluded; corresponding practical sections masked in page images.",
@@ -941,29 +941,29 @@
       "subject": "Hebrew Studies",
       "path": "exampapers/2007/LC009ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 31
     },
     {
       "subject": "Hebrew Studies",
       "path": "exampapers/2007/LC009GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 31
     },
     {
       "subject": "Hebrew Studies",
       "path": "markingschemes/2007/LC009ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 31
     },
     {
       "subject": "Hebrew Studies",
       "path": "markingschemes/2007/LC009GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 31
     },
     {
       "subject": "History",
@@ -1256,8 +1256,8 @@
       "subject": "Latin",
       "path": "exampapers/2007/LC006ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 69
     },
     {
       "subject": "Latin",
@@ -1270,8 +1270,8 @@
       "subject": "Latin",
       "path": "exampapers/2007/LC006GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 61
     },
     {
       "subject": "Latin",
@@ -1284,15 +1284,15 @@
       "subject": "Latin",
       "path": "markingschemes/2007/LC006ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 69
     },
     {
       "subject": "Latin",
       "path": "markingschemes/2007/LC006GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 61
     },
     {
       "subject": "Latvian",
@@ -1683,43 +1683,43 @@
       "subject": "Russian",
       "path": "exampapers/2007/LC099ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 61
     },
     {
       "subject": "Russian",
       "path": "exampapers/2007/LC099ALPA00EV.pdf",
       "label": "Aural Paper / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 22
     },
     {
       "subject": "Russian",
       "path": "exampapers/2007/LC099GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 62
     },
     {
       "subject": "Russian",
       "path": "exampapers/2007/LC099GLPA00IV.pdf",
       "label": "Aural Paper / Ordinary Level (IV)",
-      "status": "Irish version not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 23
     },
     {
       "subject": "Russian",
       "path": "markingschemes/2007/LC099ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 83
     },
     {
       "subject": "Russian",
       "path": "markingschemes/2007/LC099GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 85
     },
     {
       "subject": "Slovakian",
