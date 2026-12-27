@@ -1,0 +1,1958 @@
+{
+  "year": 2015,
+  "entries": 4544,
+  "images": 1807,
+  "notes": [
+    "Page numbers are 1-based PDF pages. Long-form writing tasks may use worked outlines rather than full essays."
+  ],
+  "papers": [
+    {
+      "subject": "Accounting",
+      "paper": "LC032ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 66,
+      "gaps": []
+    },
+    {
+      "subject": "Accounting",
+      "paper": "LC032ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Accounting",
+      "paper": "LC032GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 43,
+      "gaps": []
+    },
+    {
+      "subject": "Accounting",
+      "paper": "LC032GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "paper": "LC026ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 51,
+      "gaps": []
+    },
+    {
+      "subject": "Agricultural Economics",
+      "paper": "LC026ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Agricultural Economics",
+      "paper": "LC026GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 54,
+      "gaps": []
+    },
+    {
+      "subject": "Agricultural Economics",
+      "paper": "LC026GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 19,
+      "gaps": [
+        "Q3 both options and Q4 omitted (paper p3 and scheme p8 include microbiological practical); Q5–6 share scheme p9 with veterinary interventions; Q9 scheme p12 includes animal procedure. Diagram answers described in text."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 38,
+      "gaps": [
+        "Q13(c)(iv) and Q13(d) omitted because scheme p14 includes animal procedures. Diagram answers described in text."
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "paper": "LC024GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "paper": "LC007ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 35,
+      "gaps": []
+    },
+    {
+      "subject": "Ancient Greek",
+      "paper": "LC007ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Ancient Greek",
+      "paper": "LC007GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 19,
+      "gaps": []
+    },
+    {
+      "subject": "Ancient Greek",
+      "paper": "LC007GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 39,
+      "gaps": []
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 34,
+      "gaps": []
+    },
+    {
+      "subject": "Applied Mathematics",
+      "paper": "LC020GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "paper": "LC059ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 41,
+      "gaps": [
+        "Q12 (د) scheme’s تدخل clause appears nominative, not the requested accusative. Q15 choices 1, 3–6 not modelled.."
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "paper": "LC059GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 40,
+      "gaps": [
+        "Q11 (أ) requests incompatible cases; Q14 احترامًا scheme classification conflicts with the ordinary purpose analysis."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP009EV.pdf",
+      "details": "Imaginative Composition / Higher Level (EV)",
+      "entries": 15,
+      "gaps": [
+        "Design concepts only; no finished artwork or practical sheets."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP009IV.pdf",
+      "details": "Imaginative Composition / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP010EV.pdf",
+      "details": "Design / Higher Level (EV)",
+      "entries": 33,
+      "gaps": [
+        "Design concepts only; no finished artwork or practical sheets."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP010IV.pdf",
+      "details": "Design / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP011EV.pdf",
+      "details": "Craftwork / Higher Level (EV)",
+      "entries": 41,
+      "gaps": [
+        "All printed choices covered as design rationales only. Practical artefacts, preparatory and development sheets, and physical supporting materials not supplied."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP011IV.pdf",
+      "details": "Craftwork / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP012EV.pdf",
+      "details": "Life Sketching / Higher Level (EV)",
+      "entries": 2,
+      "gaps": [
+        "Both poses covered as drawing guidance, not completed observational sheets."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP012IV.pdf",
+      "details": "Life Sketching / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP013EV.pdf",
+      "details": "History and Appreciation / Higher Level (EV)",
+      "entries": 30,
+      "gaps": [
+        "All previously omitted questions covered as illustrated essay outlines, including Q7 Leech as the chosen artist and Q18–20 critiques alongside the existing proposals. Q17 is a documented exhibition example, not a personal visit. Sketches described, not drawn."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALP013IV.pdf",
+      "details": "History and Appreciation / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALPC00EV.pdf",
+      "details": "Source Paper / Higher Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Illustrations accompanying History and Appreciation; no independent questions."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014ALPC00IV.pdf",
+      "details": "Source Paper / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP009EV.pdf",
+      "details": "Imaginative Composition / Ordinary Level (EV)",
+      "entries": 15,
+      "gaps": [
+        "Design concepts only; no finished artwork or practical sheets."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP009IV.pdf",
+      "details": "Imaginative Composition / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP010EV.pdf",
+      "details": "Design / Ordinary Level (EV)",
+      "entries": 33,
+      "gaps": [
+        "Design concepts only; no finished artwork or practical sheets."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP010IV.pdf",
+      "details": "Design / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP011EV.pdf",
+      "details": "Craftwork / Ordinary Level (EV)",
+      "entries": 41,
+      "gaps": [
+        "All printed choices covered as design rationales only. Practical artefacts, preparatory and development sheets, and physical supporting materials not supplied."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP011IV.pdf",
+      "details": "Craftwork / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP012EV.pdf",
+      "details": "Life Sketching / Ordinary Level (EV)",
+      "entries": 2,
+      "gaps": [
+        "Both poses covered as drawing guidance, not completed observational sheets."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP012IV.pdf",
+      "details": "Life Sketching / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP013EV.pdf",
+      "details": "History and Appreciation / Ordinary Level (EV)",
+      "entries": 49,
+      "gaps": [
+        "All previously omitted parts covered. Q15(a) and Q16(b) use named examples rather than claiming attendance or a visit. Sketches described, not drawn."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLP013IV.pdf",
+      "details": "History and Appreciation / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLPC00EV.pdf",
+      "details": "Source Paper / Ordinary Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Illustrations accompanying History and Appreciation; no independent questions."
+      ]
+    },
+    {
+      "subject": "Art",
+      "paper": "LC014GLPC00IV.pdf",
+      "details": "Source Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 55,
+      "gaps": [
+        "Q7–8 excluded for DNA and microbiology practicals, Q9 animal exposure experiment excluded, Q15(c) excluded for bacterial growth methods. Diagrams described."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 46,
+      "gaps": [
+        "Q7–9 excluded (shared scheme p6, microbiology and DNA practical); Q10–11 share scheme p7 with genetic engineering steps. Diagram answers described."
+      ]
+    },
+    {
+      "subject": "Biology",
+      "paper": "LC025GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Bulgarian",
+      "paper": "LC559ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 52,
+      "gaps": []
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 60,
+      "gaps": []
+    },
+    {
+      "subject": "Business",
+      "paper": "LC033GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 44,
+      "gaps": [
+        "Q2, Q6–7 and Q10 omitted: paper pp3,7,9 include hazardous oxidation, heated solvent or spontaneous ignition contexts. Structures and graphs described."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 43,
+      "gaps": [
+        "Q1 omitted for volatile solvent extraction scheme p5. Q6–8 omitted together because paper p5 contains a flammable-gas preparation diagram. Sketches described."
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "paper": "LC022GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 80,
+      "gaps": [
+        "All numbered parts represented as study answers, not full essays. Paper X illustrations separate."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008ALP004EV.pdf",
+      "details": "Picture/Illustration / Higher Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Illustration booklet only."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008ALP004IV.pdf",
+      "details": "Picture/Illustration / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 104,
+      "gaps": [
+        "All numbered parts represented as study answers, not full essays. Paper X illustrations separate."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008GLP004EV.pdf",
+      "details": "Picture/Illustration / Ordinary Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Illustration booklet only."
+      ]
+    },
+    {
+      "subject": "Classical Studies",
+      "paper": "LC008GLP004IV.pdf",
+      "details": "Picture/Illustration / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 28,
+      "gaps": [
+        "Written and drawing guidance except Q8(a) heating installation diagram; scale sheets not reproduced."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029CLP018EV.pdf",
+      "details": "Practical Paper / Common Level (EV)",
+      "entries": 15,
+      "gaps": [
+        "Common practical rubric in Higher scheme pp44–46. Joint and assembly assessment, not a fabricated stand."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029CLP018IV.pdf",
+      "details": "Practical Paper / Common Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 25,
+      "gaps": [
+        "Q1–9 written guidance only; Q8 uses five permitted terms. No finished diagrams."
+      ]
+    },
+    {
+      "subject": "Construction Studies",
+      "paper": "LC029GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Croatian",
+      "paper": "LC567ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Czech",
+      "paper": "LC547ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Danish",
+      "paper": "LC038ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP014EV.pdf",
+      "details": "Section A / Higher Level (EV)",
+      "entries": 9,
+      "gaps": [
+        "A-1–4 construction guidance only; A-2(a) exact labelled endpoints and A-4(b) degree reading not established. Map belongs to C-1."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP014IV.pdf",
+      "details": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP015EV.pdf",
+      "details": "Section B / Higher Level (EV)",
+      "entries": 21,
+      "gaps": [
+        "Methods only, not finished drawings. C-1(c), C-3(c,d ii) and C-5(b) numerical measurements not verified."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562ALP015IV.pdf",
+      "details": "Section B / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP014EV.pdf",
+      "details": "Section A / Ordinary Level (EV)",
+      "entries": 8,
+      "gaps": [
+        "A-1–4 construction methods, not finished drawings. Back map is for C-1."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP014IV.pdf",
+      "details": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP015EV.pdf",
+      "details": "Section B / Ordinary Level (EV)",
+      "entries": 20,
+      "gaps": [
+        "B-1–3 and C-1–5 methods only, not finished drawing sheets or measured map angles."
+      ]
+    },
+    {
+      "subject": "Design & Communication Graphics",
+      "paper": "LC562GLP015IV.pdf",
+      "details": "Section B / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Dutch",
+      "paper": "LC017ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 59,
+      "gaps": []
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 72,
+      "gaps": []
+    },
+    {
+      "subject": "Economics",
+      "paper": "LC034GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 51,
+      "gaps": [
+        "Omit Q1(j) dart manufacture; Q3–5 heat treatment, phase diagrams and welding pages; Q6(a) moulding page and Q7(a)(v), (b), first (c) grinding page. Q1(g) one choice. Diagrams described only."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027CLP018EV.pdf",
+      "details": "Practical Paper / Common Level (EV)",
+      "entries": 10,
+      "gaps": [
+        "Common practical rubric in Higher scheme p24. Part 3 drawing Ø8 differs from rubric Ø9. Drawing interpretation, not a fabricated model."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027CLP018IV.pdf",
+      "details": "Practical Paper / Common Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 33,
+      "gaps": [
+        "Q1(i), Q2–5 omitted due to workshop process pages; Q1(j,l) use two options. Q6(a,b) machine illustrations and process page omitted. Q6–7(c) both alternatives addressed."
+      ]
+    },
+    {
+      "subject": "Engineering",
+      "paper": "LC027GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "English",
+      "paper": "LC002ALP100EV.pdf",
+      "details": "Paper One / Higher Level (EV)",
+      "entries": 19,
+      "gaps": []
+    },
+    {
+      "subject": "English",
+      "paper": "LC002ALP200EV.pdf",
+      "details": "Paper Two / Higher Level (EV)",
+      "entries": 23,
+      "gaps": []
+    },
+    {
+      "subject": "English",
+      "paper": "LC002GLP100EV.pdf",
+      "details": "Paper One / Ordinary Level (EV)",
+      "entries": 22,
+      "gaps": []
+    },
+    {
+      "subject": "English",
+      "paper": "LC002GLP200EV.pdf",
+      "details": "Paper Two / Ordinary Level (EV)",
+      "entries": 92,
+      "gaps": []
+    },
+    {
+      "subject": "Estonian",
+      "paper": "LC552ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Finnish",
+      "paper": "LC049ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "French",
+      "paper": "LC010ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 32,
+      "gaps": []
+    },
+    {
+      "subject": "French",
+      "paper": "LC010ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "entries": 28,
+      "gaps": []
+    },
+    {
+      "subject": "French",
+      "paper": "LC010ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "French",
+      "paper": "LC010GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 63,
+      "gaps": []
+    },
+    {
+      "subject": "French",
+      "paper": "LC010GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "entries": 20,
+      "gaps": []
+    },
+    {
+      "subject": "French",
+      "paper": "LC010GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 108,
+      "gaps": [
+        "Graph and map responses use plotting guidance; no completed sketch sheets."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005CLP003EV.pdf",
+      "details": "Map / Common Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Map or photograph insert; no standalone questions."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005CLP004EV.pdf",
+      "details": "Picture/Illustration / Common Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Map or photograph insert; no standalone questions."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005CLPC00EV.pdf",
+      "details": "Source Paper / Common Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Supplement; no standalone written questions covered."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 103,
+      "gaps": [
+        "Graph and map responses use plotting guidance; no completed sketch sheets."
+      ]
+    },
+    {
+      "subject": "Geography",
+      "paper": "LC005GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 39,
+      "gaps": []
+    },
+    {
+      "subject": "German",
+      "paper": "LC011ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "entries": 26,
+      "gaps": []
+    },
+    {
+      "subject": "German",
+      "paper": "LC011ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 64,
+      "gaps": []
+    },
+    {
+      "subject": "German",
+      "paper": "LC011GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "German",
+      "paper": "LC011GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "entries": 24,
+      "gaps": []
+    },
+    {
+      "subject": "German",
+      "paper": "LC011GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Hebrew Studies",
+      "paper": "LC009ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "No Higher Level marking scheme listed in the 2015 archive; Sections A–D excluded."
+      ]
+    },
+    {
+      "subject": "Hebrew Studies",
+      "paper": "LC009GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 24,
+      "gaps": []
+    },
+    {
+      "subject": "History",
+      "paper": "LC004ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 53,
+      "gaps": []
+    },
+    {
+      "subject": "History",
+      "paper": "LC004ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "History",
+      "paper": "LC004GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 153,
+      "gaps": []
+    },
+    {
+      "subject": "History",
+      "paper": "LC004GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "paper": "LC096ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 53,
+      "gaps": []
+    },
+    {
+      "subject": "History (Early Modern)",
+      "paper": "LC096ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "paper": "LC096GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 151,
+      "gaps": [
+        "Section 1 Q3(a) omitted: scheme p19 mislabels proclamation material and lacks a specific preparation answer."
+      ]
+    },
+    {
+      "subject": "History (Early Modern)",
+      "paper": "LC096GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 44,
+      "gaps": [
+        "B2 and B3 omitted together: paper page 7 includes mould growth and reproduction. C2 sketch described only."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 48,
+      "gaps": [
+        "All A, B and C question groups addressed as written examples; garment sketch described."
+      ]
+    },
+    {
+      "subject": "Home Economics S & S",
+      "paper": "LC098GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Hungarian",
+      "paper": "LC551ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001ALP100IV.pdf",
+      "details": "Paper One / Higher Level (IV)",
+      "entries": 36,
+      "gaps": []
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001ALP200IV.pdf",
+      "details": "Paper Two / Higher Level (IV)",
+      "entries": 51,
+      "gaps": [
+        "Q4 E Cosaint Sonraí: p.10 names Leanóra and Gráinne but scheme p.28 gives a general rubric only. No verified story evidence for their contrasting attitudes was available."
+      ]
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001BLP000IV.pdf",
+      "details": "Foundation Level (IV)",
+      "entries": 58,
+      "gaps": []
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001GLP100IV.pdf",
+      "details": "Paper One / Ordinary Level (IV)",
+      "entries": 29,
+      "gaps": []
+    },
+    {
+      "subject": "Irish",
+      "paper": "LC001GLP200IV.pdf",
+      "details": "Paper Two / Ordinary Level (IV)",
+      "entries": 43,
+      "gaps": []
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 53,
+      "gaps": []
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "entries": 32,
+      "gaps": []
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 89,
+      "gaps": []
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "entries": 29,
+      "gaps": []
+    },
+    {
+      "subject": "Italian",
+      "paper": "LC013GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 71,
+      "gaps": []
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "entries": 34,
+      "gaps": []
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 71,
+      "gaps": []
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "entries": 26,
+      "gaps": []
+    },
+    {
+      "subject": "Japanese",
+      "paper": "LC058GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Latin",
+      "paper": "LC006ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 41,
+      "gaps": []
+    },
+    {
+      "subject": "Latin",
+      "paper": "LC006ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Latin",
+      "paper": "LC006GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 40,
+      "gaps": []
+    },
+    {
+      "subject": "Latin",
+      "paper": "LC006GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Latvian",
+      "paper": "LC549ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Link Modules",
+      "paper": "LC462CLP000EV.pdf",
+      "details": "Common Level (EV)",
+      "entries": 43,
+      "gaps": []
+    },
+    {
+      "subject": "Link Modules",
+      "paper": "LC462CLP000IV.pdf",
+      "details": "Common Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "paper": "LC462CLP016EV.pdf",
+      "details": "Case Study / Common Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Recruit Me Ltd stimulus only; questions on the main paper, Section B."
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "paper": "LC462CLP016IV.pdf",
+      "details": "Case Study / Common Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Lithuanian",
+      "paper": "LC550ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP100EV.pdf",
+      "details": "Paper One / Higher Level (EV)",
+      "entries": 35,
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP100IV.pdf",
+      "details": "Paper One / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP200EV.pdf",
+      "details": "Paper Two / Higher Level (EV)",
+      "entries": 38,
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003ALP200IV.pdf",
+      "details": "Paper Two / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP100EV.pdf",
+      "details": "Paper One / Foundation Level (EV)",
+      "entries": 40,
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003BLP100IV.pdf",
+      "details": "Paper One / Foundation Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP100EV.pdf",
+      "details": "Paper One / Ordinary Level (EV)",
+      "entries": 41,
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP100IV.pdf",
+      "details": "Paper One / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP200EV.pdf",
+      "details": "Paper Two / Ordinary Level (EV)",
+      "entries": 46,
+      "gaps": []
+    },
+    {
+      "subject": "Mathematics",
+      "paper": "LC003GLP200IV.pdf",
+      "details": "Paper Two / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Modern Greek",
+      "paper": "LC019ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP006EV.pdf",
+      "details": "Composing / Higher Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP006IV.pdf",
+      "details": "Composing / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP007EV.pdf",
+      "details": "Elective / Higher Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP007IV.pdf",
+      "details": "Elective / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP008EV.pdf",
+      "details": "Listening / Higher Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALP008IV.pdf",
+      "details": "Listening / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALPU00EV.pdf",
+      "details": "Unprepared Tests / Higher Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067ALPU00IV.pdf",
+      "details": "Unprepared Tests / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP006EV.pdf",
+      "details": "Composing / Ordinary Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP006IV.pdf",
+      "details": "Composing / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP008EV.pdf",
+      "details": "Listening / Ordinary Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLP008IV.pdf",
+      "details": "Listening / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLPU00EV.pdf",
+      "details": "Unprepared Tests / Ordinary Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Music",
+      "paper": "LC067GLPU00IV.pdf",
+      "details": "Unprepared Tests / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Not imported: score and listening material excluded."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 43,
+      "gaps": [
+        "No omissions; related subparts grouped. Graphs and sketches described in text. Historical ampere definition and classical electron calculations follow the 2015 scheme."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 42,
+      "gaps": [
+        "No omissions; related subparts grouped. Graphs and sketches described in text."
+      ]
+    },
+    {
+      "subject": "Physics",
+      "paper": "LC021GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 73,
+      "gaps": [
+        "Q8(a)–(c) share scheme p20 with a flame-test spray procedure; Q10–11 share paper p9 with a flammable gas preparation. Excluded affected pages. Graphs and sketches described."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 58,
+      "gaps": [
+        "Q12 all options excluded because paper p10 includes a toxic gas preparation diagram. Sketches described in words."
+      ]
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "paper": "LC023GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Polish",
+      "paper": "LC548ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 10,
+      "gaps": []
+    },
+    {
+      "subject": "Portuguese",
+      "paper": "LC018ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Romanian",
+      "paper": "LC553ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 61,
+      "gaps": []
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "entries": 20,
+      "gaps": []
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 61,
+      "gaps": [
+        "Section I A Text 1 handwriting (three headings): cursive letter formation cannot be demonstrated in plain text."
+      ]
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "entries": 19,
+      "gaps": []
+    },
+    {
+      "subject": "Russian",
+      "paper": "LC099GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Slovakian",
+      "paper": "LC554ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 56,
+      "gaps": [
+        "Section A 1(a) Q5 (p.3): the disguises essay expressly excludes evidence from this extract. Scheme p.7 offers only a generic three-point rubric, so no externally unverified novel examples were added."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALP000IV.pdf",
+      "details": "Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALP015EV.pdf",
+      "details": "Section B / Higher Level (EV)",
+      "entries": 0,
+      "gaps": [
+        "Reading insert only; all Section B prompts belong to LC012ALP000EV.pdf pp.8–9."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALP015IV.pdf",
+      "details": "Section B / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALPA00EV.pdf",
+      "details": "Aural Paper / Higher Level (EV)",
+      "entries": 30,
+      "gaps": []
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012ALPA00IV.pdf",
+      "details": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLP000EV.pdf",
+      "details": "Ordinary Level (EV)",
+      "entries": 41,
+      "gaps": []
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLP000IV.pdf",
+      "details": "Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLPA00EV.pdf",
+      "details": "Aural Paper / Ordinary Level (EV)",
+      "entries": 24,
+      "gaps": []
+    },
+    {
+      "subject": "Spanish",
+      "paper": "LC012GLPA00IV.pdf",
+      "details": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Swedish",
+      "paper": "LC039ALP000EV.pdf",
+      "details": "Higher Level (EV)",
+      "entries": 13,
+      "gaps": []
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP014EV.pdf",
+      "details": "Section A / Higher Level (EV)",
+      "entries": 17,
+      "gaps": [
+        "Omit Q10–11 shared UV disinfection page and Q14–15 PCB process page. Q13 sketch guidance only."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP014IV.pdf",
+      "details": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP015EV.pdf",
+      "details": "Section B / Higher Level (EV)",
+      "entries": 36,
+      "gaps": [
+        "B2–3, C1–5 written solutions; B3(c) launcher option and C2(b)(i–ii) timer circuit omitted. Sketches described only."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065ALP015IV.pdf",
+      "details": "Section B / Higher Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP014EV.pdf",
+      "details": "Section A / Ordinary Level (EV)",
+      "entries": 16,
+      "gaps": [
+        "Q7 bench sketch not verified; Q12 rendering described."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP014IV.pdf",
+      "details": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP015EV.pdf",
+      "details": "Section B / Ordinary Level (EV)",
+      "entries": 32,
+      "gaps": [
+        "Written coverage of B2–3 and C1–5 except C5(c,d) moulding page. Diagrams described only."
+      ]
+    },
+    {
+      "subject": "Technology",
+      "paper": "LC065GLP015IV.pdf",
+      "details": "Section B / Ordinary Level (IV)",
+      "entries": 0,
+      "gaps": [
+        "Irish-language version not imported separately."
+      ]
+    }
+  ]
+}
