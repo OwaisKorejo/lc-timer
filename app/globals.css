@@ -103,13 +103,15 @@ body {
   }
   &::after {
     content: "";
+    --quiet-grain: color-mix(in srgb, var(--foreground) 48%, transparent);
     mask-image: url(/grain.png);
-    opacity: 0.16;
+    mask-size: 192px 192px;
+    opacity: 0.055;
     background: repeating-radial-gradient(
       circle farthest-corner at center,
-      transparent var(--wave),
+      var(--quiet-grain) var(--wave),
       var(--foreground) calc(var(--wave) + 15%),
-      transparent calc(var(--wave) + 30%)
+      var(--quiet-grain) calc(var(--wave) + 30%)
     );
   }
 }
@@ -126,7 +128,7 @@ main:has(.question-browser) .backdrop {
 }
 @media (prefers-reduced-motion: no-preference) {
   .backdrop::after {
-    animation: ripple 7s linear infinite;
+    animation: ripple 14s linear infinite;
   }
 }
 @keyframes ripple {
