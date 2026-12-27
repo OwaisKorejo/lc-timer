@@ -1,0 +1,1142 @@
+{
+  "subject": "Economics",
+  "sections": {
+    "1.1 Economic Concepts": [
+      {
+        "heading": "Basic ideas",
+        "points": [
+          "**Economics**: a social science that studies how people choose to use scarce resources to satisfy needs and wants.",
+          "**Microeconomics**: individual markets, consumers and firms. **Macroeconomics**: the whole economy, such as growth, inflation and employment.",
+          "**Positive statement**: a testable claim about what is or will happen, even if it turns out false. **Normative statement**: a value judgement about what ought to happen.",
+          "Examples: a levy cut bag sales is positive. Pensions should rise to reduce poverty is normative. Everyone deserves free healthcare is normative.",
+          "**Full employment**: jobs are available to all willing and able to work, allowing for normal turnover. **Inflation**: a sustained rise in general prices."
+        ]
+      },
+      {
+        "heading": "Efficiency and cost-benefit analysis",
+        "points": [
+          "**Cost-benefit analysis**: compare a project's expected benefits and costs, including effects on society, to decide whether to proceed.",
+          "The case is sound when benefits are at least equal to costs.",
+          "Identify who gets the private benefit, who gains indirectly (spillovers) and who bears the cost, such as taxpayers who fund a payment.",
+          "Check overspending against alternative uses of the money before judging value for money.",
+          "**Economic efficiency**: getting the most output or benefit from resources used. A firm producing below minimum average cost, with price above marginal cost, is not socially efficient."
+        ]
+      },
+      {
+        "heading": "Adam Smith and the classical economists",
+        "points": [
+          "**Adam Smith**: division of labour raises productivity, and self-interest and competition guide markets, the invisible hand. He favoured laissez-faire, free trade and limited state interference.",
+          "Smith's four canons of taxation: equity, certainty, convenience, economy. His water–diamond paradox contrasts usefulness with exchange value.",
+          "**David Ricardo**: the law of comparative advantage, so countries gain by specialising in goods with lower relative cost. He also explained differential rent on superior land.",
+          "**Thomas Malthus**: unchecked population grows faster than food supply. Preventive checks slow births and positive checks such as famine raise deaths.",
+          "**Karl Marx**: workers create more value than their wages, and owners keep the surplus value. This exploitation drives inequality and class conflict.",
+          "Classical ideas: flexible prices clear markets and free trade encourages efficient specialisation."
+        ]
+      },
+      {
+        "heading": "Keynes and Friedman",
+        "points": [
+          "**Keynes**: output depends on aggregate demand, and an economy can settle at equilibrium below full employment.",
+          "Keynesian remedy: expansionary fiscal policy, such as public works or tax cuts, to raise demand and employment in a recession.",
+          "**Multiplier**: an initial injection raises income by more as recipients re-spend part of it. **Liquidity preference**: people hold money for transactions, precaution and speculation.",
+          "**Paradox of thrift**: if everyone saves more, spending and incomes fall, so total saving may fall.",
+          "**Milton Friedman**: monetarism. Control money supply growth to limit inflation, with predictable monetary policy, competitive markets and less state intervention."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Learn matches: Smith with taxation canons and laissez-faire, Ricardo with comparative advantage, Malthus with population and food, Marx with exploitation, Keynes with the multiplier.",
+          "Outline questions need the number of contributions asked for, each in its own sentence.",
+          "For positive or normative, test whether evidence could prove it wrong. Words like should or deserve signal normative.",
+          "Define each term in one sentence, then add a short example from Ireland."
+        ]
+      }
+    ],
+    "1.2 Scarcity and Choice": [
+      {
+        "heading": "Scarcity",
+        "points": [
+          "**Economics**: a social science that studies how scarce resources are used to meet unlimited wants.",
+          "**Scarcity**: resources are limited relative to wants, so not everything desired can be provided at once and choices must be made.",
+          "**Factors of production**: land, labour, capital and enterprise.",
+          "Scarcity affects individuals, firms and governments. A government cannot fund every project from a limited budget.",
+          "Waste of resources, such as leaving lights on or discarding edible food, uses inputs with no matching benefit."
+        ]
+      },
+      {
+        "heading": "Opportunity cost",
+        "points": [
+          "**Opportunity cost**: the value of the next best alternative given up when a choice is made.",
+          "Always name the specific alternative forgone. Funding a road may mean giving up a hospital extension.",
+          "It applies to money you own too. A firm using its own building gives up the rent it could earn by letting it.",
+          "**Financial cost** is the price paid. Opportunity cost is the best alternative sacrificed. Affordability alone does not show the best use of income.",
+          "Government examples: a tax cut or payment could instead fund school places. Compulsory purchase of houses could instead build new homes."
+        ]
+      },
+      {
+        "heading": "Economic goods",
+        "points": [
+          "**Economic goods** have three characteristics: **scarcity** (limited relative to wants), **utility** (satisfies a want) and **transferability** (ownership can pass to another person).",
+          "Apply all three to the item named, such as crisps, an iPhone or oil. Say what makes it scarce, useful and transferable.",
+          "**Free goods**: so abundant that using them has no opportunity cost, such as ordinary outdoor air.",
+          "Items such as good health or a person's youth lack transferability, so they are not economic goods."
+        ]
+      },
+      {
+        "heading": "Production possibility frontier",
+        "points": [
+          "**PPF**: the maximum combinations of two goods that can be produced when all resources are fully and efficiently used.",
+          "A point on the curve is efficient. A point inside is inefficient or has unused resources. A point outside is unattainable with current resources and technology.",
+          "Moving along the curve shows opportunity cost: more of one good means giving up some of the other. Read the fall in the other good's output.",
+          "Growth, better technology or more resources shift the curve outwards."
+        ]
+      },
+      {
+        "heading": "Economic systems",
+        "points": [
+          "**Free enterprise or market economy**: private owners decide production through markets for profit. Competition can lower costs.",
+          "**Centrally planned economy**: the state decides what is produced, as in North Korea. Drawbacks are limited choice and shortages when targets miss demand.",
+          "**Mixed economy**: both the private and public sectors allocate resources, as in Ireland.",
+          "Irish examples: state schools beside private supermarkets, or state-owned and private bus services."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define opportunity cost as the next best alternative forgone, then name it from the question, such as housing against healthcare.",
+          "For economic goods, define each of scarcity, utility and transferability and apply each to the item.",
+          "For PPF questions, classify each point as on, inside or outside the curve and justify it.",
+          "Give two named Irish examples when asked about a mixed economy, one public and one private."
+        ]
+      }
+    ],
+    "1.3 Sustainability": [
+      {
+        "heading": "Meaning of sustainability",
+        "points": [
+          "**Sustainability**: meeting present needs without harming future generations' ability to meet theirs.",
+          "Three pillars: economic, environmental and social.",
+          "**Environmental sustainability**: using natural resources responsibly so their quality and availability remain for the future.",
+          "Economic case: depleted soil, water and fish stocks cut future output and jobs, and floods or pollution raise public repair and healthcare costs."
+        ]
+      },
+      {
+        "heading": "Policy tools",
+        "points": [
+          "**Carbon tax**: a charge on fossil fuels by carbon content, raising their price to encourage conservation. Receipts can fund insulation or relief for vulnerable households.",
+          "Subsidies and grants: EV purchase grants, heat pump or solar installation, insulation relief, and biodegradable packaging. They lower upfront cost.",
+          "Charges and deposits: plastic bag levy, refundable deposits on drinks containers (Irish deposit return scheme, 2024), and charging for waste by weight.",
+          "Other: emission standards, public transport investment, public charging points and campaigns."
+        ]
+      },
+      {
+        "heading": "Costs and benefits of action",
+        "points": [
+          "Private gains from solar panels: lower bills. Wider gains: cleaner air and lower climate costs for others, which is an external benefit.",
+          "Carbon tax gains: conservation and revenue. Costs: higher heating and transport bills, hitting low-income households hardest.",
+          "Obstacles: high upfront EV prices, limited charging, firms funding redesign for repair and reuse, and consumers changing habits.",
+          "A deposit means paying more upfront and the time to return containers, but it rewards recycling."
+        ]
+      },
+      {
+        "heading": "Waste and the circular economy",
+        "points": [
+          "**Circular economy**: keep materials in use through reduce, reuse, repair and recycle, rather than make, use and dump.",
+          "Food waste: decomposing food emits greenhouse gases. Households plan meals and portions; supermarkets redistribute surplus to charities.",
+          "Fashion waste: consumers buy fewer durable items, repair and donate. Retailers run take-back schemes.",
+          "Take-back and returnable bottles help manufacturers cut disposal costs borne by society."
+        ]
+      },
+      {
+        "heading": "Who can act",
+        "points": [
+          "Households: LED bulbs, attic insulation, cycling or buses, separating recyclables, reusable bags and cups.",
+          "Firms: efficient machinery, solar panels, reusable packaging, local sourcing where it cuts transport emissions.",
+          "Government: renewable subsidies, public transport, and taxes and charges.",
+          "Sustainable seafood choices support fish stocks that underpin fishing incomes."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For each measure, give the action, who acts, and the reason it reduces damage. Include a cost or drawback when asked to assess.",
+          "Name the three pillars when asked, and give a short definition of sustainability.",
+          "Separate private benefits (lower bills) from wider benefits (cleaner air, lower healthcare costs).",
+          "Be specific: carbon tax per tonne, EV grant, deposit scheme, LED lighting, insulation."
+        ]
+      }
+    ],
+    "2.1 The Market Economy": [
+      {
+        "heading": "Demand",
+        "points": [
+          "**Demand**: the quantity a consumer is willing and able to buy at each price. **Market demand** is the sum of all individual demands at each price.",
+          "**Law of demand**: other things equal, a higher price reduces quantity demanded. The curve slopes downward.",
+          "A price change moves you along the curve. A change in income, tastes, population, expectations or related goods' prices shifts the whole curve.",
+          "**Substitutes**: alternatives, so a price rise in one raises demand for the other, such as almond and cow's milk. **Complements**: used together, so a price rise in one cuts demand for the other, such as printers and ink.",
+          "**Normal good**: demand rises with income. **Inferior good**: demand falls as income rises.",
+          "Consumer assumptions: limited income, aim to maximise satisfaction, and knowledge of prices and alternatives."
+        ]
+      },
+      {
+        "heading": "Supply",
+        "points": [
+          "**Supply**: the quantity firms are willing to sell at each price. **Law of supply**: a higher price raises quantity supplied, so the curve slopes upward.",
+          "Supply shifts right with lower input costs, new technology or a subsidy. It shifts left with dearer inputs, a tax or bad weather such as drought.",
+          "**Supply price**: the minimum price needed to make a producer supply. An engineer leaving a €40,000 job has a supply price of €40,000.",
+          "Event tickets with a fixed venue capacity have a vertical supply curve, perfectly inelastic in the short run.",
+          "A fall in supply shifts S left, raising price and cutting quantity."
+        ]
+      },
+      {
+        "heading": "Equilibrium and shifts",
+        "points": [
+          "**Equilibrium**: the price where quantity demanded equals quantity supplied. Above it there is excess supply. Below it there is excess demand, or a shortage.",
+          "Plot price vertically and quantity horizontally. Join the schedule points for D and S, and mark E and project to Pe and Qe.",
+          "Demand rises (a heatwave for ice cream, population growth for housing): D shifts right and price and quantity both rise.",
+          "Supply rises (grants or a subsidy): S shifts right and price falls, quantity rises. Supply falls (landlords leaving, drought): S shifts left, price rises, quantity falls.",
+          "Label the axes, the old and new curves (D1, D2, S1, S2) and the old and new equilibria with their prices and quantities."
+        ]
+      },
+      {
+        "heading": "Utility and consumer choice",
+        "points": [
+          "**Utility**: satisfaction from consumption. **Marginal utility**: extra satisfaction from one more unit.",
+          "**Law of diminishing marginal utility**: extra satisfaction falls as more identical units are consumed in quick succession, with tastes unchanged.",
+          "**Equimarginal principle**: a consumer maximises utility when MU of A ÷ price of A = MU of B ÷ price of B for all goods bought.",
+          "Example: 1,250 ÷ 100 = 12.5 utils per euro. For Z with MU 75, Pz = 75 ÷ 12.5 = €6.",
+          "If one euro gives more extra satisfaction on another good, switching spending raises total satisfaction."
+        ]
+      },
+      {
+        "heading": "Surplus and effects of a price change",
+        "points": [
+          "**Consumer surplus**: willingness to pay minus the price actually paid. On a diagram it is the triangle above the price and below demand.",
+          "**Producer surplus**: price received minus the minimum price the seller would accept.",
+          "Example: price €60, demand at €100, quantity 400: surplus = ½ × €40 × 400 = €8,000. Revenue is the rectangle price × quantity.",
+          "A price change has a substitution effect (switch to the relatively cheaper good) and an income effect (the same income buys more).",
+          "House prices fell after 2007 because credit was tighter, unemployment weakened incomes and unsold homes had been built."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Plot from the table with price vertically and quantity horizontally. Join the points, label D and S, and mark equilibrium.",
+          "Say whether it is a movement along a curve or a shift, name the cause and give the direction.",
+          "For related goods, say complement or substitute and explain in one sentence why.",
+          "Show equimarginal and surplus calculations step by step with units.",
+          "Define marginal utility as the extra satisfaction from one more unit, not total satisfaction."
+        ]
+      }
+    ],
+    "2.2 Elasticity": [
+      {
+        "heading": "Price elasticity of demand (PED)",
+        "points": [
+          "**PED**: % change in quantity demanded ÷ % change in the good's own price, other things equal. It is usually negative because price and quantity move in opposite directions.",
+          "Midpoint (arc) formula: PED = (ΔQ ÷ ΔP) × (P₁ + P₂) ÷ (Q₁ + Q₂). Example: price €4 to €5, quantity 8 to 4 gives (−4 ÷ 1) × (9 ÷ 12) = −3.",
+          "Elastic: absolute value above 1. Inelastic: below 1. Unit elastic: exactly 1, so spending stays the same when price changes.",
+          "Interpret in words: a PED of −3.8 means a 1% price rise cuts quantity demanded by about 3.8%."
+        ]
+      },
+      {
+        "heading": "Influences on PED",
+        "points": [
+          "Close substitutes make demand more elastic. Few substitutes, such as petrol in the short run, make it inelastic.",
+          "Necessities are inelastic and luxuries are elastic.",
+          "A large share of income makes demand more elastic. A tiny share, such as salt, makes it inelastic.",
+          "More time to adjust makes demand more elastic. Brand loyalty makes it less elastic."
+        ]
+      },
+      {
+        "heading": "Elasticity and revenue",
+        "points": [
+          "Total revenue = price × quantity.",
+          "Elastic demand: cutting price raises revenue and raising price lowers it. At PED of −2.5, a 1% price cut raises sales by about 2.5%.",
+          "Inelastic demand: raising price raises revenue and cutting price lowers it. At PED of −0.5, raise the price.",
+          "Unit elastic demand (PED −1): revenue is unchanged, so leave the price alone.",
+          "Different markets can have different PEDs, such as business and holiday air passengers. Raise price where demand is less elastic.",
+          "Taxes on inelastic goods such as petrol raise reliable revenue because quantity falls proportionately less than price rises."
+        ]
+      },
+      {
+        "heading": "Income elasticity (YED)",
+        "points": [
+          "**YED**: % change in quantity demanded ÷ % change in income. Midpoint form: (ΔQ ÷ ΔY) × (Y₁ + Y₂) ÷ (Q₁ + Q₂).",
+          "Positive means a **normal good**. Above 1 is a luxury (income elastic). Between 0 and 1 is a necessity (income inelastic).",
+          "Negative means an **inferior good**, where demand falls as income rises. Examples: own-brand basics and cheap cuts of meat.",
+          "Forecasting: % change in demand = YED × % change in income. With YED +2.5 and income down 8%, demand falls 20%."
+        ]
+      },
+      {
+        "heading": "Cross elasticity (XED)",
+        "points": [
+          "**XED**: % change in quantity demanded of good A ÷ % change in the price of good B.",
+          "Positive means substitutes, since a dearer B moves buyers to A. The bigger the value, the closer the substitutes.",
+          "Negative means complements, such as tablets and tablet cases. Zero means the goods are unrelated."
+        ]
+      },
+      {
+        "heading": "Price elasticity of supply (PES)",
+        "points": [
+          "**PES**: % change in quantity supplied ÷ % change in price, other things equal.",
+          "Supply is more elastic with spare capacity, stocks that can be released, and more time. A stadium with fixed seats has a vertical, perfectly inelastic supply curve.",
+          "Supply becomes more elastic in the long run because capacity can be built, such as a hotel extension."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Set out the formula, substitute the figures, calculate, then state the result in words (elastic or inelastic, normal or inferior). Midpoint working earns the marks.",
+          "Pay attention to signs. Negative YED means inferior and negative XED means complements.",
+          "Give a clear revenue recommendation and say why: the percentage change in quantity is larger or smaller than that in price.",
+          "For influences on elasticity, name each factor and link it to a product example."
+        ]
+      }
+    ],
+    "2.3 Costs of Production, Revenue & Profit": [
+      {
+        "heading": "Factors and costs",
+        "points": [
+          "**Factors of production**: land (natural resources), labour (human effort), capital (man-made equipment) and enterprise (organising production and bearing risk).",
+          "**Fixed costs**: do not change with short-run output, such as rent. **Variable costs**: change with output, such as materials and wages for extra production.",
+          "Total cost = fixed cost + variable cost. **Average cost** = TC ÷ output. ATC = AFC + AVC.",
+          "**Marginal cost**: extra total cost of one more unit, MC = change in TC ÷ change in output. Example: TC €450,000 to €505,000 gives MC €55,000.",
+          "**Explicit costs**: actual payments such as rent. **Implicit costs**: opportunity costs with no cash payment, such as an owner's forgone wages or rent."
+        ]
+      },
+      {
+        "heading": "Revenue, profit and the marginal rule",
+        "points": [
+          "**Total revenue** = price × quantity. **Marginal revenue**: extra revenue from selling one more unit.",
+          "**Profit** = total revenue − total cost. Example: 40 × €4 − €90 = €70.",
+          "**Normal profit**: the minimum reward needed to keep the entrepreneur in business. It counts as a long-run cost.",
+          "Profit is maximised where MC = MR. Beyond that output an extra unit costs more than it earns.",
+          "Enterprise reward is profit, which is a residual and uncertain, possibly negative. Wages, rent and interest are agreed in advance."
+        ]
+      },
+      {
+        "heading": "Short-run cost curves",
+        "points": [
+          "AC and MC are U-shaped. Specialisation and spreading fixed costs lower unit cost first, then diminishing returns raise it.",
+          "**Diminishing returns**: each extra worker adds less output than the previous one. Marginal products 10, 15, 20, 15 show it from the fourth worker.",
+          "MC cuts AC from below at its minimum. If MC is below AC, producing more lowers AC. If above, AC rises.",
+          "Diagram: cost per unit vertically, output horizontally. Label AC, MC and MR, and mark the profit-maximising output where MC = MR.",
+          "**Marginal efficiency of capital**: expected extra return from one more unit of capital, relative to its cost. It falls if machines cost more or output prices fall."
+        ]
+      },
+      {
+        "heading": "Shutdown decisions",
+        "points": [
+          "Short run: keep producing if price covers average variable cost (AVC), even with a loss, because the revenue helps pay fixed costs.",
+          "Short run: shut down if price is below AVC. Example: price €50, AVC €40, ATC €60 means continue, with €10 per unit towards fixed costs.",
+          "Minimum short-run price = total variable cost ÷ output. For 100 desks: (€2,000 + €3,500) ÷ 100 = €55.",
+          "Long run: price must cover all costs including normal profit, or the firm exits.",
+          "Rent and other fixed costs are payable either way, so they do not affect the short-run shutdown test."
+        ]
+      },
+      {
+        "heading": "Scale and business objectives",
+        "points": [
+          "**Economies of scale**: long-run average cost falls as scale grows, through bulk discounts, specialist managers, spreading research and automation costs.",
+          "**Diseconomies of scale**: long-run average cost rises when a firm is too large, with extra management layers and costly coordination.",
+          "Long-run average cost curve (LRAC): a smooth U-shaped envelope tangent to successive short-run average cost curves.",
+          "Small firms can offer tailored service and react quickly. Large firms gain lower unit costs and fund national campaigns.",
+          "Objectives besides profit: market share, survival, growth and social aims. A firm may accept lower short-run profit through introductory offers.",
+          "**Rent of ability**: extra earnings of exceptional talent above transfer earnings."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define marginal cost and marginal revenue as the change in total for one extra unit. Do not describe them as averages.",
+          "Show calculations in steps with units: subtract fixed cost for variable cost, divide by output for averages.",
+          "For a loss-making firm, compare price with AVC for the short run and with ATC plus normal profit for the long run.",
+          "When plotting, label axes, scale and each curve, and join the points. State where curves meet.",
+          "Name the factors of production and give a concrete example of each from the context in the question."
+        ]
+      }
+    ],
+    "2.4 Government Intervention": [
+      {
+        "heading": "Price controls",
+        "points": [
+          "**Price ceiling**: a legal maximum price set below equilibrium, such as rent controls or a cap on electricity. Demand exceeds supply, so there is a shortage (Qd − Qs).",
+          "**Price floor**: a legal minimum price set above equilibrium, such as a minimum wage or minimum alcohol price. Supply exceeds demand, giving a surplus (Qs − Qd).",
+          "Diagram: price on the vertical axis, quantity on the horizontal. Draw D and S meeting at E, a horizontal control line, then mark Qd and Qs and label the shortage or surplus.",
+          "A control only bites if it is binding: a ceiling must be below equilibrium and a floor above it.",
+          "Rent control: tenants keep more income, but landlords may withdraw homes or cut maintenance. A minimum wage lifts pay but employers may hire fewer workers."
+        ]
+      },
+      {
+        "heading": "Taxes, subsidies and incidence",
+        "points": [
+          "**Subsidy**: a government payment that lowers the cost of a good or service, such as public transport, so consumers pay a lower fare.",
+          "**Tax incidence**: who ultimately bears a tax. If a seller pays a €1 levy and raises price by €0.70, buyers bear €0.70 and the seller €0.30.",
+          "**Progressive tax**: takes a rising share of income as income rises (income tax). **Regressive tax**: takes a falling share (a fixed fuel duty). Compare shares of income, not euro amounts.",
+          "Shifting tax from income to spending raises take-home pay but higher VAT raises prices and can hit lower-income households harder.",
+          "Excise duties on tobacco and alcohol raise revenue and discourage harmful use."
+        ]
+      },
+      {
+        "heading": "Ownership, regulation and competition",
+        "points": [
+          "**Nationalisation**: the state takes ownership of a private business, such as Anglo Irish Bank. **Privatisation**: a state business is sold to private owners.",
+          "Privatisation pros: sale proceeds cut debt, and private owners may invest and be more efficient. Cons: the state loses future dividends, and unprofitable routes or services may be cut.",
+          "**Deregulation**: removing restrictions on entry to increase competition. Customers gain cheaper plans and choice, but incumbents' profits and jobs may fall.",
+          "**Regulation**: independent price and quality rules for monopolies and utilities such as water. It must balance affordability against funding for investment.",
+          "**Competition policy**: tackle cartels with investigations and heavy fines. Break up dominant firms or give rivals access to essential networks."
+        ]
+      },
+      {
+        "heading": "Government objectives and spending",
+        "points": [
+          "**Current spending**: day-to-day costs such as teachers' salaries. **Capital spending**: lasting assets such as building a school or a wind farm.",
+          "Objectives: economic growth, full employment, stable prices, a lower deficit, a fair standard of living and protecting the environment.",
+          "Objectives can conflict: cutting spending reduces the deficit but weakens employment. A stimulus raises output but can raise prices near capacity.",
+          "Targeted payments help those most in need and use funds better. Universal payments, such as the €600 energy credit, waste money on affluent households.",
+          "A payment unrelated to consumption gives no incentive to conserve energy."
+        ]
+      },
+      {
+        "heading": "Policy examples",
+        "points": [
+          "Housing: rent controls, a vacant-home tax to release homes for rent or sale, and social housing.",
+          "Health: minimum alcohol pricing, excise duties, advertising bans, nutrition labels and age limits. Sports bodies may oppose an alcohol ad ban because they lose sponsorship.",
+          "Transport: tolls raise revenue but can divert traffic to local roads. Grants and charging points encourage electric cars, and subsidies lower fares.",
+          "Environment and agriculture: cutting the cattle herd lowers methane but reduces rural incomes and exports. A milk quota caps output while a subsidy encourages it.",
+          "Ageing population: more pension financing and home-care provision are needed."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks usually split into a benefit and a drawback. Develop each in a full sentence and say who gains or loses.",
+          "On diagrams, label axes, curves, equilibrium, the control line, Qd and Qs, and the shortage or surplus.",
+          "Define the term first, then illustrate with a policy example from the question.",
+          "For evaluate questions, give both sides, then conclude, noting safeguards such as regulation or targeting.",
+          "Use the data given in the question, with units, such as the €200 per MWh cap."
+        ]
+      }
+    ],
+    "3.1 Market Structures": [
+      {
+        "heading": "Perfect competition",
+        "points": [
+          "Features: many small price-taking sellers, identical products and free entry and exit.",
+          "The firm faces horizontal demand, so D = AR = MR at the market price.",
+          "Long run: entry and exit push price to minimum average cost, leaving normal profit only and productive efficiency.",
+          "Gain: low prices for buyers. Drawback: little product variety. Entry shifts market supply right and lowers price."
+        ]
+      },
+      {
+        "heading": "Monopoly",
+        "points": [
+          "**Monopoly**: one seller, no close substitute and barriers to entry.",
+          "Barriers: patents, exclusive legal licences, control of an essential input, high start-up or network costs, economies of scale and heavy advertising.",
+          "A **statutory (legal) monopoly** exists when law reserves supply to one provider. A state monopoly can avoid duplicating networks such as power lines.",
+          "Consumer gain: profits can fund innovation. Loss: high prices and limited choice.",
+          "**Price discrimination**: charging different prices for the same product where costs do not differ, such as student cinema tickets. It needs different price sensitivity and the ability to prevent resale between groups."
+        ]
+      },
+      {
+        "heading": "Monopolistic competition",
+        "points": [
+          "Many sellers, differentiated products (such as restaurants), some pricing power and free entry and exit.",
+          "Demand slopes downwards, so MR lies below AR. The firm produces where MC = MR (MC cutting MR from below) and reads the price from demand.",
+          "Long run: entry removes supernormal profit, so AR is tangent to AC (price = AC) to the left of minimum AC.",
+          "Because output is below minimum AC there is excess capacity, so productive inefficiency. Consumers gain variety."
+        ]
+      },
+      {
+        "heading": "Oligopoly",
+        "points": [
+          "A few large firms dominate and are interdependent, such as Boeing and Airbus in aircraft.",
+          "**Kinked demand**: rivals ignore a price rise, so demand is elastic above the kink. Rivals match a cut, so demand is less elastic below it. MR has a gap, so prices are stable.",
+          "Competition is mainly non-price: advertising, quality, warranties, loyalty schemes. Price cuts risk a price war.",
+          "Entry barriers protect supernormal profit. Fewer firms, such as fewer banks, can mean higher fees and less choice."
+        ]
+      },
+      {
+        "heading": "Measuring concentration",
+        "points": [
+          "**Herfindahl-Hirschman Index (HHI)**: square each firm's percentage market share and add them. A monopoly scores 10,000.",
+          "Example: shares 49, 28, 20 and 3 give 2,401 + 784 + 400 + 9 = 3,594. The papers treat above 2,500 as highly concentrated.",
+          "Aircraft shares 46, 46, 5, 2 and 1 give 4,262: highly concentrated.",
+          "Show the squares and total, then state the interpretation."
+        ]
+      },
+      {
+        "heading": "Diagrams",
+        "points": [
+          "Label axes (price/cost vertical, quantity horizontal) and curves: D = AR, MR below it, U-shaped AC and rising MC through minimum AC.",
+          "Mark E where MC = MR, drop to Q1, read P1 from AR and C1 from AC.",
+          "Monopoly supernormal profit = (P1 − C1) × Q1, shaded. In the long run barriers keep it.",
+          "Oligopoly: discontinuous MR under the kink, with MC crossing the gap, so price and output stay unchanged."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always label E, Q1, P1 and C1, and shade profit. Marks are given for each correctly labelled element.",
+          "State where firms maximise profit: MC = MR. Then say whether the price is above or equal to AC.",
+          "Compare structures by number of firms, product type, barriers to entry and price control.",
+          "Use examples: pharmaceutical patents, aircraft, takeaways, electricity networks, banks."
+        ]
+      }
+    ],
+    "3.2 The Labour Market": [
+      {
+        "heading": "Demand for labour",
+        "points": [
+          "**Labour**: physical and mental effort by people to produce goods and services, rewarded by wages.",
+          "**Derived demand**: demand for a factor depends on demand for its output, such as bricklayers because households demand new homes.",
+          "**Marginal revenue productivity (MRP)**: extra revenue from one more worker, holding other inputs fixed. MRP = marginal physical product × marginal revenue.",
+          "MRP curve is the labour demand curve. A firm hires up to where MRP = wage. Beyond that, an extra worker cuts profit.",
+          "Example: with output 10, 25, 45 and a price of €20, marginal product is 10, 15, 20 and MRP is €200, €300, €400. Employ while MRP is at least the wage.",
+          "Demand rises with product demand, productivity and training. Higher wages or cheap machines make firms use less labour."
+        ]
+      },
+      {
+        "heading": "Supply, participation and mobility",
+        "points": [
+          "Labour supply depends on the wage, skills, working conditions, migration and participation.",
+          "At very high wages some workers choose more leisure, so supply can bend back.",
+          "**Participation rate**: labour force (employed plus jobseekers) ÷ working-age population × 100.",
+          "**Occupational mobility**: changing type of job. **Geographic mobility**: moving to find work. High rents and caring duties limit moving.",
+          "Raise mobility with affordable housing near jobs and better regional transport. Childcare and higher net pay raise participation."
+        ]
+      },
+      {
+        "heading": "Wages and pay differences",
+        "points": [
+          "Wage is set where labour demand meets supply. **Nominal wage**: money received. **Real wage**: adjusted for prices. Real change ≈ nominal growth − inflation.",
+          "Pay differs because of scarce skills and qualifications, risk or unpleasant conditions, productivity and union bargaining strength.",
+          "**Economic rent**: earnings above the supply price, the minimum needed to keep the factor in its use. Example: €75,000 − €40,000 = €35,000.",
+          "**Land**: supply is fixed and provided by nature, so price is set by demand. Draw a vertical supply curve.",
+          "**Gender pay gap**: causes include concentration in lower-paid sectors, career breaks for caring and unequal treatment. Remedies are pay audits, publishing gaps and subsidised childcare."
+        ]
+      },
+      {
+        "heading": "Minimum wage and unions",
+        "points": [
+          "**Minimum wage**: the legal hourly pay floor for covered workers. **Living wage**: an estimate of what is needed for a decent standard of living.",
+          "Gains: low-paid workers have more income to spend and less in-work poverty.",
+          "Drawbacks: labour-intensive firms may cut hiring or hours, and prices may rise (cost-push inflation).",
+          "Diagram: wage vertically, workers horizontally. A floor Wmin above equilibrium gives demand Ld and supply Ls, so Ls − Ld is unemployed.",
+          "A union wage floor works the same way, with members refusing to work below the agreed rate."
+        ]
+      },
+      {
+        "heading": "Productivity and skills shortages",
+        "points": [
+          "**Labour productivity**: output per worker or per hour worked. A sustained rise supports economic growth.",
+          "Determinants: training, quality of machinery and effective management. Specialised tasks speed work and cut average cost.",
+          "**Capital deepening**: more capital per worker, such as machines doubling with the same staff. **Capital widening**: capital grows with workers so the ratio is unchanged.",
+          "**Skills shortage**: too few workers with needed skills. It raises wages, delays output and can send investment abroad.",
+          "Solutions: more apprenticeships and training places, courses aligned with vacancies, employer retraining and work permits for overseas workers."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "MRP tables: find marginal product (change in output), multiply by price to get MRP, then hire up to the last worker whose MRP covers the wage.",
+          "Define MRP precisely and say MRP = marginal physical product × marginal revenue.",
+          "MRP is hard to use for public pay because services have no selling price and teams produce jointly.",
+          "Evaluate a wage floor with both sides: higher incomes against fewer jobs.",
+          "Live Register counts benefit claimants. The Labour Force Survey measures unemployment more accurately."
+        ]
+      }
+    ],
+    "3.3 Market Failure": [
+      {
+        "heading": "Market failure and externalities",
+        "points": [
+          "**Market failure**: the market allocates resources inefficiently, because private costs or benefits differ from the full cost or benefit to society.",
+          "**Social cost** = private cost + external cost. **Social benefit** = private benefit + external benefit.",
+          "**External cost (negative externality)**: harm to third parties not paid for by the producer or consumer, such as pollution or noise. The good is overproduced.",
+          "**External benefit (positive externality)**: gain to third parties, such as local employers gaining skilled graduates from a new university. The good is underproduced.",
+          "Other causes: information failure, monopoly power and shortages."
+        ]
+      },
+      {
+        "heading": "Examples of social costs and benefits",
+        "points": [
+          "Social costs: water pollution, traffic congestion, noise from roads, litter from disposable vapes, healthcare costs of smoking and alcohol, data-centre pressure on the grid.",
+          "Private cost versus social cost: a drinker loses earnings (private), while hospital care is publicly funded (wider).",
+          "Social benefits: bypasses reduce congestion, electric cars cut exhaust fumes, vaccination frees hospital capacity, a skilled workforce raises productivity and tax receipts.",
+          "Trafigura waste: the firm cut its own disposal costs while local people bore the health costs."
+        ]
+      },
+      {
+        "heading": "Merit and demerit goods",
+        "points": [
+          "**Demerit good**: harmful effects that consumers underestimate, so consumption exceeds the socially desirable level. Examples: cigarettes, alcohol, vapes.",
+          "**Merit good**: more beneficial than people realise, so under-consumed, such as education, healthcare, sport and vaccination.",
+          "Smoking illustrates market failure: smokers ignore harm to bystanders and publicly funded treatment, so price understates social cost.",
+          "Demerit goods: higher excise duty, minimum alcohol prices, advertising limits and health warnings. Merit goods: subsidies or free provision."
+        ]
+      },
+      {
+        "heading": "Information failure and shortages",
+        "points": [
+          "**Information failure**: one side knows more. Examples: false 'discount' claims, greenwashing labels that mislead buyers.",
+          "Remedies: require verifiable reference prices, inspect records and penalise false claims. Enforcement needs resources.",
+          "Shortage diagram: price below equilibrium (€500) gives quantity demanded QX above quantity supplied QE. The gap QX − QE is the shortage.",
+          "Competition rules stop retailers agreeing minimum prices."
+        ]
+      },
+      {
+        "heading": "Government responses and failure",
+        "points": [
+          "Tools: taxes on polluters and demerit goods, subsidies for merit goods, regulation, bans, fines and information campaigns.",
+          "Tax revenue can fund healthcare, but demand may respond weakly where dependence is strong.",
+          "**Government failure**: intervention makes things worse. Example: free school transport without enough seats leaves pupils unable to travel."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define the type of externality, say who bears the cost and why the market misses it. Name the third party.",
+          "Separate private from social: give one of each when asked, such as a drinker's lost earnings versus public healthcare cost.",
+          "When evaluating a policy, name one benefit and one drawback, such as revenue or health gains against weak demand response or enforcement costs.",
+          "Use short, concrete examples: noise, litter, congestion, smoking, pollution."
+        ]
+      }
+    ],
+    "4.1 National Income": [
+      {
+        "heading": "Measuring national income",
+        "points": [
+          "**GDP**: value of final goods and services produced within Ireland, whoever owns the firms. Count final output only, to avoid double counting.",
+          "**GNP** = GDP + net factor income from abroad. Ireland's net factor income is negative because foreign-owned firms send profits abroad, so GNP is below GDP.",
+          "Repatriated profits do not reduce GDP, since the production still happens in Ireland. They do reduce GNP.",
+          "Transfers such as Child Benefit buy no current output, so they do not directly change GDP.",
+          "**Technical recession**: real GDP falls for two consecutive quarters. A boom is a sustained rise in real output, as in Ireland before 2008."
+        ]
+      },
+      {
+        "heading": "Circular flow",
+        "points": [
+          "Households supply labour and receive factor incomes. Firms receive consumer spending.",
+          "**Injections**: investment, government spending, exports (including invisible exports such as tourist spending in Irish hotels).",
+          "**Leakages**: savings, taxes, imports. Savings go to banks, who lend to firms for investment.",
+          "Open economy flows: taxes to government, spending from government, import payments abroad, export receipts from abroad."
+        ]
+      },
+      {
+        "heading": "Multiplier and propensities",
+        "points": [
+          "**MPC** = ΔC ÷ ΔY. **MPS** = 1 − MPC. **MPM** = ΔM ÷ ΔY. **MPT** is the share of extra income taxed. **APC** = consumption ÷ income.",
+          "Multiplier k = 1 ÷ (MPS + MPT + MPM). With MPC 0.7 and MPM 0.2, k = 1 ÷ 0.5 = 2.",
+          "Change in income = injection × k. To close a €250m income gap with k = 2 needs a €125m injection.",
+          "A cut in income tax or a fall in saving or imports raises the multiplier. Higher MPS lowers it."
+        ]
+      },
+      {
+        "heading": "Saving and consumption",
+        "points": [
+          "Savings rate = (disposable income − spending) ÷ disposable income × 100. Example: €6.59bn ÷ €43.91bn ≈ 15%.",
+          "Saving rises with job insecurity, higher deposit interest rates and restricted credit. It falls with high tax and low income.",
+          "In a recession extra saving cuts shop sales and jobs, while spending protects jobs and VAT.",
+          "Investment spending replaces or adds to the **capital** stock. Capital is the stock of produced resources used in production."
+        ]
+      },
+      {
+        "heading": "Hidden economy and GDP limits",
+        "points": [
+          "**Hidden (black) economy**: income-generating activity concealed from authorities, such as undeclared cash work.",
+          "Effects: lost tax revenue, compliant firms undercut, understated output and workers missing PRSI records.",
+          "Remedies: tougher Revenue audits and publicised penalties.",
+          "GDP limits: unpaid and voluntary work is missed, pollution is not deducted, profits may go abroad and it ignores inequality and housing costs."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the multiplier working in full: MPS first, then k = 1 ÷ leakages, then the final result. Multiplier marks usually come from the method.",
+          "Classify each item as an injection or leakage and justify it in one line.",
+          "Percentage savings use disposable income as the base. Percentage growth uses the starting figure.",
+          "For effects of growth or slowdown, give a positive and a negative, such as jobs and tax receipts against house prices, imports and inflation."
+        ]
+      }
+    ],
+    "4.2 Fiscal Policy and the Budget Framework": [
+      {
+        "heading": "Budget basics",
+        "points": [
+          "**Fiscal policy**: the government's use of spending and taxation to influence economic activity.",
+          "**Budget deficit**: public expenditure exceeds revenue in a period, an annual gap usually met by borrowing. **Surplus**: revenue exceeds expenditure.",
+          "**Current budget**: recurring receipts less day-to-day spending. For example €53,245m − €50,548m = €2,697m surplus.",
+          "**Current expenditure**: recurring costs such as teachers' salaries. **Capital expenditure**: spending on lasting assets such as schools, roads and ports.",
+          "**National debt**: the stock of outstanding government borrowing. A deficit is a yearly flow, debt is the accumulated total.",
+          "**Infrastructure**: long-lived shared facilities, such as roads, ports and power networks, that enable economic activity."
+        ]
+      },
+      {
+        "heading": "Taxes and the tax base",
+        "points": [
+          "**Direct tax**: on income or wealth (income tax, corporation tax). **Indirect tax**: on transactions, passed on through prices (VAT, excise).",
+          "**VAT**: a consumption tax collected in stages as firms add value. Registered firms remit VAT on sales less VAT paid on inputs.",
+          "**Excise duty**: on tobacco, alcohol, petrol and sugary drinks. Demand is fairly inelastic so receipts are dependable, and higher prices deter harmful use.",
+          "**Broadening the tax base**: extending tax to more people, income, assets or transactions without raising the rate.",
+          "Drawing receipts from more sources makes revenue less exposed to a downturn in one sector.",
+          "**Tax evasion**: illegally not paying tax due. **Tax avoidance**: legally reducing tax."
+        ]
+      },
+      {
+        "heading": "Canons and design of taxation",
+        "points": [
+          "Adam Smith's four canons: **Equity** (tax reflects ability to pay), **Certainty** (amount and due date are known), **Convenience** (collected when payment is easy, such as payroll deduction) and **Economy** (low collection cost relative to receipts).",
+          "Modern principles: keep incentives by avoiding very high marginal rates, and provide automatic stabilisation through progressive tax.",
+          "A marginal rate applies only to income within that band. Moving €1,000 from a 40% to a 30% band saves €100.",
+          "Progressive income tax, transfers and subsidised education and health can narrow income inequality."
+        ]
+      },
+      {
+        "heading": "Effects of tax and spending changes",
+        "points": [
+          "Income tax cuts raise take-home pay, spending and the reward for work, but receipts fall at first.",
+          "Higher indirect tax raises revenue cheaply but squeezes real incomes and can be regressive for poorer households.",
+          "Tobacco tax: private benefit is the smoker's health, social benefit is less second-hand smoke and lower health costs. Drawbacks are regressive burden and illicit purchases.",
+          "Corporation tax receipts have grown strongly from multinational profits. A windfall tax targets exceptional profits but may deter investment.",
+          "Capital spending creates jobs now, cuts freight costs, attracts foreign firms and raises future capacity.",
+          "Lower public debt means less interest to pay and more room to borrow in a recession."
+        ]
+      },
+      {
+        "heading": "Deficit reduction and policy conflicts",
+        "points": [
+          "**Austerity**: cutting spending and raising taxes to reduce a deficit. Disposable income and demand fall, jobs are lost and emigration may rise, but market confidence may improve.",
+          "Falling demand also cuts tax receipts, offsetting part of the saving.",
+          "Ways to cut the public wage bill: freeze replacement hiring, lower pay scales, limit overtime and offer voluntary redundancy.",
+          "A budget surplus allows debt repayment but can delay infrastructure and reduce spending when demand is weak.",
+          "**Keynesian policy**: raise public spending in a recession to replace missing private demand and support jobs.",
+          "An ageing population raises pension and health spending."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Definitions of deficit, surplus, indirect tax, VAT and fiscal policy recur. Give one precise sentence each.",
+          "Calculations: add all categories for the total, then share = part ÷ total × 100. For example 27.5 ÷ 95 × 100 ≈ 29%.",
+          "Charts: quote values with units and dates, give the overall change and a percentage-point change, then explain a cause.",
+          "Evaluate and discuss questions need a benefit and a drawback, each developed. Name who is affected.",
+          "Debt as a share of GNI* can fall even if debt in euro does not. Say which you mean."
+        ]
+      }
+    ],
+    "4.3 Employment": [
+      {
+        "heading": "Full employment and measuring unemployment",
+        "points": [
+          "**Full employment**: everyone willing and able to work at the going wage can find a job, apart from normal short-term job changes. It does not mean zero unemployment.",
+          "**Unemployment rate**: unemployed ÷ labour force × 100. The labour force is the employed plus those unemployed and seeking work.",
+          "The Labour Force Survey (a household survey) is more accurate than the Live Register. It counts jobseekers who do not claim benefit and tests whether people are actually working or available.",
+          "Describe trends with figures and percentage point changes, such as a fall from 7.6% to 4.4% being 3.2 percentage points."
+        ]
+      },
+      {
+        "heading": "Types of unemployment",
+        "points": [
+          "**Frictional**: between jobs, while searching. **Seasonal**: recurring, such as a seaside resort closing in winter.",
+          "**Structural**: lasting change in industry leaves workers with skills employers do not need. This explains vacancies coexisting with unemployment.",
+          "**Technological**: automation replaces workers, a form of structural unemployment.",
+          "**Cyclical**: caused by recession and weak demand, such as hospitality lay-offs during lockdown.",
+          "**Institutional**: barriers such as lack of housing stop people taking work."
+        ]
+      },
+      {
+        "heading": "Effects of unemployment",
+        "points": [
+          "Government: more jobseeker payments widen the current deficit and income tax receipts fall.",
+          "Youth unemployment costs future output, as skills are lost and young people emigrate.",
+          "Emigration relieves unemployment and brings remittances. But **brain drain** removes skills, tax base and customers for local firms.",
+          "Working poverty: some in work remain poor, so in-work payments and childcare subsidies help."
+        ]
+      },
+      {
+        "heading": "Policies to raise employment",
+        "points": [
+          "Retraining linked to vacancies for structural and technological unemployment.",
+          "Subsidised apprenticeships and hiring incentives for youth unemployment.",
+          "Better vacancy matching for frictional unemployment. Promoting off-season tourism for seasonal unemployment.",
+          "Public spending on labour-intensive infrastructure raises labour demand. Labour demand is derived: firms hire because customers buy the final product."
+        ]
+      },
+      {
+        "heading": "Full employment, immigration and retirement",
+        "points": [
+          "Benefit of full employment: more income tax and less welfare spending. Drawbacks: scarce workers bid up wages and cause cost inflation, more imports and housing pressure.",
+          "Immigration: fills skills shortages and spending supports local businesses. But it can strain housing, schools and healthcare.",
+          "Emigration push factors: few jobs, lower pay, higher taxes. Pull factors: higher foreign wages and qualifications.",
+          "Later retirement: workers earn longer and the government collects tax longer and delays pension payments."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define each type of unemployment and give a specific example. Examiners reward the example and the cause.",
+          "Match a policy to each type: retraining for structural, apprenticeships for youth, matching for frictional.",
+          "When asked to discuss or assess, give both a benefit and a cost, such as for emigration, immigration or full employment.",
+          "Show workings for percentage changes, for example (10.20 − 9.15) ÷ 9.15 × 100 = 11.48%."
+        ]
+      }
+    ],
+    "4.4 Monetary Policy and Price Level": [
+      {
+        "heading": "Inflation and the CPI",
+        "points": [
+          "**Inflation**: a sustained rise in the general price level. **Deflation**: a sustained fall in it.",
+          "**Consumer Price Index (CPI)**: measures the cost of a representative basket of goods and services, with the base year set at 100.",
+          "Construction: survey household spending, pick representative goods, weight each by its spending share, collect prices, then take the weighted mean of current price ÷ base price × 100.",
+          "Worked example: price relatives 110, 150 and 120 with weights 65%, 20% and 15% give 71.5 + 30 + 18 = 119.5, so prices rose 19.5%.",
+          "Uses beyond measuring inflation: index-linking pensions and wages, and comparing price trends with trading partners to judge competitiveness."
+        ]
+      },
+      {
+        "heading": "CPI limitations",
+        "points": [
+          "Average weights may not match an individual household's spending, such as a renter's housing share.",
+          "A fixed basket misses substitution towards cheaper goods.",
+          "Quality improvements can look like price rises, so the CPI can overstate the cost of living.",
+          "Real interest rate ≈ nominal rate − inflation. At 2.25% interest and 5.5% inflation it is about −3.25%."
+        ]
+      },
+      {
+        "heading": "Causes of inflation",
+        "points": [
+          "**Demand-pull**: spending grows faster than the economy's capacity to produce.",
+          "**Cost-push**: higher input costs such as energy, wages or raw materials are passed on in prices. A tripling of cocoa prices passed on to shoppers is cost-push.",
+          "Fiscal remedies for demand-pull: raise income tax, cut non-essential spending or postpone tax cuts, all of which reduce spending."
+        ]
+      },
+      {
+        "heading": "Effects of inflation and deflation",
+        "points": [
+          "High inflation cuts the purchasing power of fixed incomes and the real value of cash savings. Low-income households suffer most as food takes a larger share of their income.",
+          "If Irish prices rise faster than trading partners', exports become dearer and imports cheaper, hurting competitiveness, sales and jobs.",
+          "Low inflation helps competitiveness and investment planning. Price stability protects the purchasing power of fixed incomes.",
+          "Deflation: households postpone purchases, firms cut output and jobs, and the real burden of debt rises."
+        ]
+      },
+      {
+        "heading": "Monetary policy and the ECB",
+        "points": [
+          "**Monetary policy**: central bank use of interest rates, credit and the money supply to keep prices stable and influence demand.",
+          "The **European Central Bank (ECB)** sets one policy rate for the euro area, so Ireland cannot set its own rate or devalue its currency. Other ECB roles: managing reserves and promoting payment systems.",
+          "Rate rise: dearer loans and higher variable mortgage payments cut spending and investment, lower inflation, and raise government borrowing costs. Savers gain. A rate cut does the opposite.",
+          "After 2008 rates fell to zero to boost weak credit and spending and avoid deflation. The ECB raised rates repeatedly in 2022 to curb high inflation."
+        ]
+      },
+      {
+        "heading": "Central Bank of Ireland and the euro",
+        "points": [
+          "The Central Bank of Ireland supervises financial firms and monitors risks to financial stability.",
+          "**Lender of last resort**: emergency liquidity supplied to solvent banks that cannot borrow elsewhere, to stop bank runs spreading.",
+          "Euro advantages: no conversion costs and easy price comparison. Disadvantage: one interest rate may not suit Ireland's cycle.",
+          "Know the abbreviations: ECB, CPI, NAMA (National Asset Management Agency), IMF (International Monetary Fund), WTO."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show each step of index calculations: price relative, multiply by weight, then add. Marks go for method.",
+          "Define terms first, then give two clearly separate points, each with a reason.",
+          "Compare levels and turning points when reading inflation charts, and quote figures with units.",
+          "Link rate changes to specific groups: mortgage holders, savers, firms and the government."
+        ]
+      }
+    ],
+    "4.5 The Financial Sector": [
+      {
+        "heading": "Money and payments",
+        "points": [
+          "**Money**: anything generally accepted as payment for goods, services or debts. It avoids the **double coincidence of wants** problem of barter.",
+          "Functions: medium of exchange, unit of account (common price unit), store of value and standard for deferred payment.",
+          "Qualities: durable, portable, divisible and limited in supply (scarce).",
+          "Cashless methods: debit cards and electronic transfers. Benefits: fewer notes for banks to handle, remote buying and spending records. Risks: fraud and system outages."
+        ]
+      },
+      {
+        "heading": "Banks and credit creation",
+        "points": [
+          "Commercial retail banks accept deposits and lend to households and firms. They connect savers with borrowers.",
+          "Credit creation example: €100 deposit, 10% reserve. Lend €90, then €81, and so on. Maximum deposits = €100 ÷ 0.10 = €1,000, so €900 is new credit.",
+          "Limits on credit creation: higher reserve or capital requirements, few creditworthy borrowers, weak loan demand in a recession, cash withdrawals that are not redeposited.",
+          "**Credit unions**: member-owned co-operatives offering savings and loans."
+        ]
+      },
+      {
+        "heading": "Regulation and the crisis",
+        "points": [
+          "Regulation protects depositors and stops one bank failure spreading. Tools are capital and liquidity rules, lending standards and fines for misconduct.",
+          "The Central Bank supervises firms and also helps implement euro-area monetary policy and issue euro cash.",
+          "Mortgage rules such as higher deposits and income-based limits cool price rises and cut lender risk. They delay some first-time buyers.",
+          "Nationalisation (state ownership of banks): supports confidence and lending, but taxpayers bear losses and the funds could be spent on services.",
+          "EU/IMF support (€85bn): kept public services and banks funded, but added debt and conditions. The IMF lends for balance of payments problems. The World Bank funds long-term development projects. The NTMA borrows for the State and manages national debt."
+        ]
+      },
+      {
+        "heading": "Demand for money",
+        "points": [
+          "Keynes's **liquidity preference**: reasons for holding cash.",
+          "**Transactions** motive: daily bills, rises with income. **Precautionary** motive: unexpected costs, rises with uncertainty.",
+          "**Speculative** motive: waiting for good prices on bonds or investments. Higher interest rates make holding idle cash less attractive."
+        ]
+      },
+      {
+        "heading": "Finance for business and households",
+        "points": [
+          "Better SME funding finances hiring, expansion, exports and tax receipts. Tight credit hits firms such as car dealers, who lose sales and jobs.",
+          "Mortgage arrears: banks make bigger provisions and lose profit, households cut spending, and the government faces more housing support costs.",
+          "Lender responses to arrears: extend the term or allow temporary interest-only payments.",
+          "Branch closures and online banking cut bank costs but cost local jobs and passing trade. Fewer banks can mean less competition."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For credit creation, show the numbered steps and the final multiplier figure. State any assumptions such as full redeposit.",
+          "Know the three Keynesian motives and one influence on each.",
+          "Give both sides for regulation, nationalisation and branch closures, with effects on named groups.",
+          "Learn short definitions: money, retail bank, nationalisation, double coincidence of wants."
+        ]
+      }
+    ],
+    "5.1 Economic Growth and Development": [
+      {
+        "heading": "Growth and development",
+        "points": [
+          "**Economic growth**: a rise in real output (GDP or GNP at constant prices) over time. Real figures separate extra output from inflation.",
+          "**Economic development**: sustained rise in living standards with better health, education and structural change in society.",
+          "Output can rise without wider welfare gains, such as a mining boom with no new schools or clinics.",
+          "Growth benefits: jobs for households, sales for firms and tax receipts for government. Costs: inflation near capacity, imports, pollution and resource pressure.",
+          "Per head figures: GNP ÷ population. If population grows faster than GNP, income per head falls."
+        ]
+      },
+      {
+        "heading": "Measuring development",
+        "points": [
+          "The **Human Development Index (HDI)** combines life expectancy, education (schooling) and income per person. A lower rank number is better.",
+          "HDI reflects welfare better than GDP because GDP can accrue to foreign owners and says nothing of health or education.",
+          "Indicators of low development: low income per person, low literacy, high infant mortality, reliance on primary exports and poor transport and sanitation.",
+          "The **Gini coefficient** measures income inequality. A value near 0 is most equal, so Slovakia (0.22) is more equal than the USA (0.38)."
+        ]
+      },
+      {
+        "heading": "Inequality and redistribution",
+        "points": [
+          "**Income** is a flow of earnings over a period. **Wealth** is net assets at a point in time.",
+          "**Progressive tax**: average rate rises with income. **Regressive tax**: average rate falls as income rises.",
+          "Policies: more progressive income tax and targeted welfare payments that raise low incomes.",
+          "Drawback: high marginal tax or sharp benefit withdrawal can weaken the incentive to work extra hours.",
+          "**Impact** of tax is who pays legally. **Incidence** is who bears the burden in the end."
+        ]
+      },
+      {
+        "heading": "Regional development",
+        "points": [
+          "**Balanced regional development**: targeting disadvantaged areas to narrow gaps in jobs and income between regions.",
+          "Measures: rural broadband, better transport links, enterprise grants outside major cities, and regional airports with onward bus links.",
+          "Rural benefits: less outward migration and household spending sustaining local shops and services."
+        ]
+      },
+      {
+        "heading": "Aid and helping developing countries",
+        "points": [
+          "Types of aid: government grants, voluntary agency emergency supplies, debt relief and technical or education support.",
+          "Other help from developed countries: removing barriers to imports, funding education and cancelling debt, which frees funds for services.",
+          "Aid gains: schools raise productivity and clean water improves health. Problems: corruption, tied aid, dependence, and projects without maintenance skills.",
+          "Aid may fall short of targets (such as the 0.70% GNI target) if domestic demands, such as housing and health, absorb funds."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Distinguish growth from development using the words real output, health, education and structure.",
+          "For calculations, give percentage change = change ÷ original × 100 and per head = total ÷ population.",
+          "For aid or growth, give a benefit and a drawback. Examiners reward the link to who benefits.",
+          "Use the figures in the question, then state what the data show in words."
+        ]
+      }
+    ],
+    "5.2 Globalisation": [
+      {
+        "heading": "Globalisation",
+        "points": [
+          "**Globalisation**: economies becoming more integrated through cross-border trade, investment, labour and information flows.",
+          "Drivers: cheaper transport such as container shipping, falling tariffs, new communications technology and multinational firms.",
+          "Gains: wider consumer choice and lower prices, new markets for exporters, and investment. Losses: jobs move to cheaper countries and domestic firms face import competition.",
+          "Trade barriers: a **tariff** is a tax on imports. A **quota** limits the quantity imported."
+        ]
+      },
+      {
+        "heading": "Multinationals and FDI",
+        "points": [
+          "**Multinational company (MNC)**: a firm operating in more than one country. Examples in Ireland: Apple, Google, Microsoft, Intel. Irish MNCs: Kerry Group, Glanbia.",
+          "**Foreign direct investment (FDI)**: a foreign firm setting up operations in Ireland. **Corporation tax** is charged on company profits.",
+          "Why firms choose Ireland: low corporation tax, skilled English-speaking workforce, EU single-market access, existing industry clusters (such as pharmaceuticals) and infrastructure.",
+          "Why firms avoid or leave: high wages and premises costs, skill shortages, congestion and cheaper sites elsewhere, such as Asia or eastern Europe."
+        ]
+      },
+      {
+        "heading": "Effects of multinationals",
+        "points": [
+          "Benefits: direct jobs and payroll taxes, orders for local suppliers, employee spending in shops, skills and technology, and exports.",
+          "Risks: plants can move to cheaper locations, causing local unemployment, and profits flow abroad. Reliance on corporation tax and export lines is risky.",
+          "If MNCs left: jobs lost, suppliers lose orders, corporation tax falls and exports drop. Irish firms abroad can send profits home, raising national income."
+        ]
+      },
+      {
+        "heading": "European Union and single market",
+        "points": [
+          "The **single market** allows free movement of goods, services, capital and people, with no internal tariffs.",
+          "Gains for Ireland: larger export market, inward investment, free recruitment across borders, regional development funds and collective bargaining in trade talks.",
+          "Costs: contributions to the EU budget, stronger competition for Irish firms, and skilled workers able to move away.",
+          "Enlargement (more members): more customers and workers for Ireland, but stronger competition from lower-cost producers."
+        ]
+      },
+      {
+        "heading": "Brexit",
+        "points": [
+          "**Brexit**: the United Kingdom leaving the European Union (voted in 2016).",
+          "Exporters face customs costs, paperwork and delays, which hurt perishable goods and raise UK selling prices.",
+          "A weaker pound makes British goods cheaper for Irish shoppers but Irish holidays dearer for British visitors.",
+          "Know the abbreviations: EU, ECB, WTO (World Trade Organisation), IMF (International Monetary Fund)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give two benefits and two costs for each of globalisation, FDI or EU membership, each in a developed sentence.",
+          "For why MNCs choose Ireland, name at least two non-tax reasons, such as skills and EU access.",
+          "Show the link between the investment and who gains: workers, suppliers, shops or government.",
+          "Learn abbreviations and short definitions for MNC, FDI, tariff, quota and Brexit."
+        ]
+      }
+    ],
+    "5.3 International Trade and Competitiveness": [
+      {
+        "heading": "Why countries trade",
+        "points": [
+          "**Open economy**: an economy that trades goods and services internationally. Ireland is small and open, with little power over world prices.",
+          "Ireland trades to import resources it lacks, specialise in efficient industries and reach more customers abroad.",
+          "**Comparative advantage**: a country should specialise in the good it produces at the lower opportunity cost, then trade. Absolute advantage compares productivity, not opportunity cost.",
+          "Example: A makes 10 wheat or 5 cloth, B makes 6 wheat or 4 cloth. Wheat costs 0.5 cloth in A and 0.67 in B, so A has the advantage in wheat.",
+          "Both gain if the trade rate lies between the two countries' opportunity costs.",
+          "Gains from free trade: higher combined output and lower prices and more choice for consumers."
+        ]
+      },
+      {
+        "heading": "Trade barriers and protectionism",
+        "points": [
+          "**Tariff**: a tax on imports. Duty = import value × rate, so 15% of €200 is €30. **Quota**: a limit on import quantity. **Embargo**: a ban on specified trade.",
+          "**Subsidy**: state aid to domestic producers. Administrative rules and checks are also barriers.",
+          "**Dumping**: selling in an export market below normal value, usually the home-market price.",
+          "Reasons for protection: shelter infant industries, protect jobs during adjustment and keep supply of strategic goods. Drawbacks: higher prices, inefficient firms and retaliation.",
+          "**Free trade area**: no internal barriers, members set their own external duties. **Customs union**: also a common external tariff.",
+          "WTO: World Trade Organization, which oversees trade rules."
+        ]
+      },
+      {
+        "heading": "Balance of trade and payments",
+        "points": [
+          "**Visible trade**: goods. **Invisible trade**: services such as tourism. Foreign tourists in Ireland are an invisible export. Irish fans buying tourism abroad are an invisible import.",
+          "**Balance of trade** = visible exports − visible imports. Example: €22,000m − €23,500m = −€1,500m deficit.",
+          "**Current account**: goods, services, income and current transfers. Add receipts, add payments, then subtract: €167bn − €121bn = €46bn surplus.",
+          "**Capital account**: capital transfers. **Financial account**: investment and other financial asset flows.",
+          "**Terms of trade** = export price index ÷ import price index × 100. A rise lets exports buy more imports, but dearer exports may reduce sales.",
+          "Imports are a leakage from the circular flow. Exports are an injection that raise output, jobs and tax receipts."
+        ]
+      },
+      {
+        "heading": "Competitiveness and exchange rates",
+        "points": [
+          "Competitiveness depends on unit labour costs (wages relative to productivity), energy and freight costs, housing costs, quality and exchange rates.",
+          "Policies: better ports and transport, training to raise output per hour, research and innovation, and controlling costs.",
+          "A stronger euro makes Irish exports dearer abroad and imports cheaper. A weaker euro does the reverse. The euro going from £0.90 to £0.86 is a depreciation against sterling.",
+          "If the dollar appreciates against the euro, Irish exports are cheaper in dollars and US imports cost more euros. US visits to Ireland rise.",
+          "Cross-border shopping in Northern Ireland cuts Irish retail sales and VAT receipts.",
+          "If demand is elastic, cut export prices to raise revenue. If inelastic, raising price raises revenue."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the formula, the substitution and the answer with units, such as €m, for balance and tariff calculations.",
+          "Classify each item as visible or invisible, import or export, before totalling.",
+          "For comparative advantage, calculate opportunity cost for each country and compare. Do not just compare outputs.",
+          "Link exports to jobs, income and tax receipts. Link a stronger euro to dearer exports and cheaper imports.",
+          "Evaluation questions on protection need both sides: protected jobs against higher prices and retaliation."
+        ]
+      }
+    ],
+    "6.1 Topical Questions and Statistics": [
+      {
+        "heading": "Percentage calculations",
+        "points": [
+          "Percentage change = (new − old) ÷ old × 100. Use the original figure as the base. Example: 589,500 to 833,200 is about 41.3%.",
+          "Share = part ÷ total × 100. Use the change in population, not total population, when finding migration's share of growth.",
+          "Percentage points are the simple gap between two rates. A rise from 7.4% to 10.1% is 2.7 points but a 36.5% relative rise.",
+          "Abbreviations to expand: CSO (Central Statistics Office), GNP (Gross National Product), CPI (Consumer Price Index)."
+        ]
+      },
+      {
+        "heading": "Reading data",
+        "points": [
+          "Quote figures with units and dates, such as 21 cents per kWh in 2020 rising to 26 cents in 2022.",
+          "Describe the overall trend first, then highest, lowest and any turning points.",
+          "Compare bars or lines directly, such as the largest and smallest percentage increase, rather than absolute amounts.",
+          "Link a trend to a cause and an effect: higher energy or petrol prices leave households less to spend elsewhere."
+        ]
+      },
+      {
+        "heading": "Housing, tourism and population",
+        "points": [
+          "Homelessness causes: rents rising faster than earnings and too few social homes. Social housing investment creates jobs and gives stable homes that help children stay in school.",
+          "Tourism gains: spending in hotels and restaurants and jobs. Drawback: homes switched to short-term lets push up rents. Conferences bring outside spending.",
+          "Population growth widens the customer base but raises rents if housing supply lags.",
+          "Dublin rents exceed regional rents because jobs are concentrated there and housing supply adjusts slowly."
+        ]
+      },
+      {
+        "heading": "Ageing, census and Malthus",
+        "points": [
+          "Ageing causes: better treatments and living conditions. Effects: higher pension and care costs, but experienced workers and demand for new services.",
+          "Policy for an ageing population: phased retirement, longer working lives and funded community care.",
+          "Census uses: government plans school places, housing and transport. Firms choose shop locations and plan recruitment.",
+          "**Malthus**: population grows geometrically but food only arithmetically, so checks (preventive or positive, like famine) restrain numbers. Technology, trade and lower fertility challenge it."
+        ]
+      },
+      {
+        "heading": "Technology, services and location",
+        "points": [
+          "Online shopping: price comparison, wider choice, home delivery and lower search costs. Drawback: local shops lose sales, and post office or branch closures follow lower demand.",
+          "Rural broadband lets households work remotely and firms sell to distant customers. **Infrastructure**: shared facilities and networks such as roads and communications.",
+          "Data centres create construction jobs but use a large share of electricity, straining the grid.",
+          "Location factors: skilled labour, transport and port access, rent and rates, wage costs, inputs and nearness to customers. Compare total delivered cost."
+        ]
+      },
+      {
+        "heading": "Public policy topics",
+        "points": [
+          "College fees: raise funds without general tax but may deter low-income students and cut skilled labour supply.",
+          "Water charges: raise revenue and reduce waste but take more from low-income budgets.",
+          "Road safety: speed cameras and safer junctions. Fewer crashes free hospital resources and lower insurance claims.",
+          "Pension top-ups and free-to-use education raise human capital. Education skills lift productivity and attract employers."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Use the figures given in the question and show the calculation steps in full.",
+          "For for/against questions, give one clear benefit and one clear cost, each explained in a sentence.",
+          "Name the group affected (households, firms, government) and the economic concept at work.",
+          "Give units, currency and years. Short, precise answers beat general statements."
+        ]
+      }
+    ]
+  }
+}

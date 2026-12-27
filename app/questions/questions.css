@@ -342,22 +342,35 @@
 .question-browser .revision {
   max-width: 38rem;
   margin: 3rem auto;
-  li {
+  line-height: 1.65;
+  h2 {
+    margin-block: 2.25rem 0.5rem;
+    font:
+      500 0.75rem/1.6 var(--font-geist-mono),
+      monospace;
+    letter-spacing: 0.06em;
+    text-transform: lowercase;
+    color: var(--secondary);
+  }
+  section:first-child h2 {
+    margin-top: 0;
+  }
+  ul {
     display: grid;
-    grid-template-columns: auto 1fr;
-    align-items: baseline;
-    gap: 1.25rem;
-    margin-bottom: 1.6rem;
-    line-height: 1.65;
+    gap: 0.5rem;
+    padding-left: 1.1rem;
+    list-style: disc;
     text-wrap: pretty;
   }
-  li:first-child p {
-    font-size: 1.2rem;
-    line-height: 1.55;
+  li::marker {
+    color: var(--secondary);
+  }
+  strong {
+    font-weight: 600;
   }
   .practice-topic {
     display: inline-block;
-    margin: 0.5rem 0 2.75rem 2.2rem;
+    margin: 2.5rem 0 2.75rem;
     text-decoration: underline;
   }
   nav a {

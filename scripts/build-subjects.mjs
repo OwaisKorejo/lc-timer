@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { deferredQuestions } from "./deferred.mjs";
 import { readNotes } from "./notes.mjs";
 import { practiceQuestions } from "./practice.mjs";
@@ -36,9 +36,20 @@ for (const [subject, raw] of Map.groupBy(bank, (q) => q.subject)) {
     if (!summaries?.[name])
       throw Error(`Missing revision notes for ${subject}: ${name}`);
   }
+  // Full notes in notes/ replace the three-point summaries where written.
+  const full = existsSync(`notes/${file}.json`)
+    ? JSON.parse(readFileSync(`notes/${file}.json`, "utf8")).sections
+    : {};
   writeFileSync(
     `public/practice/${file}.notes.json`,
-    JSON.stringify(summaries),
+    JSON.stringify(
+      Object.fromEntries(
+        Object.entries(summaries).map(([name, points]) => [
+          name,
+          full[name] ?? [{ heading: "", points }],
+        ]),
+      ),
+    ),
   );
   catalogue[subject] = {
     file,

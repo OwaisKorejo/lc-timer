@@ -1,0 +1,1551 @@
+{
+  "subject": "Accounting",
+  "sections": {
+    "Costing – Job, Product, Stock Valuation & Overhead Apportionment": [
+      {
+        "heading": "Allocation, apportionment, absorption",
+        "points": [
+          "**Allocation**: charging a traceable overhead wholly to one department, such as indirect materials or indirect labour.",
+          "**Apportionment**: sharing a general overhead between departments using a fair basis.",
+          "**Reapportionment**: moving service department costs to production departments in proportion to their use, since only production departments make products.",
+          "**Absorption**: charging departmental overhead to jobs or units using an hourly rate or rate per unit."
+        ]
+      },
+      {
+        "heading": "Apportionment bases",
+        "points": [
+          "Floor area (m²): rent, cleaning and rates.",
+          "Volume (m³): heating and lighting.",
+          "Number of employees: canteen costs.",
+          "Machine hours: maintenance and upkeep of machines.",
+          "Value of plant or machinery: depreciation of machinery. Value of buildings: depreciation of buildings.",
+          "Working: total overhead ÷ total of the base = rate per unit of base, then × each department's share."
+        ]
+      },
+      {
+        "heading": "Overhead rates and job pricing",
+        "points": [
+          "Departmental rate = budgeted overhead ÷ budgeted hours. Use machine hours where machines dominate and labour hours where labour dominates.",
+          "Absorption bases: rate per machine hour, per direct labour hour or per unit produced.",
+          "Budgeted rates are used because actual figures are not known until year-end but quotations are needed in advance.",
+          "Job cost = materials + labour + overhead (hours × rate) + any administration; add prime cost items first.",
+          "**Margin** is a percentage of selling price, so price = cost ÷ (1 − margin), such as ÷ 0.75 for 25%. **Mark-up** is a percentage of cost."
+        ]
+      },
+      {
+        "heading": "Under and over absorption",
+        "points": [
+          "**Over-absorbed**: overhead absorbed (hours × rate) is more than actual overhead; releasing the excess increases profit.",
+          "**Under-absorbed**: overhead absorbed is less than actual overhead; the shortfall reduces profit.",
+          "Work out each department separately, then net the results for the overall figure.",
+          "Persistent over-absorption inflates job costs, which can lead to high quotations and lost orders."
+        ]
+      },
+      {
+        "heading": "Stock valuation",
+        "points": [
+          "**FIFO**: oldest units are issued first, so closing stock is made up of the most recent purchase layers.",
+          "Closing units = opening + purchases − sales; value from the latest purchase backwards.",
+          "Under prudence, value stock at the lower of cost and **net realisable value**.",
+          "Gross profit = sales (credit + cash) − (opening stock + purchases − closing stock)."
+        ]
+      },
+      {
+        "heading": "Cost behaviour and management accounting",
+        "points": [
+          "**Step fixed cost**: fixed within a range of activity but jumps to a new level when capacity is exceeded, such as renting a second factory unit.",
+          "**Management accounts**: look forward, support internal planning, budgets and decisions.",
+          "**Financial accounts**: report past performance to internal and external users such as shareholders."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show each apportionment working: total ÷ base, then each department's share. Check that totals reconcile.",
+          "State the base used for each overhead and each absorption rate; marks are given for naming it.",
+          "Divide by the margin percentage of selling price, not add a mark-up, when the question says margin.",
+          "Show the FIFO layers with units and prices, and a trading account around the closing stock figure."
+        ]
+      }
+    ],
+    "Costing – Marginal": [
+      {
+        "heading": "Cost behaviour",
+        "points": [
+          "**Variable costs**: total rises with output, per-unit cost stays constant, such as raw materials, piece-rate wages and sales commission (a percentage of sales).",
+          "**Fixed costs**: constant in total over the relevant output range, such as factory rent and annual insurance.",
+          "**Step fixed cost**: constant within a capacity band, then jumps, such as rent rising when a second unit is leased.",
+          "Mixed costs: only part of an overhead varies, for example 20% or 40% of factory overhead. Split it before calculating contribution."
+        ]
+      },
+      {
+        "heading": "High-low method",
+        "points": [
+          "Pick the highest and lowest output levels with their total costs.",
+          "Variable cost per unit = (high cost − low cost) ÷ (high units − low units).",
+          "Fixed cost = total cost at either level − (units × variable rate).",
+          "The difference between the two levels cancels out the fixed element."
+        ]
+      },
+      {
+        "heading": "Contribution and break-even",
+        "points": [
+          "**Contribution** per unit = selling price − all variable costs per unit, including sales commission.",
+          "Profit = total contribution − fixed costs.",
+          "**Break-even** units = fixed costs ÷ contribution per unit. Round up to the next whole unit. Break-even revenue = units × price.",
+          "**Margin of safety** = budgeted sales − break-even sales, in units or euro (× price); it is how far sales can fall before a loss.",
+          "The contribution-to-sales ratio gives break-even revenue when only aggregate figures are known: fixed costs ÷ (contribution ÷ sales)."
+        ]
+      },
+      {
+        "heading": "Target profit and pricing",
+        "points": [
+          "Units for target profit = (fixed costs + target profit) ÷ contribution per unit.",
+          "For profit as a percentage of sales, deduct the profit per unit from contribution first, such as price − variable cost − commission − 10% of price.",
+          "Required price: sales × (1 − commission %) must cover variable costs, fixed costs and target profit; solve for the price.",
+          "When price changes, recalculate commission on the new price. Extra advertising is a fixed cost."
+        ]
+      },
+      {
+        "heading": "Break-even charts and sensitivity",
+        "points": [
+          "Chart: output on the horizontal axis, euro on the vertical; draw the fixed cost line, total cost line and revenue line.",
+          "The break-even point is where revenue meets total cost: losses lie to the left and profits to the right.",
+          "**Sensitivity analysis**: change one assumption, such as price, volume or costs, and recalculate profit to see how much the result moves.",
+          "Use it to test whether a proposal depends on an optimistic forecast."
+        ]
+      },
+      {
+        "heading": "Marginal v absorption costing",
+        "points": [
+          "**Marginal costing**: stock valued at variable cost only; all fixed production overhead is charged to the period.",
+          "**Absorption costing**: stock also carries a share of fixed production overhead.",
+          "If units made exceed units sold, absorption profit is higher by unsold units × fixed overhead per unit.",
+          "Absorption is used for financial reporting because it matches production cost with the sales it earns."
+        ]
+      },
+      {
+        "heading": "Limitations",
+        "points": [
+          "Assumes constant variable cost per unit, ignoring bulk discounts.",
+          "Assumes fixed costs stay constant, ignoring expansion of capacity.",
+          "The linear model holds only within a limited range of output."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Set out the variable cost per unit and contribution first, separating mixed overheads and commission.",
+          "Always round break-even and target units up to whole units, then work out the margin of safety from that figure.",
+          "When asked to recommend, give the profit figures for each option and state the difference.",
+          "Show full workings; the schemes give marks for each correct component."
+        ]
+      }
+    ],
+    "Costing – Absorption": [
+      {
+        "heading": "Why cost a product",
+        "points": [
+          "To set a selling price or quotation that covers costs and earns a profit.",
+          "To compare cost with the price customers will accept and decide whether making the product is worthwhile.",
+          "**Absorption costing**: all production costs, including a share of fixed overhead, are charged to each unit or job."
+        ]
+      },
+      {
+        "heading": "Overhead absorption rate",
+        "points": [
+          "**Overhead absorption rate** = budgeted overhead ÷ budgeted activity, for example €120,000 ÷ 15,000 labour hours = €8 per labour hour.",
+          "Use **machine hours** where machines drive overhead; use **direct labour hours** where labour does. The rate changes with the base chosen.",
+          "Use budgeted figures so jobs can be quoted before actual costs are known.",
+          "Departments with fixed and variable overhead: calculate each rate on its own department's budgeted hours, then add them for one total rate."
+        ]
+      },
+      {
+        "heading": "Costing a job",
+        "points": [
+          "Job cost = direct materials + direct labour + overhead absorbed.",
+          "Direct labour is always hours × wage rate per hour (total wages ÷ total labour hours), whichever base absorbs overhead.",
+          "Overhead = hours of the chosen base × rate. A machine-hour base uses machine hours for overhead only, not for wages.",
+          "Use department-specific hours and rates when the job passes through more than one department."
+        ]
+      },
+      {
+        "heading": "Service departments",
+        "points": [
+          "**Service department** costs are apportioned to production departments in agreed percentages, such as 75% and 25%.",
+          "Add the share to each production department's own overhead before dividing by its hours.",
+          "The apportioned amounts must add up to the full service cost."
+        ]
+      },
+      {
+        "heading": "Mark-up and pricing",
+        "points": [
+          "**Mark-up** is a percentage added to cost: price = cost × 1.20 for a 20% mark-up.",
+          "The profit is a percentage of cost, not of selling price; a margin is the percentage of selling price.",
+          "Price different cost bases separately, such as the labour-hour cost and the machine-hour cost, and compare."
+        ]
+      },
+      {
+        "heading": "Cost classification",
+        "points": [
+          "**Fixed cost**: constant in total over the relevant output range, such as factory rent and insurance.",
+          "**Variable cost**: total rises as more units are made, such as materials.",
+          "Classification depends on how total cost responds to volume."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the rate calculation: overhead ÷ hours, with the base named and the unit stated (€ per machine hour).",
+          "Calculate wages per hour first, then job labour; do not charge overhead twice.",
+          "Set out the job cost in order: materials, labour, overhead, total, then mark-up.",
+          "For two reasons to cost a product, give pricing and decision to produce."
+        ]
+      }
+    ],
+    "Cash Flow Statements": [
+      {
+        "heading": "Purpose and standards",
+        "points": [
+          "A **cash flow statement** shows where cash came from and where it went, so users can judge liquidity and how the firm funds itself.",
+          "Profit is not cash: credit sales, depreciation and capital purchases affect profit and cash at different times.",
+          "**Solvency**: ability to meet long-term debts as they fall due, shown by assets exceeding external liabilities.",
+          "A **Financial Reporting Standard** (such as FRS 1) sets rules for how cash flows are classified and presented, so firms can be compared."
+        ]
+      },
+      {
+        "heading": "Reconcile operating profit to operating cash",
+        "points": [
+          "Start with operating profit (before interest, investment income and tax); if given retained profit, rebuild it by adding back dividends, tax and interest and deducting investment income.",
+          "Add back non-cash charges: **depreciation**, loss on disposal, goodwill or patent amortisation and increases in provisions. Deduct a disposal gain.",
+          "Increase in stock or debtors: deduct. Decrease: add.",
+          "Increase in creditors: add. Decrease: deduct.",
+          "Result is the net cash inflow from operating activities."
+        ]
+      },
+      {
+        "heading": "Standard headings (in order)",
+        "points": [
+          "**Returns on investment and servicing of finance**: interest paid (deduct) and investment income received (add).",
+          "**Taxation**: tax actually paid = opening liability + charge − closing liability.",
+          "**Capital expenditure and financial investment**: purchases of fixed assets and investments (outflow); sale proceeds (inflow).",
+          "**Equity dividends paid**: dividends paid in the year. Then **management of liquid resources**: purchase of securities (outflow).",
+          "**Financing**: share issue including premium, debenture issue (inflow), debt repaid (outflow)."
+        ]
+      },
+      {
+        "heading": "Working out the figures",
+        "points": [
+          "Fixed asset purchases = closing cost − opening cost + cost of assets sold.",
+          "Depreciation for the year = closing − opening accumulated depreciation + depreciation on disposals.",
+          "Disposal gain or loss = proceeds − carrying value (cost − accumulated depreciation).",
+          "Share issue cash = nominal value + premium. Net increase or decrease in cash = total of all headings."
+        ]
+      },
+      {
+        "heading": "Net debt reconciliation",
+        "points": [
+          "**Net debt** = borrowings (such as debentures) − cash and liquid resources.",
+          "Cash increase, purchase of liquid securities and repayment of debt all reduce net debt.",
+          "New borrowing and a fall in cash increase net debt.",
+          "Opening net debt − cash increase − securities bought − debt repaid + new debt = closing net debt; check against the balance sheet."
+        ]
+      },
+      {
+        "heading": "Interpreting profit v cash",
+        "points": [
+          "Debtors increasing means sales earned but not yet collected, so profit exceeds cash.",
+          "Depreciation reduces profit without a cash payment.",
+          "Large capital purchases and liquid securities use cash with no matching expense.",
+          "A falling gearing ratio means less interest exposure and easier future borrowing."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Use the standard headings and show a subtotal for each; marks are awarded per heading.",
+          "Show workings for tax paid, asset purchases, depreciation and disposal gain or loss.",
+          "Include the share premium in financing cash and show outflows in brackets.",
+          "When asked why cash differs from profit, quote figures from the question, such as the debtor increase."
+        ]
+      }
+    ],
+    "Correction of Errors & Suspense": [
+      {
+        "heading": "Trial balance and types of error",
+        "points": [
+          "A **trial balance** tests whether total debit balances equal total credit balances; it does not prove the ledgers are correct.",
+          "**Omission**: a transaction left out completely, such as an unrecorded invoice. **Commission**: right amount posted to the wrong account of the same type, such as the wrong customer.",
+          "**Principle**: wrong class of account, such as a van debited to purchases. **Original entry**: wrong figure entered on both sides. **Reversal**: debit and credit swapped.",
+          "**Compensating errors**: independent errors of opposite effect that cancel in the trial balance.",
+          "Errors that unbalance it: one-sided posting, different debit and credit amounts, addition mistakes."
+        ]
+      },
+      {
+        "heading": "Suspense account",
+        "points": [
+          "**Suspense account**: temporarily holds a trial balance difference while errors are traced.",
+          "Debits too low: put the difference as a debit in suspense. Credits too low: credit suspense.",
+          "Corrections of one-sided or unequal postings use suspense; complete omissions and balanced errors do not.",
+          "Write up the account with the opening difference and each correction; it must close with a nil balance."
+        ]
+      },
+      {
+        "heading": "Journal corrections",
+        "points": [
+          "First reverse the wrong entries, then record the correct transaction. Give a narration for each journal.",
+          "Sale of an asset wrongly posted: remove the asset at cost, clear accumulated depreciation, record cash and any loss (book value − proceeds).",
+          "VAT: purchases at net cost plus input VAT, credit creditors with the gross amount; resale goods are not equipment.",
+          "Private payments or assets used by the business: credit capital. Business items taken by the owner: debit drawings.",
+          "Settlement or contra: record discount received or allowed for the difference."
+        ]
+      },
+      {
+        "heading": "Debtors and other adjustments",
+        "points": [
+          "**Dishonoured cheque**: debit the debtor, credit bank, and reverse any discount allowed.",
+          "**Bad debt recovered**: debit bank (and debtor if the balance is still owed), credit bad debts recovered with the full amount.",
+          "**Prepayment** and **accrual**: charge only the current period's share; carry the rest as a prepaid or accrued item.",
+          "Returns and credit notes: correct the amount and account, including restocking charges."
+        ]
+      },
+      {
+        "heading": "Corrected profit and balance sheet",
+        "points": [
+          "Start with the original profit; add corrections that increase income or reduce expenses, and deduct those that do the opposite.",
+          "Only revenue and expense corrections change profit; capital, drawings, VAT, suspense and balance sheet items do not.",
+          "Restate assets and liabilities: remove suspense balances, adjust debtors, creditors, equipment, prepayments and accruals.",
+          "Check: net assets = opening capital + capital introduced + corrected profit − drawings."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Label each journal with the debit and credit lines, amounts and narration; marks go to each line.",
+          "Show the suspense account in full and check both sides agree.",
+          "Show a profit statement item by item with plus and minus signs.",
+          "Name the error type and say whether the trial balance would detect it when asked."
+        ]
+      }
+    ],
+    "Budgeting – Cash": [
+      {
+        "heading": "Cash budget",
+        "points": [
+          "**Cash budget**: a dated forecast of cash receipts, payments and closing balances, month by month.",
+          "Only cash items go in: leave out depreciation, discounts not taken and the profit on sales; include loans, equipment purchases and loan repayments.",
+          "Net cash flow = receipts − payments. Closing balance = opening balance + net flow, and becomes next month's opening balance.",
+          "Include a loan once, in the month received, separate from customer receipts."
+        ]
+      },
+      {
+        "heading": "Receipts and payments",
+        "points": [
+          "Receipts: apply the collection pattern to each month's sales, such as 30% immediately, then 35% and 35% in the next two months.",
+          "If immediate payers get a discount, reduce their share (for example 30% × 95% = 28.5%).",
+          "Payments to suppliers follow the credit terms, such as 49% after one month and 50% after two, with any discount for prompt payment.",
+          "Add wages, variable and fixed cash overheads, equipment bought, interest and loan principal; wages and fixed costs are usually paid in the same month."
+        ]
+      },
+      {
+        "heading": "Production and materials budgets",
+        "points": [
+          "Production = sales + closing stock − opening stock; the closing stock is often a percentage of next month's sales, such as 60%.",
+          "Each closing stock becomes the next month's opening stock.",
+          "Materials needed = units produced × kg per unit.",
+          "Purchases (kg) = materials needed + closing materials stock − opening materials stock; cost = kg × price per kg."
+        ]
+      },
+      {
+        "heading": "Budgeted profit and balance sheet",
+        "points": [
+          "Budgeted profit uses accounting figures, not cash: charge the period's depreciation, not the equipment purchase price, and interest but not loan principal.",
+          "Cost of sales: purchases (or production) less closing stock of materials and finished goods; value finished goods at the cost per unit given.",
+          "Deduct discounts allowed and add discounts received. Net profit = gross profit − expenses − interest.",
+          "Budgeted balance sheet: net assets must equal opening capital + budgeted profit − drawings."
+        ]
+      },
+      {
+        "heading": "Using the budget",
+        "points": [
+          "Spot the peak deficit (the most negative month) and arrange an overdraft or short-term credit to cover at least that amount.",
+          "Speed up debtor collection, seek longer supplier credit or delay equipment purchases to ease shortfalls.",
+          "Put temporary surpluses on short-term deposit or repay loans.",
+          "A **master budget** combines the production, sales, materials, cash and profit budgets."
+        ]
+      },
+      {
+        "heading": "Variances and sales forecasts",
+        "points": [
+          "**Variance analysis**: compare actual with budget to find and investigate differences. **Adverse**: actual cost above the allowance; **favourable**: below it.",
+          "Material variances arise from price paid (supplier price change) or quantity used (waste, faulty output).",
+          "Estimate sales using market research, sales staff views, competitors' prices and offers, the proposed price and economic trends."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Set out each month in columns with totals, and show the opening balance, net flow and closing balance.",
+          "Show each receipt and payment calculation with the percentage and the month it applies to.",
+          "When advising, quote the figures: the peak deficit month and amount and the month it recovers.",
+          "Define a cash budget and give two benefits: arrange borrowing in time and plan investment of surplus."
+        ]
+      }
+    ],
+    "Revaluation of Fixed Assets": [
+      {
+        "heading": "Why and what",
+        "points": [
+          "**Revaluation**: restating land and buildings at current value instead of historical cost.",
+          "It gives users a more realistic asset value, helps lenders judge security and stops depreciation based on an old low figure overstating profit.",
+          "Property prices depend on what buyers can finance and the alternatives available: zoning, transport links, mortgage credit and supply of comparable sites.",
+          "Land is not depreciated; only buildings are."
+        ]
+      },
+      {
+        "heading": "Revaluation entries",
+        "points": [
+          "Debit the asset account with the increase in the valuation.",
+          "Debit the **accumulated depreciation** account with the whole balance on the revalued asset, clearing it to nil.",
+          "Credit the **revaluation reserve** with the total of both: the gross increase plus the depreciation cleared.",
+          "The reserve is an unrealised gain: it does not go through the profit and loss account."
+        ]
+      },
+      {
+        "heading": "Depreciation after revaluation",
+        "points": [
+          "Annual depreciation is based on cost or revalued amount, residual value, useful life and method.",
+          "Buildings: 2% straight line on the revalued figure; charge a full year in the year of acquisition and none in the year of disposal.",
+          "Capitalise extension costs such as contractor fees and own labour; expense repairs.",
+          "Extra purchases of buildings join the depreciation base that year; disposals leave it."
+        ]
+      },
+      {
+        "heading": "Disposals",
+        "points": [
+          "Disposal account: debit the asset at its latest revalued amount; credit accumulated depreciation to date and bank with the proceeds.",
+          "Profit or loss = proceeds − carrying amount (revalued amount − depreciation), measured against the revalued figure, not original cost.",
+          "Take the profit or loss to the profit and loss account.",
+          "On sale, transfer the revaluation reserve attached to that asset (the realised gain) to **revenue reserve**; the rest stays in revaluation reserve."
+        ]
+      },
+      {
+        "heading": "Balance sheet extract",
+        "points": [
+          "Show land and buildings at the revalued amount less accumulated depreciation to arrive at net book value.",
+          "Show the revaluation reserve (unrealised) and revenue reserve (realised transfers) separately in capital and reserves.",
+          "Check: reserve credits less transfers to revenue reserve equals the closing revaluation reserve."
+        ]
+      },
+      {
+        "heading": "Consistency",
+        "points": [
+          "The **consistency concept**: use the same accounting policy from period to period, such as straight-line depreciation at 2%.",
+          "Explain any justified change and its effect on profit.",
+          "It lets readers compare years without mistaking a change in treatment for a change in performance."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Prepare each ledger in turn: property, accumulated depreciation, disposal, revaluation reserve and revenue reserve; cross-check balances.",
+          "Exclude land from depreciation and show the balance carried down each year.",
+          "Write the working for each depreciation charge: 2% × the building value for that year.",
+          "State the profit or loss on each disposal and the reserve transfer clearly."
+        ]
+      }
+    ],
+    "Tabular Statements": [
+      {
+        "heading": "Layout",
+        "points": [
+          "A **tabular statement** has columns for each asset, liability and equity item. Each row is a transaction, adjustment or year-end entry.",
+          "Enter + or − in each column affected. Every row must change both sides equally, so the balance sheet still balances.",
+          "Opening balances go in the first row; total each column at the end. Total assets must equal total liabilities and equity.",
+          "Profit (retained earnings) is a column: income increases it, expenses reduce it."
+        ]
+      },
+      {
+        "heading": "Sales, returns and debtors",
+        "points": [
+          "Credit sale: debtors up by the selling price, stock down by cost, profit up by the difference. Cost = price ÷ (1 + mark-up); VAT is a separate liability.",
+          "Sales return: stock up at cost, debtors down by the credit given, profit down by the difference (a restocking charge reduces the credit).",
+          "Settlement discount: debtors fall by the full balance, bank rises by the cash received, profit falls by the discount allowed.",
+          "Bankrupt debtor: bank up by the dividend received, debtors down, profit down by the bad debt."
+        ]
+      },
+      {
+        "heading": "Bad debts recovered and provisions",
+        "points": [
+          "**Bad debt recovered**: full debt = amount received ÷ percentage paid; profit rises by the full amount.",
+          "Cash received reduces the overdraft; any promised balance becomes debtors.",
+          "**Provision for bad debts**: new % × debtors; the change from the old provision adjusts profit and net debtors."
+        ]
+      },
+      {
+        "heading": "Depreciation, revaluation and disposals",
+        "points": [
+          "Depreciation: increase accumulated depreciation and reduce profit. Exclude land; charge a full year on acquisition and none on disposal, or part-year if the question says so.",
+          "**Revaluation**: gross asset up by the increase, accumulated depreciation cleared, revaluation reserve up by both amounts together.",
+          "**Trade-in**: new van cost minus old cost; accumulated depreciation falls; bank falls by the new price less the allowance; profit moves by allowance − book value.",
+          "Asset given to settle a creditor: remove cost and depreciation, reduce creditors, profit shows gain or loss on the difference."
+        ]
+      },
+      {
+        "heading": "Accruals, prepayments and shares",
+        "points": [
+          "A payment for future cover is first a prepayment (asset), then the expired months are charged to profit at the year end.",
+          "Rent received in advance is a liability; only the months earned are income. Accrued expenses are liabilities and reduce profit.",
+          "Share issue for cash: bank up, share capital at nominal value, share premium for the excess.",
+          "**Acquisition of a business for shares**: add its assets and liabilities; **goodwill** = purchase price − identifiable net assets."
+        ]
+      },
+      {
+        "heading": "Dividends and private items",
+        "points": [
+          "Dividend = shares in issue (entitled) × rate per share; reduce retained profit and increase the overdraft.",
+          "Shares issued later in the year are not entitled to an earlier dividend.",
+          "Private spending from the business bank is drawings, not an expense."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Work out each figure on the side, then enter it with + or − signs, with a clear note for each row.",
+          "Write down the profit effect of every row: only income, expense and discount items change it.",
+          "Total across and down at the end; both sides must agree.",
+          "Remember VAT: remove it before reversing a mark-up."
+        ]
+      }
+    ],
+    "Interpretation of Accounts": [
+      {
+        "heading": "Profitability ratios",
+        "points": [
+          "**Gross margin** = gross profit ÷ sales × 100. **Mark-up** = gross profit ÷ cost of sales × 100 (cost, not sales, is the base).",
+          "**Net margin** = net profit ÷ sales × 100.",
+          "**ROCE** = (net profit + interest) ÷ capital employed × 100. Add back interest; remove investment income if asked for operating ROCE.",
+          "**Capital employed**: long-term finance, i.e. issued shares + reserves + long-term liabilities (fixed assets + net current assets).",
+          "Compare ROCE with the cost of borrowing: if ROCE is below the loan interest rate, new borrowing weakens the firm."
+        ]
+      },
+      {
+        "heading": "Liquidity and efficiency",
+        "points": [
+          "**Current ratio** = current assets ÷ current liabilities (about 2:1). **Quick (acid test) ratio** = (current assets − stock) ÷ current liabilities (about 1:1).",
+          "**Debtor days** = debtors ÷ credit sales × 365. **Creditor days** = creditors ÷ credit purchases × 365.",
+          "To find cash sales: annual credit sales = debtors × 12 ÷ months of credit; cash sales = total sales − credit sales.",
+          "**Stock turnover** = cost of sales ÷ average stock (opening + closing ÷ 2). Higher means faster selling.",
+          "**Liquidity**: ability to pay short-term bills. **Solvency**: ability to cover all debts over time."
+        ]
+      },
+      {
+        "heading": "Gearing and lending",
+        "points": [
+          "**Gearing** = (debentures + preference shares) ÷ capital employed × 100; the exam uses fixed-return capital.",
+          "**Interest cover** = profit before interest ÷ interest. A low figure means profit barely covers interest.",
+          "Issuing shares lowers gearing and avoids compulsory interest but dilutes control; debentures keep control but add fixed interest and risk.",
+          "Lending decision: look at gearing after the loan, interest cover, ROCE against loan rate, security available and future outlook."
+        ]
+      },
+      {
+        "heading": "Investor ratios",
+        "points": [
+          "**EPS** = (profit after tax − preference dividend) ÷ number of ordinary shares.",
+          "**Price earnings ratio** = market price ÷ EPS; it shows years of earnings needed to repay the share price.",
+          "**Dividend yield** = dividend per share ÷ market price × 100 (market price, not par value). **Dividend payback** = price ÷ dividend per share.",
+          "**Dividend cover** = profit available to ordinary shareholders ÷ ordinary dividends.",
+          "Ordinary shares: variable dividend and votes. Preference shares: fixed dividend, paid first, usually no votes.",
+          "A private company cannot offer shares to the public; a plc can, but has stricter reporting rules."
+        ]
+      },
+      {
+        "heading": "Terms often defined",
+        "points": [
+          "**Intangible asset**: valuable asset with no physical form, such as a patent or goodwill.",
+          "**Carriage inwards**: cost of bringing purchases to the business; added to purchases in cost of sales.",
+          "**Debentures**: long-term secured loans paying fixed interest; interest is the stated rate × the principal.",
+          "**Shareholders’ funds** = issued share capital + reserves and retained profits.",
+          "**Depreciation**: spreads asset cost over its useful life; it is not a cash payment."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the formula, the figures and the answer to two decimal places, with units (%, times, days).",
+          "Comment on each change using figures (for example up 1.27 percentage points) and give a reason.",
+          "Conclude with a clear recommendation (invest, lend, decline) backed by profitability, liquidity, gearing and outlook.",
+          "Suggest actions: collect debtors faster, cut dividends, issue shares, raise prices or cut costs.",
+          "Mention limits: past figures, one year only, and no non-financial information."
+        ]
+      }
+    ],
+    "Ledger Accounts": [
+      {
+        "heading": "Purpose of ledger accounts",
+        "points": [
+          "**Ledger account**: a T-shaped record of one item, with debits on the left and credits on the right, each line showing date, details and amount.",
+          "Every transaction is entered twice: a debit in one account and a credit in another (double entry).",
+          "At the year end, balance each account, carry the balance down, and transfer expense totals to the profit and loss account.",
+          "Expense accounts normally carry a debit balance; income accounts a credit balance."
+        ]
+      },
+      {
+        "heading": "Prepayments and accruals",
+        "points": [
+          "**Prepayment**: an expense paid in advance for the next period. It is a current asset and appears as a balance carried down on the credit side of the expense account.",
+          "**Accrual**: an expense owed but not yet paid. It is a current liability and appears on the debit side of the expense account.",
+          "Expense for the year = cash paid + opening prepayment + closing accrual − opening accrual − closing prepayment.",
+          "Work out a prepayment by time. If an October payment covers a year and the year end is 31 December, the months from January onward belong to the next year."
+        ]
+      },
+      {
+        "heading": "Worked example: rent account",
+        "points": [
+          "Debit side: opening prepaid rent (balance b/d) plus all rent paid during the year.",
+          "Credit side: the closing prepayment (balance c/d) and the transfer to profit and loss.",
+          "The profit and loss figure is the balancing amount, for example £5,220 for 2000 with a £1,340 prepayment.",
+          "Next year the closing prepayment becomes the opening balance b/d on the debit side."
+        ]
+      },
+      {
+        "heading": "Bad debts and the provision",
+        "points": [
+          "**Bad debt**: an amount owed that will never be collected. It is written off by crediting the debtor's account and debiting bad debts.",
+          "**Provision for bad debts**: an estimate of future bad debts, found as a percentage of debtors remaining after write-offs.",
+          "Bankruptcy dividend: debit bank with the amount received, then write off the rest. A 25% dividend on a £1,200 debt gives £300 to bank and £900 written off.",
+          "Where a provision exists, the remainder may be charged against the provision, not straight to profit and loss."
+        ]
+      },
+      {
+        "heading": "Provision account method",
+        "points": [
+          "Step 1: take the opening provision and deduct the bad debts written off against it, for example £1,320 − £900 − £200 = £220.",
+          "Step 2: calculate the new provision, for example 5% of £26,000 debtors = £1,300, the closing balance c/d.",
+          "Step 3: the difference is the charge. £1,300 − £220 = £1,080 increase, debited to profit and loss.",
+          "If the new provision is smaller than the balance, the decrease is a credit to profit and loss."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Label every line: ‘balance c/d’ on the closing figure and ‘balance b/d’ at the start of the next period.",
+          "Show workings for the provision: opening, less write-offs, then the new percentage of remaining debtors.",
+          "Check time apportionment carefully; count months from the payment date to the year end.",
+          "Marks go for correct sides, correct narrations and the final profit and loss charge, so show each stage."
+        ]
+      }
+    ],
+    "Budgeting – Flexible": [
+      {
+        "heading": "Flexible budget basics",
+        "points": [
+          "**Flexible budget**: a budget recalculated for a different level of activity; variable costs change, fixed costs stay the same.",
+          "**Principal budget factor**: the factor limiting output, such as demand or scarce materials.",
+          "Why prepare one: it shows expected costs at actual output, so like is compared with like and volume effects are separated from real cost control.",
+          "It also lets management compare profit at different output levels or machine options before deciding."
+        ]
+      },
+      {
+        "heading": "Cost behaviour and high-low method",
+        "points": [
+          "Classify costs: materials and wages are variable; administration is fixed; production and other overheads are usually **mixed** (a fixed base plus a variable part).",
+          "**High-low method**: variable cost per unit = (high cost − low cost) ÷ (high units − low units).",
+          "Fixed cost = total cost at either level − (units × variable cost per unit).",
+          "Example: €73,000 at 10,000 units and €122,000 at 17,000 units gives €49,000 ÷ 7,000 = €7 per unit and €3,000 fixed."
+        ]
+      },
+      {
+        "heading": "Preparing the budget",
+        "points": [
+          "Work out units at the new activity level: capacity × percentage (for example 95% of 40,000 = 38,000).",
+          "Variable cost = units × rate per unit; add the fixed costs for total cost.",
+          "Marginal format: sales − variable costs = **contribution**; contribution − fixed costs = profit.",
+          "If profit is a percentage of sales, total cost is the rest: with 20% profit, sales = total cost ÷ 0.8 (not cost plus 20%)."
+        ]
+      },
+      {
+        "heading": "Decisions and cost control",
+        "points": [
+          "**Controllable cost**: one a manager has authority to influence, such as overtime or sales commission.",
+          "**Uncontrollable cost**: set by others, such as local authority rates, so the manager is not held responsible.",
+          "Compare options by projected profit and recommend the higher one, noting it depends on selling the extra output.",
+          "**Sensitivity analysis**: recalculating profit after changing assumptions such as volume, price or unit cost."
+        ]
+      },
+      {
+        "heading": "Variances and stock valuation",
+        "points": [
+          "**Adverse variance**: actual cost above budget for actual output. Causes for materials: higher price or higher usage through scrap or waste.",
+          "**Favourable variance**: actual cost below budget.",
+          "**FIFO**: first in, first out; the earliest units are sold first, so closing stock is valued at the most recent purchase prices.",
+          "Overstating closing stock understates cost of sales and overstates profit and working capital."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the high-low working, then the unit rates, then every cost line at the new level.",
+          "Check the target profit method: divide total cost by (1 − profit percentage) to find sales.",
+          "Set out marginal budgets with sales, variable costs, contribution, fixed costs and profit.",
+          "Finish with a recommendation based on profit, and say what must be true for it to hold."
+        ]
+      }
+    ],
+    "Budgeting – Production": [
+      {
+        "heading": "Sales, production and materials budgets",
+        "points": [
+          "**Sales budget**: units forecast × selling price for each product, then added together.",
+          "**Production budget** (units) = sales + closing stock − opening stock of finished goods. Running stock down makes production lower than sales.",
+          "**Materials usage** = units produced (not sold) × material per unit, for each material and product.",
+          "**Materials purchases** = usage + closing stock of materials − opening stock; cost = purchases × price per unit."
+        ]
+      },
+      {
+        "heading": "Labour and manufacturing budgets",
+        "points": [
+          "**Labour budget**: units produced × hours per unit = total hours; × rate per hour = wages.",
+          "**Manufacturing budget**: materials used (opening + purchases − closing) + labour + variable overhead + fixed overhead.",
+          "Variable overhead = total hours × rate per hour; fixed overhead is a given total for the year.",
+          "Under FIFO, closing raw materials are valued at the latest purchase price."
+        ]
+      },
+      {
+        "heading": "Trading budget and unit costs",
+        "points": [
+          "Fixed overhead rate per hour = fixed overhead ÷ total budgeted hours.",
+          "Closing unit cost = materials per unit + hours per unit × (labour + variable overhead + fixed overhead rate per hour).",
+          "Closing finished stock = closing units × FIFO unit cost; it is valued at current cost, opening stock at its earlier cost.",
+          "Cost of sales = opening finished goods + cost of production − closing finished goods; gross profit = sales − cost of sales."
+        ]
+      },
+      {
+        "heading": "Budget concepts",
+        "points": [
+          "**Principal budget factor**: the limit on activity, such as demand, skilled labour, machine capacity or raw material supply.",
+          "**Master budget**: summary of all budgets; here the budgeted manufacturing account, trading and profit and loss account and balance sheet.",
+          "**Capital budget**: plans spending on long-term assets, such as machinery, and any related receipts.",
+          "**Cash budget**: timed forecast of receipts and payments; it lets a firm arrange an overdraft or invest surplus cash in advance."
+        ]
+      },
+      {
+        "heading": "Using budgets for control",
+        "points": [
+          "Compare actual results with budget regularly and investigate variances early enough to act.",
+          "**Uncontrollable cost**: set outside a manager’s authority, such as local authority rates.",
+          "Sales forecasts use past sales and trends, market research, sales staff views, prices, competitors and the economy.",
+          "Unit cost information helps set prices, spot waste and value unsold stock."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Lay out columns for each product and show every working: units, then kg, then euro.",
+          "Production and usage use units made; sales budget uses units sold.",
+          "Use the stock change correctly: a 10% rise adds to production, a 20% cut deducts.",
+          "Check which stock is opening and which is closing before applying the formula, and give the budget total in both kg and euro."
+        ]
+      }
+    ],
+    "Club Accounts": [
+      {
+        "heading": "Basics and limits of cash records",
+        "points": [
+          "**Club accounts**: records of a non-profit body; the result is a **surplus** or deficit of income over expenditure, not a profit.",
+          "The **receipts and payments account** is a cash summary. It ignores unpaid bills, arrears and depreciation, so it cannot show the annual surplus.",
+          "Closing cash differs from the surplus because cash includes opening money, capital items and loan repayments, while the surplus counts income earned and costs incurred."
+        ]
+      },
+      {
+        "heading": "Opening accumulated fund",
+        "points": [
+          "**Accumulated fund** = opening assets − opening liabilities, excluding restricted amounts.",
+          "Include subscriptions due and income due as assets; subscriptions paid in advance and unpaid bills are liabilities.",
+          "Deduct deferred life membership fees and the levy reserve; they are not part of unrestricted capital.",
+          "Investments at the start = income received ÷ interest rate. Loan balance: repayment ÷ (1 + interest rate for the period) isolates the principal; interest accrued is a liability."
+        ]
+      },
+      {
+        "heading": "Subscriptions, levies and life members",
+        "points": [
+          "Subscriptions earned = cash received + opening advance − closing advance − arrears collected (add arrears due at year end); strip out levies and life fees first.",
+          "A **levy** raised for a project is a restricted reserve, not income; show it in a separate fund on the balance sheet.",
+          "**Life membership**: fees are deferred and one year’s share (fee ÷ number of years) is released to income each year.",
+          "Entrance fees and sponsorship are income but may not recur."
+        ]
+      },
+      {
+        "heading": "Trading and special-purpose accounts",
+        "points": [
+          "**Special-purpose account** (bar, catering, lotto, competitions): matches sales with costs, and only the profit or loss goes to income and expenditure.",
+          "Bar purchases = payments + closing creditors − opening creditors; cost of sales = opening stock + purchases − closing stock.",
+          "Adjust bar sales cash for debtors: sales = cash received + closing debtors − opening debtors.",
+          "Income and expenditure: include depreciation and the loss or profit on disposals; exclude asset purchases and loan principal repayments.",
+          "Depreciate a new asset from the date bought, and not at all after disposal."
+        ]
+      },
+      {
+        "heading": "Balance sheet",
+        "points": [
+          "Show fixed assets at net book value, investments, current assets less current liabilities.",
+          "Financed by: accumulated fund (opening fund + surplus), deferred life fees and the levy reserve.",
+          "Closing net assets must equal opening fund + surplus + deferred and restricted funds."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Present workings for the opening fund, subscriptions, special-purpose accounts and depreciation, then the three statements.",
+          "On a proposed subscription cut or new project, quote figures: the cost of the cut, the surplus, and one-off income such as entrance fees and sponsorship.",
+          "Advise keeping cash buffers and not using restricted levy funds for running costs.",
+          "Do not treat levies, life fee receipts or capital purchases as ordinary income or expenditure."
+        ]
+      }
+    ],
+    "Control Accounts": [
+      {
+        "heading": "Purpose and books of entry",
+        "points": [
+          "**Control account**: a summary account of all debtors (sales ledger) or all creditors (purchases ledger) built from the books of original entry.",
+          "Debtors control draws on the sales day book, sales returns book, cash book and journal; creditors control draws on the purchases day book, purchases returns book, cash book and journal.",
+          "Benefits: it gives total debtors or creditors quickly, checks the list of individual balances, narrows the search for errors and can find a missing credit sales or purchases figure.",
+          "Limit: an error made in both the control account and the personal ledger, such as a credit sale left out of both, goes undetected."
+        ]
+      },
+      {
+        "heading": "Debtors control account",
+        "points": [
+          "Debit side: opening debit balances, credit sales, dishonoured cheques, interest charged to debtors and any closing credit balances.",
+          "Credit side: opening credit balances, cash and cheques received, discount allowed, sales returns, bad debts, bills receivable, contra and closing debit balances.",
+          "Cash sales never go through debtors, so leave them out.",
+          "A debtor can have a credit balance, for example from overpaying or returning goods after paying; show these separately and carry down both debit and credit balances."
+        ]
+      },
+      {
+        "heading": "Creditors control account",
+        "points": [
+          "Credit side: opening credit balances, credit purchases, discount received that is disallowed, interest charged by suppliers and any closing debit balances.",
+          "Debit side: opening debit balances, payments, discount received, purchases returns, bills payable, contra and closing credit balances.",
+          "Cash purchases are excluded.",
+          "A **contra** offsets a customer who is also a supplier: debit creditors, credit debtors, with no cash paid.",
+          "Giving a supplier a bill payable: debit creditors control and credit bills payable."
+        ]
+      },
+      {
+        "heading": "Correcting control balances and lists",
+        "points": [
+          "Correct the control account only for errors in the totals or the books of entry; errors confined to one personal account change the list but not the control account.",
+          "When an entry was posted on the wrong side, a double correction is needed: cancel the wrong entry and post the right one.",
+          "Typical items: discount reversed or disallowed, interest charged, restocking charge (fee charged for accepting returned goods), credit note, dishonoured cheque, contra.",
+          "To rebuild the original list, start from the corrected net balance and reverse each adjustment.",
+          "Keep debit and credit balances separate and show the net figure."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "For each item, decide which account it affects and on which side before writing it in.",
+          "Set out the adjusted control account and the adjusted schedule in order, showing each working.",
+          "Balance both sides to the same total and bring down the closing balances.",
+          "Quote at least two benefits of control accounts when asked, such as a check on the personal ledger and faster totals."
+        ]
+      }
+    ],
+    "Incomplete Records – Control Account": [
+      {
+        "heading": "Reconstructing sales and purchases",
+        "points": [
+          "**Incomplete records**: the business has no full double-entry books, so figures are rebuilt from cash and bank records and opening and closing balances.",
+          "Credit sales (debtors control) = cash received from debtors + closing debtors − opening debtors. Total sales = credit sales + cash sales.",
+          "Credit purchases (creditors control) = payments to suppliers + closing creditors − opening creditors. Total purchases = credit + cash purchases.",
+          "Include any invoices omitted from the debtors and remove goods taken home for private use from purchases (they are drawings)."
+        ]
+      },
+      {
+        "heading": "Cash and bank figures",
+        "points": [
+          "Cash sales are often the missing figure: lodgements + cash spent on expenses, purchases and drawings + closing cash − opening cash.",
+          "Closing bank balance = opening balance + all receipts − all payments, including loan receipts and capital introduced.",
+          "**Drawings** (cash, goods and the private share of expenses) are recorded separately; they reduce capital, not profit.",
+          "Opening capital = opening assets (including prepayments) − opening liabilities (including accruals)."
+        ]
+      },
+      {
+        "heading": "Trading and profit and loss accounts",
+        "points": [
+          "Cost of sales = opening stock + purchases − closing stock; gross profit = sales − cost of sales.",
+          "Adjust each expense for accruals and prepayments: expense = cash paid + opening prepayment + closing accrual − opening accrual − closing prepayment.",
+          "Charge depreciation on assets held at the year end; add other income such as commission and fund interest; deduct the private share of expenses as drawings.",
+          "A loan instalment due within a year is a current liability, and the rest is long-term."
+        ]
+      },
+      {
+        "heading": "Balance sheet and concepts",
+        "points": [
+          "Closing capital = opening capital + capital introduced + net profit − drawings; it must equal net assets.",
+          "**Goodwill**: price paid for a business less the identifiable net assets bought.",
+          "**Accruals concept**: income and expenses are recognised when earned or incurred, not when paid. **Going concern**: the business is assumed to continue for the foreseeable future.",
+          "Profit can also be found from net worth: closing capital − opening capital + drawings − capital introduced."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show each working: debtors control, creditors control, cash and bank, expenses adjusted, then the final accounts.",
+          "Double entry would add a trial balance, ledger totals for sales and purchases, bank and capital balances, drawings, bad debts and accrual information, and allow regular checks.",
+          "Keep drawings out of expenses; treat them as a reduction of capital.",
+          "Check the balance sheet agrees: net assets equal closing capital plus long-term loans."
+        ]
+      }
+    ],
+    "Final Accounts – Manufacturing": [
+      {
+        "heading": "Manufacturing account layout",
+        "points": [
+          "**Raw materials used** = opening stock + purchases (+ carriage in) − closing stock.",
+          "**Prime cost** = raw materials used + direct wages + direct expenses (such as machine hire and royalties).",
+          "Add **factory overheads**: factory share of wages (for example supervisors), insurance, heat and light, depreciation of machinery and buildings, patent write-off and loss on machine disposal.",
+          "Add opening **work in progress** (unfinished goods), deduct closing work in progress and deduct scrap sales.",
+          "Result: **cost of manufacture** (production cost), transferred to the trading account."
+        ]
+      },
+      {
+        "heading": "Adjustments in the exam",
+        "points": [
+          "Split shared wages and expenses between factory and other departments, for example 75% or 80% of wages as direct.",
+          "Materials and labour used to build an extension are capital expenditure: take them out of the manufacturing account and add them to buildings.",
+          "Machine sold: remove cost and accumulated depreciation, charge the loss (or credit the profit) to factory overhead, and keep sale proceeds separate from scrap sales.",
+          "Materials destroyed or purchases misclassified (for example a repair in purchases) are moved to the correct line.",
+          "Depreciation on a new asset runs from the date of purchase; accrue unpaid wages and expenses."
+        ]
+      },
+      {
+        "heading": "Trading and profit and loss",
+        "points": [
+          "Cost of sales = opening finished goods + cost of manufacture − closing finished goods; gross profit = net sales − cost of sales.",
+          "If goods are transferred at market value, **manufacturing profit** = transfer price − cost of manufacture; add it to gross profit.",
+          "Adjust sales for goods sold on sale or return or unconfirmed sales: reverse the sale and restore stock at cost.",
+          "Profit and loss: deduct selling, distribution and administration expenses; add discount and investment income earned (accrue part-year interest); deduct debenture interest accrued, then tax and dividends."
+        ]
+      },
+      {
+        "heading": "Balance sheet",
+        "points": [
+          "Show intangible assets (patents), tangible assets at net book value and investments.",
+          "Current assets: stocks of raw materials, work in progress and finished goods; debtors net of the provision; prepayments and income due.",
+          "Current liabilities: creditors, overdraft, tax, VAT, dividends due and interest due.",
+          "Financed by debentures, issued (not authorised) share capital, reserves and retained profit; add profit for the year less dividends to opening retained profit."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Use the correct layout and show subtotals: prime cost, factory overheads, cost of manufacture, manufacturing profit.",
+          "Only finished goods affect cost of sales; work in progress and raw materials adjust the manufacturing account.",
+          "Show workings for each adjustment, such as the direct share of wages, depreciation, accrued interest and capitalised costs.",
+          "Check the balance sheet balances: net assets equal shares plus reserves plus long-term debt."
+        ]
+      }
+    ],
+    "Farm Accounts": [
+      {
+        "heading": "Opening capital statement",
+        "points": [
+          "**Opening capital**: total assets less liabilities at the start of the year. Asked almost every year.",
+          "Assets include land, buildings, machinery, livestock, investments, bank, fuel stock and milk cheque due.",
+          "Liabilities include loans, accrued loan interest, and unpaid bills such as electricity and wages.",
+          "Work backwards from given interest: investment = interest ÷ rate (€2,400 at 3% a year means €80,000).",
+          "Loan repayment given with interest: divide by (1 + rate for the period) to find principal, then accrue interest to the opening date."
+        ]
+      },
+      {
+        "heading": "Enterprise analysis accounts",
+        "points": [
+          "**Enterprise account**: a profit calculation for each activity, such as cattle and milk, sheep or grain.",
+          "Income: sales, farm payment share, wool, increase in livestock value and produce taken by the family.",
+          "Adjust milk receipts: add milk due at the end, deduct milk due at the start.",
+          "Livestock cost of sales: opening livestock + purchases − closing livestock. A fall in stock value reduces output.",
+          "Grain accounts deduct seed used (opening seed + purchases − closing seed), fertiliser, wages and repairs."
+        ]
+      },
+      {
+        "heading": "Sharing common costs and payments",
+        "points": [
+          "Split shared costs (fertiliser, vet, wages, general costs) in the given ratio, such as 70:30, 60:40 or equal shares.",
+          "First adjust each cost for accruals and prepayments, and remove private items such as health insurance.",
+          "The farm payment is often shared in a different ratio from costs, for example 75:25 or 80:20.",
+          "Do not deduct shared enterprise costs again in the general profit and loss account."
+        ]
+      },
+      {
+        "heading": "General profit and loss account",
+        "points": [
+          "Start with the enterprise profits, then add other income such as investment interest, forestry premium and GLAS.",
+          "Deduct general overheads: energy, repairs, depreciation and loan interest.",
+          "Charge only the farm share of mixed-use costs; the household share goes to drawings.",
+          "Never depreciate land. Depreciate buildings and machinery on cost, including additions.",
+          "Charge a full year of loan interest even if only part was paid; the unpaid part is a current liability."
+        ]
+      },
+      {
+        "heading": "Drawings and balance sheet",
+        "points": [
+          "**Drawings account**: debit produce taken (milk, lamb), private interest, private insurance and the household share of energy, repairs and depreciation.",
+          "Close drawings to the capital account; produce taken is also counted as enterprise income.",
+          "Closing capital = opening capital + net profit − drawings.",
+          "Balance sheet: fixed assets and current assets, financed by capital and long-term loans."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show every figure and its working (for example half of adjusted costs) so partial marks are earned.",
+          "Reasons to keep farm accounts: compare each enterprise's profit, support loan applications, and calculate tax.",
+          "A strong enterprise can hide a weak one; separate accounts reveal a loss-making activity.",
+          "Overvalued closing stock overstates this year's profit and understates next year's."
+        ]
+      }
+    ],
+    "Final Accounts – Company": [
+      {
+        "heading": "Trading account adjustments",
+        "points": [
+          "Cost of sales = opening stock + net purchases − closing stock. Gross profit = net sales − cost of sales.",
+          "Remove from purchases anything that is not a resale cost: van or equipment payments, fire losses, goods on approval and recoverable VAT.",
+          "Value closing stock at the lower of cost and **net realisable value**; write damaged goods down and exclude goods not owned.",
+          "Stationery used = opening stock + purchases − closing stock.",
+          "Add carriage inwards to purchases; deduct returns and trade discounts."
+        ]
+      },
+      {
+        "heading": "Profit and loss account",
+        "points": [
+          "Split expenses into administration and distribution (selling). Van depreciation and loss on van disposal usually go in distribution.",
+          "Add income such as discount received, commission, rent received and provision for bad debts released.",
+          "Operating profit, plus investment income, less debenture interest gives profit before tax; less corporation tax gives profit after tax.",
+          "Charge only the part of the year used: for example nine months of insurance or interest on debentures issued three months in.",
+          "Bad debts: expense only the change in the provision, and apply the percentage to debtors after writing off bad debts."
+        ]
+      },
+      {
+        "heading": "Appropriation and retained profit",
+        "points": [
+          "From profit after tax deduct dividends and transfers to reserves; these are appropriations, not expenses.",
+          "Closing retained profit = profit after appropriations + opening retained profit (or − an opening deficit).",
+          "Dividends are paid on issued shares only, not authorised shares.",
+          "Directors' fees and commission calculated on sales are expenses, usually on the part above a stated threshold."
+        ]
+      },
+      {
+        "heading": "Fixed and financial assets",
+        "points": [
+          "Do not depreciate land. Depreciate buildings, equipment and vans on cost (or net book value if told) and adjust for additions and disposals.",
+          "Disposal: loss or profit = trade-in allowance − net book value. Remove the old asset's cost and accumulated depreciation.",
+          "**Intangible assets** such as patents are written off over their remaining life: balance ÷ years left.",
+          "Revaluation raises cost and removes accumulated depreciation; the uplift goes to a **revaluation reserve**.",
+          "Insurance claims are shown as a current asset due; only the uninsured loss is an expense. Replacement assets are capitalised."
+        ]
+      },
+      {
+        "heading": "Balance sheet",
+        "points": [
+          "Fixed assets (intangible, tangible, financial) plus working capital gives **capital employed**.",
+          "Working capital = current assets − current liabilities. Debtors are shown net of the provision.",
+          "Current liabilities include creditors, VAT, overdraft, accrued interest, accrued expenses and corporation tax.",
+          "Financed by issued share capital, reserves, retained profit and long-term debentures. Equity excludes debentures.",
+          "Prepayments and income due are current assets; check that net assets equal financing."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for each adjustment correctly handled, so show working for purchases, stock, depreciation and interest.",
+          "Apply the year-end adjustments in both the profit calculation and the balance sheet.",
+          "Correct errors and reconcile the bank before finalising the balances.",
+          "Interest accrued = annual interest for the time held − amount already paid."
+        ]
+      }
+    ],
+    "Final Accounts – Sole Trader": [
+      {
+        "heading": "Trading account",
+        "points": [
+          "Net sales = sales − sales returns. Cost of sales = opening stock + net purchases + carriage inwards − closing stock.",
+          "Gross profit = net sales − cost of sales.",
+          "Correct purchases first: remove van or equipment payments, goods taken as drawings (at cost), and goods on approval or in transit as instructed.",
+          "Goods in transit or newly delivered are added to both purchases and closing stock, at cost.",
+          "Value closing stock at the lower of cost and **net realisable value**. Mark-up converts selling price to cost: price ÷ 1.25 for a 25% mark-up."
+        ]
+      },
+      {
+        "heading": "Profit and loss account",
+        "points": [
+          "Add income: discount received, bad debt recoveries and provision released. Subtract expenses split into administration and distribution.",
+          "Adjust each expense for accruals and prepayments, and charge only the months used (for example nine months of interest).",
+          "Private items such as private insurance and the private share of mortgage interest are drawings, not business expenses.",
+          "Bad debt provision: charge only the increase (or release the decrease) in the allowance on net debtors.",
+          "Operating profit plus investment income, less interest, gives net profit; there is no tax or dividend for a sole trader."
+        ]
+      },
+      {
+        "heading": "Fixed assets",
+        "points": [
+          "Land is not depreciated. Buildings, equipment and vans are depreciated, each van from its month of purchase.",
+          "Van trade-in: remove the net cheque from purchases, capitalise the full cost, and find the loss as net book value − allowance.",
+          "Patents are **intangible assets**, written off over remaining years. Add back investment income netted against cost first.",
+          "Revaluation: the surplus goes to a **revaluation reserve** after charging this year's depreciation, not to profit.",
+          "Recoverable VAT on a purchase is a current asset, not part of the asset's cost."
+        ]
+      },
+      {
+        "heading": "Balance sheet",
+        "points": [
+          "Fixed assets plus working capital gives **funds employed**. Working capital = current assets − current liabilities.",
+          "Debtors shown net of the bad debt provision; prepayments and income due are current assets.",
+          "Current liabilities include creditors, VAT, payroll taxes, overdraft and interest owing. A mortgage or loan is long-term.",
+          "**Capital** = opening capital + net profit + reserves − drawings. Drawings include cash, goods at cost and private expenses.",
+          "Financed by capital plus long-term loan or mortgage; both sides must agree."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks reward each correct adjustment, so show workings for purchases, stock, depreciation and interest.",
+          "Goods taken by the owner reduce purchases and increase drawings, at cost not selling price.",
+          "Bank corrections (unpresented cheques, errors) change the overdraft; error corrections change creditors, debtors or expenses.",
+          "Check the balance sheet balances; a gap usually means an adjustment was done on one side only."
+        ]
+      }
+    ],
+    "Incomplete Records – Net Worth": [
+      {
+        "heading": "Net worth method",
+        "points": [
+          "**Net worth**: total assets less total liabilities; it is the owner's capital at that date.",
+          "Used when there are no full records, so profit is found from the change in capital between two dates.",
+          "Opening net worth: list assets at book value (cost less accumulated depreciation) and deduct creditors, accrued expenses and any overdraft.",
+          "Prepaid expenses are assets; accrued expenses and an overdrawn bank are liabilities."
+        ]
+      },
+      {
+        "heading": "Finding profit",
+        "points": [
+          "Closing net worth − opening net worth = increase in capital.",
+          "Deduct capital introduced during the year; it is not trading profit.",
+          "Add back drawings: cash, goods taken (for example 12 × weekly amount), and private expenses such as repairs.",
+          "Profit = closing capital − opening capital − capital introduced + drawings."
+        ]
+      },
+      {
+        "heading": "Adjusting closing figures",
+        "points": [
+          "Charge depreciation on equipment, furniture and vehicles before finding closing capital.",
+          "Deduct expenses due and add prepayments; provide against doubtful debts where stated.",
+          "Loan instalments due within a year are current liabilities; the rest is long-term.",
+          "Goods and cash taken by the owner are drawings, even if not recorded."
+        ]
+      },
+      {
+        "heading": "Rebuilding trading and profit accounts",
+        "points": [
+          "Use the **gross margin** to find sales: sales = cost of sales ÷ (1 − margin), or gross profit ÷ margin.",
+          "Cost of sales = opening stock + purchases − drawings of goods − closing stock.",
+          "Net profit = gross profit + other income − expenses; work backwards from known profit to find gross profit.",
+          "Exclude non-trading items such as heating oil from stock."
+        ]
+      },
+      {
+        "heading": "Limitations and better records",
+        "points": [
+          "Missing transactions make profit less reliable, and errors or fraud are harder to detect.",
+          "Profit alone is shown, with no breakdown of sales and expenses to help decisions.",
+          "Advise a cash book, sales and purchases day books and a general ledger, and record drawings separately.",
+          "Reconcile the bank and debtors and creditors regularly so sales and profit are actual, not estimated."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Set out opening and closing statements of affairs in full, then the capital reconciliation.",
+          "Always deduct capital introduced and add back drawings; both are rewarded.",
+          "Show depreciation workings (rate × cost or book value, time-apportioned for additions).",
+          "Accruals and prudence concepts: income and costs belong to the period earned; do not overstate debtors."
+        ]
+      }
+    ],
+    "Published Accounts": [
+      {
+        "heading": "Rules and purpose",
+        "points": [
+          "**Published accounts**: the profit and loss account, balance sheet and notes a company makes available to shareholders and the public.",
+          "Rules come from company law, EU directives, accounting standards and stock exchange listing rules.",
+          "Reasons to publish: meet legal duties, account to shareholders, and help potential investors judge the company.",
+          "Common rules make companies' accounts more comparable between firms and across years."
+        ]
+      },
+      {
+        "heading": "Format and operating profit",
+        "points": [
+          "Profit and loss: turnover − cost of sales = gross profit; less distribution and administration costs, plus other operating income = **operating profit**.",
+          "Then add exceptional gains and investment income, deduct interest, to get profit before tax; deduct tax and dividends.",
+          "An **exceptional item** is a material gain or loss shown separately, such as a gain on selling land (proceeds less cost).",
+          "Move items to the right heading: amortisation of patents into cost of sales, commission or royalties earned into other income.",
+          "Balance sheet: fixed assets (intangible, tangible, financial) plus working capital, financed by debentures, share capital, reserves and retained earnings."
+        ]
+      },
+      {
+        "heading": "Notes to the accounts",
+        "points": [
+          "**Accounting policies**: buildings at revaluation with 2% straight-line depreciation, vehicles at a stated rate, stock at the lower of FIFO cost and net realisable value.",
+          "**Operating profit note**: lists charges already deducted, such as depreciation, patent amortisation, directors' pay, audit fees and legal fees.",
+          "**Fixed asset note**: opening cost, disposals, revaluation uplift, depreciation and closing net book value. Revaluation clears the building's accumulated depreciation; land is not depreciated.",
+          "**Financial assets note**: show cost, plus market value for quoted investments and directors' valuation for unquoted ones.",
+          "**Dividend note**: preference dividend first (rate × share capital), remainder over ordinary shares, with cents per share for each class."
+        ]
+      },
+      {
+        "heading": "Provisions and contingent liabilities",
+        "points": [
+          "A **provision** is charged when a liability is probable and can be estimated reliably, and it is described in a note.",
+          "A **contingent liability** is possible but unlikely or unmeasurable; disclose nature and estimate, but do not charge it.",
+          "A legal invoice already received is a current obligation: expense it and show it as payable.",
+          "Accrue interest for the year (rate × debentures) even if only part has been paid."
+        ]
+      },
+      {
+        "heading": "Directors' report and audit",
+        "points": [
+          "**Directors' report**: main business activities, review of performance and important events after the year end.",
+          "**Audit**: independent examination of the accounts, reporting to shareholders on whether they give a true and fair view.",
+          "Auditor checks adequate records, access to evidence, consistent policies and compliance with standards and company law.",
+          "An unqualified report accepts a true and fair view; a **qualified** report names a material exception or lack of evidence.",
+          "Directors must keep adequate accounting records and prepare accounts using suitable policies."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct headings and totals, so show workings for each note and classification.",
+          "Draft policy notes in formal wording giving the basis for each asset and stock.",
+          "Reconcile fixed assets and the reserve; check that net assets equal the financing.",
+          "Distinguish a provision (probable, charged) from a contingent liability (possible, disclosed)."
+        ]
+      }
+    ],
+    "Service Firms": [
+      {
+        "heading": "Service firm basics",
+        "points": [
+          "A **service firm** earns fees rather than selling goods: a dental or health practice, gym, nursing home or tourism business.",
+          "Its main account has no trading account; income is fees plus investment income, less expenses.",
+          "If it runs a side shop, prepare a separate **shop account** (sales − cost of sales − shop expenses) and transfer the profit to the main profit and loss account.",
+          "Charge each cost once: shop costs in the shop account are left out of the main account."
+        ]
+      },
+      {
+        "heading": "Opening reserves and capital",
+        "points": [
+          "Opening reserves = opening assets (net of accumulated depreciation) − liabilities − issued share capital. For an owner-run business the balance is capital.",
+          "Liabilities include creditors, fees received in advance or deposits, loans and accrued loan interest.",
+          "Work backwards: investment = interest ÷ rate; loan principal = repayment ÷ (1 + interest rate for the period).",
+          "Fees received in advance and booking deposits are liabilities until the service is provided."
+        ]
+      },
+      {
+        "heading": "Fees and expenses",
+        "points": [
+          "Fees earned = cash received + opening fees received in advance − closing advances + closing fees due − opening fees due.",
+          "Charge only the business share of mixed costs, such as 70% of heat or 80% of supplies; the rest is drawings.",
+          "Adjust each expense for accruals and prepayments, and charge only the months interest was running.",
+          "A dishonoured cheque reduces the bank and restores the fees due; it does not reduce fees earned."
+        ]
+      },
+      {
+        "heading": "Balance sheet",
+        "points": [
+          "Fixed assets (buildings, equipment, vehicles) at net book value, plus financial assets and working capital.",
+          "A buildings revaluation raises cost, clears accumulated depreciation, and the uplift goes to a revaluation reserve.",
+          "A company is financed by issued shares, revaluation reserve and retained profit; an owner by capital + profit − drawings.",
+          "An overdraft is a current liability, so working capital may be negative."
+        ]
+      },
+      {
+        "heading": "Financial decisions",
+        "points": [
+          "To fund new equipment, compare selling investments, issuing shares within the unissued limit, and borrowing.",
+          "Selling investments or issuing shares avoids interest but loses investment income or dilutes ownership.",
+          "A fee rise adds income only if demand is unchanged; patients or members may leave for rivals.",
+          "Lender view: assets as security, existing borrowing, and cash left after drawings to repay."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show workings for fees earned, shop profit and opening reserves; each step earns marks.",
+          "Do not forget the shop's share of wages, heat or insurance as given in the question.",
+          "When advising, use the profit and cash figures you calculated and give a clear recommendation with a reason.",
+          "Tourism and similar businesses may prepare an income and expenditure account; exclude private use and next year's bookings."
+        ]
+      }
+    ],
+    "Company Profit & Loss": [
+      {
+        "heading": "Profit after tax",
+        "points": [
+          "Start from operating profit (or profit before interest). Deduct debenture interest to get profit before tax, then deduct corporation tax.",
+          "**Profit after tax** is what is available for appropriation.",
+          "Interest and tax are expenses charged before appropriation; dividends and reserve transfers are not."
+        ]
+      },
+      {
+        "heading": "Appropriations",
+        "points": [
+          "Appropriate profit after tax to a **general reserve** transfer, preference dividends and ordinary dividends.",
+          "Preference dividend = rate × issued preference capital (6% of €500,000 is €30,000).",
+          "Ordinary dividend = cents per share × issued ordinary shares (800,000 × €0.04 is €32,000).",
+          "Retained profit for the year = profit after tax − reserve transfer − dividends.",
+          "Closing retained profit = retained profit for the year + opening retained profit brought forward."
+        ]
+      },
+      {
+        "heading": "Share capital",
+        "points": [
+          "**Authorised capital**: the most a company may issue; it is shown as a note, not in the totals.",
+          "**Issued capital**: shares actually issued; this is the amount that finances assets and earns dividends.",
+          "**Preference shares** carry a fixed dividend paid before any ordinary dividend.",
+          "Interim and final dividends are added together for the year, each on issued shares only."
+        ]
+      },
+      {
+        "heading": "Balance sheet effect",
+        "points": [
+          "Shareholders' funds = issued ordinary and preference shares + reserves (including the new transfer) + closing retained profit.",
+          "Unpaid corporation tax and interest are current liabilities. Dividends already paid are not.",
+          "Dividends proposed but unpaid at the year end are shown as current liabilities.",
+          "Net assets must equal shareholders' funds plus any long-term debt."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show a separate working for each dividend: shares × rate, or rate × capital.",
+          "Always use issued, never authorised, shares.",
+          "Build retained profit in steps: after tax, less appropriations, plus opening balance.",
+          "Add the reserve transfer to the opening reserve in the balance sheet."
+        ]
+      }
+    ],
+    "Bank Reconciliation Statement": [
+      {
+        "heading": "Purpose",
+        "points": [
+          "**Bank reconciliation statement**: agrees the adjusted cash book (bank account) balance with the bank statement balance and explains the difference.",
+          "It shows timing differences and exposes errors, including bank mistakes.",
+          "Exams usually ask for two parts: update the bank account, then reconcile to the statement."
+        ]
+      },
+      {
+        "heading": "Step 1: update the bank account",
+        "points": [
+          "Record only genuine bank items missing from the books: interest or dividends received, standing orders, bank charges and **dishonoured cheques**.",
+          "Interest and dividends are debits (increase the balance); standing orders, charges and dishonoured cheques are credits.",
+          "A dishonoured cheque reverses an earlier receipt, so credit the bank and debit the customer.",
+          "Do not record the bank's own errors or timing differences in the books. Bring down the corrected balance."
+        ]
+      },
+      {
+        "heading": "Step 2: reconcile to the statement",
+        "points": [
+          "**Unpresented cheques**: issued by the firm but not yet cleared. The statement has not deducted them.",
+          "**Outstanding lodgements**: paid in but not yet credited by the bank.",
+          "A **bank error**, such as another customer's debit, is reversed in the reconciliation, not in the books.",
+          "Starting from the adjusted book balance: add unpresented cheques, deduct outstanding lodgements and adjust the error to reach the statement balance.",
+          "Starting from the statement: reverse each of those to reach the book balance."
+        ]
+      },
+      {
+        "heading": "Overdrafts and presentation",
+        "points": [
+          "A debit balance in the bank account is cash at bank; a credit balance is an overdraft.",
+          "Statement debits and credits are the reverse of the bank account: a bank credit balance means money held for you.",
+          "Use the corrected book balance in the balance sheet, not the statement balance."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Update the bank account first and bring down the balance; marks go for each entry on the correct side.",
+          "Keep the two jobs separate: missing items go in the books, timing items and bank errors go in the reconciliation.",
+          "Check that the reconciliation ends exactly at the adjusted bank balance, or the statement balance, as asked.",
+          "List unpresented cheques by number and amount so partial marks can be given."
+        ]
+      }
+    ],
+    "Depreciation of Fixed Assets": [
+      {
+        "heading": "Depreciation and why it is charged",
+        "points": [
+          "**Depreciation**: a periodic charge for the loss of a fixed asset's useful value through wear, age or obsolescence. It is a non-cash expense.",
+          "It is charged so the cost is spread over the periods that benefit from the asset (matching). Omitting it overstates both profit and asset values.",
+          "**Useful economic life**: the period the asset is expected to give economic benefit to its owner.",
+          "Factors: cost, estimated residual value, expected life, type of asset and pattern of use. Cost less residual value is the amount to spread.",
+          "Land is not depreciated."
+        ]
+      },
+      {
+        "heading": "Methods",
+        "points": [
+          "**Straight line**: (cost − residual value) ÷ useful life, or a fixed percentage of cost. The charge is equal each year.",
+          "**Reducing balance**: a fixed percentage of the opening book value. The charge is largest in early years.",
+          "Straight line suits assets giving even service, such as buildings. Reducing balance suits vehicles and machinery that lose more value early.",
+          "Use the same method consistently and the one the question states.",
+          "**Net book value** (carrying value) = cost − accumulated depreciation."
+        ]
+      },
+      {
+        "heading": "Calculating the annual charge",
+        "points": [
+          "Charge only the months held in the year of purchase. In the year of sale charge only the months held, as the question directs.",
+          "Add extras to the cost of the asset when they are necessary to bring it into use, such as delivery, fitting and a refrigeration unit.",
+          "An improvement can carry its own rate or remaining life, so calculate it as a separate line.",
+          "Where a part has a higher first-years rate (for example a refrigeration unit), apply it for the stated years, then the normal rate.",
+          "Show each asset's charge as a working, then total them for the profit and loss account."
+        ]
+      },
+      {
+        "heading": "Ledger accounts",
+        "points": [
+          "**Asset cost account**: debit opening balance and purchases at full cost. Credit disposals at original cost, not sale proceeds. Carry down the balance.",
+          "A replacement bought with a trade-in is recorded at full cost. The trade-in is a credit in the disposal account.",
+          "**Provision for depreciation account**: credit opening balance and the year's charge. Debit the accumulated depreciation on assets sold. Carry down the balance.",
+          "Depreciation entry: debit profit and loss, credit provision for depreciation.",
+          "Balance sheet: show cost, accumulated depreciation and net book value for each class of asset."
+        ]
+      },
+      {
+        "heading": "Disposal account",
+        "points": [
+          "Debit: asset at original cost. Credit: accumulated depreciation, trade-in allowance, insurance or other compensation and cash proceeds.",
+          "Compare total recovery with net book value. More than NBV is a **profit**. Less is a **loss**. The balancing figure goes to profit and loss.",
+          "Include non-cash recoveries such as the trade-in allowance and insurance compensation, not just cash received.",
+          "Trade-in allowance is the new cost less the extra amount paid. Check each total against its source."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct opening balances, additions at full cost, disposals at original cost, and the right month proration. Show every working.",
+          "Link the three accounts: the cost, provision and disposal accounts must agree on the asset sold.",
+          "Remember to include the refrigeration unit, delivery and fitting in the cost of the vehicle or machine.",
+          "For definition questions, give the asset's loss of value and the spreading of cost over its life."
+        ]
+      }
+    ],
+    "Fixed Assets – Depreciation & Revaluation": [
+      {
+        "heading": "Depreciation basis",
+        "points": [
+          "Use **straight line** or **reducing balance** as the question instructs. Land is not depreciated.",
+          "Depreciation is charged on cost, or on the revalued amount after a revaluation.",
+          "**Net book value** = cost (or valuation) − accumulated depreciation.",
+          "In the year of sale, depreciation on the asset sold follows the question. Remove its accumulated depreciation from the provision on disposal."
+        ]
+      },
+      {
+        "heading": "Revaluation steps",
+        "points": [
+          "Debit the buildings account with the increase in gross value, to bring it up to the valuation.",
+          "Debit the provision for depreciation with its full balance. Revaluation clears the old accumulated depreciation.",
+          "Credit the **revaluation reserve** with both: reserve = increase in buildings + provision cleared.",
+          "Check: reserve = new valuation − old net book value (cost − provision).",
+          "Depreciation then restarts on the new valuation. Example: €800,000 × 4% = €32,000."
+        ]
+      },
+      {
+        "heading": "Ledger accounts to prepare",
+        "points": [
+          "**Buildings account**: debit opening balance and purchases. Credit disposals at original cost, not sale proceeds. Debit the revaluation increase.",
+          "**Provision for depreciation**: credit opening balance and the charge. Debit the depreciation on the building sold, then the balance cleared on revaluation.",
+          "**Disposal account**: debit cost. Credit accumulated depreciation and proceeds. The balancing figure is profit or loss, transferred to profit and loss.",
+          "**Revaluation reserve account**: credit the buildings increase and the provision cleared."
+        ]
+      },
+      {
+        "heading": "Disposal and capital or revenue",
+        "points": [
+          "Profit or loss on disposal = proceeds − net book value, not proceeds − cost.",
+          "**Capital expenditure**: adds to or improves a fixed asset for several years, for example an extension or construction wages. Add it to the asset cost.",
+          "**Revenue expenditure**: maintains the asset's existing condition, for example routine repairs. Charge it to profit and loss.",
+          "A revaluation gain is **unrealised**, so it is not available for distribution. A **revenue reserve** holds retained realised profits.",
+          "When a revalued asset is sold, the related gain can be transferred from the revaluation reserve to the revenue reserve."
+        ]
+      },
+      {
+        "heading": "Balance sheet",
+        "points": [
+          "Show cost or valuation, accumulated depreciation and net book value for each asset class.",
+          "Show the revaluation reserve and the revenue reserve under capital and reserves.",
+          "The closing buildings figure at valuation, less the new year's depreciation, gives the net book value."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always clear the old depreciation provision when revaluing, and include it in the reserve. This is the most commonly missed step.",
+          "Remove disposed assets at original cost, then revalue the remaining balance.",
+          "Show each account with dates and balance-down lines. Present workings for the reserve and the disposal result."
+        ]
+      }
+    ],
+    "Final Accounts – Departmental": [
+      {
+        "heading": "Departmental accounts",
+        "points": [
+          "**Departmental accounts**: separate trading and profit and loss accounts for each department, set out in columns with a total column.",
+          "They show each department's gross profit and net profit, so management can see which ones perform well.",
+          "Adjust returns, stock, accruals and prepayments before allocating expenses.",
+          "Only the final total net profit is carried to the appropriation account or balance sheet."
+        ]
+      },
+      {
+        "heading": "Allocating expenses",
+        "points": [
+          "Charge an expense directly to a department where it clearly belongs to it.",
+          "**Sales basis**: shared commercial costs such as salaries, directors' fees, advertising and van depreciation.",
+          "**Floor area basis**: occupancy costs such as insurance, heating, cleaning, buildings depreciation and mortgage or loan interest.",
+          "Use the ratio the question gives, such as 60:40 or 75:25, and state the basis next to each expense.",
+          "Charge only the part of an expense that relates to the year, for example ten months of insurance or advertising."
+        ]
+      },
+      {
+        "heading": "Trading and profit and loss",
+        "points": [
+          "Departmental gross profit = net sales − cost of sales. Deduct returns from sales.",
+          "Net profit = gross profit − the department's share of the expenses.",
+          "Add the departments together to check the total gross profit and total net profit.",
+          "Closing balance sheet: show buildings and equipment at net book value, working capital, and financing from debentures, shares and retained profits."
+        ]
+      },
+      {
+        "heading": "Using the results",
+        "points": [
+          "Compare net profit per department and profit per square metre: net profit ÷ floor area.",
+          "Compare the return per square metre with the potential rent per square metre.",
+          "Options: keep a department that earns well, rent out the space of a weak one, or expand the stronger one.",
+          "A loss-making department may still be kept if it attracts customers to the others.",
+          "Mention non-financial points as well, such as staff, customer loyalty and the cost that continues if space is rented out."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks reward the correct basis for each expense, the correct share, and the right total for each department. State the basis next to each line.",
+          "Show the calculation for any ratio split, accrual or prepayment.",
+          "For recommendation questions, support the decision with figures such as profit per square metre and give one reason.",
+          "Check that department figures add up to the totals."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "subject": "French",
+  "sections": {
+    "Reading Comprehension": [
+      {
+        "heading": "Answering questions",
+        "points": [
+          "**Read the question first**: spot the question word (qui, pourquoi, quand, où, comment) so you know exactly what to look for.",
+          "**Find the paragraph**: questions follow the text in order, so the answer sits in the matching section.",
+          "**Answer in French**, keeping it short and using the text's wording; do not copy a whole sentence if only part answers it.",
+          "**Check all parts**: many questions ask two things (e.g. who and why, or a quote and a reason). Both must be answered."
+        ]
+      },
+      {
+        "heading": "Pronoun reference",
+        "points": [
+          "**Le, la, les**: direct object pronouns. Match the gender and number of the noun they replace (les = a plural noun).",
+          "**Y**: replaces à + a place or thing; **en** replaces de + a noun or a quantity.",
+          "**Lui / leur**: indirect objects meaning 'to him/her' and 'to them'.",
+          "**Il / elle**: check whether the noun is masculine or feminine singular, then look back for it in the text."
+        ]
+      },
+      {
+        "heading": "Vocabulary in context",
+        "points": [
+          "**Synonyms**: find the word in the text with the same meaning, e.g. apaiser = to calm, rebondir = to bounce back.",
+          "**Infinitives**: give the infinitive form when asked, keeping the full ending (acquérir, not d'acquérir).",
+          "**Word types**: relevez un verbe, un adjectif, un participe présent; identify the part of speech before you copy.",
+          "**Idioms**: learn common ones such as des hauts et des bas (ups and downs) and plus … plus."
+        ]
+      },
+      {
+        "heading": "Grammar spotting",
+        "points": [
+          "**Passé composé**: auxiliary (avoir/être) plus past participle; copy both parts, not the subject (a ralenti).",
+          "**Futur simple**: infinitive or irregular stem plus -ai, -as, -a, -ons, -ez, -ont (sera, nécessitera).",
+          "**Conditional**: same stem as the future plus -ais, -ait, -ions, -aient (dirait).",
+          "**Present participle**: take the nous form of the present, drop -ons, add -ant (portons → portant).",
+          "**Possessives and reflexives**: notre/nos, sa/son/ses; reflexive verbs have se/s' (s'écouter)."
+        ]
+      },
+      {
+        "heading": "Time, number and degree",
+        "points": [
+          "**Au moins** means at least; **presque** means almost, so 'depuis presque deux mois' is just under two months.",
+          "**Entre … et** gives an interval (between January and August).",
+          "**De plus en plus** means more and more, showing something growing, such as intolerance.",
+          "**Intensifiers**: super, trop, très and a percentage (sûre à 100 %) strengthen the word they go with."
+        ]
+      },
+      {
+        "heading": "Opinion questions",
+        "points": [
+          "**Give your view clearly**: start with Oui/Non or Je pense que, then support it with the number of reasons asked for.",
+          "**Use the text as evidence**: each reason should come from a different detail or incident in the passage.",
+          "**Two examples means two**: choose independent details, for instance one skill shown and a second skill shown.",
+          "**Keep to the word count**: about 50 words in French or English as the question directs; do not retell the story."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "**Do not give a lone quotation** if a question asks for explanation; add the reason in your own words.",
+          "**Watch distractors**: marking schemes reward the right person or time, not a nearby detail (the child who stayed, not her friend).",
+          "**Multiple choice**: pick the option the text supports, not the one that merely mentions a word from it.",
+          "**Attempt everything**: no marks are lost for a short, sensible guess."
+        ]
+      }
+    ],
+    "Written Production": [
+      {
+        "heading": "Structure of answers",
+        "points": [
+          "**Short pieces** (75–90 words): open with a clear sentence, develop one or two points with examples, then end with a conclusion.",
+          "**Cover every bullet**: tasks list points (reasons, costs, opinions); each one must be addressed.",
+          "**Use examples**: a short personal anecdote or specific detail scores better than general statements.",
+          "**Mind the word count**: aim for the number given (about 75 or 90 words)."
+        ]
+      },
+      {
+        "heading": "Opinion writing",
+        "points": [
+          "**Giving a view**: À mon avis, Je pense que, Je suis d'accord / pas d'accord, Selon moi.",
+          "**Balance**: Certes … mais, Pourtant, Cependant, En revanche show a counter-argument.",
+          "**Proposals**: Il faudrait + infinitive, Je proposerais, On devrait suggest a solution.",
+          "**Link ideas**: d'abord, ensuite, de plus, enfin, donc, car, alors que."
+        ]
+      },
+      {
+        "heading": "Diary entries",
+        "points": [
+          "**Start**: Cher journal, then an exclamation such as quelle journée ! or quelle catastrophe !",
+          "**Tenses**: passé composé for events, imparfait for background and feelings, futur for tomorrow's plans.",
+          "**Recent past**: venir de + infinitive (je viens de rentrer) places the entry just after an event.",
+          "**Personal voice**: show emotions changing (au début, j'étais nerveux; à la fin, j'étais ravi)."
+        ]
+      },
+      {
+        "heading": "Emails and letters",
+        "points": [
+          "**Informal**: Salut Quentin ! Bravo pour … ; use tu, ton, ta, tes; close with Amitiés or À bientôt.",
+          "**Formal**: Monsieur, Madame; use vous; address blocks and date; end with Veuillez agréer mes salutations distinguées.",
+          "**Answer every question** in the message you are replying to, one point each.",
+          "**Congratulate first** when replying to good news (Félicitations ! Bravo !)."
+        ]
+      },
+      {
+        "heading": "Narrative and tenses",
+        "points": [
+          "**Imparfait**: sets the scene and describes (il pleuvait, j'étais nerveux).",
+          "**Passé composé**: moves the story forward (j'ai décidé, il m'a proposé).",
+          "**Pluperfect**: used for something earlier (elle était tombée, un voleur avait pris mon portefeuille).",
+          "**Future simple**: forecasts and plans (en 2019, j'aurai vingt-huit ans, je travaillerai)."
+        ]
+      },
+      {
+        "heading": "Short tasks and forms",
+        "points": [
+          "**Messages and postcards**: short, factual, include time, place and plans (je prends le bus à onze heures).",
+          "**Cloze and gap fill**: decide the word type first; à before a town (à Rouen), possessives, articles, aller bien.",
+          "**Forms**: nom is the surname, prénom the first name; give details clearly in French.",
+          "**Numbers**: spell out ages and quantities when asked (dix-huit ans, quatre-vingts keeps its s)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "**Marks split** between communication (content) and language (accuracy); both matter equally.",
+          "**Check agreements**: adjectives, past participles after être, and verb endings are common slips.",
+          "**Use set phrases** you know well: c'est pourquoi, malgré, grâce à, avoir du mal à, il vaudrait mieux.",
+          "**Stay on topic**: a good example that links to the question beats a long memorised paragraph."
+        ]
+      }
+    ],
+    "Aural Comprehension": [
+      {
+        "heading": "Before listening",
+        "points": [
+          "**Read the questions** in the pause: note what detail each wants (number, place, reason, person).",
+          "**Predict vocabulary**: think of French words for the topic, such as work, travel, school or the news.",
+          "**Count the marks**: 'two reasons' or 'two things' needs two separate points.",
+          "**Plan each play**: first listening for the gist, second for exact details."
+        ]
+      },
+      {
+        "heading": "Numbers, dates, times",
+        "points": [
+          "**Large numbers**: mille huit cents = 1,800; quatre-vingts = 80.",
+          "**Dates**: vingt-sept avril is 27 April; the day comes before the month.",
+          "**24-hour clock**: 15 h 30 is 3.30 p.m.; treize heures quarante is 1.40 p.m.",
+          "**Durations**: une heure et demie is ninety minutes; ans means years (douze ans)."
+        ]
+      },
+      {
+        "heading": "Key vocabulary",
+        "points": [
+          "**Work**: un métier, un patron, au chômage / demandeur d'emploi (jobseeker), un agent immobilier (estate agent).",
+          "**Home and travel**: un foyer pour étudiants, mètres carrés, un embouteillage, un ralentissement, le tram.",
+          "**Weather**: il pleut, sec, chaud, un orage; forecasts use the future (il pleuvra).",
+          "**Daily life**: faire du sport, tout le temps (constantly), chaque mois (every month), tous les couloirs (all corridors)."
+        ]
+      },
+      {
+        "heading": "Types of question",
+        "points": [
+          "**Reasons**: car, parce que, comme, puisque signal why; the answer follows.",
+          "**Feelings**: étrange, nerveux, ravi, épuisé; give the emotion and sometimes its cause.",
+          "**Who and what**: identify the right person (his boss, her husband), not one named nearby.",
+          "**Lists**: after éliminer or avoir besoin de, items come in order (le sucre, l'alcool, les graisses)."
+        ]
+      },
+      {
+        "heading": "Common traps",
+        "points": [
+          "**Similar words**: boulangerie is a bakery, not a general shop; infirmière is Brigitte's job, agent immobilier is Paul's.",
+          "**Mentions that are not answers**: a place or a number may be named but refer to something else (twelve-year-old van, twenty-year career).",
+          "**Negatives**: ne … rien, ne … jamais, rarement turn the meaning around.",
+          "**Measures**: carré means square, so metres squared is floor area, not length."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "**Write in English**, short and precise; include both parts when asked (the dish and the dessert, the host and the occasion).",
+          "**Give extra detail** when marked for it, such as where she walks as well as that she walks.",
+          "**Never leave blanks**: write what you heard, even a partial answer may earn marks.",
+          "**Check numbers** against the question: group of at least 25 is a size, not an age."
+        ]
+      }
+    ]
+  }
+}

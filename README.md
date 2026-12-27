@@ -73,4 +73,4 @@ Expanded answers link directly to public [Studyclix Ireland](https://www.youtube
 
 ### Revision notes
 
-Open `/notes` to browse the indexed subjects or use **topic notes** in a practice topic. The short, unofficial revision points in `scripts/notes/` use the exact subject and section names from the practice catalogue. Each section has three points. The build writes one small notes file per subject, separate from the worked answers. When adding or renaming a section, update the corresponding notes and run `node --test scripts/*.test.mjs`.
+Open `/notes` to browse the indexed subjects or use **topic notes** in a practice topic. The short, unofficial revision points in `scripts/notes/` use the exact subject and section names from the practice catalogue. Each section has three points. The build writes one small notes file per subject, separate from the worked answers. Fuller headed notes in `notes/<subject>.json` (key terms in `**bold**`) replace the three points for any section they cover. When adding or renaming a section, update the corresponding notes and run `node --test scripts/*.test.mjs`.

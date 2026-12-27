@@ -1,0 +1,1544 @@
+{
+  "subject": "Construction Studies",
+  "sections": {
+    "Condensation & Airtightness": [
+      {
+        "heading": "Condensation",
+        "points": [
+          "**Condensation**: water vapour turns to liquid when warm moist air meets a cold surface.",
+          "**Dew point**: the temperature at which air cooled without gaining moisture becomes saturated. A pane colder than this collects droplets.",
+          "**Relative humidity**: actual vapour pressure ÷ saturation vapour pressure at the same temperature, × 100%. Cooling air raises RH without adding water.",
+          "**Surface condensation** forms on cold windows and corners; **interstitial condensation** forms inside the construction, for example on cold sheathing behind insulation."
+        ]
+      },
+      {
+        "heading": "Causes and effects",
+        "points": [
+          "Cooking, showering and drying clothes add moisture to indoor air.",
+          "Cold bridges and poor insulation leave surfaces below the dew point.",
+          "Hidden condensation can wet insulation and rot timber, and insulation then works less well.",
+          "Surface condensation causes mould and damp patches."
+        ]
+      },
+      {
+        "heading": "Control",
+        "points": [
+          "Insulate to keep inner surfaces warm.",
+          "A **vapour control layer** (vapour barrier) is a sealed high-resistance sheet on the warm side of the insulation, for example between plasterboard and studs. It stops vapour reaching colder layers.",
+          "Ventilate kitchens and bathrooms with extractor fans or heat recovery ventilation.",
+          "A **breather membrane** on the cold side lets the frame dry outwards while keeping rain out."
+        ]
+      },
+      {
+        "heading": "Airtightness",
+        "points": [
+          "**Airtightness**: how well the building envelope stops uncontrolled air leaking in or out.",
+          "Benefits: lower heating demand and bills, fewer cold draughts, and less moist air reaching cold timber where it could condense.",
+          "Keep one continuous air barrier around the heated space, lapped and taped at every junction.",
+          "Key leak points: window head and cill, wall plate, wall-to-floor junction, joist ends, attic hatch, light fittings and service penetrations.",
+          "Airtight houses still need planned ventilation, such as heat recovery ventilation."
+        ]
+      },
+      {
+        "heading": "Sealing details",
+        "points": [
+          "Window: tape the frame to the internal air barrier and use a continuous sash gasket.",
+          "Attic hatch: tape the barrier to the hatch frame and fit an insulated lid with a compressible gasket and latch.",
+          "Wall and floor: join the wall barrier to the floor membrane with flexible airtight tape or sealant.",
+          "Services: run them in a service cavity inside the barrier and seal unavoidable penetrations with grommets or tape.",
+          "Use flexible tape where movement could open a rigid joint, such as at a rooflight."
+        ]
+      },
+      {
+        "heading": "Airtightness testing",
+        "points": [
+          "A **blower door test** fits a calibrated fan sealed into an external doorway, with pressure tubes inside and outside.",
+          "The fan holds a pressure difference of 50 Pa. The airflow needed to hold it equals the leakage.",
+          "Smoke or thermal imaging can help locate leaks."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the layer and say where it goes, for example warm side of insulation.",
+          "Explain why: continuity stops draughts, heat loss and moist air entering cold construction.",
+          "On sketches show laps taped and services sealed at the exact junction asked.",
+          "For a two-benefit question, give two clear benefits such as lower heating bills and less condensation damage."
+        ]
+      }
+    ],
+    "Conservation & Restoration": [
+      {
+        "heading": "Conservation basics",
+        "points": [
+          "**Conservation**: looking after a building so its character and value survive for future use.",
+          "**Restoration**: returning a building to a known earlier condition.",
+          "**Adaptive reuse**: giving an old building a new use, for example a forge or storeroom becoming a home or office.",
+          "A **protected structure** is listed by the local authority, and changes need permission.",
+          "Survey and record the building before any work so you know which fabric matters."
+        ]
+      },
+      {
+        "heading": "Principles",
+        "points": [
+          "Repair rather than replace: keep sound original fabric and replace only failed parts, like for like.",
+          "Use compatible materials: lime mortar, render and plaster rather than dense cement, which traps moisture in old walls.",
+          "Match profiles, sizes, courses and colours so repairs do not show.",
+          "Prefer reversible changes so future owners can adapt the building again.",
+          "Reusing slates, timber, glass and stone cuts waste and saves embodied energy."
+        ]
+      },
+      {
+        "heading": "Typical repairs",
+        "points": [
+          "Slate roof: lift and sort slates, relay sound ones on sound battens, repair rafter feet with matching spliced timber, add breathable underlay and match missing slates.",
+          "Sliding sash: splice matching timber into decayed parts, renew cords, reuse glass and weights, and add draught seals or internal secondary glazing.",
+          "Rubble wall: keep sound render, remove loose patches, repoint with lime mortar and patch with lime render (lime and sand, about 1:3) matching texture and thickness.",
+          "Cast-iron gutters: repair brackets, renew bolts and joints, replace cracked sections with matching profiles and repaint.",
+          "Fascia and soffit: splice in a matching piece for the decayed end, then prime and paint."
+        ]
+      },
+      {
+        "heading": "Retrofit of old buildings",
+        "points": [
+          "**Breathable** (vapour-open) materials let old walls dry: lime render, hemp-lime, wood-fibre or sheep's wool, with breathable underlay in the roof.",
+          "Lime render absorbs and releases moisture and copes with small movements in irregular masonry.",
+          "Fix damp sources first, then add internal insulation with lime plaster, returned into window reveals.",
+          "Insulate a roof over the ceiling or between rafters while keeping eaves ventilation.",
+          "Retrofit a flagged floor by lifting and recording flags, adding radon protection and insulation, then relaying the flags.",
+          "Improve airtightness and ventilation together, and phase work to spread cost."
+        ]
+      },
+      {
+        "heading": "Vernacular buildings and reuse",
+        "points": [
+          "**Vernacular architecture**: buildings made from local materials and methods suited to local climate.",
+          "Cottage features: a long single-storey plan one room deep, a steep simple roof, small openings and a sheltered siting.",
+          "Reuse benefits: keeps streets and villages active, uses existing roads and services, avoids demolition waste and saves embodied carbon.",
+          "Homes above shops give activity and passive surveillance outside business hours.",
+          "Support reuse with grants, clear planning guidance, conservation advice and training in traditional skills."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Link every change to a reason such as preserving character, letting walls dry or avoiding waste.",
+          "Name materials specifically: lime render, natural slate, spliced matching timber.",
+          "Sketch repairs with labelled sizes and show retained original parts.",
+          "Give two distinct reasons when asked for two, for example keeping character and reducing waste."
+        ]
+      }
+    ],
+    "Heat & U-Value Calculations": [
+      {
+        "heading": "Key terms",
+        "points": [
+          "**U-value**: rate of heat loss through 1 m² of a construction per degree of temperature difference, in W/m²K. Lower is better.",
+          "**Thermal conductivity (k)**: how easily a material conducts heat, in W/mK.",
+          "**Resistivity**: 1/k, in mK/W. **Thermal resistance (R)**: thickness ÷ k, or thickness × resistivity, in m²K/W.",
+          "**Thermal bridge**: a place such as a stud, lintel or slab edge where heat bypasses the insulation."
+        ]
+      },
+      {
+        "heading": "U-value method",
+        "points": [
+          "Convert every thickness from mm to metres.",
+          "Layer R = thickness (m) ÷ conductivity. If resistivity is given (render, skim, screed, waterproof layer), multiply instead.",
+          "Add the inside and outside surface resistances, and any cavity or block resistance already given as a figure.",
+          "Total R = sum of all layers in series. U = 1 ÷ total R.",
+          "Check each layer: both sheets of OSB or plasterboard count."
+        ]
+      },
+      {
+        "heading": "Heat loss cost",
+        "points": [
+          "Heat loss rate (W) = U × area × temperature difference.",
+          "Heating time = hours per day × 7 × number of weeks.",
+          "Energy (kJ) = watts × hours × 3.6. Equivalent: watts × seconds ÷ 1000.",
+          "Fuel used = energy ÷ calorific value (for example 37,350 kJ per litre of oil, 17,350 kJ per kg of pellets).",
+          "Annual cost = fuel used × price per unit."
+        ]
+      },
+      {
+        "heading": "Extra insulation",
+        "points": [
+          "Extra R needed = 1/target U − 1/existing U, which is the same as the shortfall in total R.",
+          "Extra thickness = extra R × conductivity of the new insulation. Convert to mm and round up to a standard size.",
+          "Glazing: add the surface resistances to each pane thickness ÷ k and the gap resistance. Double glazing and low-e coatings give much lower U than single glass.",
+          "Heat loss is proportional to U, so halving U halves the running cost."
+        ]
+      },
+      {
+        "heading": "Reducing heat loss",
+        "points": [
+          "Insulate walls, roof and floor, with external or internal wall insulation on older walls.",
+          "Use low-e double or triple glazing.",
+          "Keep insulation continuous at junctions: return insulation at window heads and carry cavity insulation below floor insulation level.",
+          "Use low-conductivity blocks at thermal breaks and make the building airtight.",
+          "Thermal mass: dense floors or walls inside the insulation absorb solar heat by day and release it at night, but do not replace insulation."
+        ]
+      },
+      {
+        "heading": "Timber frame moisture",
+        "points": [
+          "From inside: plasterboard, vapour control layer, insulated studs, sheathing, breather membrane, drained cavity, outer block leaf.",
+          "The vapour control layer sits on the warm side with laps and service penetrations taped, so indoor vapour does not condense in the frame.",
+          "The vapour-open breather membrane sheds rain but lets the frame dry outwards.",
+          "In a roof keep a ventilation path from the eaves above the insulation."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show every step with units: marks go for method even if the final figure is wrong.",
+          "Convert mm to m and know whether the data is conductivity (divide) or resistivity (multiply).",
+          "Do not forget both surface resistances or the second sheet of sheathing.",
+          "For cost questions use weeks × 7 × hours per day, and 3.6 to convert Wh to kJ.",
+          "Give U-values to three significant figures with units W/m²K."
+        ]
+      }
+    ],
+    "Hot Water & Space Heating": [
+      {
+        "heading": "Indirect system schematic",
+        "points": [
+          "**Indirect cylinder**: boiler or stove water passes through a coil in the cylinder, so heating water never mixes with tap water.",
+          "Boiler flow goes to the top of the coil and the return leaves the bottom, back to the boiler. Typical primary pipe is 28 mm.",
+          "A loft storage tank fed by the rising main (stopcock, float valve, overflow) supplies the base of the cylinder. The hot draw-off leaves the top.",
+          "A **feed and expansion tank** with an unobstructed **open vent** (no valve on it) lets expanding water escape.",
+          "Insulate the cylinder with a jacket and lag the hot pipes to reduce heat loss."
+        ]
+      },
+      {
+        "heading": "Two-zone radiator layout",
+        "points": [
+          "Pumped 22 mm flow and return mains split into one branch per floor, each with a room thermostat and motorised zone valve.",
+          "Radiators sit in parallel on 15 mm branches (a **two-pipe system**): each gets hot flow water and can be controlled separately.",
+          "Each radiator has a thermostatic radiator valve (TRV) on the inlet, a lockshield valve on the return to balance flow, and an air vent at the top.",
+          "Include a programmer, a drain-off at the low point and isolating valves.",
+          "Solid-fuel stoves need an open vent and a permanent heat-dissipation path so heat always has somewhere to go."
+        ]
+      },
+      {
+        "heading": "Boiler safety and controls",
+        "points": [
+          "Oil boiler safety: high-limit thermostat (cuts the burner on overheating), pressure relief valve, and a fire valve on the oil supply that shuts fuel off in a fire.",
+          "Zoning, timers and TRVs cut fuel use: heat only the floors and times in use.",
+          "Separate hot water and heating zones let the cylinder heat in summer with radiators off.",
+          "A back boiler lets a stove heat both the room and the hot water."
+        ]
+      },
+      {
+        "heading": "Solar thermal",
+        "points": [
+          "Collectors absorb sunlight and heat fluid in a closed pumped loop through the lower coil of a twin-coil cylinder. The boiler heats the upper coil as back-up.",
+          "A differential controller runs the pump only when the collector is hotter than the cylinder.",
+          "The circuit has an expansion vessel, relief valve, isolating valves and return check valve.",
+          "Site the collector on an unshaded south-facing roof slope at about 40–45° to the horizontal.",
+          "**Evacuated tube** collectors use a vacuum to cut heat loss; best in summer, so back-up heat is still needed."
+        ]
+      },
+      {
+        "heading": "Heat pumps and underfloor heating",
+        "points": [
+          "A **heat pump** moves heat from air, ground or water into the home using a compressor and refrigerant, delivering about three units of heat per unit of electricity.",
+          "Works best in an insulated, airtight house with low-temperature emitters such as underfloor heating.",
+          "Underfloor heating: even warmth and free wall space, but slow response and buried pipes are hard to repair.",
+          "Heat recovery ventilation passes outgoing air over a heat exchanger to preheat fresh air without mixing the streams."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw a single-line schematic with flow and return arrows, labelled pipe sizes (28, 22, 15 mm) and valves.",
+          "Show the open vent and feed tank, and keep heating water and domestic water separate.",
+          "Give two benefits for solar or heat pumps: lower fuel bills and lower emissions. For drawbacks give installation cost and the need for back-up.",
+          "Justify siting: south-facing, unshaded and about 40–45°."
+        ]
+      }
+    ],
+    "Planning & Design": [
+      {
+        "heading": "Siting",
+        "points": [
+          "Choose a site with a southerly aspect, shelter, safe access with clear sightlines, and nearby services such as water and electricity.",
+          "Consider slope, drainage, flood risk and wastewater treatment suitability (site tests).",
+          "Rural sites: set the house near an existing cluster, keep hedges and mature trees, and follow the contours to limit excavation.",
+          "Fit the local scale, roof pitch and materials: simple narrow plan, pitched roof, lime render, slate and local stone.",
+          "Layout: long axis east–west, living rooms and a screened terrace to the south, a short drive with turning space so cars exit forwards."
+        ]
+      },
+      {
+        "heading": "Design principles",
+        "points": [
+          "Plan rooms for function, light and privacy: living areas south, bedrooms north or east.",
+          "Group related rooms (kitchen, dining, utility) and avoid making a bedroom a passageway.",
+          "Kitchen work triangle: sink under a window, cooker on a clear run, fridge near the entrance, with no through-traffic past the hob.",
+          "Compact form and non-loadbearing partitions give lower heating costs and flexibility to change room use.",
+          "Open-plan living shares daylight but spreads noise and cooking smells."
+        ]
+      },
+      {
+        "heading": "Universal design",
+        "points": [
+          "**Universal design**: buildings usable by everyone regardless of age or ability. **Lifetime home**: adaptable as needs change.",
+          "Entrance: level or flush threshold, level landing about 1200–1500 mm square clear of the door swing, drained, with a canopy and lighting. A ramp is about 1:20 with handrails.",
+          "Doors at least 800 mm clear (900 mm outward-opening for an en suite); corridors about 1200 mm.",
+          "Clear turning circle of 1500 mm in rooms, and at least 800 mm clear at each side of the bed.",
+          "Bathroom: level-entry shower with slip-resistant floor, WC with a side transfer space, grab rails, basin by the door.",
+          "Kitchen: 1500 mm between counters, adjustable worktop up to about 900 mm with a knee recess, easy-grip D-handles."
+        ]
+      },
+      {
+        "heading": "Extensions and adaptation",
+        "points": [
+          "Extend towards the south for sun, with glazed doors to the garden and a rooflight where the new roof shades the old room.",
+          "A wide opening in an existing wall needs an engineered lintel or beam.",
+          "Match the existing façade: align window heads, repeat render, roof pitch and eaves line.",
+          "Converting a garage or store reuses existing walls and roof, saves cost and keeps the garden.",
+          "Attached extension: dry access and short services but disruption. Detached garden room: quiet and private but needs separate heating and an outdoor journey."
+        ]
+      },
+      {
+        "heading": "Planning",
+        "points": [
+          "Planning permission is applied for to the local authority. It controls access, infrastructure capacity, scale and appearance.",
+          "**Outline permission**: says whether development is acceptable in principle, before detailed plans are drawn up. It is not permission to build.",
+          "Building regulations cover safety and energy separately from planning.",
+          "Sustainable neighbourhoods: mixed housing sizes, services near homes, safe walking routes and overlooked shared green spaces.",
+          "Local materials cut transport emissions and support local suppliers."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give a reason for every choice: orientation for solar gain, privacy, daylight, access.",
+          "On plans show room names, key dimensions, doors, windows and north arrow.",
+          "Quote the standard clearances: 1500 mm turning circle, 800–900 mm door, 1200 mm corridor.",
+          "When asked for benefits and drawbacks, give specific ones for each, not general statements."
+        ]
+      }
+    ],
+    "Site Safety": [
+      {
+        "heading": "Site hazards and controls",
+        "points": [
+          "Trench: collapse can bury a worker and people can fall in. Use engineered trench support, keep spoil back from the edge and fit continuous edge barriers with a restricted zone.",
+          "Roof and chimney work: slips cause falls and loose slates or tools strike people below. Use a guarded scaffold platform, toe boards, debris netting, a roof ladder and an exclusion zone underneath.",
+          "Overhead lines and buried cables: shock or arc burns, even without contact. Use utility-confirmed isolation, marked exclusion zones, service drawings and a competent locating survey before digging.",
+          "Attic work: boards spanning the joists stop a worker falling through the ceiling, and a fitted mask protects against fibres.",
+          "Stairwell openings: fit a secured load-rated cover, or top and intermediate rails with toe boards and netting.",
+          "Manual handling: heavy items such as a concrete sill strain backs, so use mechanical lifting aids."
+        ]
+      },
+      {
+        "heading": "Ladders and scaffolds",
+        "points": [
+          "Set a ladder at 1 out for every 4 up on a firm, level base, tied at the top and secured at the base.",
+          "Extend the ladder at least 1 m above the landing for a handhold, and keep three points of contact.",
+          "Use a ladder only for low-risk, short, light work; use a protected platform for longer or heavier tasks.",
+          "Scaffolds need competent erectors, a firm supported base, ties, full boarding, guard rails, toe boards and safe access.",
+          "Keep a clear walkway of at least 450 mm on platforms beside stored materials."
+        ]
+      },
+      {
+        "heading": "PPE and signs",
+        "points": [
+          "**PPE** (personal protective equipment): hard hat against falling objects, hi-vis vest so plant drivers see you, safety boots against dropped loads, gloves, goggles and ear protection.",
+          "Blue round **mandatory** signs have a white symbol and tell you what must be worn.",
+          "Red round signs prohibit, yellow triangles warn and green rectangles show safe routes.",
+          "Cut-resistant gloves protect when handling glass such as double glazing units."
+        ]
+      },
+      {
+        "heading": "Safety management",
+        "points": [
+          "A **safety statement** records the employer's legal duties, risk assessments and the controls for each hazard.",
+          "Induction and task training, supervision and briefings keep everyone aware of changing hazards.",
+          "A safety officer assesses hazards, runs briefings and inspects work areas to correct faults.",
+          "Near-miss reporting without blame, mentoring of new or young workers and audits build a positive safety culture.",
+          "Control site entry with a fence, a sign-in gate and a separate pedestrian route away from plant."
+        ]
+      },
+      {
+        "heading": "Duty of care",
+        "points": [
+          "Employers must provide a safe place of work, training, equipment and PPE.",
+          "Workers must complete training, wear and inspect PPE, follow instructions, stop unsafe work and report hazards.",
+          "Visitors report to the site office so there is a sign-in record for evacuation, and are inducted on restricted areas and PPE.",
+          "Protect the public with barriers around work and a signed alternative route away from traffic."
+        ]
+      },
+      {
+        "heading": "Workshop safety",
+        "points": [
+          "Goggles or a face shield for scroll saws, pillar drills and lathes. Tie back hair and secure loose clothing and sleeves.",
+          "Clamp the work on pillar drills and keep the guard in place. Use a push stick and guard at a bandsaw.",
+          "Contact adhesive and spray finishes: good ventilation or a spray booth, respirator, and no flames or sparks.",
+          "Dust protection when sanding. Carry chisels low with the edge pointing down.",
+          "Keep floors clear and tools stored, and get teacher permission and training before using machines."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Pair each hazard with a specific control and a reason: what injury it prevents.",
+          "Answer the exact number asked: two hazards means two different ones, such as a fall and a falling object.",
+          "Draw signs as blue circles with white symbols, labelled mandatory.",
+          "Say who is protected: worker, person below or public."
+        ]
+      }
+    ],
+    "Drainage": [
+      {
+        "heading": "Drainage basics",
+        "points": [
+          "**Foul water**: waste from toilets, sinks and showers. **Surface water**: rainwater from roofs and paving.",
+          "A **separate system** keeps the two apart; a combined system mixes them.",
+          "Lay pipes to a steady fall for self-cleansing gravity flow: about 1:40 is typical for 100 mm pipes in marking schemes (1:60 also appears).",
+          "Bed pipes on granular material with 150 mm clear each side in the trench. Spigots face uphill and branches join at an angle in the direction of flow.",
+          "Test the drain for watertightness before backfilling: plug the ends, fill with water and check for loss."
+        ]
+      },
+      {
+        "heading": "Above-ground drainage",
+        "points": [
+          "A **trap** holds a water seal (75 mm on basin, bath and sink; 50 mm on a WC) that blocks sewer gas.",
+          "Typical sizes: 32 mm basin waste, 40 mm bath, shower and sink wastes, 100 mm WC branch into a 100–110 mm soil and vent stack.",
+          "The stack runs open above the roof to ventilate and keep trap seals from being siphoned.",
+          "Keep branches short with a steady fall, put fittings near the stack, and use wide-radius bends to prevent blockages.",
+          "Offset small branch connections so discharge cannot cross into another branch."
+        ]
+      },
+      {
+        "heading": "Below-ground",
+        "points": [
+          "**Inspection chambers** and manholes give rodding access at changes of direction, gradient and where branches join.",
+          "A chamber has a concrete base, a channel, sloping benching into the channel, watertight walls and a removable sealed cover.",
+          "A backdrop manhole drops a high inlet down to a low channel with a swept bend.",
+          "Flexible sealed joints, with the spigot chamfered and fully inserted, keep drains watertight.",
+          "Trench safety: shoring or a trench box, edge barriers, spoil set back and a check for buried services."
+        ]
+      },
+      {
+        "heading": "Septic tank and percolation area",
+        "points": [
+          "The two-chamber **septic tank** settles solids as sludge below and scum above; clearer liquid leaves from the middle through a submerged outlet.",
+          "Effluent then goes through a **distribution box** to parallel perforated pipes in gravel-filled trenches (the **percolation area**), where soil gives further treatment.",
+          "Typical exam dimensions: tank at least 7 m from the house, trench runs up to 18 m long, about 2 m apart, and well away from wells and boundaries.",
+          "Vent the system so gases escape above eaves level.",
+          "Other treatment options include packaged plants and constructed wetlands."
+        ]
+      },
+      {
+        "heading": "Site assessment",
+        "points": [
+          "A **percolation test** times the fall of water in a test hole to show how quickly the subsoil drains.",
+          "Check the water table, soil depth and permeability, slope and flood risk.",
+          "Check separation from wells, streams and other dwellings, and leave space for a reserve area and tanker access.",
+          "Unsuitable sites: high water table, dense clay or too little space.",
+          "Poor systems pollute drinking water, add nutrients that choke rivers and cause smells and surface ponding."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Label falls, traps, pipe sizes and vents on sketches.",
+          "Give reasons for each feature, such as access for cleaning or water seal against odours.",
+          "Name the site checks: percolation test, water table, distance from wells.",
+          "Show flow direction from house to tank, distribution box and trenches."
+        ]
+      }
+    ],
+    "Question 1 – Drawing Questions": [
+      {
+        "heading": "Drawing method",
+        "points": [
+          "Scale: at 1:5 a real 400 mm draws as 80 mm; at 1:10 it draws as 40 mm. Divide real sizes by the scale, but label actual sizes.",
+          "Work out the extent first: for example 60–80 mm of paper above and below the detail asked for (300–400 mm real at 1:5).",
+          "Roof rise = half-span × tan 30°. For a 6 m span at 30°, the 300 mm half-span at 1:10 gives a rise of about 173 mm.",
+          "Draw construction lines lightly, then darken outlines. Show hatching, materials and four dimensions where asked.",
+          "Typical wall: 100 mm block, 200 mm full-fill insulation, 100 mm block, with render outside and plaster inside."
+        ]
+      },
+      {
+        "heading": "Roofs and eaves",
+        "points": [
+          "Cut roof: wall plate (100 × 75 mm), rafters (about 200 × 50 mm), ridge board, purlin on struts, collar, ceiling joists and hangers. A trussed roof has plated webs.",
+          "Slate roof: membrane, 50 × 30 mm battens, three overlapping slate courses, tilting fillet, fascia, soffit and gutter.",
+          "Ventilate the cold roof: a soffit or eaves vent and a clear air path over the insulation, kept open by an eaves baffle.",
+          "Strap the wall plate to the inner leaf with a galvanised restraint strap against uplift.",
+          "Close the cavity at the plate with an insulated cavity closer and continue insulation to the roof insulation."
+        ]
+      },
+      {
+        "heading": "Flat roofs and porches",
+        "points": [
+          "Warm flat roof: sloping deck or firrings for the fall, vapour control layer, insulation, then waterproof membrane.",
+          "At the abutment turn the membrane up over a fillet and cover it with a flashing chased into the masonry.",
+          "Lean-to: apron flashing lapped over the slates, with a cavity tray and weep holes above.",
+          "Continue roof insulation up the abutment and use an insulated block to avoid a thermal bridge."
+        ]
+      },
+      {
+        "heading": "Floors and foundations",
+        "points": [
+          "Solid floor: compacted hardcore, sand blinding, radon barrier or damp proof membrane, insulation, concrete slab (150 mm) and screed or finish.",
+          "Strip foundation about 1200 × 400 mm, reinforced, under the cavity wall.",
+          "Link the membrane to the wall DPC with a sealed overlap, and seal laps and service penetrations.",
+          "Return insulation up the slab edge and carry cavity insulation below floor insulation level to avoid a thermal bridge.",
+          "Suspended timber floor: sleeper wall with DPC, plate, joists with insulation between, ventilated void with air bricks through the wall, and an oversite concrete layer."
+        ]
+      },
+      {
+        "heading": "Walls and openings",
+        "points": [
+          "Window or door head: separate lintels with insulation between, a stepped cavity tray with stopped ends and weeps through the outer leaf, and an insulated cavity closer.",
+          "Sill: sloping, projecting, with a drip underneath and a DPC turned up at the back and ends.",
+          "Timber frame: rendered block, drained cavity, breather membrane, sheathing, insulated studs, airtight layer, service zone and plasterboard.",
+          "Seal the frame to the internal air barrier with airtight tape.",
+          "Fireplace section: widened footing, non-combustible hearth, fireback, throat, gathering lintel and lapped flue liners (socket up, sealed joint)."
+        ]
+      },
+      {
+        "heading": "Accessible entrances and stairs",
+        "points": [
+          "Level landing and low threshold with a DPC turned up behind the sill, and a grated channel drain outside with paving falling away.",
+          "Insulated door leaf with weather seals, and a clear opening of about 800 mm or more for wheelchair access.",
+          "Stair: housed treads, risers, newel, balusters with gaps under 100 mm, a continuous graspable handrail (about 900 mm) and a trimmer at the landing.",
+          "Trimmers carry the open edge of the floor at the stair opening."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Check the scale and the extent of the section before starting, and show dimensions.",
+          "Label every layer with its material and size: each label earns marks.",
+          "Show continuity of insulation, airtightness and damp protection at every junction.",
+          "Mark water paths: tray, weeps, flashing, drip and falls, as the scheme asks for two named details."
+        ]
+      }
+    ],
+    "Roofs": [
+      {
+        "heading": "Roof types",
+        "points": [
+          "**Cut roof**: built on site from rafters, ridge board, collars, purlins and struts. Struts carry purlins down to a bearing wall.",
+          "**Trussed roof**: factory-made triangulated trusses (e.g. W-truss) joined by pressed nail plates. They are quick to erect and give a wide clear span with no intermediate bearing wall.",
+          "Pitched roof types: gable, mono-pitch (single slope) and hipped. A flat roof needs a fall and a continuous waterproof skin.",
+          "Compare roofs by weather resistance, stability and heat loss, then justify your choice."
+        ]
+      },
+      {
+        "heading": "Members and fixings",
+        "points": [
+          "**Wall plate**: timber on the inner leaf that spreads roof loads along the masonry. Strap it to the wall with galvanised restraint straps against wind uplift.",
+          "**Ridge board** aligns the rafter pairs. **Collar** ties rafters near the ridge. **Purlin** supports rafters midway and shortens their span.",
+          "Trusses are tied to the wall plate with truss clips. Rafter feet are tied to resist spread.",
+          "Typical exam sizes: rafters 200 × 50 mm at 400 mm centres, collar 200 × 50 mm, battens 50 × 25 mm. Label actual sizes, not scaled drawing lengths."
+        ]
+      },
+      {
+        "heading": "Roof covering",
+        "points": [
+          "Order from outside in: slates or tiles, battens, breather membrane or underlay, rafters, insulation, vapour control layer, plasterboard.",
+          "Overlapping courses shed rain. Underlay carries any water that gets through down to the gutter.",
+          "Natural slate lasts well but costs more to lay. Zinc is light but needs specialist detailing. EPDM suits flat roofs with few joints but can be punctured.",
+          "At a chimney use a tray DPC with weep holes, a front apron, soakers or stepped flashing at the sides, a back gutter uphill and cover flashings."
+        ]
+      },
+      {
+        "heading": "Insulation and ventilation",
+        "points": [
+          "Insulate between and over or under rafters in an attic. Keep insulation continuous down the slope, studs and ceiling.",
+          "Put a vapour control layer on the warm side to stop moist indoor air entering the roof.",
+          "Keep an air path above the insulation from the eaves vent to the ridge to remove moisture and prevent rot.",
+          "Cavity barriers and fire-resistant linings, such as double 12.5 mm plasterboard, are shown in attic conversions."
+        ]
+      },
+      {
+        "heading": "Flat roofs",
+        "points": [
+          "Joists are laid with **firrings** to give a fall of at least 1:40 to a gutter. This stops ponding and leaks.",
+          "Typical build-up: plywood or OSB deck, insulation, vapour barrier, waterproof membrane and a drip into the gutter.",
+          "To stop condensation: a sealed vapour barrier on the warm side plus cross-ventilation above the insulation from vents at opposite edges.",
+          "At a wall junction use a triangular fillet, turn the membrane up the wall and cover it with lead flashing."
+        ]
+      },
+      {
+        "heading": "Attic conversions",
+        "points": [
+          "Requirements: floor joists sized for living loads, a permanent stair with landing, a protected escape route, smoke alarms and a rooflight or window.",
+          "Rooflights admit more daylight than a vertical window and keep the roof profile simple. Dormers add headroom and can match the existing windows.",
+          "Benefits: extra room without losing garden space. Limit: low headroom near the eaves.",
+          "Use resilient floor layers for sound separation."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct labels with sizes, in the right order of layers.",
+          "Show the 45° or 30° pitch accurately and scale lengths only, never angles.",
+          "Always draw the ventilation path, vapour layer and insulation, and say why each is there.",
+          "Show three overlapping courses of slate or tile, with battens and underlay."
+        ]
+      }
+    ],
+    "Stairs": [
+      {
+        "heading": "Parts of a stair",
+        "points": [
+          "**Rise**: vertical height of one step. **Going**: horizontal depth of one step. **Tread**: the part you step on. **Riser**: the vertical board.",
+          "**String**: the sloping board that holds the steps. A **closed string** houses the tread and riser ends. A **cut string** is notched so the steps sit on top.",
+          "**Newel**: post at the top and bottom of a flight that anchors the string and handrail. **Baluster**: upright bar between string and handrail.",
+          "**Pitch line**: line joining the nosings. **Nosing**: rounded front edge of a tread. **Trimmer**: joist that supports the edge of a floor opening or landing."
+        ]
+      },
+      {
+        "heading": "Sizes and rules",
+        "points": [
+          "Typical exam steps: 175 mm rise and 250 mm going. Check with 2 × rise + going = 600 mm.",
+          "Keep every rise and going equal in a flight to avoid trips.",
+          "Handrail or guard height is 900 mm, measured above the pitch line on the flight and above finished floor on the landing.",
+          "Openings in the guarding must not let a 100 mm sphere pass. Exam answers use baluster gaps of 90 mm or less."
+        ]
+      },
+      {
+        "heading": "Closed-string construction",
+        "points": [
+          "Treads (25 mm) and risers (20 mm) are housed in grooves 12–15 mm deep in a closed string, typically 250 × 50 mm.",
+          "Glue tapered **wedges** in the housings, under the tread and behind the riser, to pull the steps tight.",
+          "Fix glued triangular **blocks** under the tread against the riser. Wedges and blocks stop creaking by preventing rubbing.",
+          "The string joins the newel with a mortice and tenon, secured with hardwood dowels. Typical newel: 100 × 100 mm. Balusters about 40 mm square, handrail 75 × 50 mm."
+        ]
+      },
+      {
+        "heading": "Landings and open stairs",
+        "points": [
+          "Show the newel notched over and bolted to the landing trimmer. The final rise ends at finished landing level.",
+          "A landing floor has 25 mm tongued-and-grooved boards on 225 × 50 mm joists at 400 mm centres, with plasterboard below.",
+          "**Open-riser** stairs need partial risers or close balusters so a 100 mm sphere cannot pass.",
+          "Fix a baluster to a tread with a tenon in a mortice, with shoulders bearing on top."
+        ]
+      },
+      {
+        "heading": "Drawing at 1:5",
+        "points": [
+          "Divide lengths by five: 175 mm rise is 35 mm, 250 mm going is 50 mm, a 25 mm tread is 5 mm.",
+          "Label actual sizes, not drawn sizes.",
+          "Draw the string, treads, risers, nosings, newel, balusters and handrail parallel to the pitch line.",
+          "A bullnose bottom step, if asked for, projects as a curved first tread."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Marks go for correct sizes, equal rises and goings, and the housings with wedges and blocks drawn.",
+          "For safety questions give three items: equal steps, a 900 mm continuous handrail and balusters that stop a 100 mm sphere.",
+          "State the reason for each detail, for example wedges stop creaking.",
+          "Check the pitch with 2R + G = 600 mm."
+        ]
+      }
+    ],
+    "Windows & Light": [
+      {
+        "heading": "Glazing performance",
+        "points": [
+          "Double or triple glazed units have sealed gas spaces, often argon, that slow heat transfer. A third pane adds a gap and a warmer inner pane, but costs more and weighs more on hinges.",
+          "A **low-emissivity (low-e) coating** faces into the cavity and reduces radiant heat loss.",
+          "Solar-control glazing limits summer glare and overheating. Variable-tint panes can reduce solar gain.",
+          "Safety glass in a rebate sits on setting blocks with resilient strips and beads, leaving edge clearance."
+        ]
+      },
+      {
+        "heading": "Frames",
+        "points": [
+          "A **thermal break** is an insulating strip separating inner and outer frame parts. It interrupts conduction. Continuous compression seals cut air leakage at the sash.",
+          "Softwood is cheap and easy to machine, but dents and needs regular maintenance. Timber from managed forests is renewable.",
+          "Aluminium-clad timber: timber conducts less heat, the thin aluminium skin protects it and reduces maintenance. Aluminium uses a lot of energy to make, so use a thermal break.",
+          "Environmental criteria: renewable, responsibly sourced material, low production and transport energy."
+        ]
+      },
+      {
+        "heading": "Weatherproofing and fitting",
+        "points": [
+          "**Sill**: a sloping precast concrete cill that projects past the render, with a drip groove underneath clear of the wall. The drip breaks the water's path.",
+          "Wrap the sill with DPC, turned up at the back and ends, to stop damp reaching the inner leaf.",
+          "Head: separate lintels on each leaf with a stepped cavity tray that has stop ends and weep holes, draining outwards.",
+          "Reveal: an insulated cavity closer with a vertical DPC. A double rebate with a weather seal, and a drip fillet over the sash, keep out driven rain.",
+          "Fix the frame with galvanised or stainless steel straps and seal the perimeter with airtight tape."
+        ]
+      },
+      {
+        "heading": "Cold bridging",
+        "points": [
+          "Align the frame with the insulation line so there is no gap in the insulation around the opening.",
+          "Return cavity insulation behind the cill and close it against the frame with an insulated closer.",
+          "Typical 1:5 triple-glazed sill: 100 mm block leaves, 200 mm full-fill insulation, 120 × 80 mm thermally broken frame, internal board. Label actual sizes.",
+          "Common drawing limits: about 80 mm below and 60 mm above the sill on paper for 400 mm below and 300 mm above."
+        ]
+      },
+      {
+        "heading": "Daylighting calculation",
+        "points": [
+          "Required glass area = (required lux × floor area) ÷ (sky lux × window factor × efficiency).",
+          "The exam uses a vertical window factor of 0.5 and an efficiency of 0.4 under a 5,000 lux overcast sky.",
+          "Worked example: 500 lux in a 4.8 × 3.5 m room gives 500 × 16.8 ÷ (5,000 × 0.5 × 0.4) = 8.4 m².",
+          "Floor area is length times width, so find it first."
+        ]
+      },
+      {
+        "heading": "Daylight design",
+        "points": [
+          "Put daytime rooms and larger glazing on the south for light and winter sun. Shade glazing against glare.",
+          "Use rooflights or high window heads to light deep rooms. A side window or rooflight lights a worktop better than one behind the user.",
+          "Add task lighting, such as LED strips under wall cabinets, for the worktop and at night.",
+          "Benefits of daylight: lower electricity cost and a more pleasant interior."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always give a heat reason and a rain or light reason for each detail.",
+          "In sill and head drawings, show DPC turned up at the back and ends, the drip, the cavity closer and the thermal break.",
+          "Show the formula and units in daylight calculations. Marks are given for each step.",
+          "Label actual sizes, not drawn sizes."
+        ]
+      }
+    ],
+    "Doors": [
+      {
+        "heading": "Door frame",
+        "points": [
+          "Join the rebated head to both jambs. Check corners with a try square and compare the diagonals, which must be equal.",
+          "Fix a temporary diagonal brace and a bottom spacer cut to the opening width. The brace resists racking and the spacer keeps the jambs parallel.",
+          "Offer the braced frame to the opening. Level the head, plumb the jambs and pack behind each fixing so the jambs stay straight.",
+          "Fix with masonry frame screws through the jambs, then remove the braces."
+        ]
+      },
+      {
+        "heading": "External door head",
+        "points": [
+          "Use separate lintels for the inner and outer leaves, with insulation between them. This limits cold bridging.",
+          "Show a stepped cavity tray (DPC) that drains water outwards above the lintel.",
+          "Use an insulated cavity closer and a thermally broken frame sealed with airtight tape.",
+          "Stainless steel wall ties link the leaves across the insulated cavity. The drip sits at the centre of the tie to interrupt water."
+        ]
+      },
+      {
+        "heading": "Threshold and sill",
+        "points": [
+          "Turn the damp-proof membrane up to meet the sill DPC. A continuous barrier stops moisture bypassing the door.",
+          "Fit a sloping sill with an outward fall, seals and an upstand so rain cannot track under the door.",
+          "Use an insulated door in a thermally broken frame aligned with the wall insulation.",
+          "Wind-driven water can be forced under an exposed threshold, so seals matter."
+        ]
+      },
+      {
+        "heading": "Hinges",
+        "points": [
+          "A **butt hinge** has two leaves joined by a knuckle. Fit it with countersunk screws.",
+          "Mark the hinge length and gauge the leaf width and thickness on the door edge. Chisel a recess equal to the leaf thickness.",
+          "Drill pilot holes and screw the leaf flush. Leave the knuckle clear of the edge so the door can swing.",
+          "A uniform gap around the door comes from correct recesses."
+        ]
+      },
+      {
+        "heading": "Painting a timber door",
+        "points": [
+          "New door: punch fixings below the surface, fill, then sand from medium to fine and remove dust.",
+          "Apply exterior wood primer, then two undercoats, drying between coats. Sand lightly and apply the gloss topcoat.",
+          "Removing old gloss: check for hazardous old coatings, apply paint remover in small areas, wait, scrape along the grain and dispose of residue safely.",
+          "Primer gives adhesion and undercoats give a uniform base."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show actual sizes and label every layer: render, block, insulation, block, plaster.",
+          "Always show the DPC or tray at the head, and the insulated closer with a thermal break.",
+          "Give the reason beside each detail, such as the brace resists racking.",
+          "For painting questions write the steps in the right order."
+        ]
+      }
+    ],
+    "Floors": [
+      {
+        "heading": "Solid ground floor",
+        "points": [
+          "Layers from below: compacted hardcore in layers (about 150 mm), sand blinding, damp-proof or radon membrane, rigid insulation, concrete slab (about 150 mm) and screed (about 50 mm).",
+          "Blinding protects the membrane. Hardcore supports the slab.",
+          "Turn the membrane up at the edge and seal it to the wall DPC. An unconnected membrane lets ground moisture go round the edge.",
+          "Add perimeter insulation to limit the cold bridge at the wall. A **radon barrier** is a sealed membrane against soil gas. Seal laps and service entries."
+        ]
+      },
+      {
+        "heading": "Suspended timber ground floor",
+        "points": [
+          "Joists sit on a wall plate over a DPC, above a ventilated void with a concrete subfloor on hardcore.",
+          "Ventilate the void with sleeved vents through opposite walls so moisture cannot build up and cause rot.",
+          "Requirements: carry loads without excessive deflection and keep the structure dry.",
+          "Joist size and spacing depend on loading and span, such as 150 × 50 mm at 400 mm centres."
+        ]
+      },
+      {
+        "heading": "Upper floors",
+        "points": [
+          "Support joists in galvanised joist hangers built into the inner leaf only, so timber does not project into the damp cavity.",
+          "**Herringbone strutting**: diagonal pairs forming an X from the top of one joist to the bottom of the next, at mid-span. It stops twisting and shares load.",
+          "Strutting uses less timber than solid blocking and leaves room for pipes and cables.",
+          "Typical build-up: plasterboard ceiling below, 225 × 50 mm joists, 20 mm ply or boards above, finish on top."
+        ]
+      },
+      {
+        "heading": "Floor finishes",
+        "points": [
+          "Kitchen and bathroom: slip-resistant glazed ceramic tiles. They resist spills and wear, and are easy to clean.",
+          "Bedroom: carpet with underlay. It is comfortable and reduces footfall noise.",
+          "Laminate: durable and low maintenance.",
+          "Oak boards are hard and attractive. Leave a perimeter movement gap for humidity changes."
+        ]
+      },
+      {
+        "heading": "Timber flooring joints",
+        "points": [
+          "**Tongue and groove**: a tongue on one board fits a groove in the next, with the top faces flush.",
+          "Advantages: boards support each other under load and draughts are blocked if the boards shrink.",
+          "A floating floor sits on underlay and is not fixed to the base, so it can move.",
+          "A partition can bear on the deck so the floating finish moves independently."
+        ]
+      },
+      {
+        "heading": "Damp entry points",
+        "points": [
+          "Rain can run back under a window sill. Wind can force water beneath a door threshold.",
+          "Ground moisture can rise through a floor by capillary action.",
+          "Prevent it with a sill drip and DPC, a sealed threshold and a membrane joined to the DPC."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw the layers in order and label actual sizes.",
+          "Show the DPM lapped with the wall DPC and the radon membrane where asked.",
+          "Explain strutting by what it stops: twisting of the joists.",
+          "For finish questions give two reasons, for example durability and cleanability."
+        ]
+      }
+    ],
+    "Heat Loss & Insulation": [
+      {
+        "heading": "Why insulate",
+        "points": [
+          "Less heat escapes, so fuel bills and energy demand fall.",
+          "Inner surfaces stay warmer, which improves comfort and cuts surface condensation and mould.",
+          "Insulation adds thermal resistance, so less heat flows for the same temperature difference. A lower conductivity (k value) means a better insulator.",
+          "Insulating the attic floor is usually the first upgrade. The ceiling is a large loss area and the loft is easy to reach without opening finished walls."
+        ]
+      },
+      {
+        "heading": "Thermal bridges",
+        "points": [
+          "**Thermal bridge** (cold bridge): a path where heat passes easily through a gap in insulation, such as at a lintel, cill, slab edge or wall plate.",
+          "Effects: higher heat loss and a cold internal patch that can fall below dew point and grow mould.",
+          "Head: use separate lintels on each leaf with insulation between them, and an insulated closer meeting the thermally broken frame.",
+          "Cill: stop the concrete short of the inner leaf and put insulation behind it. A DPC stops moisture but not heat loss.",
+          "Slab edge: turn floor insulation up (about 80 mm strip) to overlap the cavity insulation. Support first-floor joists in hangers on the inner leaf only."
+        ]
+      },
+      {
+        "heading": "Roof and attic",
+        "points": [
+          "Attic floor: 200 mm mineral wool between 200 × 40 mm joists and a second 150 mm layer across them, giving 350 mm. The cross layer covers the timber bridges.",
+          "At the eaves carry ceiling insulation over the wall plate to meet the cavity insulation, and keep a ventilation baffle above it so air can still flow.",
+          "Rafter insulation: a 50 mm ventilated gap under the underlay, insulation between rafters, a warm-side vapour control layer and insulated plasterboard.",
+          "Lag the cold water tank sides and lid, but leave the base open to heat from below. Sleeve all attic pipes, including the expansion pipe. Seal and insulate the attic hatch with a gasket."
+        ]
+      },
+      {
+        "heading": "Wall retrofit",
+        "points": [
+          "**Cavity fill**: bonded EPS beads injected into a surveyed, suitable cavity. Keeps floor area, with holes made good. Risk: unfilled pockets.",
+          "**External insulation**: rigid boards (EPS, phenolic) on a starter track at DPC level, staggered, bonded and anchored with wide-head fixings. Keeps floor area and covers thermal bridges. It costs more at sills and eaves.",
+          "Finish: glass-fibre mesh embedded in a wet base coat, primer, then render. The mesh spreads stress and stops cracking.",
+          "**Internal insulation** (dry lining): insulated plasterboard on the inner leaf, with a sealed vapour control layer and skim. Preserves the façade but reduces room size.",
+          "New cavity build: board tight to the inner block with a 40 mm clear cavity for drainage."
+        ]
+      },
+      {
+        "heading": "Floor insulation",
+        "points": [
+          "Solid floor from below: hardcore, sand blinding, DPM or radon barrier, rigid PIR insulation with tight joints, concrete slab, screed or finish.",
+          "Turn perimeter insulation up at the edges to stop a cold bridge at the wall.",
+          "Suspended timber floor: insulate between joists on supports and keep the void and air bricks clear.",
+          "A well-insulated floor gives warmer surfaces and lower heating bills."
+        ]
+      },
+      {
+        "heading": "Other benefits and design",
+        "points": [
+          "Retrofit walls and windows together so seals and reveals join up and the interior is finished once.",
+          "A sunspace gives passive solar heat and daylight. A dark tiled slab over insulation stores heat, and closing the doors at night limits loss.",
+          "A good insulated envelope retains solar gains. Grants make upgrades affordable and can reduce emissions.",
+          "Improving a home's BER lowers heating costs and increases winter comfort."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw insulation as one unbroken line around the roof, walls, floor and openings. Examiners trace it.",
+          "Give two benefits for each upgrade: lower bills plus warmer surfaces or less condensation.",
+          "Label actual thicknesses and the finish layers over external insulation: mesh, base coat, render.",
+          "Keep the eaves ventilation path clear wherever you add attic insulation."
+        ]
+      }
+    ],
+    "Construction Terms & Sketches": [
+      {
+        "heading": "Walls, openings and moisture",
+        "points": [
+          "**DPC**: damp-proof course, an impermeable strip in a bed joint at least 150 mm above ground. It stops capillary rise. **DPM**: membrane in a floor, joined to the DPC.",
+          "**Lintel**: a reinforced or prestressed concrete beam over an opening, bearing on solid masonry at each end.",
+          "**Cavity wall tie**: a corrosion-resistant connector that links the two leaves. **Cavity closer**: an insulated strip at a reveal that seals the cavity and avoids a thermal bridge.",
+          "**Thermal (cold) bridge**: a more conductive path through insulation, such as a lintel. It loses extra heat and cools the inside surface, raising condensation risk.",
+          "**Vapour barrier**: a sealed membrane on the room side of insulation that stops vapour reaching cold layers.",
+          "**Stud wall**: timber uprights between plates, lined with plasterboard. **Door saddle**: a timber threshold between the jambs."
+        ]
+      },
+      {
+        "heading": "Roof, stairs and foundations",
+        "points": [
+          "**Purlin**: horizontal beam under the rafters, supported by struts. It cuts the unsupported rafter span. **Collar tie**: horizontal timber linking opposite rafters.",
+          "**Ridge board**: board on edge at the apex that aligns the rafter heads. **Fascia**: board across the rafter ends that carries the gutter.",
+          "**Baluster**: upright between the stair string and handrail. A handrail is 900–1000 mm above the pitch line.",
+          "**Strip foundation**: broad concrete strip below a wall. **Raft foundation**: continuous reinforced slab under the whole building that spreads load over a larger area.",
+          "**Joist hanger**: galvanised bracket that carries a joist end. **Eaves gutter**: channel on fascia brackets falling to a downpipe."
+        ]
+      },
+      {
+        "heading": "Timber and joinery",
+        "points": [
+          "**Cross halving** joint: two timbers each notched to half depth so they cross flush. **Dovetail**: flared tails interlock with pins and resist being pulled apart. **Housing joint**: a shelf end sits in a recess in the side.",
+          "**Plywood**: bonded veneers with grain alternating at 90°, which gives strength in both directions.",
+          "**Sapwood**: outer younger wood that carries water and minerals. **Heartwood**: dense inner wood.",
+          "**Through-and-through** sawing: parallel cuts across the log, little waste but boards may cup. **Quarter sawing**: radial cuts, ring lines near right angles to the face, less cupping.",
+          "**Sash cramp**: long bar with an adjustable jaw to hold glued joints closed. **Faceplate turning**: blank screwed to a faceplate on the headstock, for bowls.",
+          "Fittings: a **castor** is a wheel on a fork. A **magnetic catch** holds a door shut with a magnet and steel plate."
+        ]
+      },
+      {
+        "heading": "Services and energy",
+        "points": [
+          "**Gulley trap**: a water seal in a bend that blocks drain gases. **Ball valve** (tank): a float closes the inlet as the water rises. **Lever (quarter-turn) valve**: a bored ball turned 90° opens or shuts flow.",
+          "**Thermostat**: senses air temperature and switches heating on or off. A **thermostatic radiator valve** reduces flow as the room warms.",
+          "**Heat pump**: moves outdoor heat through evaporator, compressor, condenser and expansion valve, using electricity.",
+          "**Solar thermal panel**: a dark absorber heats fluid that warms a cylinder coil. An evacuated tube uses a vacuum to cut heat loss.",
+          "**Wind turbine**: blades turn a rotor that drives a generator on a tower. **Smart meter**: records consumption at set intervals. **LED**: semiconductor light that wastes less heat.",
+          "**BER**: energy rating from A (best) to G."
+        ]
+      },
+      {
+        "heading": "Safety and ground",
+        "points": [
+          "**Carbon monoxide alarm**: a sensor with an audible alarm. CO is odourless and invisible.",
+          "**Earth electrode**: buried rod linked to the earthing terminal for fault protection.",
+          "**Radon barrier**: continuous, sealed gas-resistant membrane under the floor. A **radon sump** with a pipe to outside draws soil gas away.",
+          "**Laminated safety glass**: two sheets round a plastic interlayer so broken pieces stay stuck. **Grab rail**: a rigid wall-fixed bar beside a WC.",
+          "**Water table**: the top of saturated ground. **Flue liner**: heat-resistant passage that confines combustion gases and protects the masonry."
+        ]
+      },
+      {
+        "heading": "Access and planning",
+        "points": [
+          "An accessible ramp is 1:20, with level landings, handrails and a slip-resistant surface.",
+          "A site planning notice is a board facing the road giving the applicant, location and works, so neighbours can make observations.",
+          "A **laser level** gives a level reference for tiling or site levels. Read a staff at two points to find the difference in height.",
+          "A **rainwater butt** collects roof runoff via a downpipe diverter for garden use.",
+          "**Airtightness tape** seals the frame to the air barrier and stops draughts."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Define the term in one clear sentence, then add a labelled sketch. Both usually score.",
+          "Use the exact technical word and spell it correctly.",
+          "Add the reason or function, such as it stops capillary rise.",
+          "Learn the recurring terms: DPC, lintel, purlin, baluster, cavity closer, radon barrier, thermal bridge."
+        ]
+      }
+    ],
+    "Concrete": [
+      {
+        "heading": "Materials",
+        "points": [
+          "Concrete is **cement**, **fine aggregate**, **coarse aggregate** and water.",
+          "**Fine aggregate**: sand that passes a 5 mm sieve. **Coarse aggregate**: gravel or crushed stone retained on a 5 mm sieve.",
+          "Aggregates must be clean and durable. Good grading lets grains pack closely, leaving fewer voids for the cement paste to fill.",
+          "**Water/cement ratio**: mass of water divided by mass of cement, for example 25 kg to 50 kg gives 0.50. Too much water leaves pores and weakens it. Too little makes it hard to compact."
+        ]
+      },
+      {
+        "heading": "Batching and ready-mix",
+        "points": [
+          "**Batching**: measuring the constituents before mixing. Batching by weight is more accurate than by volume because packing and moisture vary.",
+          "**Ready-mix** is delivered by truck. It gives more consistent quality from controlled batching and a large volume quickly, with no site mixing labour.",
+          "Uses: strip foundations and ground floor slabs.",
+          "Mix evenly so all aggregate is coated, and place close to its final position without a long fall, which causes separation."
+        ]
+      },
+      {
+        "heading": "Slump test",
+        "points": [
+          "Purpose: to check the workability and consistency of fresh concrete. It does not measure strength.",
+          "Stand a damp 300 mm cone on a level, non-absorbent base.",
+          "Fill in three layers and tamp each layer 25 times with a rod. Strike off level.",
+          "Lift the cone vertically. Measure the vertical drop in millimetres from the cone top to the highest point of the slumped concrete.",
+          "Compare with the specified range. Successive batches should give similar results."
+        ]
+      },
+      {
+        "heading": "Strength, placing and curing",
+        "points": [
+          "Compact the concrete to remove air voids. This raises strength and improves contact with the steel.",
+          "Place in rigid, leak-resistant **formwork** of timber, plywood or steel, braced against fresh concrete pressure. Strip it only once the concrete is strong enough.",
+          "**Curing**: keeping the concrete moist and at a suitable temperature so cement can hydrate. In hot weather keep it damp and covered. In cold weather insulate and keep the formwork longer.",
+          "Rapid drying causes cracking, and frost can damage young concrete."
+        ]
+      },
+      {
+        "heading": "Reinforced concrete",
+        "points": [
+          "Concrete is strong in compression and weak in tension. Steel bars or mesh carry the tension.",
+          "In a simply supported lintel the main bars go near the underside at mid-span, because bending stretches the underside.",
+          "For durability use clean steel, spacers to keep correct position, enough cover, thorough compaction and no corrosive additives. Rusting steel expands and cracks the cover.",
+          "Uses in a house: lintels, columns and foundations."
+        ]
+      },
+      {
+        "heading": "Lintels and precast units",
+        "points": [
+          "**Precast** lintel: bars on spacers in a mould, then pour, compact, cure and lift. Made to size in advance, with consistent factory quality.",
+          "**In-situ** lintel: prop a form over the opening, place steel and cast in place. Suits unusual shapes and links with adjoining concrete.",
+          "**Prestressed** lintel: tendons stretched between anchors, concrete cast around them and released once strong. It is compressed before loading and is a lighter section.",
+          "Other precast units: window sills that shed rain, and gathering lintels over a fireplace. Precasting avoids waiting for in-place concrete and reduces formwork on site."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Slump test answers need the three layers, 25 strokes each, vertical lift and measuring the drop. State that it tests workability.",
+          "For strength controls give: water/cement ratio, compaction and curing.",
+          "Define terms exactly: aggregates by the 5 mm sieve, water/cement ratio as a mass ratio.",
+          "Place steel in the tension zone and give the reason."
+        ]
+      }
+    ],
+    "Foundations": [
+      {
+        "heading": "Functions of a foundation",
+        "points": [
+          "Spread dead and imposed loads over a wide bearing area so soil pressure stays low.",
+          "Give a level, continuous bearing surface on firm ground to limit **differential settlement**, which cracks walls and distorts openings.",
+          "Sit below topsoil, below frost action and clear of tree roots, typically 600 mm or more below ground in exam examples."
+        ]
+      },
+      {
+        "heading": "Strip foundation",
+        "points": [
+          "Standard sizing: width = 3 × wall thickness, depth at least the wall thickness (e.g. 300 mm wall gives a 900 × 300 mm strip).",
+          "Centre the wall so projections are equal each side, e.g. (1050 − 350) ÷ 2 = 350 mm. This avoids an eccentric load.",
+          "Show bottom reinforcement (mesh or 12 mm bars) with 50–75 mm concrete cover to stop corrosion. Steel resists tension from upward soil pressure.",
+          "Suits uniform, firm soil. It uses less concrete and steel than a raft, so lower embodied carbon."
+        ]
+      },
+      {
+        "heading": "Raft and pile foundations",
+        "points": [
+          "**Raft**: a reinforced slab under the whole footprint, thickened at the edges and under load-bearing walls. It suits weak or variable soil.",
+          "Insulated raft: compacted stone, blinding, radon barrier, insulation below the slab and mesh linked to the edge beam. It cuts edge heat loss but needs specialist design.",
+          "**Bored pile**: concrete shafts through weak soil to firm ground, with a reinforced ground beam over the pile heads carrying the wall loads.",
+          "On loose gravel, test bearing pressure and use a wide strip or a raft over compacted hardcore."
+        ]
+      },
+      {
+        "heading": "Setting out",
+        "points": [
+          "Use **profiles** (paired stakes with a horizontal board) clear of the trench. Mark both wall faces and trench edges on them and stretch strings between matching marks.",
+          "Check squareness with a 3:4:5 triangle, and check that both diagonals are equal.",
+          "Drive level pegs with tops at finished concrete height, transferring one common datum with a level or laser."
+        ]
+      },
+      {
+        "heading": "Foundation concrete strength",
+        "points": [
+          "Control the water-to-cement ratio by accurate batching. Excess water leaves pores as it evaporates.",
+          "Compact well, because poor compaction traps air and leaves voids.",
+          "**Curing**: keep concrete moist and frost-free after placing so hydration continues and early cracking is limited.",
+          "Show the DPC at least 150 mm above ground level on the wall."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give dimensions with your sketch: 3 × wall width, thickness, cover and depth below ground. Marks go to labelled sizes.",
+          "Show the wall centred with equal projections, and label bottom reinforcement with cover.",
+          "Strip versus raft: choose strip on uniform firm clay (less concrete and simpler steel) and give two reasons.",
+          "Two functions: spread load, and limit differential settlement."
+        ]
+      }
+    ],
+    "Sound": [
+      {
+        "heading": "Types of sound and principles",
+        "points": [
+          "**Airborne sound** travels through the air (speech, music). **Impact or structure-borne sound** is vibration from footsteps and knocks through the structure.",
+          "**Mass**: a heavier barrier vibrates less. Doubling the mass per unit area gives about 6 dB more insulation.",
+          "**Completeness**: the barrier must be continuous and airtight, because a small gap can bypass a large insulated area.",
+          "**Isolation**: break rigid links between vibrating parts using resilient layers and independent frames."
+        ]
+      },
+      {
+        "heading": "Stud partitions",
+        "points": [
+          "Two layers of 12.5 mm plasterboard each face, with joints staggered, add mass.",
+          "Mineral wool quilt (75–100 mm) between studs absorbs cavity sound and damps resonance.",
+          "Use independent or staggered stud rows, or resilient channels, so the two faces share no rigid path.",
+          "Seal edges and sockets, and keep electrical boxes offset on opposite faces."
+        ]
+      },
+      {
+        "heading": "Timber floors",
+        "points": [
+          "Use a **floating floor**: deck on a resilient layer with a perimeter strip, with no nails through to the joists. This cuts impact sound.",
+          "Place 100 mm mineral wool between joists to absorb sound in the void.",
+          "Double-board the ceiling with offset joints, or add dry sand pugging between joists, allowing for the extra load.",
+          "Fix ceiling boards on resilient bars to break the vibration path."
+        ]
+      },
+      {
+        "heading": "Party walls and other barriers",
+        "points": [
+          "Between semi-detached homes use two dense 100 mm block leaves with a 100 mm cavity, plastered and sealed.",
+          "Offset sockets at least 400 mm on opposite sides and seal penetrations.",
+          "A second window set inside the first with a wide air gap adds a separate barrier."
+        ]
+      },
+      {
+        "heading": "Room acoustics",
+        "points": [
+          "**Sound absorption**: porous materials dissipate sound energy by friction in their pores, so less is reflected.",
+          "Hard smooth surfaces reflect sound with the angle of incidence equal to the angle of reflection, measured to the normal.",
+          "**Reverberation time**: the time for sound to fall by 60 dB after the source stops. Carpets, curtains and acoustic tiles shorten it."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the principle (mass, completeness, isolation) and link it to a sketched detail.",
+          "Label thicknesses: board layers, quilt depth, resilient layer and cavity width.",
+          "Treat airborne and impact sound separately and say what each detail does.",
+          "Mention wellbeing: better sleep and concentration."
+        ]
+      }
+    ],
+    "Walls": [
+      {
+        "heading": "Functions and cavity walls",
+        "points": [
+          "An external wall carries loads to the foundation, keeps rain out and limits heat loss. Exam answers pair these three with a sketch.",
+          "Typical insulated cavity wall, outside in: 18 mm render, 100 mm block, 200 mm full-fill insulation with low-conductivity ties, 100 mm block, 15 mm internal plaster.",
+          "The continuous internal plaster forms the air seal. Fit insulated cavity closers at openings.",
+          "Wall ties span the cavity. A corrosion-resistant tie with a drip stops water tracking inwards, and retaining clips hold insulation boards against the inner leaf."
+        ]
+      },
+      {
+        "heading": "Timber frame walls",
+        "points": [
+          "Outside in: cladding or rendered 100 mm block, drained cavity, breather membrane, sheathing, insulated studs (e.g. 200–250 × 50 mm), warm-side airtight layer, service void, plasterboard.",
+          "Studs at 400 mm centres. The service void (about 50 mm) keeps wiring from puncturing the airtight layer.",
+          "Keep timber dry: persistent damp causes decay and reduces insulation.",
+          "Benefits: factory panels, fast erection, less drying time, deep insulation and lighter foundations. Risk: moisture detailing."
+        ]
+      },
+      {
+        "heading": "Damp protection",
+        "points": [
+          "DPC at least 150 mm above ground. Use a stepped cavity tray over openings, draining through weep holes in the outer leaf.",
+          "At window sills wrap the DPC up behind the sill and around its ends. A vertical DPC at the jamb stops moisture crossing the closed cavity.",
+          "Use lead flashing at chimneys because it can be dressed into irregular junctions. Flexible polymer DPC suits masonry joints.",
+          "Lintels carry masonry over openings: precast concrete for the block leaf, and a separate lintel for each leaf."
+        ]
+      },
+      {
+        "heading": "Partitions",
+        "points": [
+          "Non-load-bearing stud partition: sole and head plates, studs (75–100 × 50 mm) at 400 mm centres, noggings and plasterboard each side.",
+          "Door opening: doubled jamb studs, a head or lintel between them and short studs up to the head plate. Leave the floor clear.",
+          "Load-bearing partition: studs on a sole plate over a DPC and a rising wall, with a double head carrying the joists.",
+          "Support sockets on a nogging so plug forces go into the frame, not the board. Add mineral wool between studs to cut sound."
+        ]
+      },
+      {
+        "heading": "Finishes and cladding",
+        "points": [
+          "Render on blockwork: scud coat 1:3 cement to sand, then undercoat 1:1:6 cement, lime and sand scratched to key, then a weaker finish coat wood-floated. Dampen the backing between coats.",
+          "Plasterboard to paint: tape and fill joints, fill screw holes, feather smooth, or apply a skim coat.",
+          "Cladding timbers: western red cedar heartwood or larch resist decay outdoors and are light.",
+          "Zinc cladding weathers well, needs little upkeep and is recyclable. Local stone suits its setting."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Label every layer with a thickness, such as 100 mm block, 200 mm insulation and the DPC position.",
+          "Say what each layer does: load, rain, heat or air seal.",
+          "Show cavity trays, closers and ties at openings, and the airtight layer in timber frame.",
+          "Evaluate walls on durability, thermal mass, carbon from cement and speed of build."
+        ]
+      }
+    ],
+    "Services – Water, Gas & Electricity": [
+      {
+        "heading": "Cold water supply",
+        "points": [
+          "Route: public main, boundary stop valve, buried polyethylene service, insulated sleeve through the wall, indoor stop valve, rising main (12–15 mm).",
+          "The kitchen tap takes mains water directly, because it is the drinking supply. The rising main also feeds an attic storage tank through a float valve.",
+          "Attic tank: about 230 L, insulated, covered, with a 28 mm warning overflow discharging visibly outside. Stored water gravity-feeds bathroom fittings and the hot cylinder.",
+          "Label gate or isolating valves on each branch, a drain valve at the low point, and insulated pipes. Cover buried pipes about 1 m for frost."
+        ]
+      },
+      {
+        "heading": "Hot water and cisterns",
+        "points": [
+          "Vented system: cold feed (22 mm) from the tank to the base of the cylinder, hot draw-off from the top, and an open vent pipe running over the tank to allow expansion.",
+          "Never fit a valve on the vent.",
+          "WC cistern: a float on an arm closes the inlet valve as the water rises. A warning overflow is the back-up and shows a fault.",
+          "Fit an isolating valve on the pipe to each WC so it can be repaired without cutting other supplies."
+        ]
+      },
+      {
+        "heading": "Rainwater harvesting and conservation",
+        "points": [
+          "Route: roof, gutter (125 mm), downpipe (65 mm), leaf trap, filter, underground tank with overflow, pump, separate attic tank, WC float valve.",
+          "Keep the rainwater system separate from drinking water, because roof runoff may be contaminated.",
+          "Bury the tank, since darkness limits algae. Filter before the tank, so sediment doesn't reach it or the pump.",
+          "Uses: WC flushing, garden watering and washing paving. Benefits: less treated mains water and slower storm runoff.",
+          "A water butt is cheap but small, and roof debris can contaminate it."
+        ]
+      },
+      {
+        "heading": "Electricity",
+        "points": [
+          "Ring circuit: leaves the distribution board, visits each socket and returns to it. A radial circuit ends at the last outlet.",
+          "Exam colours: brown line, blue neutral, green/yellow earth. A socket ring uses 2.5 mm² cable.",
+          "An **RCD** trips on current leaking from the circuit, which protects against shock. A circuit breaker trips on overload and prevents overheating.",
+          "**Earthing** gives fault current a path so protective devices disconnect quickly. **Bonding** links accessible metalwork to reduce voltage differences.",
+          "Only a registered electrician may carry out the installation."
+        ]
+      },
+      {
+        "heading": "Saving energy and water",
+        "points": [
+          "Photovoltaic panels make DC, an inverter changes it to AC for the home, and surplus goes to storage or the grid. This cuts bills and exposure to price rises.",
+          "Lighting: LED lamps use fewer watts per lumen, and occupancy sensors cut hours of use.",
+          "Water: a dual-flush WC and a flow-limiting shower head save water on every use.",
+          "A water meter shows consumption and flags leaks, but charges large households more.",
+          "Plan socket numbers and positions to cut adaptors, and keep them clear of wet areas."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "On a cold water diagram label every valve, the float valve, the overflow and the pipe sizes. Marks go to these.",
+          "Say why the kitchen tap is on mains and the bathroom is on stored water.",
+          "For safety features, name the hazard each addresses: overload, shock or fault.",
+          "Gas services rarely appear in these questions. Know a gas boiler needs a flue and a carbon monoxide alarm."
+        ]
+      }
+    ],
+    "Project & Practical": [
+      {
+        "heading": "Joints the practical asks for",
+        "points": [
+          "**Bridle joint**: an open slot in one piece (two cheeks) takes the tongue left on the other. Trenches run to their depth lines with square shoulders.",
+          "**Mortice and tenon**: a mortice receives a matching tenon. A **bare-faced** tenon has a shoulder on one face only, so the reference face stays flush. Twin tenons are common.",
+          "**Dovetail** and **box dovetail**: flared tails with matching pins or sockets, resisting withdrawal.",
+          "**Halving joint**: each piece is cut half its thickness so both faces finish flush. A cross halving makes a crossing.",
+          "**Housing or trench**: a flat-bottomed groove with square shoulders and uniform depth takes a shelf or rail."
+        ]
+      },
+      {
+        "heading": "Setting out",
+        "points": [
+          "Work from common reference faces and edges. Mark each mating pair together so errors don't build up.",
+          "Dovetail slope is 1:6: one unit sideways for every six along. Over 18 mm, the offset per flank is 3 mm.",
+          "Transfer the finished tail outline to the socket instead of marking the taper again.",
+          "Check dimension chains add up, e.g. 18 + 214 + 18 = 250 mm, and that handed pieces (left and right uprights) are mirror images.",
+          "Mark slopes, curves, chamfers and hole centres from the drawing. Mark waste clearly."
+        ]
+      },
+      {
+        "heading": "Cutting and fitting",
+        "points": [
+          "Cut on the waste side of the line and pare to it with a sharp chisel.",
+          "Keep trench beds flat and shoulders square. A high spot stops the shoulders closing even when the width is right.",
+          "Stopped tenons need a little depth clearance so the shoulders close.",
+          "Trial-fit dry. Check for gaps, twist and rocking before gluing."
+        ]
+      },
+      {
+        "heading": "Shaping, holes and fixings",
+        "points": [
+          "Count the slopes and curves in the drawing (short and long slopes, radii) and match their end points in elevation and plan.",
+          "Dowels need accurate holes: same axis, correct diameter, and a length equal to the gap plus both seats (e.g. 214 + 9 + 9 = 232 mm).",
+          "Countersink screw holes so heads sit flush.",
+          "Edge design is your own choice. Use a small consistent chamfer, bevel or round-over on exposed edges, stopped clear of joint shoulders."
+        ]
+      },
+      {
+        "heading": "Finishing and project work",
+        "points": [
+          "Painting: clean, fill, sand along the grain, remove dust, seal knots, prime, undercoat, then thin finishing coats, each dry before the next.",
+          "Outdoor timber: leave gaps between boards for drainage, use two stainless screws per joist, and apply a water-based exterior stain.",
+          "Cladding or furniture timbers: larch or cedar heartwood resist decay. Use haunched tenons for rail-to-leg joints, and shelter end grain."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Assembly is worth about 10 marks. Aim for a square frame, closed shoulders and flush faces.",
+          "Edge design and execution is worth about 4–6 marks. Be consistent and don't weaken joints.",
+          "Each joint is marked on its layout and on its processing, so lay out every one and cut it cleanly.",
+          "Check the finished piece against all views, especially plan and end view, not only the front elevation."
+        ]
+      }
+    ],
+    "Wood Rot & Ventilation": [
+      {
+        "heading": "Wood rot",
+        "points": [
+          "**Dry rot**: a fungus that spreads through damp, poorly ventilated timber, even into drier wood nearby. It is the more serious type.",
+          "**Wet rot**: needs very damp wood and stays confined to the wet area.",
+          "Rot needs moisture, air and a suitable temperature. Remove the moisture and the rot stops."
+        ]
+      },
+      {
+        "heading": "Prevention",
+        "points": [
+          "Keep timber dry and ventilated, with DPCs and flashings to keep water out.",
+          "Treat roof and other timber with a water-based preservative.",
+          "When applying preservative wear gloves and protective clothing and follow the product's safety instructions."
+        ]
+      },
+      {
+        "heading": "Roof and floor ventilation",
+        "points": [
+          "Cold roof: air enters through screened continuous soffit vents, flows through a clear channel above the insulation and leaves at a ventilated ridge.",
+          "An eaves baffle stops insulation from blocking the airflow.",
+          "A ventilated ridge tile or vent lets moist air out while the cap keeps rain out.",
+          "Subfloor voids need air bricks. Cross-flow ventilation removes moisture from below the cold roof covering or floor."
+        ]
+      },
+      {
+        "heading": "Mechanical ventilation with heat recovery (MVHR)",
+        "points": [
+          "Fresh air is drawn from outside, filtered and warmed across an **exchanger**. Warm stale air from kitchen and bathrooms heats it without the two streams mixing.",
+          "Supply goes to living rooms and bedrooms. Air transfers under doors to the wet rooms, where it is extracted.",
+          "Benefits: filtered fresh air, moisture and odour removal, and less ventilation heat loss.",
+          "Drawbacks: installation cost and regular filter maintenance."
+        ]
+      },
+      {
+        "heading": "Siting and design of an MVHR unit",
+        "points": [
+          "Place the unit centrally inside the insulated envelope, on an external wall if possible, so intake and exhaust ducts are short.",
+          "Allow clear access for filter changes.",
+          "Keep it away from bedrooms and isolate it from vibration to limit noise.",
+          "Size airflow for the rooms and keep duct runs short with few bends."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Questions on this topic ask you to draw airflow arrows: label intake, filter, exchanger, supply, extract and exhaust.",
+          "Name the benefit of each ventilation feature: moisture removal, no condensation, no rot.",
+          "Show roof ventilation from eaves to ridge with a baffle over the insulation.",
+          "State that heat recovery cuts energy bills without mixing the air streams."
+        ]
+      }
+    ],
+    "Fireplaces & Fire Prevention": [
+      {
+        "heading": "Chimney and stove parts",
+        "points": [
+          "**Hearth**: a non-combustible base that separates the stove from combustible flooring.",
+          "**Flue liner**: an insulated, sealed passage that confines hot gases and condensate. Clay liner sections have spigots seated in the sockets below, or use a stainless steel liner.",
+          "A flue connector (about 150 mm) joins the stove to the lined chimney with an approved adaptor.",
+          "**Cap**: overhangs the stack to keep rain out of the masonry."
+        ]
+      },
+      {
+        "heading": "Ridge chimney construction",
+        "points": [
+          "Rendered solid blocks surround the liner and its insulation, with a cap over a DPC.",
+          "Frame the roof opening with trimmers around the stack.",
+          "**Flashings** keep out water: a rear gutter, side soakers, a front apron and overlapping cover flashings.",
+          "Fit a roof-level DPC through the stack to intercept moisture within the masonry."
+        ]
+      },
+      {
+        "heading": "Draught and downdraught",
+        "points": [
+          "Place the flue internally and near the ridge, running straight up. A warm flue keeps good draught.",
+          "Clear obstructions so wind doesn't push smoke back down.",
+          "Raise the outlet above the ridge, in the exam example 600 mm above it, and fit an anti-downdraught cowl.",
+          "Stoves can use an independent air supply from outside, separate from the flue."
+        ]
+      },
+      {
+        "heading": "Stove safety",
+        "points": [
+          "A boiler thermostat can close the combustion air damper as the temperature rises, to limit firing.",
+          "An always-open gravity circuit to a heat-leak radiator disperses residual heat in a power cut.",
+          "Keep combustible materials clear of the hearth.",
+          "Fit smoke alarms and carbon monoxide detectors, and sweep the chimney regularly."
+        ]
+      },
+      {
+        "heading": "Fire safety in the house",
+        "points": [
+          "Party walls: continue the masonry wall up to the roof slope and fire-stop the gap at the underlay, between battens and at the eaves. This closes routes for flames and hot gases.",
+          "Escape: an easily opened first-floor window with at least 0.33 m² clear opening, and a direct stair route to an outside door, not through the kitchen.",
+          "Smoke detectors: interconnected, mains-powered, on ceilings along escape routes such as landings.",
+          "Use a heat alarm in the kitchen to avoid false alarms from cooking."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "On chimney sections label the liner, insulation, cap, DPC, flashings, trimmers and the hearth under the stove.",
+          "Give a reason for each: liner confines gases, hearth protects flooring, flashing keeps out rain.",
+          "Name two anti-downdraught measures: height above the ridge and a cowl.",
+          "For fire spread, show the party wall continuing past the underlay and sealed with mineral fibre."
+        ]
+      }
+    ],
+    "Passive Design": [
+      {
+        "heading": "Orientation and solar gain",
+        "points": [
+          "**Passive solar design** uses sun, building shape and materials, not machines, to heat and cool a home.",
+          "Face the long axis east–west and put main glazing south. In Ireland the midday sun lies south, and the low winter sun gives free heat and daylight.",
+          "Keep north openings small and put service rooms north, with living rooms south.",
+          "Draw the sun path from east through south to west, with a low winter arc and a higher summer arc. Always mark north."
+        ]
+      },
+      {
+        "heading": "Thermal mass and insulation",
+        "points": [
+          "**Thermal mass**: dense material (concrete floor, exposed masonry wall, tiled slab) that absorbs daytime heat and releases it as the room cools.",
+          "Place mass inside the insulation and in direct sun. Insulate beneath the slab so heat isn't lost to the ground.",
+          "A continuous insulated envelope reduces transmission and infiltration losses, so gains keep the house comfortable after sunset.",
+          "Avoid **thermal bridges** by keeping insulation unbroken from under the slab, up the walls and across the eaves into the roof."
+        ]
+      },
+      {
+        "heading": "Shading and overheating",
+        "points": [
+          "Causes of summer overheating: large unshaded glazing, and a well-insulated envelope that retains the gains.",
+          "A horizontal overhang above south glazing blocks high summer sun and admits low winter sun. Deciduous trees do the same.",
+          "Also use cross-ventilation, with openings on opposite façades and night venting.",
+          "Overheating disrupts sleep and comfort."
+        ]
+      },
+      {
+        "heading": "Passive House",
+        "points": [
+          "Targets: space heating of no more than 15 kWh/m² per year, or a peak load of 10 W/m².",
+          "Use a compact form with few projections, because less exposed surface means less heat loss and fewer junctions to seal.",
+          "Triple low-e glazing sits in insulated frames within the insulation plane. Fit an unbroken airtight layer, tested with a blower door.",
+          "MVHR supplies filtered fresh air and extracts moist air from wet rooms while recovering heat.",
+          "Drawbacks: higher upfront cost, demanding workmanship and filter maintenance."
+        ]
+      },
+      {
+        "heading": "EnerPHit retrofit and sunspaces",
+        "points": [
+          "**EnerPHit**: the Passive House standard for retrofitting existing buildings. Wrap walls with external insulation (200 mm or more) and overlap loft and floor insulation.",
+          "Airtightness is tested by a blower-door fan at 50 Pa. The exam target is no more than 1.0 air change per hour.",
+          "Sunspace: face it south, shade it in summer, add vents and low-e glazing, and put closable doors to the living rooms beside it. Mass such as a masonry wall or tiled slab stores its heat."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Link orientation, glazing, thermal mass and shading in one sketch with labels.",
+          "Always state the seasonal reason: low winter sun enters, high summer sun is blocked.",
+          "Show an unbroken insulation line and a separate airtight line on section drawings.",
+          "Give two benefits: lower fuel bills and warmer, more comfortable surfaces with fewer draughts."
+        ]
+      }
+    ],
+    "Sustainability & the Environment": [
+      {
+        "heading": "Low-impact house features",
+        "points": [
+          "South-facing glazing admits useful winter solar gain. Keep north openings small.",
+          "Timber frame stores carbon and replaces energy-intensive masonry. Use local or managed-forest timber and durable cladding like larch or cedar.",
+          "Compact form: a small footprint, rooms in the roof and a shallow plan use less foundation, roof and envelope. A shallow plan also lets daylight reach further and cuts lighting use.",
+          "Reuse existing buildings and shells where possible, because it avoids new materials.",
+          "Rooflights add daylight. Flexible layouts with non-loadbearing partitions adapt without demolition."
+        ]
+      },
+      {
+        "heading": "Whole-life carbon and materials",
+        "points": [
+          "**Whole-life carbon** counts emissions from extraction, manufacture, transport, building, use, repair and end of life.",
+          "**Embodied energy**: the energy used to make and deliver a material.",
+          "Choose durable, reclaimed or locally sourced materials, compare environmental declarations, and use standard sizes with reversible fixings.",
+          "Renewable materials such as timber from forests where harvesting is balanced by replanting can regenerate.",
+          "Local sourcing cuts transport emissions and supports the local economy, but check durability too."
+        ]
+      },
+      {
+        "heading": "Energy",
+        "points": [
+          "Reduce demand first with insulation, airtightness and efficient ventilation. Then meet the small remaining demand with renewables.",
+          "**NZEB** (nearly zero energy building): very low energy need, largely met by renewable energy.",
+          "Photovoltaic panels (south-facing, about 35°, unshaded) feed an inverter and household loads. Solar collectors preheat hot water, and heat pumps give low-carbon heating.",
+          "A porch or lobby with two doors cuts heat loss at entry. MVHR recovers heat from stale air.",
+          "Benefits: lower bills, less exposure to price rises, fewer fossil fuel emissions and more comfort."
+        ]
+      },
+      {
+        "heading": "Healthy homes",
+        "points": [
+          "Controlled fresh air to living rooms and bedrooms, with extraction in wet rooms, removes moisture and pollutants.",
+          "Specify low-VOC paints and adhesives to cut emissions at the source.",
+          "Daylight with adjustable shade supports visual comfort and sleep. Views of greenery and gardens reduce stress.",
+          "Continuous insulation keeps surfaces warm and prevents mould. Tight, insulated renovations still need planned ventilation.",
+          "Home office needs: daylight without glare, cross-ventilation and acoustic separation."
+        ]
+      },
+      {
+        "heading": "Site waste and reuse",
+        "points": [
+          "Plan waste: limit landfill and keep access routes clear of debris, which prevents trips.",
+          "Separate timber, metal, plastic, bricks and topsoil in labelled containers or bags, so recyclables aren't contaminated.",
+          "Reuse sound bricks, slates, topsoil, boards and formwork plywood.",
+          "Store timber flat, raised and covered, and keep paint in closed, contained containers.",
+          "Landfill risks: paint or preservative residues contaminate water, and plastics persist."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Give three named features when asked, such as timber frame, south glazing and a heat pump, and say why each lowers impact.",
+          "State both parts: embodied (materials and transport) and operational (energy in use).",
+          "Give specific examples (PV, heat pump, MVHR, rainwater tank) and the benefit: bills, emissions, health.",
+          "Evaluate questions reward balanced points: reduce demand and consider whole life, not just renewables added to a large house."
+        ]
+      }
+    ]
+  }
+}

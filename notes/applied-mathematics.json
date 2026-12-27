@@ -1,0 +1,1257 @@
+{
+  "subject": "Applied Mathematics",
+  "sections": {
+    "Networks & Graphs": [
+      {
+        "heading": "Key terms",
+        "points": [
+          "**Network**: vertices (nodes) joined by edges, often with weights such as distance, time or cost.",
+          "**Path**: a sequence of adjacent vertices joined by consecutive edges, for example A–C–F.",
+          "**Cycle**: a closed path that returns to its start with no other repeated vertex, for example A–C–D–A.",
+          "**Tree**: a connected network with no cycles. A tree on n vertices has n − 1 edges."
+        ]
+      },
+      {
+        "heading": "Adjacency matrices",
+        "points": [
+          "Rows are starting vertices and columns are ending vertices, in the order given (A, B, C...).",
+          "Entry (i, j) counts the edges from i to j. Parallel edges count separately.",
+          "Undirected graphs give a symmetric matrix. Directed graphs usually do not.",
+          "A loop is recorded on the diagonal; follow the convention shown in the question.",
+          "Draw a graph from a matrix by reading each row and adding the edges, using symmetry to avoid double counting."
+        ]
+      },
+      {
+        "heading": "Matrix multiplication",
+        "points": [
+          "Entry (i, j) of AB is row i of A multiplied term by term with column j of B, then added.",
+          "Order matters: AB is usually not the same as BA. Keep the signs of negative entries.",
+          "Entry (i, j) of M² counts the two-edge walks from i to j.",
+          "For example 2×2 + 2×1 + 1×3 = 9 gives one entry of a 3×3 square."
+        ]
+      },
+      {
+        "heading": "Minimum spanning tree",
+        "points": [
+          "**Minimum spanning tree**: a cycle-free set of edges connecting every node with the least total weight.",
+          "**Kruskal's algorithm**: sort edges by weight, add the cheapest that does not form a cycle, stop after n − 1 edges.",
+          "**Prim's algorithm**: start at a named vertex and repeatedly add the cheapest edge from the tree to a new vertex.",
+          "List the edges in the order chosen, then add the weights for the total."
+        ]
+      },
+      {
+        "heading": "Shortest path",
+        "points": [
+          "**Dijkstra's algorithm**: give each vertex its smallest cumulative label, settling the lowest unsettled label each time.",
+          "Trace the route back by following the predecessor that gave each final label.",
+          "Show the labels or the order settled so the method earns marks."
+        ]
+      },
+      {
+        "heading": "Route inspection",
+        "points": [
+          "On a spanning tree, any branch off the required route must be walked twice (there and back).",
+          "Total walk = tree total + the extra lengths of branches walked twice.",
+          "Finishing at the furthest leaf means the longest branch is walked only once, saving time.",
+          "Add any extra legs (checks, return trips) at the end."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Name the algorithm when asked: Prim, Kruskal or Dijkstra.",
+          "Show edges in the order chosen and state the total with units.",
+          "Say why an edge is rejected: it would form a cycle.",
+          "Remember that a model may be limited, for example travel times measured at one time of day miss congestion."
+        ]
+      }
+    ],
+    "Circular Motion": [
+      {
+        "heading": "Basic formulas",
+        "points": [
+          "v = rω, where ω is angular speed in rad/s.",
+          "Centripetal acceleration = v²/r = rω², directed towards the centre.",
+          "Centripetal force = mv²/r = mrω². Use mass in kg.",
+          "Time for one revolution = 2π/ω. One full turn is 2π radians.",
+          "The centripetal force is the resultant of real forces, not an extra force on the diagram."
+        ]
+      },
+      {
+        "heading": "Force diagrams",
+        "points": [
+          "Draw only real forces: weight mg down, tension along the string towards the pivot, normal reaction perpendicular to the surface, friction along it.",
+          "On smooth surfaces there is no friction. A smooth track's reaction is perpendicular to the tangent.",
+          "Weight is mg, for example 2 kg gives 19.6 N."
+        ]
+      },
+      {
+        "heading": "Conical pendulum",
+        "points": [
+          "The bob moves in a horizontal circle, so vertical forces balance: T cos θ = mg.",
+          "Horizontally T sin θ = mrω², with r = L sin θ.",
+          "Divide the two equations to get tan θ = rω²/g, so ω² = g/h where h is the vertical drop.",
+          "Find h from Pythagoras, for example √(1.3² − 0.5²) = 1.2 m.",
+          "Period = 2π√(h/g)."
+        ]
+      },
+      {
+        "heading": "Horizontal circles inside surfaces",
+        "points": [
+          "Inside a smooth bowl or sphere, R acts towards the centre and its horizontal part gives mv²/r.",
+          "Vertical balance: R cos β = mg. Horizontal: R sin β = mrω².",
+          "With friction, add μR along the wall and resolve both ways. Friction opposes impending slip.",
+          "Two strings: the vertical components differ by the weight and the radial components add."
+        ]
+      },
+      {
+        "heading": "Vertical circles",
+        "points": [
+          "Use energy conservation: tension or reaction does no work, so v² = u² − 2g × (height gained).",
+          "Radial equation at an angle: T − mg cos θ = mv²/r (measured from the downward vertical).",
+          "Top of a string circle: tension ≥ 0 gives v² ≥ gr, so the bottom speed u² ≥ 5gr.",
+          "Tension at the bottom exceeds that at the top by 6mg."
+        ]
+      },
+      {
+        "heading": "Leaving the surface",
+        "points": [
+          "Particle on the outside of a smooth sphere or arc loses contact when R = 0.",
+          "At that point mv²/r = mg cos θ, with θ from the upward vertical.",
+          "Combine with energy, v² = 2gr(1 − cos θ) from the top, to get cos θ = 2/3 from rest at the top.",
+          "A string goes slack when T = 0 using the same method.",
+          "After leaving, the particle becomes a projectile."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write the energy equation and the radial equation separately, then eliminate v².",
+          "State the limiting condition: R = 0 or T = 0.",
+          "Check which angle (from vertical up or down) the question uses.",
+          "Use the given value of g, usually 9.8, and give units."
+        ]
+      }
+    ],
+    "Impacts & Collisions": [
+      {
+        "heading": "Two key laws",
+        "points": [
+          "**Conservation of momentum**: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ for direct collisions.",
+          "**Newton's experimental law**: separation speed = e × approach speed, so v₂ − v₁ = e(u₁ − u₂).",
+          "**Coefficient of restitution** e lies between 0 (no bounce) and 1 (perfectly elastic).",
+          "Solve the two equations together for the final velocities."
+        ]
+      },
+      {
+        "heading": "Signs and rebounds",
+        "points": [
+          "Choose a positive direction and use signed velocities throughout.",
+          "A negative final velocity means the object rebounds or reverses.",
+          "Take a magnitude only at the end if asked for speed.",
+          "Conditions such as 'does P rebound?' give inequalities on e; solve the sign of the final velocity."
+        ]
+      },
+      {
+        "heading": "Impulse and energy",
+        "points": [
+          "Impulse = change in momentum = m(v − u). It is a vector, so state the direction.",
+          "Kinetic energy = ½mv². Loss = initial total − final total.",
+          "Energy is lost unless e = 1.",
+          "Express a fraction lost by dividing the loss by the initial energy."
+        ]
+      },
+      {
+        "heading": "Oblique impact",
+        "points": [
+          "Smooth spheres exchange impulse only along the line of centres.",
+          "Components perpendicular to the line of centres stay unchanged.",
+          "Apply momentum and restitution to the components along the line of centres.",
+          "Recombine the components to get the final speed, and use tan to get angles.",
+          "A result such as tan(α+β) = 3 tan α comes from the changed normal component and unchanged tangential one."
+        ]
+      },
+      {
+        "heading": "Walls and repeated impacts",
+        "points": [
+          "A wall is like an infinitely heavy sphere: the ball rebounds at e times its approach speed.",
+          "For a ball dropped from height h, e = √(rebound height ÷ h).",
+          "To decide if a second collision occurs, compare the speeds and directions after impact.",
+          "Use distance = speed × time to find when one body catches another."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show both equations and the solved velocities clearly.",
+          "Keep the signs consistent and say which direction is positive.",
+          "In oblique questions, state that the tangential components do not change because the spheres are smooth.",
+          "Perpendicular velocities have a dot product of zero, which often gives e."
+        ]
+      }
+    ],
+    "Uniformly Accelerated Motion": [
+      {
+        "heading": "Constant acceleration",
+        "points": [
+          "v = u + at.",
+          "s = ut + ½at².",
+          "v² = u² + 2as.",
+          "s = ½(u + v)t, using the average speed.",
+          "Use g = 9.8 m/s² downward for vertical motion unless told otherwise.",
+          "Choose a positive direction and keep signs consistent."
+        ]
+      },
+      {
+        "heading": "Velocity–time graphs",
+        "points": [
+          "Gradient = acceleration. Area under the graph = displacement.",
+          "Split the graph into triangles, rectangles and trapezia.",
+          "Uniform acceleration gives a straight line; cruising gives a horizontal line.",
+          "Average speed = total distance ÷ total time.",
+          "Convert units when needed: multiply m/s by 3.6 to get km/h."
+        ]
+      },
+      {
+        "heading": "Multi-stage journeys",
+        "points": [
+          "Treat each stage separately: accelerating, cruising, braking.",
+          "Braking time = speed ÷ deceleration.",
+          "Mean speed during uniform acceleration is the average of the start and end speeds.",
+          "Reaction time means constant speed before the brakes act."
+        ]
+      },
+      {
+        "heading": "Relative motion",
+        "points": [
+          "Write each position as a function of time from the same origin.",
+          "Set the positions equal to find when objects meet or pass.",
+          "A later start means using (t − delay) in that object's equations.",
+          "The relative acceleration equals the difference of the two accelerations."
+        ]
+      },
+      {
+        "heading": "Forces on slopes",
+        "points": [
+          "Along a smooth slope a = g sin θ.",
+          "With friction, a = g sin θ − μg cos θ.",
+          "Constant speed means zero resultant force, so driving force = resistances + weight component.",
+          "Force diagram: weight down, normal reaction perpendicular, friction opposing motion."
+        ]
+      },
+      {
+        "heading": "Calculus methods",
+        "points": [
+          "a = dv/dt = v dv/ds. Integrate v dv = a ds to get v² in terms of s.",
+          "Find maximum height by setting v = 0.",
+          "Work done by a variable force = ∫F dx, for example a band: ∫kx dx = ½kx²."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "List u, v, a, s, t before choosing a formula.",
+          "Say 'no friction' when asked for a modelling assumption on a smooth slide.",
+          "Impulse = change in momentum; restitution e = separation speed ÷ approach speed.",
+          "Show units and sign direction in the final answer."
+        ]
+      }
+    ],
+    "Work, Power, Energy & Momentum": [
+      {
+        "heading": "Energy and work",
+        "points": [
+          "**Kinetic energy** = ½mv². **Gravitational potential energy** = mgh.",
+          "**Work done** by a force = force × distance moved in its direction. For a variable force, work = ∫F dx.",
+          "Work done by the resultant force = change in kinetic energy.",
+          "A normal reaction or string tension does no work as it is perpendicular to the motion."
+        ]
+      },
+      {
+        "heading": "Conservation of energy",
+        "points": [
+          "With no friction, loss of potential energy = gain in kinetic energy.",
+          "Sliding down a smooth quarter-circle chute of radius r: v = √(2gr).",
+          "With friction, μmgd = energy to remove, so a stopping distance d = r/μ.",
+          "Constant friction removes equal energy over equal distances."
+        ]
+      },
+      {
+        "heading": "Power and resistance",
+        "points": [
+          "**Power** = force × velocity (P = Fv). Convert kW to W by multiplying by 1000.",
+          "Driving force = P/v. Then F − resistances − weight component = ma.",
+          "At maximum speed acceleration is zero, so traction balances resistance and any downhill weight component.",
+          "For a car and trailer, use the total mass and total resistance."
+        ]
+      },
+      {
+        "heading": "Rotational energy",
+        "points": [
+          "Rotational kinetic energy = ½Iω², and a rolling rope gives ω = v/r.",
+          "Uniform disc about its centre: I = ½mr². Uniform rod about the end: I = ⅓mℓ² (length ℓ).",
+          "**Parallel axis theorem**: I = Icm + md². **Perpendicular axis theorem**: for a flat lamina Iz = Ix + Iy.",
+          "Disc about a tangent in its plane: I = 5mr²/4.",
+          "Energy equation: lost potential energy = ½Iω² (plus any linear kinetic energy)."
+        ]
+      },
+      {
+        "heading": "Leaving a surface",
+        "points": [
+          "On a smooth sphere the particle leaves when R = 0, giving v² = gr cos θ.",
+          "Energy from the start: v² = 2gr(cos α − cos θ), so equate the two expressions.",
+          "For beads or particles that stick together, use conservation of momentum at the moment of sticking."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write the energy equation first, then solve for the unknown.",
+          "In variable force questions integrate to get the work, then use work = change in KE.",
+          "Separate the work done by the pull from the net work if the question asks.",
+          "Give answers to the required decimal places with units."
+        ]
+      }
+    ],
+    "Difference Equations": [
+      {
+        "heading": "First order",
+        "points": [
+          "Form Uₙ₊₁ = rUₙ + c. Calculate terms by applying the rule step by step.",
+          "Percentage growth of p% gives r = 1 + p/100. A loss of 8% gives r = 0.92.",
+          "If c = 0, Uₙ = U₀rⁿ. Otherwise find the fixed point C = c/(1 − r) and write Uₙ = (U₀ − C)rⁿ + C.",
+          "Check the answer: it must give the right U₀ and satisfy the recurrence."
+        ]
+      },
+      {
+        "heading": "Second order, homogeneous",
+        "points": [
+          "Form Uₙ₊₂ = aUₙ₊₁ + bUₙ. The **characteristic equation** is r² − ar − b = 0.",
+          "Two distinct roots r₁, r₂ give Uₙ = A r₁ⁿ + B r₂ⁿ.",
+          "Use U₀ and U₁ to get two equations for A and B.",
+          "Homogeneous means there is no extra forcing term."
+        ]
+      },
+      {
+        "heading": "Second order, inhomogeneous",
+        "points": [
+          "With a forcing term such as 2n + 4, add a particular solution to the homogeneous one.",
+          "Try a linear form an + b for a linear forcing term and match coefficients.",
+          "Try c·2ⁿ for an exponential forcing term 2ⁿ⁺².",
+          "Then fit A and B using the initial values."
+        ]
+      },
+      {
+        "heading": "Finance and loans",
+        "points": [
+          "Interest applies to the balance before each repayment: Yₙ₊₁ = (1 + i)Yₙ − A.",
+          "Solution: Yₙ = Y₀(1 + i)ⁿ − A[(1 + i)ⁿ − 1]/i.",
+          "Clearing a loan over N payments means YN = 0, so A = Y₀·i/(1 − (1 + i)⁻ᴺ).",
+          "Savings with deposits: Pₙ = P₀(1 + i)ⁿ + D[(1 + i)ⁿ − 1]/i.",
+          "Count periods carefully, for example monthly payments over six years is 72."
+        ]
+      },
+      {
+        "heading": "Modelling",
+        "points": [
+          "**Newton's law of cooling**: the excess over room temperature decays geometrically, Tₙ = Troom + (T₀ − Troom)λⁿ.",
+          "Population models: grow by a percentage then subtract a fixed number at the end of each period.",
+          "Geometric sums: sum of first n terms = a(rⁿ − 1)/(r − 1).",
+          "To find when a quantity passes a value, take logs; dividing by a negative log reverses the inequality."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the recurrence, the characteristic equation and the roots clearly.",
+          "Keep exact values until the end and round only the final answer.",
+          "Take care with the index: January or year zero is n = 0.",
+          "Evaluate to check the formula against U₀ and U₁."
+        ]
+      }
+    ],
+    "Differential Equations": [
+      {
+        "heading": "Variable acceleration",
+        "points": [
+          "a = dv/dt = v dv/ds = d²s/dt².",
+          "Use v dv/ds when the force depends on position and dv/dt when it depends on time.",
+          "Velocity = ∫a dt and displacement = ∫v dt, with constants fixed by the initial conditions.",
+          "Maximum speed occurs where a = 0; a reversal occurs where v changes sign."
+        ]
+      },
+      {
+        "heading": "Distance and reversals",
+        "points": [
+          "If the particle reverses, split the journey at the time v = 0 and add the absolute displacements.",
+          "Displacement (net) can differ from distance travelled.",
+          "Average speed = total distance ÷ total time."
+        ]
+      },
+      {
+        "heading": "Exponential models",
+        "points": [
+          "Decay or growth at a rate proportional to the amount: dx/dt = ±kx gives x = x₀e^(±kt).",
+          "Fix k from a given pair of values, for example e^(−45k) = 1/3 gives k = ln3/45.",
+          "Tank draining or population models: solve for t using natural logs.",
+          "With a constant term, dx/dt = kx − c, shift by the equilibrium value first."
+        ]
+      },
+      {
+        "heading": "Newton's cooling",
+        "points": [
+          "dT/dt = −k(T − Troom), so T = Troom + (T₀ − Troom)e^(−kt).",
+          "The excess over room temperature is multiplied by a fixed factor in equal time intervals.",
+          "Find k from one later measurement, then solve for the time to reach a target."
+        ]
+      },
+      {
+        "heading": "Resistance and forces",
+        "points": [
+          "Draw forces first: weight, and resistance opposing motion (kv or kv²).",
+          "Choose a positive direction. Moving upward gives −mg − mkv; falling gives mg − mkv.",
+          "Terminal speed is where the acceleration is zero.",
+          "Separate variables: for dv/dt = g − kv, v = g/k − (g/k − u)e^(−kt).",
+          "Quadratic drag: dv/dt = −kv² gives 1/v = kt + 1/u."
+        ]
+      },
+      {
+        "heading": "Other cases",
+        "points": [
+          "**Constant power**: force = P/v, so v dv/dt = P/m, giving v² proportional to t; all work becomes kinetic energy.",
+          "**Gravitation**: force k/x² with k = mgR², acceleration −gR²/x².",
+          "Integrate v dv = −gR² dx/x² between the limits to get speeds.",
+          "Marginal cost integrates to a cost function plus a fixed cost constant."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Separate variables cleanly, integrate both sides and use the starting condition to fix the constant.",
+          "Choose the positive root when the motion direction is known.",
+          "State which direction is positive when forming the equation.",
+          "Use natural logs for exponentials and check units."
+        ]
+      }
+    ],
+    "Newton’s Laws & Connected Particles": [
+      {
+        "heading": "Newton's second law",
+        "points": [
+          "**F = ma**: the resultant force along the direction of motion equals mass × acceleration.",
+          "Weight = mg, and the normal reaction R is perpendicular to the surface.",
+          "**Friction**: F = μR at the limit. The friction force opposes motion or impending motion.",
+          "Static friction can be less than μR; compare the applied force with the limit μR to decide if it moves."
+        ]
+      },
+      {
+        "heading": "Force diagrams",
+        "points": [
+          "Draw each body separately: weight down, normal reaction perpendicular, tension along the string, friction opposing motion.",
+          "A smooth surface gives a normal force only.",
+          "A light string over a smooth pulley has the same tension on both sides.",
+          "Contact forces between two bodies (such as a particle and wedge) are equal and opposite."
+        ]
+      },
+      {
+        "heading": "Connected particles",
+        "points": [
+          "Write F = ma for each body, with the same acceleration for a taut string.",
+          "Add the equations to eliminate tension, then substitute back for T.",
+          "Table and hanging mass: m₂g − friction = (m₁ + m₂)a.",
+          "On a slope resolve weight into mg sin θ along it and mg cos θ perpendicular to it.",
+          "If a hanging mass hits the floor or a mass sticks, apply conservation of momentum along the string."
+        ]
+      },
+      {
+        "heading": "Movable pulleys",
+        "points": [
+          "A movable pulley is supported by two strands, so the upward force is 2T.",
+          "Fixed string length means the pulley's acceleration is the average of the end accelerations, or half the sum for opposite directions.",
+          "Write F = ma for the pulley: mg − 2T = ma, treated as massless if stated.",
+          "Check the sign of each acceleration with a clear diagram."
+        ]
+      },
+      {
+        "heading": "Moving wedges",
+        "points": [
+          "On a smooth wedge, each contact exerts only a normal force, and the wedge moves horizontally.",
+          "No horizontal external force means horizontal momentum is conserved and the centre of mass does not move horizontally.",
+          "Resolve perpendicular to the slope using the wedge's acceleration q, for example R = m(g cos θ − q sin θ).",
+          "Relative acceleration down the slope p: p − q cos θ = g sin θ (with signs matched to the diagram)."
+        ]
+      },
+      {
+        "heading": "Modelling",
+        "points": [
+          "Assuming a smooth slide means no friction; a dry road's friction coefficient may be lower on ice.",
+          "The string is light, inextensible and the pulley smooth, so tension is constant and acceleration is shared."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw the diagram first, as marks are given for correct forces and labels.",
+          "Choose a positive direction for each body and state it.",
+          "Use g = 9.8 unless stated, and give answers to the requested accuracy.",
+          "Add the equations of motion to remove the tension, then back-substitute."
+        ]
+      }
+    ],
+    "Optimal & Critical Paths": [
+      {
+        "heading": "Dijkstra's algorithm",
+        "points": [
+          "Give the start vertex label 0 and the others infinity. Permanently settle the smallest unsettled label.",
+          "Update neighbours if the route through the settled vertex is shorter, recording the predecessor.",
+          "Repeat until the target is settled, then trace back through the predecessors.",
+          "It needs non-negative edge weights.",
+          "Show the order of permanent labels and the final route with its total."
+        ]
+      },
+      {
+        "heading": "Dynamic programming",
+        "points": [
+          "**Bellman's principle**: the best route from any state onwards depends only on that state, not the path that led there.",
+          "Work backwards from the end, storing the best remaining value at each state.",
+          "At each stage add each link to the best onward value and keep the best (minimum cost or maximum profit).",
+          "**Stage** is the step (such as the year); **state** describes the situation within that stage.",
+          "Replacement problems: Dₙ = min over j of (cost of keeping j years + Dₙ₋ⱼ)."
+        ]
+      },
+      {
+        "heading": "Activity networks",
+        "points": [
+          "Each activity is an arrow with a duration; **dummy activities** (dashed, zero duration) show dependencies.",
+          "List immediate predecessors by following the arrows back to real activities.",
+          "Draw dummies where an activity depends on more than one earlier task but another does not."
+        ]
+      },
+      {
+        "heading": "Event times",
+        "points": [
+          "**Earliest time**: go forward and take the maximum over all arriving routes.",
+          "**Latest time**: go backward from the finish and take the minimum of (successor latest time − duration).",
+          "Show each event as earliest/latest.",
+          "Project completion time = earliest time at the sink."
+        ]
+      },
+      {
+        "heading": "Critical path and float",
+        "points": [
+          "**Critical path**: the longest chain of dependent tasks with zero float. It sets the minimum project duration.",
+          "**Float** = latest finish − earliest start − duration.",
+          "Delays within the float do not change the completion time.",
+          "If a delay uses all the float, a second critical path may appear."
+        ]
+      },
+      {
+        "heading": "Gantt (cascade) charts",
+        "points": [
+          "Draw critical activities along the top row, with others below.",
+          "Show each bar from earliest start to earliest finish, with a dotted extension for float.",
+          "Read the chart to find which tasks run at a given time and the minimum number of workers."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the working in each step or table: labels, predecessors and the final route or path.",
+          "Name the critical activities and give the total time with units.",
+          "Convert times (minutes to hours, speed to distance) before calculating.",
+          "Network diagrams show connections, not distances to scale."
+        ]
+      }
+    ],
+    "Projectiles": [
+      {
+        "heading": "Components",
+        "points": [
+          "Resolve the launch velocity: horizontal u cos α, vertical u sin α.",
+          "Horizontal: constant velocity, x = u cos α · t.",
+          "Vertical: acceleration −g, so y = u sin α · t − ½gt² and vᵧ = u sin α − gt.",
+          "Speed at any time = √(vₓ² + vᵧ²). In vector form r = ut i + (ut − ½gt²) j with unit vectors i and j."
+        ]
+      },
+      {
+        "heading": "Level ground",
+        "points": [
+          "Time of flight = 2u sin α/g. Range R = u² sin 2α/g.",
+          "Maximum range u²/g at 45°. Complementary angles give the same range.",
+          "Maximum height = u² sin²α/(2g), reached at time u sin α/g.",
+          "Height ÷ range ratios give tan α, since H/R = tan α/4."
+        ]
+      },
+      {
+        "heading": "Target problems",
+        "points": [
+          "Eliminate t using t = x/(u cos α), then use 1/cos²α = 1 + tan²α.",
+          "This gives a quadratic in tan α, with two angles (a low and a high trajectory).",
+          "The same height is reached twice, once going up and once coming down.",
+          "Two bodies meet when both their x and y positions agree at the same time."
+        ]
+      },
+      {
+        "heading": "Inclined planes",
+        "points": [
+          "Resolve along and perpendicular to the plane. Gravity components: g sin β along, g cos β perpendicular.",
+          "The projectile lands when its perpendicular displacement is zero, which gives the time of flight.",
+          "Range up a plane: R = ut cos θ − ½g sin β t² with t from the normal motion.",
+          "Maximum range up a slope occurs when θ = (90° − β)/2 above the plane.",
+          "Impact is perpendicular to the plane if the velocity along it is zero."
+        ]
+      },
+      {
+        "heading": "Bounces",
+        "points": [
+          "At a smooth wall or plane, only the normal velocity component changes: it is multiplied by e and reversed.",
+          "The tangential component is unchanged.",
+          "Rebound speed = √(tangential² + (e × normal)²).",
+          "e = 1 means the bounce is perfectly elastic."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write the component equations before substituting numbers.",
+          "Use the roots carefully: discard negative times and state both angles when asked.",
+          "Give g = 9.8 m/s² unless stated otherwise.",
+          "Check whether the question uses angles to the horizontal or to the plane."
+        ]
+      }
+    ],
+    "Linear Motion": [
+      {
+        "heading": "Formulas",
+        "points": [
+          "v = u + at, s = ut + ½at², v² = u² + 2as, s = ½(u + v)t.",
+          "Distance in the nth second = s(n) − s(n−1) = u + a(n − ½).",
+          "Gravity: a = −9.8 m/s² for upward-positive motion. A ball thrown up at U reaches the top after U/9.8 s.",
+          "The same height is reached twice by a ball going up and then coming down.",
+          "Distance travelled differs from displacement if direction reverses, so split at the turning point."
+        ]
+      },
+      {
+        "heading": "Speed–time graphs",
+        "points": [
+          "Gradient = acceleration. Area = distance.",
+          "A trapezium has a rising slope, a flat cruise and a falling slope.",
+          "Label axes with units, and mark the coordinates of each corner.",
+          "Average speed = total distance ÷ total time.",
+          "If the graph does not start at zero, the first stage has mean speed (u + v)/2."
+        ]
+      },
+      {
+        "heading": "Meeting problems",
+        "points": [
+          "Write each body's displacement from the same point and time, then equate them.",
+          "With a later start, replace t with (t − delay) for that body.",
+          "Relative motion: relative velocity = difference of velocities, and relative acceleration the difference of accelerations.",
+          "Objects are closest or at equal speed when their relative velocity is zero.",
+          "Passing trains: the fronts must together travel the sum of both lengths."
+        ]
+      },
+      {
+        "heading": "Stopping and safety",
+        "points": [
+          "Stopping distance = u²/(2a).",
+          "A reaction time means travelling at constant speed (u × reaction time) before braking starts.",
+          "Total required distance = reaction distance + braking distance.",
+          "Friction limit on level ground: deceleration up to μg."
+        ]
+      },
+      {
+        "heading": "Collisions in flight",
+        "points": [
+          "Particles that stick together: conserve momentum to find the common speed.",
+          "Then use v² = u² + 2as to find the height reached.",
+          "Add the height of the collision to the extra rise."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Choose a positive direction and keep signs consistent.",
+          "Convert units: km/h to m/s (÷ 3.6) and minutes to seconds.",
+          "List u, v, a, s and t, then pick the formula without the unknown you do not need.",
+          "Show the quadratic and both roots, then choose the valid time."
+        ]
+      }
+    ],
+    "Relative Velocity": [
+      {
+        "heading": "Basic idea",
+        "points": [
+          "**Relative velocity** of A with respect to B: ᴀVʙ = velocity of A − velocity of B.",
+          "Use i (east) and j (north) components and subtract component by component.",
+          "Magnitude = √(x² + y²); direction from tan⁻¹ of the components, stated as an angle from east or north.",
+          "Velocity of A as seen from B is the negative of the velocity of B as seen from A."
+        ]
+      },
+      {
+        "heading": "Closest approach",
+        "points": [
+          "In B's frame, A moves along a straight line at the relative velocity.",
+          "Closest approach is the perpendicular distance from B to that line, d = distance × sin(angle).",
+          "At closest approach the separation vector is perpendicular to the relative velocity.",
+          "Alternatively minimise the squared separation as a function of t and set its derivative to zero.",
+          "The time is found from the along-line distance ÷ relative speed."
+        ]
+      },
+      {
+        "heading": "Collision and interception",
+        "points": [
+          "Bodies collide if the relative position is cancelled by relative velocity: initial relative position + (relative velocity × t) = 0.",
+          "To intercept, match components perpendicular to the line of approach so the relative motion points straight at the target.",
+          "Use the cosine or sine rule on the velocity triangle; the sine rule can give two courses.",
+          "For a minimum interception speed, aim at right angles to the line of sight."
+        ]
+      },
+      {
+        "heading": "Rivers and boats",
+        "points": [
+          "Boat velocity over ground = velocity through water + current.",
+          "Fastest crossing: head straight across, time = width ÷ boat speed; the drift is current × time.",
+          "Shortest path (no drift): aim upstream so the upstream component equals the current, sin θ = v/u.",
+          "If the current is greater than the boat speed, the drift cannot be cancelled; minimise drift using sin θ = u/v.",
+          "Cross-stream speed = u sin θ for a boat heading at θ to the bank."
+        ]
+      },
+      {
+        "heading": "Wind problems",
+        "points": [
+          "Wind **blows from** a direction: a wind from the north-west blows towards the south-east.",
+          "Apparent wind = true wind − observer's velocity.",
+          "With two observations, equate the true wind from each and solve the simultaneous equations for its components.",
+          "Aircraft: ground velocity = airspeed velocity + wind velocity."
+        ]
+      },
+      {
+        "heading": "Communication range",
+        "points": [
+          "If two vessels can signal while within distance R, they are in range over a chord of the circle of radius R.",
+          "Half-chord = √(R² − dmin²), so the time in range = chord ÷ relative speed.",
+          "Solve |relative position|² = R² to find the first time of contact."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw the velocity triangle or vectors with clear labels.",
+          "Give directions clearly, for example 30° north of east, or as a bearing.",
+          "Check which quantity is being asked: relative to A or to B.",
+          "Convert time units (hours to minutes) at the end."
+        ]
+      }
+    ],
+    "Simple Harmonic Motion": [
+      {
+        "heading": "Definition",
+        "points": [
+          "**Simple harmonic motion (SHM)**: acceleration is proportional to displacement from a fixed point and directed towards it, a = −ω²x.",
+          "To prove SHM, show the equation of motion reduces to x″ = −ω²x.",
+          "Period T = 2π/ω. Frequency = 1/T = ω/2π."
+        ]
+      },
+      {
+        "heading": "Equations",
+        "points": [
+          "x = A sin(ωt + ε) or x = A cos(ωt + ε), amplitude A and phase ε.",
+          "v = ω√(A² − x²). Maximum speed = ωA at the centre.",
+          "Maximum acceleration = ω²A at the extremes.",
+          "Using two readings of v at two displacements, subtract v² = ω²(A² − x²) equations to find ω².",
+          "Differentiate twice to verify: x″ = −ω²x."
+        ]
+      },
+      {
+        "heading": "Elastic strings",
+        "points": [
+          "Equilibrium extension e satisfies mg = ke (Hooke's law, T = kx).",
+          "For displacement x below equilibrium: ma = mg − k(e + x) = −kx, so ω² = k/m.",
+          "The motion is SHM only while the string stays taut, so check the amplitude against the equilibrium extension.",
+          "When the string goes slack (natural length), the mass moves freely under gravity; combine the two stages for the total time.",
+          "Strings on both sides: add the net tension difference to get an effective stiffness (for example 8 + 12 = 20)."
+        ]
+      },
+      {
+        "heading": "Floating bodies",
+        "points": [
+          "Upthrust is proportional to the immersed depth, U = kd.",
+          "At equilibrium kd = mg, so k = mg/d.",
+          "Pushed down by x: x″ = −(g/d)x, giving period 2π√(d/g)."
+        ]
+      },
+      {
+        "heading": "Timing and phase",
+        "points": [
+          "Starting at the centre: x = A sin ωt. Starting at an extreme: x = A cos ωt.",
+          "Time from centre to extreme = T/4.",
+          "For a given speed or displacement, solve the trigonometric equation using radians.",
+          "Friction limit: an object on an oscillating table does not slip if ω²A ≤ μg."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "State the sign convention and measure displacement from equilibrium.",
+          "Show the proof steps: force equation, simplify, compare with −ω²x.",
+          "Use radians on your calculator for sin and cos of ωt.",
+          "Give final answers with units and the required decimal places."
+        ]
+      }
+    ],
+    "Statics": [
+      {
+        "heading": "Equilibrium conditions",
+        "points": [
+          "For a body in equilibrium the forces balance in two perpendicular directions and the moments about any point sum to zero.",
+          "**Moment** = force × perpendicular distance from the pivot.",
+          "Take moments about a point where unknown forces act to eliminate them.",
+          "A uniform body's weight acts at its midpoint (centre of gravity)."
+        ]
+      },
+      {
+        "heading": "Force diagrams",
+        "points": [
+          "Draw weight at the centre, normal reactions perpendicular to the surface and tensions along strings.",
+          "A smooth hinge gives a force with two components (X, Y) but no couple.",
+          "A smooth wall or floor gives a normal reaction only; a rough one adds friction along the surface.",
+          "Strings pull and cannot push; a peg or rim reaction is perpendicular to the rod."
+        ]
+      },
+      {
+        "heading": "Beams and hinged rods",
+        "points": [
+          "Vertical supports: R₁ + R₂ = total weight, then use moments about one support to find the other.",
+          "Hinged rod held by a string: moments about the hinge give the tension, then X = T cos θ and Y + T sin θ = W.",
+          "The hinge reaction = √(X² + Y²), with direction arctan(Y/X).",
+          "String length ratios can be found with the sine rule in the geometry."
+        ]
+      },
+      {
+        "heading": "Ladders and friction",
+        "points": [
+          "Wall smooth: the wall force S is horizontal; ground normal R = weight W, friction F = S.",
+          "Moments about the foot of the ladder give S × height = W × (half the horizontal span).",
+          "At limiting equilibrium F = μR, so μ = S/W.",
+          "With friction at the wall as well, add the vertical wall friction to the vertical balance.",
+          "A person climbing increases the moment, so the top is the worst position."
+        ]
+      },
+      {
+        "heading": "Jointed frames",
+        "points": [
+          "Take moments for the whole frame first to find the ground reactions, then for each rod about the joint.",
+          "Equal horizontal friction at both feet means the foot with the smaller normal reaction slips first.",
+          "For symmetric frames, symmetry gives equal vertical reactions at the ends.",
+          "Triangular frame: the centre of gravity can be found from each side's midpoint weighted by its length."
+        ]
+      },
+      {
+        "heading": "Inclined planes and limiting friction",
+        "points": [
+          "Resolve forces parallel and perpendicular to the plane.",
+          "Limiting friction is μR, where R includes any vertical component of an applied force.",
+          "A horizontal push P up a slope: P cos θ = W sin θ + μ(W cos θ + P sin θ)."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always draw the force diagram first; marks are given for it.",
+          "State which point you take moments about and give lever arms as perpendicular distances.",
+          "Use exact surd values (like √3) until the final step.",
+          "Check whether a friction coefficient is given as the limit or a bound (μ ≥ ...)."
+        ]
+      }
+    ],
+    "Moment of Inertia & Rotational Motion": [
+      {
+        "heading": "Moment of inertia",
+        "points": [
+          "**Moment of inertia** I = Σmr² (or ∫r² dm): how much a body resists angular acceleration.",
+          "Uniform rod, length 2ℓ, about its centre: I = mℓ²/3. Rod about its end: 4mℓ²/3.",
+          "Uniform disc about its central perpendicular axis: I = ½mr². Hoop: mr².",
+          "Square of side 2ℓ about a central axis parallel to a side: I = mℓ²/3.",
+          "Annulus of radii a and b: I = ½M(a² + b²)."
+        ]
+      },
+      {
+        "heading": "Derivations",
+        "points": [
+          "Rod: element mass m dx/(2ℓ), so I = (m/2ℓ)∫x² dx from −ℓ to ℓ = mℓ²/3.",
+          "Disc: ring at radius x has mass 2mx dx/r², so I = (2m/r²)∫x³ dx from 0 to r = ½mr².",
+          "Always state the mass element and the limits before integrating.",
+          "Uniform density means mass is proportional to length or area."
+        ]
+      },
+      {
+        "heading": "Axes theorems",
+        "points": [
+          "**Parallel axis**: I = Icm + md², where d is the distance between the parallel axes.",
+          "**Perpendicular axis** (flat laminas): Iz = Ix + Iy.",
+          "A body with holes: subtract the inertia of the removed part, shifted to the axis by the parallel axis theorem.",
+          "Removed mass is proportional to its area: with area ratio 1/16, a hole's mass is a share of the whole.",
+          "The centre of mass of a lamina with a hole: take moments of mass, subtracting the hole's first moment."
+        ]
+      },
+      {
+        "heading": "Energy and rolling",
+        "points": [
+          "Rotational kinetic energy = ½Iω². Rolling without slipping: v = rω.",
+          "Total kinetic energy of a rolling body = ½mv² + ½Iω².",
+          "Energy equation: loss of potential energy mgh = gain of ½Iω² (+ ½mv² if rolling).",
+          "A disc rolling down a slope: a = ⅔ g sin α; friction needed = ⅓ mg sin α ≤ μmg cos α.",
+          "Pulley with I: tension difference × r = Iα, with α = a/r."
+        ]
+      },
+      {
+        "heading": "Compound pendulum",
+        "points": [
+          "Small oscillations about a pivot: T = 2π√(I/(Mgh)), h being the distance from pivot to the centre of mass.",
+          "The equivalent simple pendulum length is L = I/(Mh).",
+          "Find I about the pivot using the parallel axis theorem: for a disc pivoted at the rim, I = 3mr²/2.",
+          "Equate the period to 2π√(L/g) to compare with a simple pendulum.",
+          "Periods use g = 9.8 m/s² and seconds."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show each step of a proof: mass element, integral, limits and final result.",
+          "Use the parallel axis theorem for each rod or disc not on the axis, then add the contributions.",
+          "For energy problems, work out the height lost by the centre of mass, not by the pivot.",
+          "State SI units: kg m² for inertia, rad/s for angular speed."
+        ]
+      }
+    ],
+    "Hydrostatics": [
+      {
+        "heading": "Pressure and density",
+        "points": [
+          "**Density** ρ = mass ÷ volume. **Relative density** = density ÷ density of water (1000 kg/m³).",
+          "**Fluid pressure** at depth h: P = ρgh. Pressure depends on depth, not on the container's shape.",
+          "Thrust on a surface = pressure at its centroid × area.",
+          "Weight of a liquid = ρ × volume × g, so tank-base pressure only counts the liquid's depth."
+        ]
+      },
+      {
+        "heading": "Archimedes' principle",
+        "points": [
+          "**Archimedes' principle**: a body in a fluid feels an upthrust equal to the weight of the fluid displaced.",
+          "Upthrust = ρ_fluid × V_displaced × g.",
+          "A floating body: upthrust = weight, so the immersed fraction = ρ_body ÷ ρ_fluid.",
+          "A tethered fully submerged body: tension = upthrust − weight (or weight − upthrust if it sinks).",
+          "Floating shell: the whole outer volume displaces water but only the shell material has weight."
+        ]
+      },
+      {
+        "heading": "Mixtures and layers",
+        "points": [
+          "Equal volumes of two liquids: density is the arithmetic mean. Equal masses: harmonic mean 2ab/(a + b).",
+          "Alloys: total mass = ρ₁V₁ + ρ₂V₂ with V₁ + V₂ = total volume.",
+          "A body across two liquids: ρ_body = ρ₁(1 − f) + ρ₂f for f the fraction in the denser liquid.",
+          "Immersion in a mixture is the reciprocal of the mean density relative to the body."
+        ]
+      },
+      {
+        "heading": "Floating rods",
+        "points": [
+          "A rod in equilibrium needs both forces and moments to balance.",
+          "Weight acts at the rod's midpoint; upthrust acts at the midpoint of the immersed part.",
+          "For a hinged rod with fraction x immersed: (xW/s)(1 − x/2) = W/2, so x = 1 − √(1 − s).",
+          "Reject the root that gives more than the rod's length (x > 1).",
+          "The angle to the vertical comes from cos θ = (dry depth) ÷ (dry length)."
+        ]
+      },
+      {
+        "heading": "U-tubes and levels",
+        "points": [
+          "Equal pressure at the same level in the same liquid: ρ₁h₁ = ρ₂h₂.",
+          "Heights of liquids above the interface are inversely proportional to their densities.",
+          "A floating body raises a container's water level; displaced volume = area × rise.",
+          "A ship's extra cargo mass = extra displaced water volume × density."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw the forces: weight, upthrust (through the centre of the displaced volume) and any tension or reaction.",
+          "Write the equilibrium equation in words first, then substitute numbers.",
+          "Take care with units: cm³ to m³, g/cm³ to kg/m³.",
+          "Check roots against physical limits, such as a fraction less than 1."
+        ]
+      }
+    ],
+    "Centre of Gravity": [
+      {
+        "heading": "Discrete weights",
+        "points": [
+          "Centre of gravity (x̄, ȳ): x̄ = Σ(w·x) ÷ Σw and ȳ = Σ(w·y) ÷ Σw.",
+          "Multiply each coordinate by its weight, add, and divide by the total weight.",
+          "If the centre is given, use it to form an equation for the unknowns (p, q).",
+          "Solve the horizontal and vertical equations separately, then check with simultaneous equations if needed."
+        ]
+      },
+      {
+        "heading": "Standard centroids",
+        "points": [
+          "**Triangle**: the mean of the three vertices, one third up from each side.",
+          "**Rectangle or square**: the centre. **Circular disc**: its centre.",
+          "Mass is proportional to area for uniform thickness, so weight by area.",
+          "Triangle area = ½ × base × height. Disc area = πr²."
+        ]
+      },
+      {
+        "heading": "Composite laminae",
+        "points": [
+          "Split the shape into simple parts: rectangles, triangles, discs.",
+          "Find each area and centroid, then compute (Σ area × coordinate) ÷ Σ area.",
+          "A quadrilateral can be split along a diagonal into two triangles.",
+          "Place the origin to make the coordinates easy, for example at a corner or the disc centre."
+        ]
+      },
+      {
+        "heading": "Removed parts",
+        "points": [
+          "A hole counts as a negative area with a negative moment.",
+          "Remaining centroid = (whole moment − removed moment) ÷ (whole area − removed area).",
+          "A disc of radius r/2 cut from a disc of radius r removes one quarter of the area.",
+          "A symmetric shape has its centre on the axis of symmetry, so only one coordinate is needed."
+        ]
+      },
+      {
+        "heading": "Suspension and balance",
+        "points": [
+          "A lamina hung from a point rests with its centre of gravity directly below it.",
+          "The angle of a side to the vertical is found from the centroid's horizontal and vertical offsets using tan.",
+          "A shape balances on an edge midpoint if the area moments on each side are equal."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Draw a diagram with coordinates and mark each centroid.",
+          "Show a table of areas, centroid coordinates and moments.",
+          "Check units, such as cm, and keep exact π until the end.",
+          "Check the answer lies within the shape or on the axis of symmetry."
+        ]
+      }
+    ],
+    "Hooke’s Law": [
+      {
+        "heading": "Hooke's law",
+        "points": [
+          "**Hooke's law**: tension T = kx = λx/ℓ, where x is the extension beyond the natural length ℓ, k is the stiffness and λ the modulus of elasticity (k = λ/ℓ).",
+          "A string is slack when shorter than its natural length. It then exerts no force, so T = 0.",
+          "**Elastic energy** stored = ½kx² = λx²/(2ℓ).",
+          "Use extension in metres: 1.5 cm is 0.015 m. Convert lengths before substituting."
+        ]
+      },
+      {
+        "heading": "Equilibrium problems",
+        "points": [
+          "Hanging mass: kx = mg gives the static extension. For stiffness 3mg/ℓ, the extension is ℓ/3.",
+          "Symmetric strings: find the stretched length by trigonometry or Pythagoras, then subtract the natural length.",
+          "Example: 64 cm anchors, tan α = 3/4, so each half-length is 32 ÷ (4/5) = 40 cm and the extension is 40 − 33 = 7 cm.",
+          "Vertical balance: 2T sin α = mg, so T = 24g ÷ (2 × 3/5) = 196 N and k = 196 ÷ 0.07 = 2800 N/m."
+        ]
+      },
+      {
+        "heading": "Proving SHM on a string",
+        "points": [
+          "Let e be the static extension, so mg = ke. Take x as downward displacement from equilibrium.",
+          "Equation of motion: ma = mg − k(e + x) = −kx, so a = −(k/m)x.",
+          "For stiffness 3mg/ℓ: a = −(3g/ℓ)x. This is of the form −ω²x, so the motion is **simple harmonic**, with ω² = 3g/ℓ.",
+          "The result is valid only while the string stays taut, which means the string must not rise above its natural length."
+        ]
+      },
+      {
+        "heading": "Slack string and projectile phase",
+        "points": [
+          "The string goes slack at natural length, a distance e above equilibrium (x = −e).",
+          "Speed there from v² = ω²(A² − x²), with A the amplitude. Example: A = 2ℓ/3 and x = ℓ/3 give v² = (3g/ℓ)(4ℓ²/9 − ℓ²/9) = gℓ.",
+          "After that only gravity acts, so extra rise = v²/(2g) = ℓ/2.",
+          "Total rise above equilibrium = e + v²/(2g) = ℓ/3 + ℓ/2 = 5ℓ/6."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Always define the equilibrium position and the positive direction before writing the equation of motion.",
+          "Check the string is taut throughout before claiming SHM, and state this condition.",
+          "Keep exact answers in terms of ℓ and g, and give units when numbers are used.",
+          "Separate the SHM phase from the free-flight phase; marks are given for each stage and for the final combined height."
+        ]
+      }
+    ],
+    "Further Integration": [
+      {
+        "heading": "Integration by parts",
+        "points": [
+          "**Formula**: ∫u dv = uv − ∫v du.",
+          "Choose u as the part that simplifies when differentiated (a polynomial or a logarithm) and dv as the part you can integrate (eᵗ, sin, cos).",
+          "Repeat the process when the polynomial has degree 2 or more; each round reduces its degree by one.",
+          "Check the answer by differentiating it; you should recover the original integrand."
+        ]
+      },
+      {
+        "heading": "Worked example: ∫t²eᵗ dt",
+        "points": [
+          "First round: u = t², dv = eᵗ dt, so du = 2t dt and v = eᵗ. This gives t²eᵗ − 2∫teᵗ dt.",
+          "Second round: u = t, dv = eᵗ dt gives ∫teᵗ dt = teᵗ − eᵗ.",
+          "Combine: ∫t²eᵗ dt = t²eᵗ − 2teᵗ + 2eᵗ + C = (t² − 2t + 2)eᵗ + C.",
+          "Similarly ∫t e⁻ᵗ dt = −(t + 1)e⁻ᵗ + C."
+        ]
+      },
+      {
+        "heading": "Logarithms and trigonometric functions",
+        "points": [
+          "For ∫t² ln(2t) dt take u = ln(2t), dv = t² dt, so du = dt/t and v = t³/3.",
+          "Then uv − ∫v du = t³ln(2t)/3 − ∫t²/3 dt = (t³/3)[ln(2t) − 1/3] + C.",
+          "For ∫t² sin 2t dt two rounds give −t²cos 2t/2 + t sin 2t/2 + cos 2t/4.",
+          "Work in radians; evaluating a definite integral between 0 and π/2 uses cos π = −1 and sin π = 0."
+        ]
+      },
+      {
+        "heading": "Applications",
+        "points": [
+          "Velocity from acceleration and displacement from velocity: integrate, then use the starting condition to fix the constant.",
+          "Example: v = 2te⁻ᵗ with s(0) = 0 gives s = −2(t + 1)e⁻ᵗ + C, and C = 2, so s = 2 − 2(t + 1)e⁻ᵗ.",
+          "Population: P(t) = integral + C with P(0) given. For dP/dt = t²eᵗ and P(0) = 2200, C = 2198.",
+          "A particle returns to the origin when s = 0 for t > 0, so ignore the root t = 0. Solving ln(2t) = 1/3 gives t = e^(1/3)/2 ≈ 0.70 s."
+        ]
+      },
+      {
+        "heading": "Evaluating answers",
+        "points": [
+          "Substitute the time into every occurrence of t before rounding.",
+          "Keep exact values such as e⁵ or e⁻³ until the final decimal.",
+          "P(5) = 17e⁵ + 2198 ≈ 4,721 people; round a population to a whole number.",
+          "s(3) = 2 − 8e⁻³ ≈ 1.60 m. State the unit in the final answer."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write out u, dv, du and v clearly so the method marks are secured even if arithmetic slips.",
+          "State the constant of integration and use the initial condition to find it.",
+          "Check which sign applies when subtracting the second integral; most errors come from signs.",
+          "Decide whether to give an exact or decimal answer, and round only at the end."
+        ]
+      }
+    ],
+    "Dimensional Analysis": [
+      {
+        "heading": "Basic dimensions and units",
+        "points": [
+          "The base quantities are mass (kg), length (m) and time (s).",
+          "Velocity = m s⁻¹. Acceleration = m s⁻². Force = kg m s⁻². Momentum = kg m s⁻¹.",
+          "Numbers, angles in radians and trigonometric ratios are **dimensionless**: they have no units.",
+          "Constants such as 4 or ½ have no units, so they never affect a dimensional check."
+        ]
+      },
+      {
+        "heading": "Checking a formula",
+        "points": [
+          "Replace each symbol with its units and simplify using the laws of indices.",
+          "Every term in a sum must have the same units. In s = ut + ½at², both ut and ½at² must be lengths.",
+          "Both sides of an equation must have matching units.",
+          "Taking a square root halves each power, so √(m²) = m and √(s⁻²) = s⁻¹."
+        ]
+      },
+      {
+        "heading": "Worked checks",
+        "points": [
+          "a = v²/r: (m/s)² ÷ m = m/s², which is the unit of acceleration.",
+          "s = ut + ½at²: [ut] = (m/s)(s) = m and [½at²] = (m/s²)(s²) = m, matching s.",
+          "√(4Fs/(mω²)): units √[(kg m s⁻²)(m) ÷ (kg s⁻²)] = √(m²) = m, a displacement.",
+          "√(g tan α/r): √[(m/s²) ÷ m] = s⁻¹, which is an angular speed."
+        ]
+      },
+      {
+        "heading": "Choosing between formulas",
+        "points": [
+          "Compute the units of each candidate and keep the one that reduces to the required quantity.",
+          "For velocity, √(2ps/(mt)) gives √[(kg m/s)(m) ÷ (kg s)] = m/s, so it is correct.",
+          "The alternative √(2pm/(st)) gives √(kg²/s²) = kg/s, which is not a velocity, so it is rejected.",
+          "State the rejected formula's units to show why it fails."
+        ]
+      },
+      {
+        "heading": "Using the result",
+        "points": [
+          "Angular speed ω in rad/s converts to turns per minute by 60ω ÷ 2π.",
+          "Example: ω ≈ 0.927 rad/s gives about 8.85 turns per minute, so eight complete turns.",
+          "Count only fully completed turns when asked; do not round up."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Show the units of each part step by step, using brackets such as [ut] = (m/s)(s) = m.",
+          "End with a sentence stating that the result matches the quantity expected.",
+          "Remember that radians and trigonometric ratios drop out of the units.",
+          "Convert 2π radians per turn when counting turns, and show the substitution."
+        ]
+      }
+    ],
+    "Vectors": [
+      {
+        "heading": "Components and magnitude",
+        "points": [
+          "A vector (x, y) = xi + yj, with i pointing east and j north. Negative components mean west or south.",
+          "**Magnitude**: |v| = √(x² + y²). For (3, 4) it is 5; for (−20, −30) it is √1300 ≈ 36.06.",
+          "**Direction**: tan⁻¹(y/x), measured from the axis you name, for example 63.43° north of west for (−2, 4).",
+          "Resolving: a vector of length r at angle θ from east is (r cos θ, r sin θ). 6 km at 60° north of east is (3, 3√3).",
+          "Ratio triangles such as 3-4-5 and 5-12-13 give exact components: 26 kN with tan θ = 12/5 is 26(5, 12)/13 = (10, 24)."
+        ]
+      },
+      {
+        "heading": "Adding, subtracting and scaling",
+        "points": [
+          "Add and subtract vectors component by component: (2, 5) − (3, 4) = (−1, 1).",
+          "Scalar multiple: k(x, y) = (kx, ky). For example −q/2 − r with q = (6, 8) and r = (−4, 3) gives (−3, −4) − (−4, 3) = (1, −7).",
+          "A **resultant** is the vector sum of the individual forces or velocities, combining magnitude and direction.",
+          "To solve qa + rb = c, equate the i and j components and solve the two simultaneous equations."
+        ]
+      },
+      {
+        "heading": "Dot product",
+        "points": [
+          "**Dot product**: a·b = x₁x₂ + y₁y₂. It is a scalar, with units that are the product of the units, such as m²/s².",
+          "a·b = |a||b| cos θ, so cos θ = a·b ÷ (|a||b|).",
+          "If a·b = 0, the vectors are perpendicular. For (6, 8) and (−4, 3), −24 + 24 = 0, so the angle is 90°.",
+          "A negative dot product means an obtuse angle. If asked for the acute crossing angle, take the supplement or use the magnitude."
+        ]
+      },
+      {
+        "heading": "Worked methods",
+        "points": [
+          "Perpendicular vectors: if (p, q) is perpendicular to (14, −9), then 14p − 9q = 0, so (p, q) = k(9, 14). Scale to the required length with k = ±21/√277.",
+          "Angle between (2, 5) and (3, 4): cos θ = 26 ÷ (√29 × 5), giving about 15.07°.",
+          "Simultaneous equations: qa + rb = (1, 13) with a = (2, 5), b = (3, 4) gives 2q + 3r = 1 and 5q + 4r = 13, so q = 5 and r = −3.",
+          "Remember both signs: perpendicular vectors of a given length come in an opposite pair."
+        ]
+      },
+      {
+        "heading": "Common mistakes",
+        "points": [
+          "Mixing up which axis the angle is measured from. State clearly, for example ‘north of west’.",
+          "Dropping negative signs when a component points west or south.",
+          "Forgetting that the dot product multiplies matching components, not i by j.",
+          "Giving a dot product without squared units, or an angle in radians when degrees are expected."
+        ]
+      },
+      {
+        "heading": "Exam tips",
+        "points": [
+          "Write each vector as components first, then perform the operation.",
+          "Include units (m/s, kN, km) with each answer; a dot product has squared units.",
+          "Give angles to two decimal places and state the reference direction.",
+          "Show the formula cos θ = a·b ÷ (|a||b|) before substituting, so method marks are secured."
+        ]
+      }
+    ]
+  }
+}

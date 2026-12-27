@@ -777,9 +777,22 @@ function topicOrder(subject: string, a: string, b: string) {
     : a.localeCompare(b, "en-IE", { numeric: true });
 }
 
+type Note = { heading: string; points: string[] };
+
+// Notes mark key terms as **term**.
+function Point({ text }: { text: string }) {
+  return (
+    <li dir="auto">
+      {text
+        .split(/\*\*(.+?)\*\*/)
+        .map((piece, i) => (i % 2 ? <strong key={i}>{piece}</strong> : piece))}
+    </li>
+  );
+}
+
 function Notes({ name, topic }: { name: string; topic: string }) {
   const subject = bySubject.get(name);
-  const { data, failed } = useBundle<Record<string, string[]>>(
+  const { data, failed } = useBundle<Record<string, Note[]>>(
     subject && subject.file + ".notes",
   );
   const [query, search] = useState("");
@@ -793,9 +806,11 @@ function Notes({ name, topic }: { name: string; topic: string }) {
   const items = subject
     ? sections
         .filter((t) =>
-          [t.name, ...t.tags, ...(data?.[t.name] ?? [])].some((text) =>
-            fold(text).includes(query),
-          ),
+          [
+            t.name,
+            ...t.tags,
+            ...(data?.[t.name] ?? []).flatMap((n) => [n.heading, ...n.points]),
+          ].some((text) => fold(text).includes(query)),
         )
         .map((t) => ({
           title: t.name,
@@ -841,20 +856,22 @@ function Notes({ name, topic }: { name: string; topic: string }) {
         <Loading>Loading notes…</Loading>
       ) : current && data ? (
         <div className="revision">
-          <ol>
-            {data[current.name].map((point, i) => (
-              <li key={i}>
-                <small aria-hidden="true">0{i + 1}</small>
-                <p dir="auto">{point}</p>
-              </li>
-            ))}
-          </ol>
+          {data[current.name].map((note) => (
+            <section key={note.heading}>
+              {note.heading && <h2>{note.heading}</h2>}
+              <ul>
+                {note.points.map((point) => (
+                  <Point key={point} text={point} />
+                ))}
+              </ul>
+            </section>
+          ))}
           <Link
             prefetch={false}
             className="practice-topic"
             href={href(name, current.name)}
           >
-            practise this topic ↗
+            Practice questions ↗
           </Link>
           <nav className="row" aria-label="More notes">
             {index > 0 && (
