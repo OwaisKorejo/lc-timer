@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import Dither from "./Dither";
@@ -29,7 +28,7 @@ async function resizePhoto(file: File) {
   }
 }
 
-export default function Appearance({ showHome }: { showHome: boolean }) {
+export default function Appearance() {
   const [theme, setTheme] = useState("");
   const [background, setBackground] = useState("");
   const [message, setMessage] = useState("");
@@ -125,11 +124,6 @@ export default function Appearance({ showHome }: { showHome: boolean }) {
             </label>
           </div>
         </div>
-        {showHome && (
-          <Link href="/" className="block py-3 underline underline-offset-4">
-            back home
-          </Link>
-        )}
         {message && <p role="status">{message}</p>}
       </section>
     </>
