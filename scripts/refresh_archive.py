@@ -37,7 +37,10 @@ for name, years in sorted(subjects.items()):
             seen.add(path)
             details = row['details']
             # The index omits the level printed on the scheme cover.
-            if path == 'markingschemes/2007/LC003GPO00EV.pdf':
+            if path in {
+                'markingschemes/2007/LC003GPO00EV.pdf',
+                'markingschemes/2009/LC023GP000EV.pdf',
+            }:
                 details = 'Ordinary Level (EV)'
             files.append([path, details])
     if files:
