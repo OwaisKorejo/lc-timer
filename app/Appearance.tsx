@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 
+import Dither from "./Dither";
+
 const PHOTO = "lc-central-background";
 
 async function resizePhoto(file: File) {
@@ -77,9 +79,7 @@ export default function Appearance({ settings }: { settings: boolean }) {
 
   return (
     <>
-      <div className="backdrop" aria-hidden>
-        {background && <img src={background} alt="" />}
-      </div>
+      <Dither photo={background} dark={theme === "dark"} />
       {settings && (
         <section className="appearance">
           <h1>appearance</h1>
