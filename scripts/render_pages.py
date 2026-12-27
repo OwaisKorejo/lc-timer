@@ -1,7 +1,7 @@
 """Render cited pages from a local SEC archive, preserving original page numbers."""
 import json
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -30,6 +30,17 @@ def render(item):
                     clip.y1 = 205
                 elif path.parts[0] != "markingschemes" or number != 5:
                     raise ValueError(f"Check music content before publishing {path} p.{number}")
+            if path.name.startswith("LC032") and not page.rotation:
+                # Some tables are printed sideways without a PDF rotation flag.
+                directions = Counter(
+                    tuple(round(v) for v in line["dir"])
+                    for block in page.get_text("dict", flags=0)["blocks"]
+                    for line in block.get("lines", [])
+                )
+                direction = directions.most_common(1)
+                if direction and direction[0][0] in [(0, -1), (0, 1)]:
+                    page.set_rotation(90 if direction[0][0] == (0, -1) else 270)
+                    clip = page.rect
             zoom = 1200 / clip.width
             pix = page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), clip=clip, alpha=False)
             image = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
@@ -45,6 +56,20 @@ if __name__ == "__main__":
             if not (CACHE / path).resolve().is_relative_to(CACHE.resolve()):
                 raise ValueError(path)
             pages[path].add(row[number])
+    accounting = json.loads((ROOT / "scripts/accounting-pages.json").read_text())
+    context = json.loads((ROOT / "scripts/context-pages.json").read_text())
+    for key, source in accounting.items():
+        year, paper, _ = key.split("/")
+        pages[Path("exampapers", year, paper)].update(source["pages"])
+        pages[Path("markingschemes", year, source["scheme"])].update(source["schemePages"])
+        if extra := source.get("extraScheme"):
+            pages[Path("markingschemes", year, extra["file"])].add(extra["page"])
+    inserts = json.loads((ROOT / "scripts/spanish-inserts.json").read_text())
+    for year, paper in inserts.items():
+        pages[Path("exampapers", year, paper)].add(1)
+    for key, numbers in context.items():
+        year, paper, _ = key.split("/", 2)
+        pages[Path("exampapers", year, paper)].update(numbers)
     with ProcessPoolExecutor(max_workers=3) as pool:
         list(pool.map(render, pages.items()))
     print(sum(map(len, pages.values())), "source pages")

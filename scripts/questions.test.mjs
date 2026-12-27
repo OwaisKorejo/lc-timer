@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 
 const read = (name) =>
   JSON.parse(
@@ -261,4 +261,112 @@ test("Business has a single list of syllabus units, ABQ and initials", () => {
     )
       assert.match(sectionFor(q), /^4\.4 /);
   }
+});
+
+import { practiceQuestions } from "./practice.mjs";
+
+const inserts = JSON.parse(
+  readFileSync(new URL("./spanish-inserts.json", import.meta.url)),
+);
+const context = JSON.parse(
+  readFileSync(new URL("./context-pages.json", import.meta.url)),
+);
+test("practice keeps all parts and original pages together within their own papers", () => {
+  const unclaimed = new Set(Object.keys(context));
+  const files = new Set();
+  for (const [subject, rows] of Map.groupBy(questions, (q) => q.subject)) {
+    const cards = practiceQuestions(rows, context, inserts);
+    const seen = new Set();
+    const byRef = new Map(
+      rows.map((q) => [[q.year, q.paper, q.ref].join("/"), q]),
+    );
+    for (const card of cards) {
+      const key = [card.year, card.paper, card.section, card.ref].join("/");
+      assert.ok(!seen.has(key), key);
+      seen.add(key);
+      for (const part of card.parts) {
+        const id = [card.year, card.paper, part.ref].join("/");
+        const q = byRef.get(id);
+        assert.ok(q && q.scheme === card.scheme && q.level === card.level, id);
+        assert.ok(
+          card.pages.includes(q.page) &&
+            card.schemePages.includes(q.schemePage),
+          id,
+        );
+        assert.ok(
+          (context[id] ?? []).every((p) => card.pages.includes(p)),
+          id,
+        );
+        byRef.delete(id);
+        unclaimed.delete(id);
+      }
+      for (const [folder, file, pages] of [
+        ["exampapers", card.paper, card.pages],
+        ...(card.insert ? [["exampapers", card.insert, [1]]] : []),
+        ["markingschemes", card.scheme, card.schemePages],
+        ...(card.extraScheme
+          ? [["markingschemes", card.extraScheme.file, [card.extraScheme.page]]]
+          : []),
+      ]) {
+        assert.deepEqual(
+          pages,
+          [...new Set(pages)].sort((a, b) => a - b),
+          key,
+        );
+        for (const page of pages)
+          files.add(
+            `../public/papers/${folder}/${card.year}/${file.replace(/\.pdf$/i, "")}/${page}.webp`,
+          );
+      }
+    }
+    assert.equal(byRef.size, 0, subject);
+  }
+  assert.equal(unclaimed.size, 0);
+  for (const path of files)
+    assert.ok(existsSync(new URL(path, import.meta.url)), path);
+});
+
+test("Accounting includes complete statements, independent options and workings", () => {
+  const cards = practiceQuestions(
+    questions.filter((q) => q.subject === "Accounting"),
+    context,
+  );
+  assert.equal(cards.length, 480);
+  for (const [paper, entries] of Map.groupBy(
+    cards,
+    (q) => q.year + "/" + q.paper,
+  )) {
+    const expected = entries[0].year >= 2021 ? ["Q1A", "Q1B"] : ["Q1"];
+    assert.deepEqual(
+      new Set(entries.map((q) => q.ref)),
+      new Set([...expected, "Q2", "Q3", "Q4", "Q5", "Q6", "Q7", "Q8", "Q9"]),
+      paper,
+    );
+  }
+  const current = cards.filter((q) => q.year === 2026 && q.level === "Higher");
+  const club = current.find((q) => q.ref === "Q3");
+  assert.equal(club.section, "Club Accounts");
+  assert.deepEqual(club.pages, [8, 9]);
+  assert.deepEqual(club.schemePages, [13, 14, 15]);
+  assert.equal(
+    current.find((q) => q.ref === "Q1A").section,
+    "Final Accounts – Company",
+  );
+  assert.deepEqual(current.find((q) => q.ref === "Q1A").schemePages, [3, 4, 5]);
+});
+
+test("independent maths parts remain separate, nested parts share context", () => {
+  const maths = practiceQuestions(
+    questions.filter((q) => q.year === 2025 && q.paper === "LC003ALP100EV.pdf"),
+    context,
+  );
+  assert.ok(maths.some((q) => q.ref === "Q2 (a)"));
+  assert.ok(maths.some((q) => q.ref === "Q2 (b)" && q.parts.length === 3));
+  const biology = practiceQuestions(
+    questions.filter((q) => q.year === 2025 && q.paper === "LC025ALP040EV.pdf"),
+    context,
+  );
+  assert.ok(
+    biology.some((q) => q.ref === "Q11 (b), Q11 (c)" && q.parts.length === 10),
+  );
 });
