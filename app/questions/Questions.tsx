@@ -871,7 +871,7 @@ function Notes({ name, topic }: { name: string; topic: string }) {
             className="practice-topic"
             href={href(name, current.name)}
           >
-            practise this topic ↗
+            Practice questions ↗
           </Link>
           <nav className="row" aria-label="More notes">
             {index > 0 && (
