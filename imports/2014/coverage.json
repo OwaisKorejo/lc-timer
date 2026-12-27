@@ -1,0 +1,2839 @@
+{
+  "year": 2014,
+  "entries": 5028,
+  "images": 1859,
+  "notes": [
+    "Exam Finder archive index; English-version papers and Irish-language Irish. Parallel translations not duplicated. Source paths refer to SEC PDFs; only cited WebP pages included.",
+    "Page numbers count PDF pages from the cover. For questions spanning multiple pages the reference identifies the relevant part or principal page. Long responses and drawings may use worked outlines or construction descriptions.",
+    "Aural questions use written question sheets and marking guidance, not audio. See each paper note for known gaps."
+  ],
+  "files": {
+    "exampapers/2014/LC032ALP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (EV)",
+      "entries": 50,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC032ALP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC032GLP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (EV)",
+      "entries": 39,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC032GLP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC032ALP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (EV)",
+      "entries": 50,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC032ALP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC032GLP000EV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (EV)",
+      "entries": 39,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC032GLP000IV.pdf": {
+      "subject": "Accounting",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC026ALP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (EV)",
+      "entries": 44,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC026ALP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC026GLP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 55,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC026GLP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC026ALP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (EV)",
+      "entries": 44,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC026ALP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC026GLP000EV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 55,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC026GLP000IV.pdf": {
+      "subject": "Agricultural Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC024ALP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (EV)",
+      "entries": 19,
+      "status": "cited",
+      "cached": true,
+      "note": "Excluded Q1–4 (paper pp2–3, scheme pp5–7: tests, crop experiments and other practical work) and Q7–8 (paper p5, scheme pp9–10: shared with crop propagation and animal management tasks)."
+    },
+    "exampapers/2014/LC024ALP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC024GLP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (EV)",
+      "entries": 50,
+      "status": "cited",
+      "cached": true,
+      "note": "Excluded Q8–11 (paper pp8–9, scheme pp8–11: animal management, breeding procedures and experiments) and Q13 (paper p11, scheme pp13–14: microbiology, germination and other practical work)."
+    },
+    "exampapers/2014/LC024GLP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC024ALP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (EV)",
+      "entries": 19,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC024ALP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC024GLP000EV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (EV)",
+      "entries": 50,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC024GLP000IV.pdf": {
+      "subject": "Agricultural Science",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC007ALP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC007ALP000IV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC007GLP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Ordinary Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": true,
+      "gap": "No Ordinary Level marking scheme in the 2014 archive; cannot pair this paper with verified scheme pages."
+    },
+    "exampapers/2014/LC007GLP000IV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC007ALP000EV.pdf": {
+      "subject": "Ancient Greek",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC020ALP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 40,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC020ALP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC020GLP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC020GLP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC020ALP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 40,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC020ALP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC020GLP000EV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC020GLP000IV.pdf": {
+      "subject": "Applied Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC059ALP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Higher Level (EV)",
+      "entries": 43,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC059GLP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Ordinary Level (EV)",
+      "entries": 43,
+      "status": "cited",
+      "cached": true,
+      "note": "Q4 is answered from the last lines of the passage on p3. Scheme p3 lists unrelated wording absent from all four options; the entry flags that discrepancy."
+    },
+    "markingschemes/2014/LC059ALP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Higher Level (EV)",
+      "entries": 43,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC059GLP000EV.pdf": {
+      "subject": "Arabic",
+      "label": "Ordinary Level (EV)",
+      "entries": 43,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC014ALP009EV.pdf": {
+      "subject": "Art",
+      "label": "Imaginative Composition / Higher Level (EV)",
+      "entries": 3,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC014ALP009IV.pdf": {
+      "subject": "Art",
+      "label": "Imaginative Composition / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC014ALP010EV.pdf": {
+      "subject": "Art",
+      "label": "Design / Higher Level (EV)",
+      "entries": 33,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC014ALP010IV.pdf": {
+      "subject": "Art",
+      "label": "Design / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC014ALP011EV.pdf": {
+      "subject": "Art",
+      "label": "Craftwork / Higher Level (EV)",
+      "entries": 41,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC014ALP011IV.pdf": {
+      "subject": "Art",
+      "label": "Craftwork / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC014ALP012EV.pdf": {
+      "subject": "Art",
+      "label": "Life Sketching / Higher Level (EV)",
+      "entries": 2,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC014ALP012IV.pdf": {
+      "subject": "Art",
+      "label": "Life Sketching / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC014ALP013EV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Higher Level (EV)",
+      "entries": 30,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC014ALP013IV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC014ALPC00EV.pdf": {
+      "subject": "Art",
+      "label": "Source Paper / Higher Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": true,
+      "gap": "Illustration supplement for Art; see History and Appreciation for questions."
+    },
+    "exampapers/2014/LC014ALPC00IV.pdf": {
+      "subject": "Art",
+      "label": "Source Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC014GLP009EV.pdf": {
+      "subject": "Art",
+      "label": "Imaginative Composition / Ordinary Level (EV)",
+      "entries": 3,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC014GLP009IV.pdf": {
+      "subject": "Art",
+      "label": "Imaginative Composition / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC014GLP010EV.pdf": {
+      "subject": "Art",
+      "label": "Design / Ordinary Level (EV)",
+      "entries": 33,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC014GLP010IV.pdf": {
+      "subject": "Art",
+      "label": "Design / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC014GLP011EV.pdf": {
+      "subject": "Art",
+      "label": "Craftwork / Ordinary Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC014GLP011IV.pdf": {
+      "subject": "Art",
+      "label": "Craftwork / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC014GLP012EV.pdf": {
+      "subject": "Art",
+      "label": "Life Sketching / Ordinary Level (EV)",
+      "entries": 2,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC014GLP012IV.pdf": {
+      "subject": "Art",
+      "label": "Life Sketching / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC014GLP013EV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Ordinary Level (EV)",
+      "entries": 49,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC014GLP013IV.pdf": {
+      "subject": "Art",
+      "label": "History and Appreciation / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC014GLPC00EV.pdf": {
+      "subject": "Art",
+      "label": "Source Paper / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": true,
+      "gap": "Illustration supplement for Art; see History and Appreciation for questions."
+    },
+    "exampapers/2014/LC014GLPC00IV.pdf": {
+      "subject": "Art",
+      "label": "Source Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC014ALP000EV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (EV)",
+      "entries": 109,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC014ALP000IV.pdf": {
+      "subject": "Art",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC014GLP000EV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (EV)",
+      "entries": 129,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC014GLP000IV.pdf": {
+      "subject": "Art",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC025ALP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (EV)",
+      "entries": 94,
+      "status": "cited",
+      "cached": true,
+      "note": "Excluded Q7–10 and Q13 (paper pp6–9,12; scheme pp7–9,12): practical work, DNA analysis and fermentation, including theory sharing these pages."
+    },
+    "exampapers/2014/LC025ALP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC025GLP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (EV)",
+      "entries": 79,
+      "status": "cited",
+      "cached": true,
+      "note": "Excluded Q1–2 (paper p2, food test), Q6–10 (paper pp4–8, scheme pp6–7, shared with lab work and dissection) and Q15 (paper p13, scheme p11, plant practical). Only Q5 used from p4; scheme p5 contains terminology, no procedure."
+    },
+    "exampapers/2014/LC025GLP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC025ALP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (EV)",
+      "entries": 94,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC025ALP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC025GLP000EV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (EV)",
+      "entries": 79,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC025GLP000IV.pdf": {
+      "subject": "Biology",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC559ALP000EV.pdf": {
+      "subject": "Bulgarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC559ALP000EV.pdf": {
+      "subject": "Bulgarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC033ALP000EV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (EV)",
+      "entries": 54,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC033ALP000IV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC033GLP000EV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (EV)",
+      "entries": 60,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC033GLP000IV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC033ALP000EV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (EV)",
+      "entries": 54,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC033ALP000IV.pdf": {
+      "subject": "Business",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC033GLP000EV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (EV)",
+      "entries": 60,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC033GLP000IV.pdf": {
+      "subject": "Business",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC022ALP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 79,
+      "status": "cited",
+      "cached": true,
+      "note": "Q2–3 omitted (paper p3: hot caustic solvent and gas-evolving acid procedures); Q7 omitted (scheme p16: concentrated-acid test); Q8(a–c) omitted (scheme p17: ethyne preparation); Q11(b) omitted (hazardous dichromate decomposition quantities). Q11(a,c) share a paper page with a stoichiometry problem, not a practical protocol."
+    },
+    "exampapers/2014/LC022ALP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC022GLP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 71,
+      "status": "cited",
+      "cached": true,
+      "note": "Q1 omitted (paper p2, scheme p5: flammable ethyne preparation); Q8 omitted (scheme p13: ethene preparation). Q9–10 omitted because paper p6 depicts a corrosive gas diffusion setup."
+    },
+    "exampapers/2014/LC022GLP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC022ALP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 79,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC022ALP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC022GLP000EV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 71,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC022GLP000IV.pdf": {
+      "subject": "Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC008ALP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (EV)",
+      "entries": 90,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC008ALP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC008ALP004EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Higher Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": true,
+      "gap": "Illustrations for Classical Studies; see the written paper for the questions."
+    },
+    "exampapers/2014/LC008ALP004IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC008GLP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 99,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC008GLP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC008GLP004EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": true,
+      "gap": "Illustrations for Classical Studies; see the written paper for the questions."
+    },
+    "exampapers/2014/LC008GLP004IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Picture/Illustration / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC008ALP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (EV)",
+      "entries": 90,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC008ALP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC008GLP000EV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 99,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC008GLP000IV.pdf": {
+      "subject": "Classical Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC029ALP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (EV)",
+      "entries": 27,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC029ALP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC029CLP018EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Practical Paper / Common Level (EV)",
+      "entries": 8,
+      "status": "cited",
+      "cached": true,
+      "note": "Common practical; shared assessment rubric on Higher LC029ALP000EV.pdf pp44–46, also Ordinary pp28–30. Drawing on p2."
+    },
+    "exampapers/2014/LC029CLP018IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Practical Paper / Common Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC029GLP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 30,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC029GLP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC029ALP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (EV)",
+      "entries": 35,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC029ALP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC029GLP000EV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 30,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC029GLP000IV.pdf": {
+      "subject": "Construction Studies",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC567ALP000EV.pdf": {
+      "subject": "Croatian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC567ALP000EV.pdf": {
+      "subject": "Croatian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC547ALP000EV.pdf": {
+      "subject": "Czech",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC547ALP000EV.pdf": {
+      "subject": "Czech",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC038ALP000EV.pdf": {
+      "subject": "Danish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC038ALP000EV.pdf": {
+      "subject": "Danish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC562ALP014EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Higher Level (EV)",
+      "entries": 9,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC562ALP014IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC562ALP015EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B / Higher Level (EV)",
+      "entries": 25,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC562ALP015IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC562GLP014EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Ordinary Level (EV)",
+      "entries": 7,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC562GLP014IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC562GLP015EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B / Ordinary Level (EV)",
+      "entries": 18,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC562GLP015IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Section B / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC562ALP000EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Higher Level (EV)",
+      "entries": 34,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC562ALP000IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC562GLP000EV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Ordinary Level (EV)",
+      "entries": 25,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC562GLP000IV.pdf": {
+      "subject": "Design & Communication Graphics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC017ALP000EV.pdf": {
+      "subject": "Dutch",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true,
+      "note": "No omissions. Deel 3 follows the question paper; the marking scheme reverses options a and b."
+    },
+    "markingschemes/2014/LC017ALP000EV.pdf": {
+      "subject": "Dutch",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC034ALP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (EV)",
+      "entries": 59,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC034ALP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC034GLP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 71,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC034GLP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC034ALP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (EV)",
+      "entries": 59,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC034ALP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC034GLP000EV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (EV)",
+      "entries": 71,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC034GLP000IV.pdf": {
+      "subject": "Economics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC027ALP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (EV)",
+      "entries": 79,
+      "status": "cited",
+      "cached": true,
+      "note": "Q1(p), (q), (r)(i–ii): scheme p8 excluded as it includes enrichment material; no associated page imported."
+    },
+    "exampapers/2014/LC027ALP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC027CLP018EV.pdf": {
+      "subject": "Engineering",
+      "label": "Practical Paper / Common Level (EV)",
+      "entries": 9,
+      "status": "cited",
+      "cached": true,
+      "note": "Common practical; shared assessment rubric on Higher LC027ALP000EV.pdf p22, also Ordinary p18. Drawing sheets on pp3–4."
+    },
+    "exampapers/2014/LC027CLP018IV.pdf": {
+      "subject": "Engineering",
+      "label": "Practical Paper / Common Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC027GLP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (EV)",
+      "entries": 78,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC027GLP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC027ALP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (EV)",
+      "entries": 88,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC027ALP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC027GLP000EV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (EV)",
+      "entries": 78,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC027GLP000IV.pdf": {
+      "subject": "Engineering",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC002ALP100EV.pdf": {
+      "subject": "English",
+      "label": "Paper One / Higher Level (EV)",
+      "entries": 19,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC002ALP200EV.pdf": {
+      "subject": "English",
+      "label": "Paper Two / Higher Level (EV)",
+      "entries": 23,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC002GLP100EV.pdf": {
+      "subject": "English",
+      "label": "Paper One / Ordinary Level (EV)",
+      "entries": 22,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC002GLP200EV.pdf": {
+      "subject": "English",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "entries": 90,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC002ALP000EV.pdf": {
+      "subject": "English",
+      "label": "Higher Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC002GLP000EV.pdf": {
+      "subject": "English",
+      "label": "Ordinary Level (EV)",
+      "entries": 112,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC552ALP000EV.pdf": {
+      "subject": "Estonian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC552ALP000EV.pdf": {
+      "subject": "Estonian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC049ALP000EV.pdf": {
+      "subject": "Finnish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC049ALP000EV.pdf": {
+      "subject": "Finnish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC010ALP000EV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (EV)",
+      "entries": 30,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC010ALP000IV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC010ALPA00EV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 28,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC010ALPA00IV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC010GLP000EV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (EV)",
+      "entries": 63,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC010GLP000IV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC010GLPA00EV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 20,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC010GLPA00IV.pdf": {
+      "subject": "French",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC010ALP000EV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (EV)",
+      "entries": 58,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC010ALP000IV.pdf": {
+      "subject": "French",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC010GLP000EV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (EV)",
+      "entries": 83,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC010GLP000IV.pdf": {
+      "subject": "French",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC005ALP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (EV)",
+      "entries": 106,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC005ALP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC005CLP003EV.pdf": {
+      "subject": "Geography",
+      "label": "Map / Common Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": true,
+      "gap": "Map supplied for the main Geography papers, not a separate question set."
+    },
+    "exampapers/2014/LC005CLP004EV.pdf": {
+      "subject": "Geography",
+      "label": "Picture/Illustration / Common Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": true,
+      "gap": "Photograph supplied for the main Geography papers, not a separate question set."
+    },
+    "exampapers/2014/LC005CLPC00EV.pdf": {
+      "subject": "Geography",
+      "label": "Source Paper / Common Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": true,
+      "gap": "Source supplement for Geography; no standalone question set."
+    },
+    "exampapers/2014/LC005GLP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (EV)",
+      "entries": 112,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC005GLP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC005ALP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (EV)",
+      "entries": 106,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC005ALP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC005GLP000EV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (EV)",
+      "entries": 112,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC005GLP000IV.pdf": {
+      "subject": "Geography",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC011ALP000EV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (EV)",
+      "entries": 35,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC011ALP000IV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC011ALPA00EV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 24,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC011ALPA00IV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC011GLP000EV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (EV)",
+      "entries": 53,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC011GLP000IV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC011GLPA00EV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 22,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC011GLPA00IV.pdf": {
+      "subject": "German",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC011ALP000EV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (EV)",
+      "entries": 59,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC011ALP000IV.pdf": {
+      "subject": "German",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC011GLP000EV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (EV)",
+      "entries": 75,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC011GLP000IV.pdf": {
+      "subject": "German",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC009ALP000EV.pdf": {
+      "subject": "Hebrew Studies",
+      "label": "Higher Level (EV)",
+      "entries": 24,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC009GLP000EV.pdf": {
+      "subject": "Hebrew Studies",
+      "label": "Ordinary Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": true,
+      "gap": "No Ordinary Level marking scheme in the 2014 archive; cannot pair this paper with verified scheme pages."
+    },
+    "markingschemes/2014/LC009ALP000EV.pdf": {
+      "subject": "Hebrew Studies",
+      "label": "Higher Level (EV)",
+      "entries": 24,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC004ALP000EV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (EV)",
+      "entries": 53,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC004ALP000IV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC004GLP000EV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (EV)",
+      "entries": 153,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC004GLP000IV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC004ALP000EV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (EV)",
+      "entries": 106,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC004ALP000IV.pdf": {
+      "subject": "History",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC004GLP000EV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (EV)",
+      "entries": 283,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC004GLP000IV.pdf": {
+      "subject": "History",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC096ALP000EV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Higher Level (EV)",
+      "entries": 53,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC096ALP000IV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC096GLP000EV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Ordinary Level (EV)",
+      "entries": 130,
+      "status": "cited",
+      "cached": true,
+      "note": "Section 3 Topic 5 entirely omitted: unsafe procedure on paper p13. Topics 4 and 6 A1–5 omitted: shared scheme p25 contains unsafe procedure; B and C use applicable marking rubric p21."
+    },
+    "exampapers/2014/LC096GLP000IV.pdf": {
+      "subject": "History (Early Modern)",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC098ALP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (EV)",
+      "entries": 48,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC098ALP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC098GLP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (EV)",
+      "entries": 51,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC098GLP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC098ALP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (EV)",
+      "entries": 48,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC098ALP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC098GLP000EV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (EV)",
+      "entries": 51,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC098GLP000IV.pdf": {
+      "subject": "Home Economics S & S",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC551ALP000EV.pdf": {
+      "subject": "Hungarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC551ALP000EV.pdf": {
+      "subject": "Hungarian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC001ALP100IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper One / Higher Level (IV)",
+      "entries": 39,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC001ALP200IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper Two / Higher Level (IV)",
+      "entries": 54,
+      "status": "cited",
+      "cached": true,
+      "note": "Q4E Canary Wharf: marking rubric gives no story details; effects of the conversation on Éamonn not independently verified."
+    },
+    "exampapers/2014/LC001BLP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Foundation Level (IV)",
+      "entries": 68,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC001GLP100IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper One / Ordinary Level (IV)",
+      "entries": 29,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC001GLP200IV.pdf": {
+      "subject": "Irish",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "entries": 43,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC001ALP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Higher Level (IV)",
+      "entries": 93,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC001BLP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Foundation Level (IV)",
+      "entries": 68,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC001GLP000IV.pdf": {
+      "subject": "Irish",
+      "label": "Ordinary Level (IV)",
+      "entries": 72,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC013ALP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (EV)",
+      "entries": 44,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC013ALP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC013ALPA00EV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 25,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC013ALPA00IV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC013GLP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (EV)",
+      "entries": 46,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC013GLP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC013GLPA00EV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 31,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC013GLPA00IV.pdf": {
+      "subject": "Italian",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC013ALP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (EV)",
+      "entries": 69,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC013ALP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC013GLP000EV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (EV)",
+      "entries": 77,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC013GLP000IV.pdf": {
+      "subject": "Italian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC058ALP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (EV)",
+      "entries": 71,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC058ALP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC058ALPA00EV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 21,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC058ALPA00IV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC058GLP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (EV)",
+      "entries": 74,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC058GLP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC058GLPA00EV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 27,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC058GLPA00IV.pdf": {
+      "subject": "Japanese",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC058ALP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (EV)",
+      "entries": 92,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC058ALP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC058GLP000EV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (EV)",
+      "entries": 101,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC058GLP000IV.pdf": {
+      "subject": "Japanese",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC006ALP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (EV)",
+      "entries": 48,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC006ALP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC006GLP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (EV)",
+      "entries": 51,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC006GLP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC006ALP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Higher Level (EV)",
+      "entries": 48,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC006GLP000EV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (EV)",
+      "entries": 51,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC006GLP000IV.pdf": {
+      "subject": "Latin",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC549ALP000EV.pdf": {
+      "subject": "Latvian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true,
+      "note": "No omissions. The 40-mark essay is III daļa as in the scheme; the paper repeats the II daļa heading."
+    },
+    "markingschemes/2014/LC549ALP000EV.pdf": {
+      "subject": "Latvian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC462CLP000EV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (EV)",
+      "entries": 39,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC462CLP000IV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC462CLP016EV.pdf": {
+      "subject": "Link Modules",
+      "label": "Case Study / Common Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": true,
+      "gap": "Case study stimulus for the main Link Modules paper, not a separate question set."
+    },
+    "exampapers/2014/LC462CLP016IV.pdf": {
+      "subject": "Link Modules",
+      "label": "Case Study / Common Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC462CLP000EV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (EV)",
+      "entries": 39,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC462CLP000IV.pdf": {
+      "subject": "Link Modules",
+      "label": "Common Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC550ALP000EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC550ALP000EV.pdf": {
+      "subject": "Lithuanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC003ALP130EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One: Project Maths / Higher Level (EV)",
+      "entries": 35,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC003ALP130IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One: Project Maths / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC003ALP230EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Higher Level (EV)",
+      "entries": 44,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC003ALP230IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC003BLP130EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One: Project Maths / Foundation Level (EV)",
+      "entries": 50,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC003BLP130IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One: Project Maths / Foundation Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC003BLP230EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Foundation Level (EV)",
+      "entries": 50,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC003BLP230IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Foundation Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC003GLP130EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One: Project Maths / Ordinary Level (EV)",
+      "entries": 42,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC003GLP130IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper One: Project Maths / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC003GLP230EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Ordinary Level (EV)",
+      "entries": 45,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC003GLP230IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Paper Two: Project Maths / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC003ALP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Higher Level (EV)",
+      "entries": 79,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC003ALP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC003BLP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Foundation Level (EV)",
+      "entries": 100,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC003BLP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Foundation Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC003GLP000EV.pdf": {
+      "subject": "Mathematics",
+      "label": "Ordinary Level (EV)",
+      "entries": 87,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC003GLP000IV.pdf": {
+      "subject": "Mathematics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC019ALP000EV.pdf": {
+      "subject": "Modern Greek",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC019ALP000EV.pdf": {
+      "subject": "Modern Greek",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC067ALP006EV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Higher Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067ALP006IV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067ALP007EV.pdf": {
+      "subject": "Music",
+      "label": "Elective / Higher Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067ALP007IV.pdf": {
+      "subject": "Music",
+      "label": "Elective / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067ALP008EV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Higher Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067ALP008IV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067ALPU00EV.pdf": {
+      "subject": "Music",
+      "label": "Unprepared Tests / Higher Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067ALPU00IV.pdf": {
+      "subject": "Music",
+      "label": "Unprepared Tests / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067GLP006EV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067GLP006IV.pdf": {
+      "subject": "Music",
+      "label": "Composing / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067GLP008EV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067GLP008IV.pdf": {
+      "subject": "Music",
+      "label": "Listening / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067GLPU00EV.pdf": {
+      "subject": "Music",
+      "label": "Unprepared Tests / Ordinary Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC067GLPU00IV.pdf": {
+      "subject": "Music",
+      "label": "Unprepared Tests / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "markingschemes/2014/LC067ALP000EV.pdf": {
+      "subject": "Music",
+      "label": "Higher Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "markingschemes/2014/LC067ALP000IV.pdf": {
+      "subject": "Music",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "markingschemes/2014/LC067GLP000EV.pdf": {
+      "subject": "Music",
+      "label": "Ordinary Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "markingschemes/2014/LC067GLP000IV.pdf": {
+      "subject": "Music",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Music materials excluded to avoid reproducing protected notation or audio."
+    },
+    "exampapers/2014/LC021ALP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (EV)",
+      "entries": 97,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC021ALP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC021GLP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (EV)",
+      "entries": 103,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC021GLP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC021ALP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (EV)",
+      "entries": 97,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC021ALP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC021GLP000EV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (EV)",
+      "entries": 103,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC021GLP000IV.pdf": {
+      "subject": "Physics",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC023ALP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 147,
+      "status": "cited",
+      "cached": true,
+      "note": "Q11(a–c) omitted because scheme p27 includes hazardous preparation. Q12(c–d) omitted together because scheme p30 includes hazardous decomposition quantities."
+    },
+    "exampapers/2014/LC023ALP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC023GLP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 133,
+      "status": "cited",
+      "cached": true,
+      "note": "Q11 excluded: scheme p22 contains hazardous flammable gas preparation. Paper p9 contains the question only, not the preparation instructions; retained for Q10."
+    },
+    "exampapers/2014/LC023GLP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC023ALP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (EV)",
+      "entries": 147,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC023ALP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC023GLP000EV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (EV)",
+      "entries": 133,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC023GLP000IV.pdf": {
+      "subject": "Physics & Chemistry",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC548ALP000EV.pdf": {
+      "subject": "Polish",
+      "label": "Higher Level (EV)",
+      "entries": 11,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC548ALP000EV.pdf": {
+      "subject": "Polish",
+      "label": "Higher Level (EV)",
+      "entries": 11,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC018ALP000EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC018ALP000EV.pdf": {
+      "subject": "Portuguese",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC553ALP000EV.pdf": {
+      "subject": "Romanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC553ALP000EV.pdf": {
+      "subject": "Romanian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC099ALP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (EV)",
+      "entries": 60,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC099ALP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC099ALPA00EV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 20,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC099ALPA00IV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC099GLP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (EV)",
+      "entries": 54,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC099GLP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC099GLPA00EV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 20,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC099GLPA00IV.pdf": {
+      "subject": "Russian",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC099ALP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (EV)",
+      "entries": 80,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC099ALP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC099GLP000EV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (EV)",
+      "entries": 74,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC099GLP000IV.pdf": {
+      "subject": "Russian",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC554ALP000EV.pdf": {
+      "subject": "Slovakian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC554ALP000EV.pdf": {
+      "subject": "Slovakian",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC012ALP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (EV)",
+      "entries": 54,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC012ALP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC012ALP015EV.pdf": {
+      "subject": "Spanish",
+      "label": "Section B / Higher Level (EV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": true,
+      "gap": "Higher Spanish Section B reading insert; the corresponding questions are on the main paper."
+    },
+    "exampapers/2014/LC012ALP015IV.pdf": {
+      "subject": "Spanish",
+      "label": "Section B / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC012ALPA00EV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Higher Level (EV)",
+      "entries": 28,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC012ALPA00IV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC012GLP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (EV)",
+      "entries": 32,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC012GLP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC012GLPA00EV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "entries": 22,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC012GLPA00IV.pdf": {
+      "subject": "Spanish",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC012ALP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (EV)",
+      "entries": 82,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC012ALP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC012GLP000EV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (EV)",
+      "entries": 54,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC012GLP000IV.pdf": {
+      "subject": "Spanish",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC039ALP000EV.pdf": {
+      "subject": "Swedish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC039ALP000EV.pdf": {
+      "subject": "Swedish",
+      "label": "Higher Level (EV)",
+      "entries": 13,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC065ALP014EV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Higher Level (EV)",
+      "entries": 25,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC065ALP014IV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC065ALP015EV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Higher Level (EV)",
+      "entries": 62,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC065ALP015IV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC065GLP014EV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Ordinary Level (EV)",
+      "entries": 16,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC065GLP014IV.pdf": {
+      "subject": "Technology",
+      "label": "Section A / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "exampapers/2014/LC065GLP015EV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Ordinary Level (EV)",
+      "entries": 63,
+      "status": "cited",
+      "cached": true
+    },
+    "exampapers/2014/LC065GLP015IV.pdf": {
+      "subject": "Technology",
+      "label": "Section B / Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC065ALP000EV.pdf": {
+      "subject": "Technology",
+      "label": "Higher Level (EV)",
+      "entries": 87,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC065ALP000IV.pdf": {
+      "subject": "Technology",
+      "label": "Higher Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    },
+    "markingschemes/2014/LC065GLP000EV.pdf": {
+      "subject": "Technology",
+      "label": "Ordinary Level (EV)",
+      "entries": 79,
+      "status": "cited",
+      "cached": true
+    },
+    "markingschemes/2014/LC065GLP000IV.pdf": {
+      "subject": "Technology",
+      "label": "Ordinary Level (IV)",
+      "entries": 0,
+      "status": "uncited",
+      "cached": false,
+      "gap": "Irish translation not separately indexed."
+    }
+  }
+}
