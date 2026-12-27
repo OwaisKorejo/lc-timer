@@ -63,10 +63,15 @@ test("every subject with a paper has practice and every question has cited sourc
       paper.get(`exampapers/${q.year}/${q.paper}`)?.includes(q.level),
       key,
     );
-    assert.ok(
-      schemes.get(`markingschemes/${q.year}/${q.scheme}`)?.includes(q.level),
-      key,
-    );
+    const schemePath = `markingschemes/${q.year}/${q.scheme}`;
+    assert.ok(schemes.has(schemePath), key);
+    // The 2001 Accounting PDF contains both levels despite its Higher label.
+    if (schemePath === "markingschemes/2001/LC032ALP1EV.pdf") {
+      const [first, last] = q.level === "Ordinary" ? [23, 34] : [3, 22];
+      assert.ok(q.schemePage >= first && q.schemePage <= last, key);
+    } else {
+      assert.ok(schemes.get(schemePath).includes(q.level), key);
+    }
   }
 });
 
