@@ -1,13 +1,19 @@
 {
   "year": 2007,
-  "rows": 2645,
-  "pages": 912,
+  "rows": 3930,
+  "pages": 1248,
   "notes": [
     "Coverage is per SEC archive file. Indexed means entries are present, not that every unnumbered instruction is a separate question. Page numbers count PDF pages, including covers.",
     "Biology: Higher Q8(b), Higher Q10(c)(iii), Ordinary Q12(c) excluded; corresponding practical sections masked in page images.",
     "Ordinary Mathematics Paper 2 Q11(b)(i): scheme page 70 covers the inequalities; graph continues on page 71. LC003GPO00EV.pdf is Ordinary per its cover.",
     "French: original examples for open writing, marked against the cited rubrics. Aural entries use printed questions and schemes only.",
-    "Unnumbered prompts may use added sublabels. Where a solution spans pages, the entry cites a principal page."
+    "Unnumbered prompts may use added sublabels. Where a solution spans pages, the entry cites a principal page.",
+    "Geography: missing Drogheda OS extract; Higher short Q2(i–iii), Higher Q1A, Q11B, Ordinary Q1A and Q12C omitted. Higher Q8B and Ordinary Q7A cite supplied station references.",
+    "Irish Ordinary Paper II A Q1(a) Coileach Ghleann Phádraig (i): partial answer only; the full sequence could not be independently verified.",
+    "Extended answers are illustrative examples or outlines where schemes give assessment criteria rather than solutions. Early Modern uses the combined History schemes. Spanish Higher literature A Q1(a) 5 supplies marking guidance only.",
+    "Link Modules: Section A uses the published scheme without independent video review. The portfolio rubrics are not additional written questions.",
+    "Construction Studies: Common practical LC029CLP029EV.pdf assessed on p38 of the Higher scheme.",
+    "No audio fetched. Aural questions use the printed papers and schemes. Apparent source inconsistencies are noted in the relevant explanations."
   ],
   "files": [
     {
@@ -581,8 +587,8 @@
       "subject": "Construction Studies",
       "path": "exampapers/2007/LC029ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 32
     },
     {
       "subject": "Construction Studies",
@@ -595,15 +601,15 @@
       "subject": "Construction Studies",
       "path": "exampapers/2007/LC029CLP029EV.pdf",
       "label": "Project / Common Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 1
     },
     {
       "subject": "Construction Studies",
       "path": "exampapers/2007/LC029GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 31
     },
     {
       "subject": "Construction Studies",
@@ -616,15 +622,15 @@
       "subject": "Construction Studies",
       "path": "markingschemes/2007/LC029ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 33
     },
     {
       "subject": "Construction Studies",
       "path": "markingschemes/2007/LC029GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 31
     },
     {
       "subject": "Czech",
@@ -840,8 +846,8 @@
       "subject": "Geography",
       "path": "exampapers/2007/LC005ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 125
     },
     {
       "subject": "Geography",
@@ -854,8 +860,8 @@
       "subject": "Geography",
       "path": "exampapers/2007/LC005GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 130
     },
     {
       "subject": "Geography",
@@ -875,15 +881,15 @@
       "subject": "Geography",
       "path": "markingschemes/2007/LC005ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 125
     },
     {
       "subject": "Geography",
       "path": "markingschemes/2007/LC005GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 130
     },
     {
       "subject": "German",
@@ -959,8 +965,8 @@
       "subject": "History",
       "path": "exampapers/2007/LC004ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 67
     },
     {
       "subject": "History",
@@ -973,8 +979,8 @@
       "subject": "History",
       "path": "exampapers/2007/LC004GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 160
     },
     {
       "subject": "History",
@@ -987,22 +993,22 @@
       "subject": "History",
       "path": "markingschemes/2007/LC004ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 137
     },
     {
       "subject": "History",
       "path": "markingschemes/2007/LC004GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 313
     },
     {
       "subject": "History (Early Modern)",
       "path": "exampapers/2007/LC096ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 70
     },
     {
       "subject": "History (Early Modern)",
@@ -1015,8 +1021,8 @@
       "subject": "History (Early Modern)",
       "path": "exampapers/2007/LC096GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 153
     },
     {
       "subject": "History (Early Modern)",
@@ -1120,22 +1126,22 @@
       "subject": "Irish",
       "path": "exampapers/2007/LC001GLP100IV.pdf",
       "label": "Paper One / Ordinary Level (IV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 22
     },
     {
       "subject": "Irish",
       "path": "exampapers/2007/LC001GLP200IV.pdf",
       "label": "Paper Two / Ordinary Level (IV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 37
     },
     {
       "subject": "Irish",
       "path": "exampapers/2007/LC001GLPA00IV.pdf",
       "label": "Aural Paper / Ordinary Level (IV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 34
     },
     {
       "subject": "Irish",
@@ -1155,92 +1161,92 @@
       "subject": "Irish",
       "path": "markingschemes/2007/LC001GLPO00IV.pdf",
       "label": "Ordinary Level (IV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 93
     },
     {
       "subject": "Italian",
       "path": "exampapers/2007/LC013ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 38
     },
     {
       "subject": "Italian",
       "path": "exampapers/2007/LC013ALPA00EV.pdf",
       "label": "Aural Paper / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 37
     },
     {
       "subject": "Italian",
       "path": "exampapers/2007/LC013GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 53
     },
     {
       "subject": "Italian",
       "path": "exampapers/2007/LC013GLPA00EV.pdf",
       "label": "Aural Paper / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 30
     },
     {
       "subject": "Italian",
       "path": "markingschemes/2007/LC013ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 75
     },
     {
       "subject": "Italian",
       "path": "markingschemes/2007/LC013GLPO0EV.pdf",
       "label": "/ Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 83
     },
     {
       "subject": "Japanese",
       "path": "exampapers/2007/LC058ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 73
     },
     {
       "subject": "Japanese",
       "path": "exampapers/2007/LC058ALPA00EV.pdf",
       "label": "Aural Paper / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 39
     },
     {
       "subject": "Japanese",
       "path": "exampapers/2007/LC058GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 65
     },
     {
       "subject": "Japanese",
       "path": "exampapers/2007/LC058GLPA00EV.pdf",
       "label": "Aural Paper / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 33
     },
     {
       "subject": "Japanese",
       "path": "markingschemes/2007/LC058ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 112
     },
     {
       "subject": "Japanese",
       "path": "markingschemes/2007/LC058GLPO00Ev.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 98
     },
     {
       "subject": "Latin",
@@ -1624,8 +1630,8 @@
       "subject": "Religious Education",
       "path": "exampapers/2007/LC223ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 21
     },
     {
       "subject": "Religious Education",
@@ -1638,8 +1644,8 @@
       "subject": "Religious Education",
       "path": "exampapers/2007/LC223GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 34
     },
     {
       "subject": "Religious Education",
@@ -1652,15 +1658,15 @@
       "subject": "Religious Education",
       "path": "markingschemes/2007/LC223ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 21
     },
     {
       "subject": "Religious Education",
       "path": "markingschemes/2007/LC223GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 34
     },
     {
       "subject": "Romanian",
