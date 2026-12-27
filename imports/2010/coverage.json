@@ -1,7 +1,7 @@
 {
   "year": 2010,
-  "entries": 3931,
-  "images": 1397,
+  "entries": 4596,
+  "images": 1527,
   "notes": [
     "English-version papers plus Irish where cited; an uncited file is not a claim that no questions exist. No PDFs are included.",
     "Mathematics: all numbered parts for the nine EV papers, including Project Maths options. Ordinary Paper 2 Q11(b)(i) cites the inequalities on scheme page 89; its graph continues on page 90.",
@@ -19,7 +19,10 @@
     "Economics: repeated Ordinary Q6(b)(i) labels disambiguated. Engineering: written questions only.",
     "Home Economics: written questions only, not coursework assignments unique to the schemes.",
     "Language composition questions use sample passages and reasoning, not full-length essays.",
-    "Geography: no separate Carrick-on-Suir OS sheet or aerial photograph. Omitted Higher Part 2 Q1A and Q9A; Ordinary Part 1 Q5(i), Q7(i) and the grid reference for Q7(ii); Ordinary Part 2 Q2A, Q8A, Q9B(i–ii), Q10C(i–ii) and Q12A. Long answers are outlines."
+    "Geography: no separate Carrick-on-Suir OS sheet or aerial photograph. Omitted Higher Part 2 Q1A and Q9A; Ordinary Part 1 Q5(i), Q7(i) and the grid reference for Q7(ii); Ordinary Part 2 Q2A, Q8A, Q9B(i–ii), Q10C(i–ii) and Q12A. Long answers are outlines.",
+    "Classical Studies: all ten topics, with separate illustration inserts not indexed as standalone questions.",
+    "Art: EV written questions only. Illustration supplements contain no standalone questions. Practical marking schedules lack separate practical papers.",
+    "Japanese: Ordinary Q1 3(iii) ten bottles is (c), not (d) as labelled by the scheme."
   ],
   "files": {
     "exampapers/2010/LC032ALP000EV.pdf": {
@@ -312,8 +315,8 @@
     "exampapers/2010/LC014ALP000EV.pdf": {
       "subject": "Art",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 84,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC014ALP000IV.pdf": {
@@ -340,8 +343,8 @@
     "exampapers/2010/LC014GLP000EV.pdf": {
       "subject": "Art",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 103,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC014GLP000IV.pdf": {
@@ -382,8 +385,8 @@
     "markingschemes/2010/LC014ALP000EV.pdf": {
       "subject": "Art",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 84,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC014ALP000IV.pdf": {
@@ -396,8 +399,8 @@
     "markingschemes/2010/LC014GLP000EV.pdf": {
       "subject": "Art",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 103,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC014GLP000IV.pdf": {
@@ -592,8 +595,8 @@
     "exampapers/2010/LC008ALP000EV.pdf": {
       "subject": "Classical Studies",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 85,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC008ALP000IV.pdf": {
@@ -620,8 +623,8 @@
     "exampapers/2010/LC008GLP000EV.pdf": {
       "subject": "Classical Studies",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 102,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC008GLP000IV.pdf": {
@@ -648,15 +651,15 @@
     "markingschemes/2010/LC008GLP000EV.pdf": {
       "subject": "Classical Studies",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 102,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC008ALP000EV.pdf": {
       "subject": "Classical Studies",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 85,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC008ALP000IV.pdf": {
@@ -739,15 +742,15 @@
     "exampapers/2010/LC547ALP000EV.pdf": {
       "subject": "Czech",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC547ALP000EV.pdf": {
       "subject": "Czech",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC038ALP000EV.pdf": {
@@ -1012,15 +1015,15 @@
     "exampapers/2010/LC552ALP000EV.pdf": {
       "subject": "Estonian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC552ALP000EV.pdf": {
       "subject": "Estonian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC049ALP000EV.pdf": {
@@ -1425,15 +1428,15 @@
     "exampapers/2010/LC551ALP000EV.pdf": {
       "subject": "Hungarian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC551ALP000EV.pdf": {
       "subject": "Hungarian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC001ALP100IV.pdf": {
@@ -1600,8 +1603,8 @@
     "exampapers/2010/LC058ALP000EV.pdf": {
       "subject": "Japanese",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 106,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC058ALP000IV.pdf": {
@@ -1628,8 +1631,8 @@
     "exampapers/2010/LC058GLP000EV.pdf": {
       "subject": "Japanese",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 84,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC058GLP000IV.pdf": {
@@ -1656,8 +1659,8 @@
     "markingschemes/2010/LC058ALP000EV.pdf": {
       "subject": "Japanese",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 106,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC058ALP000IV.pdf": {
@@ -1670,8 +1673,8 @@
     "markingschemes/2010/LC058GLP000EV.pdf": {
       "subject": "Japanese",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 84,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC058GLP000IV.pdf": {
@@ -1740,15 +1743,15 @@
     "exampapers/2010/LC549ALP000EV.pdf": {
       "subject": "Latvian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC549ALP000EV.pdf": {
       "subject": "Latvian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC462CLP000EV.pdf": {
@@ -1782,15 +1785,15 @@
     "exampapers/2010/LC550ALP000EV.pdf": {
       "subject": "Lithuanian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC550ALP000EV.pdf": {
       "subject": "Lithuanian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC003ALP100EV.pdf": {
@@ -2237,15 +2240,15 @@
     "exampapers/2010/LC548ALP000EV.pdf": {
       "subject": "Polish",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 10,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC548ALP000EV.pdf": {
       "subject": "Polish",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 10,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC018ALP000EV.pdf": {
@@ -2293,15 +2296,15 @@
     "exampapers/2010/LC553ALP000EV.pdf": {
       "subject": "Romanian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC553ALP000EV.pdf": {
       "subject": "Romanian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC099ALP000EV.pdf": {
@@ -2391,15 +2394,15 @@
     "exampapers/2010/LC554ALP000EV.pdf": {
       "subject": "Slovakian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC554ALP000EV.pdf": {
       "subject": "Slovakian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 13,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC012ALP000EV.pdf": {
