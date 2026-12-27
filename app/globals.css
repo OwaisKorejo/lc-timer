@@ -109,10 +109,10 @@ body {
   }
   canvas {
     image-rendering: pixelated;
-    opacity: 0.11;
+    opacity: 0.085;
   }
   canvas[data-photo="yes"] {
-    opacity: 0.19;
+    opacity: 0.14;
   }
 }
 main:has(.question-browser) .backdrop {

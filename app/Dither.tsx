@@ -1,12 +1,17 @@
 import { useEffect, useRef } from "react";
 
-// An 8×8 Bayer matrix distributes lit pixels from sparse dots to solid areas.
-const thresholds = [
-  0, 48, 12, 60, 3, 51, 15, 63, 32, 16, 44, 28, 35, 19, 47, 31, 8, 56, 4, 52,
-  11, 59, 7, 55, 40, 24, 36, 20, 43, 27, 39, 23, 2, 50, 14, 62, 1, 49, 13, 61,
-  34, 18, 46, 30, 33, 17, 45, 29, 10, 58, 6, 54, 9, 57, 5, 53, 42, 26, 38, 22,
-  41, 25, 37, 21,
-];
+// Stable per-pixel thresholds avoid both a repeating grid and frame-to-frame noise.
+function thresholdsFor(size: number) {
+  const values = new Float32Array(size);
+  let seed = 0x47a91e;
+  for (let i = 0; i < size; i++) {
+    seed ^= seed << 13;
+    seed ^= seed >>> 17;
+    seed ^= seed << 5;
+    values[i] = (seed >>> 0) / 4294967296;
+  }
+  return values;
+}
 
 export default function Dither({
   photo,
@@ -27,11 +32,12 @@ export default function Dither({
 
     function render() {
       window.clearInterval(timer);
-      const pixel = Math.max(1.5, canvas.clientWidth / 1050);
+      const pixel = Math.max(1, canvas.clientWidth / 1440);
       const w = (canvas.width = Math.ceil(canvas.clientWidth / pixel));
       const h = (canvas.height = Math.ceil(canvas.clientHeight / pixel));
       if (!w || !h) return;
       const density = new Float32Array(w * h);
+      const thresholds = thresholdsFor(density.length);
       if (image.naturalWidth) {
         const scale = Math.max(w / image.width, h / image.height);
         const width = image.width * scale;
@@ -76,8 +82,7 @@ export default function Dither({
           for (let x = 0; x < w; x++) {
             const i = y * w + x;
             const tone = (density[i] + drift[x] + wave) * fade;
-            frame.data[i * 4 + 3] =
-              tone * 64 > thresholds[(y % 8) * 8 + (x % 8)] + 0.5 ? 255 : 0;
+            frame.data[i * 4 + 3] = tone > thresholds[i] ? 255 : 0;
           }
         }
         ctx!.putImageData(frame, 0, 0);
