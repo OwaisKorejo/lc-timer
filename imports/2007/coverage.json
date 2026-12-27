@@ -1,8 +1,14 @@
 {
   "year": 2007,
-  "rows": 368,
-  "pages": 238,
-  "notes": [],
+  "rows": 1221,
+  "pages": 414,
+  "notes": [
+    "Coverage is per SEC archive file. Indexed means entries are present, not that every unnumbered instruction is a separate question. Page numbers count PDF pages, including covers.",
+    "Biology: Higher Q8(b), Higher Q10(c)(iii), Ordinary Q12(c) excluded; corresponding practical sections masked in page images.",
+    "Ordinary Mathematics Paper 2 Q11(b)(i): scheme page 70 covers the inequalities; graph continues on page 71. LC003GPO00EV.pdf is Ordinary per its cover.",
+    "French: original examples for open writing, marked against the cited rubrics. Aural entries use printed questions and schemes only.",
+    "Unnumbered prompts may use added sublabels. Where a solution spans pages, the entry cites a principal page."
+  ],
   "files": [
     {
       "subject": "Accounting",
@@ -372,8 +378,8 @@
       "subject": "Biology",
       "path": "exampapers/2007/LC025ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 123
     },
     {
       "subject": "Biology",
@@ -386,8 +392,8 @@
       "subject": "Biology",
       "path": "exampapers/2007/LC025GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 134
     },
     {
       "subject": "Biology",
@@ -400,15 +406,15 @@
       "subject": "Biology",
       "path": "markingschemes/2007/LC025ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 123
     },
     {
       "subject": "Biology",
       "path": "markingschemes/2007/LC025GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 134
     },
     {
       "subject": "Bulgarian",
@@ -463,8 +469,8 @@
       "subject": "Chemistry",
       "path": "exampapers/2007/LC022ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 113
     },
     {
       "subject": "Chemistry",
@@ -477,8 +483,8 @@
       "subject": "Chemistry",
       "path": "exampapers/2007/LC022GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 113
     },
     {
       "subject": "Chemistry",
@@ -491,15 +497,15 @@
       "subject": "Chemistry",
       "path": "markingschemes/2007/LC022ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 113
     },
     {
       "subject": "Chemistry",
       "path": "markingschemes/2007/LC022GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 113
     },
     {
       "subject": "Classical Studies",
@@ -792,43 +798,43 @@
       "subject": "French",
       "path": "exampapers/2007/LC010ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 36
     },
     {
       "subject": "French",
       "path": "exampapers/2007/LC010ALPA00EV.pdf",
       "label": "Aural Paper / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 28
     },
     {
       "subject": "French",
       "path": "exampapers/2007/LC010GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 71
     },
     {
       "subject": "French",
       "path": "exampapers/2007/LC010GLPA00EV.pdf",
       "label": "Aural Paper / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 20
     },
     {
       "subject": "French",
       "path": "markingschemes/2007/LC010ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 64
     },
     {
       "subject": "French",
       "path": "markingschemes/2007/LC010GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 91
     },
     {
       "subject": "Geography",
@@ -1520,8 +1526,8 @@
       "subject": "Physics",
       "path": "exampapers/2007/LC021ALP000EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 108
     },
     {
       "subject": "Physics",
@@ -1534,8 +1540,8 @@
       "subject": "Physics",
       "path": "exampapers/2007/LC021GLP000EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "indexed",
+      "rows": 107
     },
     {
       "subject": "Physics",
@@ -1548,15 +1554,15 @@
       "subject": "Physics",
       "path": "markingschemes/2007/LC021ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 108
     },
     {
       "subject": "Physics",
       "path": "markingschemes/2007/LC021GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not cited",
-      "rows": 0
+      "status": "cited",
+      "rows": 107
     },
     {
       "subject": "Physics & Chemistry",
