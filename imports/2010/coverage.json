@@ -1,9 +1,9 @@
 {
   "year": 2010,
-  "entries": 2723,
-  "images": 965,
+  "entries": 3322,
+  "images": 1192,
   "notes": [
-    "English-version papers only in this checkpoint; an uncited file is not a claim that no questions exist. No PDFs are included.",
+    "English-version papers plus Irish where cited; an uncited file is not a claim that no questions exist. No PDFs are included.",
     "Mathematics: all numbered parts for the nine EV papers, including Project Maths options. Ordinary Paper 2 Q11(b)(i) cites the inequalities on scheme page 89; its graph continues on page 90.",
     "Applied Mathematics and Physics: all EV questions and options. Chemistry: entries by labelled part; some multi-instruction prompts share one response.",
     "French: written papers only. The Higher email instructions are answered in one response.",
@@ -13,7 +13,12 @@
     "Accounting: scheme discrepancies at Higher Q1(b) and Ordinary Q5(a)(iii), (v); latter answer found under (c)(i) on same page.",
     "Agricultural Economics: both levels and Part II optional questions. Higher Part II Q3(b)(i) distinguishes the printed ceiling from the supported price used in the scheme.",
     "English: both papers at both levels, including separate options. Longer writing prompts have sample excerpts, not full essays.",
-    "Agricultural Science: excludes pre-filled examples."
+    "Agricultural Science: excludes pre-filled examples.",
+    "Design & Communication Graphics: worked drawings on scheme pages 14–22 rotated upright where needed. C-1 refers to the companion contour map on Section A page 3. Higher C-3 drawing has a stray B-2 caption; its cooker hood drawing matches C-3.",
+    "Common Construction practical uses Higher scheme pages 36–38 once. Link Modules EV marking scheme cover identifies Common Level despite missing archive label. No matching 2010 archive paper for Religious Education or Office Admin And Customer; no Danish scheme, no Ordinary Hebrew Studies or Ancient Greek scheme listed.",
+    "Economics: repeated Ordinary Q6(b)(i) labels disambiguated. Engineering: written questions only.",
+    "Home Economics: written questions only, not coursework assignments unique to the schemes.",
+    "Language composition questions use sample passages and reasoning, not full-length essays."
   ],
   "files": {
     "exampapers/2010/LC032ALP000EV.pdf": {
@@ -189,7 +194,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC007ALP000IV.pdf": {
       "subject": "Ancient Greek",
@@ -203,7 +208,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC007GLP000IV.pdf": {
       "subject": "Ancient Greek",
@@ -217,7 +222,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC020ALP000EV.pdf": {
       "subject": "Applied Mathematics",
@@ -280,28 +285,28 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC059GLP000EV.pdf": {
       "subject": "Arabic",
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC059ALP000EV.pdf": {
       "subject": "Arabic",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC059GLP000EV.pdf": {
       "subject": "Arabic",
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC014ALP000EV.pdf": {
       "subject": "Art",
@@ -462,14 +467,14 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC559ALP000EV.pdf": {
       "subject": "Bulgarian",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC033ALP000EV.pdf": {
       "subject": "Business",
@@ -670,8 +675,8 @@
     "exampapers/2010/LC029ALP000EV.pdf": {
       "subject": "Construction Studies",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 32,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC029ALP000IV.pdf": {
@@ -684,15 +689,15 @@
     "exampapers/2010/LC029CLP029EV.pdf": {
       "subject": "Construction Studies",
       "label": "Project / Common Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 10,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC029GLP000EV.pdf": {
       "subject": "Construction Studies",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 31,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC029GLP000IV.pdf": {
@@ -705,8 +710,8 @@
     "markingschemes/2010/LC029ALP000EV.pdf": {
       "subject": "Construction Studies",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 42,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC029ALP000Iv.pdf": {
@@ -719,8 +724,8 @@
     "markingschemes/2010/LC029GLP000EV.pdf": {
       "subject": "Construction Studies",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 31,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC029GLP000IV.pdf": {
@@ -735,14 +740,14 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC547ALP000EV.pdf": {
       "subject": "Czech",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC038ALP000EV.pdf": {
       "subject": "Danish",
@@ -754,8 +759,8 @@
     "exampapers/2010/LC562ALP000EV.pdf": {
       "subject": "Design & Communication Graphics",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 24,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC562ALP000IV.pdf": {
@@ -768,8 +773,8 @@
     "exampapers/2010/LC562ALP014EV.pdf": {
       "subject": "Design & Communication Graphics",
       "label": "Section A / Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 7,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC562ALP014IV.pdf": {
@@ -782,8 +787,8 @@
     "exampapers/2010/LC562GLP000EV.pdf": {
       "subject": "Design & Communication Graphics",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 15,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC562GLP000IV.pdf": {
@@ -796,8 +801,8 @@
     "exampapers/2010/LC562GLP014EV.pdf": {
       "subject": "Design & Communication Graphics",
       "label": "Section A / Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 8,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC562GLP014IV.pdf": {
@@ -810,8 +815,8 @@
     "markingschemes/2010/LC562ALP000EV.pdf": {
       "subject": "Design & Communication Graphics",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 31,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC562ALP000IV.pdf": {
@@ -824,8 +829,8 @@
     "markingschemes/2010/LC562GLP000EV.pdf": {
       "subject": "Design & Communication Graphics",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 23,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC562GLP000IV.pdf": {
@@ -838,16 +843,16 @@
     "exampapers/2010/LC017ALP000EV.pdf": {
       "subject": "Dutch",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 15,
+      "status": "cited",
+      "cached": true
     },
     "markingschemes/2010/LC017ALP000EV.pdf": {
       "subject": "Dutch",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 15,
+      "status": "cited",
+      "cached": true
     },
     "exampapers/2010/LC034ALP000EV.pdf": {
       "subject": "Economics",
@@ -908,8 +913,8 @@
     "exampapers/2010/LC027ALP000EV.pdf": {
       "subject": "Engineering",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 104,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC027ALP000IV.pdf": {
@@ -922,8 +927,8 @@
     "exampapers/2010/LC027GLP000EV.pdf": {
       "subject": "Engineering",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 87,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC027GLP000IV.pdf": {
@@ -936,8 +941,8 @@
     "markingschemes/2010/LC027ALP000EV.pdf": {
       "subject": "Engineering",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 104,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC027ALP000IV.pdf": {
@@ -950,8 +955,8 @@
     "markingschemes/2010/LC027GLP000EV.pdf": {
       "subject": "Engineering",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 87,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC027GLP000IV.pdf": {
@@ -1008,28 +1013,28 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC552ALP000EV.pdf": {
       "subject": "Estonian",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC049ALP000EV.pdf": {
       "subject": "Finnish",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 13,
+      "status": "cited",
+      "cached": true
     },
     "markingschemes/2010/LC049ALP000EV.pdf": {
       "subject": "Finnish",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 13,
+      "status": "cited",
+      "cached": true
     },
     "exampapers/2010/LC010ALP000EV.pdf": {
       "subject": "French",
@@ -1260,21 +1265,21 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC009GLP000EV.pdf": {
       "subject": "Hebrew Studies",
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC009ALP000EV.pdf": {
       "subject": "Hebrew Studies",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC004ALP000EV.pdf": {
       "subject": "History",
@@ -1363,8 +1368,8 @@
     "exampapers/2010/LC098ALP000EV.pdf": {
       "subject": "Home Economics S & S",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 88,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC098ALP000IV.pdf": {
@@ -1377,8 +1382,8 @@
     "exampapers/2010/LC098GLP000EV.pdf": {
       "subject": "Home Economics S & S",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 96,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC098GLP000IV.pdf": {
@@ -1391,8 +1396,8 @@
     "markingschemes/2010/LC098ALP000EV.pdf": {
       "subject": "Home Economics S & S",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 88,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC098ALP000IV.pdf": {
@@ -1405,8 +1410,8 @@
     "markingschemes/2010/LC098GLP000EV.pdf": {
       "subject": "Home Economics S & S",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 96,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC098GLP000IV.pdf": {
@@ -1421,98 +1426,98 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC551ALP000EV.pdf": {
       "subject": "Hungarian",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC001ALP100IV.pdf": {
       "subject": "Irish",
       "label": "Paper One / Higher Level (IV)",
       "entries": 0,
       "status": "not indexed: Irish version",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC001ALP200IV.pdf": {
       "subject": "Irish",
       "label": "Paper Two / Higher Level (IV)",
       "entries": 0,
       "status": "not indexed: Irish version",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC001ALPA00IV.pdf": {
       "subject": "Irish",
       "label": "Aural Paper / Higher Level (IV)",
       "entries": 0,
       "status": "not indexed: Irish version",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC001BLP100IV.pdf": {
       "subject": "Irish",
       "label": "Paper One / Foundation Level (IV)",
       "entries": 0,
       "status": "not indexed: Irish version",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC001BLPA00IV.pdf": {
       "subject": "Irish",
       "label": "Aural Paper / Foundation Level (IV)",
       "entries": 0,
       "status": "not indexed: Irish version",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC001GLP100IV.pdf": {
       "subject": "Irish",
       "label": "Paper One / Ordinary Level (IV)",
       "entries": 0,
       "status": "not indexed: Irish version",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC001GLP200IV.pdf": {
       "subject": "Irish",
       "label": "Paper Two / Ordinary Level (IV)",
       "entries": 0,
       "status": "not indexed: Irish version",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC001GLPA00IV.pdf": {
       "subject": "Irish",
       "label": "Aural Paper / Ordinary Level (IV)",
       "entries": 0,
       "status": "not indexed: Irish version",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC001ALP000EV.pdf": {
       "subject": "Irish",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC001BLP000IV.pdf": {
       "subject": "Irish",
       "label": "Foundation Level (IV)",
       "entries": 0,
       "status": "not indexed: Irish version",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC001GLP000EV.pdf": {
       "subject": "Irish",
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC013ALP000EV.pdf": {
       "subject": "Italian",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC013ALP000IV.pdf": {
       "subject": "Italian",
@@ -1526,7 +1531,7 @@
       "label": "Aural Paper / Higher Level (EV)",
       "entries": 0,
       "status": "not indexed: listening",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC013ALPA00IV.pdf": {
       "subject": "Italian",
@@ -1540,7 +1545,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC013GLP000IV.pdf": {
       "subject": "Italian",
@@ -1554,7 +1559,7 @@
       "label": "Aural Paper / Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed: listening",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC013GLPA00IV.pdf": {
       "subject": "Italian",
@@ -1568,7 +1573,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC013ALP000IV.pdf": {
       "subject": "Italian",
@@ -1582,7 +1587,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC013GLP000IV.pdf": {
       "subject": "Italian",
@@ -1596,7 +1601,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC058ALP000IV.pdf": {
       "subject": "Japanese",
@@ -1610,7 +1615,7 @@
       "label": "Aural Paper / Higher Level (EV)",
       "entries": 0,
       "status": "not indexed: listening",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC058ALPA00IV.pdf": {
       "subject": "Japanese",
@@ -1624,7 +1629,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC058GLP000IV.pdf": {
       "subject": "Japanese",
@@ -1638,7 +1643,7 @@
       "label": "Aural Paper / Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed: listening",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC058GLPA00IV.pdf": {
       "subject": "Japanese",
@@ -1652,7 +1657,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC058ALP000IV.pdf": {
       "subject": "Japanese",
@@ -1666,7 +1671,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC058GLP000IV.pdf": {
       "subject": "Japanese",
@@ -1680,7 +1685,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC006ALP000IV.pdf": {
       "subject": "Latin",
@@ -1694,7 +1699,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC006GLP000IV.pdf": {
       "subject": "Latin",
@@ -1708,7 +1713,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC006ALP000IV.pdf": {
       "subject": "Latin",
@@ -1722,7 +1727,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC006GLP000IV.pdf": {
       "subject": "Latin",
@@ -1736,20 +1741,20 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC549ALP000EV.pdf": {
       "subject": "Latvian",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC462CLP000EV.pdf": {
       "subject": "Link Modules",
       "label": "Common Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 42,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC462CLP000IV.pdf": {
@@ -1762,8 +1767,8 @@
     "markingschemes/2010/LC462CCLP000EV.pdf": {
       "subject": "Link Modules",
       "label": "/ (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 42,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC462CLP000IV.pdf": {
@@ -1778,14 +1783,14 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC550ALP000EV.pdf": {
       "subject": "Lithuanian",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC003ALP100EV.pdf": {
       "subject": "Mathematics",
@@ -2002,14 +2007,14 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC019ALP000EV.pdf": {
       "subject": "Modern Greek",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC067ALP006EV.pdf": {
       "subject": "Music",
@@ -2233,28 +2238,28 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC548ALP000EV.pdf": {
       "subject": "Polish",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC018ALP000EV.pdf": {
       "subject": "Portuguese",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 13,
+      "status": "cited",
+      "cached": true
     },
     "markingschemes/2010/LC018ALP000EV.pdf": {
       "subject": "Portuguese",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 13,
+      "status": "cited",
+      "cached": true
     },
     "markingschemes/2010/LC223ALP000EV.pdf": {
       "subject": "Religious Education",
@@ -2289,21 +2294,21 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC553ALP000EV.pdf": {
       "subject": "Romanian",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC099ALP000EV.pdf": {
       "subject": "Russian",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC099ALP000IV.pdf": {
       "subject": "Russian",
@@ -2317,7 +2322,7 @@
       "label": "Aural Paper / Higher Level (EV)",
       "entries": 0,
       "status": "not indexed: listening",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC099ALPA00IV.pdf": {
       "subject": "Russian",
@@ -2331,7 +2336,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC099GLP000IV.pdf": {
       "subject": "Russian",
@@ -2345,7 +2350,7 @@
       "label": "Aural Paper / Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed: listening",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC099GLPA00IV.pdf": {
       "subject": "Russian",
@@ -2359,7 +2364,7 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC099ALP000IV.pdf": {
       "subject": "Russian",
@@ -2373,7 +2378,7 @@
       "label": "Ordinary Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC099GLP000IV.pdf": {
       "subject": "Russian",
@@ -2387,14 +2392,14 @@
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "markingschemes/2010/LC554ALP000EV.pdf": {
       "subject": "Slovakian",
       "label": "Higher Level (EV)",
       "entries": 0,
       "status": "not indexed",
-      "cached": false
+      "cached": true
     },
     "exampapers/2010/LC012ALP000EV.pdf": {
       "subject": "Spanish",
@@ -2497,16 +2502,16 @@
     "exampapers/2010/LC039ALP000EV.pdf": {
       "subject": "Swedish",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 14,
+      "status": "cited",
+      "cached": true
     },
     "markingschemes/2010/LC039ALP000EV.pdf": {
       "subject": "Swedish",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
-      "cached": false
+      "entries": 14,
+      "status": "cited",
+      "cached": true
     },
     "exampapers/2010/LC065ALP014EV.pdf": {
       "subject": "Technology",
