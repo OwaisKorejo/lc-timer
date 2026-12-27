@@ -7,9 +7,17 @@ import { examOrder } from "./order.mjs";
 import "./questions.css";
 
 type Subject = keyof typeof archive;
-type Question = (typeof import("./questions.json"))[number] & {
+type Part = (typeof import("./questions.json"))[number];
+type Question = Pick<
+  Part,
+  "subject" | "level" | "year" | "paper" | "scheme" | "page" | "ref"
+> & {
   section: string;
-  crops: number[][];
+  pages: number[];
+  schemePages: number[];
+  insert?: string;
+  extraScheme?: { file: string; page: number };
+  parts: Pick<Part, "ref" | "topic" | "question" | "answer" | "why">[];
 };
 const types = {
   exampapers: "Exam paper",
@@ -305,21 +313,14 @@ function paperLabel(q: Question) {
   return label.replace("Paper One", "Paper 1").replace("Paper Two", "Paper 2");
 }
 
-async function croppedPNG(
-  image: HTMLImageElement,
-  width: number,
-  top: number,
-  bottom: number,
-) {
+async function pagePNG(image: HTMLImageElement) {
   await image.decode();
-  const scale = image.naturalWidth / width;
-  const y = Math.round(top * scale);
   const canvas = document.createElement("canvas");
   canvas.width = image.naturalWidth;
-  canvas.height = Math.min(image.naturalHeight, Math.round(bottom * scale)) - y;
+  canvas.height = image.naturalHeight;
   const context = canvas.getContext("2d");
   if (!context) throw new Error("Canvas unavailable");
-  context.drawImage(image, 0, -y);
+  context.drawImage(image, 0, 0);
   return new Promise<Blob>((resolve, reject) =>
     canvas.toBlob(
       (blob) => (blob ? resolve(blob) : reject(new Error("PNG unavailable"))),
@@ -328,7 +329,17 @@ async function croppedPNG(
   );
 }
 
-function SourceImage({ q, scheme = false }: { q: Question; scheme?: boolean }) {
+function SourceImage({
+  q,
+  scheme = false,
+  page,
+  filename,
+}: {
+  q: Question;
+  scheme?: boolean;
+  page: number;
+  filename: string;
+}) {
   const image = useRef<HTMLImageElement>(null);
   const [status, setStatus] = useState<
     "idle" | "copying" | "copied" | "failed"
@@ -339,9 +350,7 @@ function SourceImage({ q, scheme = false }: { q: Question; scheme?: boolean }) {
     return () => window.clearTimeout(timer);
   }, [status]);
   const [failed, setFailed] = useState(false);
-  const [width, height, top, bottom] = q.crops[scheme ? 1 : 0];
-  const file = (scheme ? q.scheme : q.paper).replace(/\.pdf$/i, "");
-  const page = scheme ? q.schemePage : q.page;
+  const file = filename.replace(/\.pdf$/i, "");
   const folder = scheme ? "markingschemes" : "exampapers";
   const src = `/papers/${folder}/${q.year}/${encodeURIComponent(file)}/${page}.webp`;
   const label = scheme ? "marking scheme" : "question";
@@ -354,7 +363,7 @@ function SourceImage({ q, scheme = false }: { q: Question; scheme?: boolean }) {
       // WebKit needs write() during the tap, before PNG encoding finishes.
       await navigator.clipboard.write([
         new ClipboardItem({
-          "image/png": croppedPNG(image.current, width, top, bottom),
+          "image/png": pagePNG(image.current),
         }),
       ]);
       setStatus("copied");
@@ -362,73 +371,85 @@ function SourceImage({ q, scheme = false }: { q: Question; scheme?: boolean }) {
       setStatus("failed");
     }
   }
-  if (failed)
-    return (
-      <p role="status">
-        Image unavailable. Open the {label} PDF for page {page}.
-      </p>
-    );
   return (
     <div className="source">
-      <a
-        className="source-image"
-        href={src}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`Enlarge ${label} for ${q.ref}, page ${page}`}
-        style={{ aspectRatio: `${width} / ${bottom - top}` }}
-      >
-        <img
-          ref={image}
-          loading="lazy"
-          decoding="async"
-          src={src}
-          width={width}
-          height={height}
-          style={{ top: `${(-100 * top) / (bottom - top)}%` }}
-          alt={`${q.year} ${q.subject} ${q.level} ${q.ref} — ${label} page ${page}`}
-          onError={() => setFailed(true)}
-        />
-      </a>
-      <button
-        className="copy-image"
-        type="button"
-        onClick={copy}
-        disabled={status === "copying"}
-        title={`Copy ${label} image`}
-        aria-label={`Copy ${label} image for ${q.ref}`}
-      >
-        <svg
-          aria-hidden
-          viewBox="0 0 24 24"
-          width="19"
-          height="19"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.65"
-          strokeLinecap="round"
-          strokeLinejoin="round"
+      <div className="row">
+        <span>
+          {scheme
+            ? label
+            : filename === q.insert
+              ? "reading passage"
+              : paperLabel(q)}
+        </span>
+        <a
+          target="_blank"
+          rel="noopener noreferrer"
+          href={pdf(`${folder}/${q.year}/${filename}`) + "#page=" + page}
         >
-          {status === "copied" ? (
-            <path d="M4 12l5 5L20 6" />
-          ) : (
-            <>
-              <rect x="8" y="8" width="12" height="13" rx="2" />
-              <path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1" />
-            </>
-          )}
-        </svg>
-      </button>
-      <span
-        role="status"
-        className={status === "failed" ? "copy-warning" : "sr-only"}
-      >
-        {status === "failed"
-          ? "Couldn’t copy. Open the image, then touch and hold to copy it."
-          : status === "copied"
-            ? "Image copied"
-            : ""}
-      </span>
+          p. {page} ↗
+        </a>
+      </div>
+      {failed ? (
+        <p role="status">Image unavailable. Open the PDF above.</p>
+      ) : (
+        <>
+          <a
+            className="source-image"
+            href={src}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Enlarge ${label} for ${q.ref}, page ${page}`}
+          >
+            <img
+              ref={image}
+              loading="lazy"
+              decoding="async"
+              src={src}
+              alt={`${q.year} ${q.subject} ${q.level} ${q.ref} — ${label} page ${page}`}
+              onError={() => setFailed(true)}
+            />
+          </a>
+          <button
+            className="copy-image"
+            type="button"
+            onClick={copy}
+            disabled={status === "copying"}
+            title={`Copy ${label} image`}
+            aria-label={`Copy ${label} image for ${q.ref}, page ${page}`}
+          >
+            <svg
+              aria-hidden
+              viewBox="0 0 24 24"
+              width="19"
+              height="19"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.65"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              {status === "copied" ? (
+                <path d="M4 12l5 5L20 6" />
+              ) : (
+                <>
+                  <rect x="8" y="8" width="12" height="13" rx="2" />
+                  <path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1" />
+                </>
+              )}
+            </svg>
+          </button>
+          <span
+            role="status"
+            className={status === "failed" ? "copy-warning" : "sr-only"}
+          >
+            {status === "failed"
+              ? "Couldn’t copy. Open the image, then touch and hold to copy it."
+              : status === "copied"
+                ? "Image copied"
+                : ""}
+          </span>
+        </>
+      )}
     </div>
   );
 }
@@ -443,29 +464,64 @@ function Answer({ q }: { q: Question }) {
       </summary>
       {open && (
         <>
-          <div className="row">
-            <span>marking scheme</span>
-            <a
-              target="_blank"
-              rel="noopener noreferrer"
-              href={
-                pdf(`markingschemes/${q.year}/${q.scheme}`) +
-                "#page=" +
-                q.schemePage
-              }
-            >
-              p. {q.schemePage} ↗
-            </a>
-          </div>
-          <SourceImage q={q} scheme />
-          <div className="answer" dir="auto">
-            {q.answer}
-          </div>
-          <strong>why this works</strong>
-          <p dir="auto">{q.why}</p>
+          {q.schemePages.map((page) => (
+            <SourceImage
+              key={page}
+              q={q}
+              scheme
+              page={page}
+              filename={q.scheme}
+            />
+          ))}
+          {q.extraScheme && (
+            <SourceImage
+              q={q}
+              scheme
+              page={q.extraScheme.page}
+              filename={q.extraScheme.file}
+            />
+          )}
+          {q.parts.map((part) => (
+            <div className="worked-part" key={part.ref}>
+              {q.parts.length > 1 && <strong>{part.ref}</strong>}
+              <div className="answer" dir="auto">
+                {part.answer}
+              </div>
+              <strong>why this works</strong>
+              <p dir="auto">{part.why}</p>
+            </div>
+          ))}
         </>
       )}
     </details>
+  );
+}
+
+function Supplements({ q }: { q: Question }) {
+  if (!["Geography", "Classical Studies", "Art"].includes(q.subject))
+    return null;
+  const supplements = archive[q.subject as Subject].filter(
+    ([file, label]) =>
+      file.startsWith(`exampapers/${q.year}/`) &&
+      !/IV\.pdf$/i.test(file) &&
+      (label.includes(q.level) || !/Higher|Ordinary/.test(label)) &&
+      (/Map|Source Paper|Illustration/.test(label) ||
+        /LC008GLP0004BV/.test(file)),
+  );
+  if (!supplements.length) return null;
+  return (
+    <div className="supplements">
+      {supplements.map(([file, label]) => (
+        <a
+          key={file}
+          href={pdf(file)}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {label.split(" / ")[0] || "Illustrations"} ↗
+        </a>
+      ))}
+    </div>
   );
 }
 
@@ -477,7 +533,7 @@ function Practice({
   allTopics: boolean;
 }) {
   const [oldest, setOldest] = useState(false);
-  const [limit, setLimit] = useState(40);
+  const [limit, setLimit] = useState(12);
   const [year, setYear] = useState("");
   const [level, setLevel] = useState("");
   const [query, search] = useState("");
@@ -488,7 +544,16 @@ function Practice({
         (!level || q.level === level) &&
         (!query ||
           fold(
-            [q.section, q.topic, paperLabel(q), q.ref, q.question].join(" "),
+            [
+              q.section,
+              paperLabel(q),
+              q.ref,
+              ...q.parts.flatMap((part) => [
+                part.ref,
+                part.topic,
+                part.question,
+              ]),
+            ].join(" "),
           ).includes(query)),
     )
     .sort(examOrder(oldest));
@@ -519,28 +584,30 @@ function Practice({
       </div>
       {!matches.length && empty}
       {matches.slice(0, limit).map((q) => (
-        <article key={[q.year, q.paper, q.ref, q.question].join(":")}>
-          <div className="row">
-            <span>
-              {q.year} · {q.level} · {q.ref}
-            </span>
-            <a
-              target="_blank"
-              rel="noopener noreferrer"
-              href={pdf(`exampapers/${q.year}/${q.paper}`) + "#page=" + q.page}
-            >
-              {paperLabel(q)} · p. {q.page} ↗
-            </a>
-          </div>
+        <article key={[q.year, q.paper, q.section, q.ref].join(":")}>
+          <h2 className="row">
+            {q.year} · {q.level} · {q.ref}
+          </h2>
           {allTopics && (
             <a className="topic-link" href={href(q.subject, q.section)}>
               {q.section}
             </a>
           )}
-          <h2 className="sr-only" dir="auto">
-            {q.question}
-          </h2>
-          <SourceImage q={q} />
+          {q.parts.length > 1 && q.subject !== "Accounting" && (
+            <p className="part-list">
+              {q.parts.map((part) => part.ref).join(" · ")}
+            </p>
+          )}
+          {q.parts.map((part) => (
+            <p key={part.ref} className="sr-only" dir="auto">
+              {part.ref}: {part.question}
+            </p>
+          ))}
+          <Supplements q={q} />
+          {q.insert && <SourceImage q={q} page={1} filename={q.insert} />}
+          {q.pages.map((page) => (
+            <SourceImage key={page} q={q} page={page} filename={q.paper} />
+          ))}
           <Answer q={q} />
         </article>
       ))}
@@ -548,7 +615,7 @@ function Practice({
         <button
           type="button"
           className="more"
-          onClick={() => setLimit(limit + 40)}
+          onClick={() => setLimit(limit + 12)}
         >
           show more ({limit} of {matches.length})
         </button>

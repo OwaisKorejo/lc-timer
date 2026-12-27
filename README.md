@@ -40,10 +40,10 @@ Use the top-left appearance control to select a theme or a local background. Bac
 
 ## Study by question
 
-The home screen links to topic practice and the [past paper finder](http://localhost:3000/#papers). The finder filters the Leaving Cert archive by subject, year, level, language and document type. The copy icon writes just the visible question or marking-scheme crop to the clipboard as PNG. Clipboard access requires HTTPS or localhost and a browser that permits image writes.
+The home screen links to topic practice and the [past paper finder](http://localhost:3000/#papers). The finder filters the Leaving Cert archive by subject, year, level, language and document type. The copy icon writes the selected paper or marking-scheme page to the clipboard as PNG. Clipboard access requires HTTPS or localhost and a browser that permits image writes.
 
 Open the **questions** tab or link directly to `/#questions/Mathematics/Algebra`.
-The timer stays mounted while you practise. Selecting an exam section loads just that subject’s questions and crops. Search also matches the original, more detailed topic tags.
+The timer stays mounted while you practise. Selecting an exam section loads just that subject’s questions and page references. Search also matches the original, more detailed topic tags.
 
 The dev and build scripts run `node scripts/build-subjects.mjs` to generate the section index and per-subject JSON. Rerun it after editing data or section rules during development. Section names follow the [Studyclix Leaving Cert index](https://www.studyclix.ie/sitemap.xml) where available, with related choices grouped under their exam section. For subjects without a matching index, follow the structure of the paper.
 
@@ -55,7 +55,7 @@ Source documents: State Examinations Commission, including copies in the [Irish 
 
 ### Source screenshots
 
-The browser uses static WebP images generated from the original exam and marking-scheme PDFs, not screenshots of the adapted text. Each cited page is stored once. Questions and answers use independent regions; if labels are ambiguous or the page is scanned, the viewer can show the full page. Select the image to see the full-resolution source. Marking schemes may provide a rubric rather than a model answer.
+The browser uses static WebP images generated from the original exam and marking-scheme PDFs, not screenshots of the adapted text. Each cited page is stored once. Practice groups related parts and shows full pages so that tables and diagrams stay visible. `scripts/accounting-pages.json` lists complete question and scheme spans, including the independent Q1 options from 2021. Other papers use their cited pages, additional setup pages in `scripts/context-pages.json` and separate Spanish reading inserts in `scripts/spanish-inserts.json`. Some supplementary documents, listening recordings and excluded material are not available inline. Select the image to see the full-resolution source. Marking schemes may provide a rubric rather than a model answer.
 
 To add questions, keep the source PDFs outside Git under `<archive>/{exampapers,markingschemes}/<year>/<filename>`. Run the following from the repository root with Python 3.12, PyMuPDF 2.3 and Pillow 13.0.0 in a virtual environment:
 
@@ -65,4 +65,4 @@ python scripts/page_regions.py <archive>
 node --test scripts/questions.test.mjs
 ```
 
-The renderer skips existing images. Remove an affected WebP before rebuilding if a source changes. Check the question and scheme crops visually, especially scans, tables and multi-page tasks. Commit the generated images and region index alongside the entries. No Python runtime or source PDFs are needed for deployment.
+The renderer skips existing images. Remove an affected WebP before rebuilding if a source changes. Check the question and scheme pages visually, especially scans, tables and multi-page tasks. Commit the generated images and region index alongside the entries. No Python runtime or source PDFs are needed for deployment.

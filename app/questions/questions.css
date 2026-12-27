@@ -175,10 +175,9 @@
     background: white;
   }
   .source-image img {
-    position: absolute;
     width: 100%;
     height: auto;
-    left: 0;
+    aspect-ratio: auto 1 / 1.414;
   }
   summary {
     list-style: none;
@@ -271,7 +270,7 @@
     font-size: 1.125rem;
     text-align: center;
   }
-  article .row {
+  .source .row {
     padding-right: 2.75rem;
     min-height: 44px;
   }
@@ -283,7 +282,7 @@
   }
   .copy-image {
     position: absolute;
-    top: -44px;
+    top: 0;
     right: 0;
     width: 44px;
     height: 44px;
@@ -301,8 +300,26 @@
     font-size: 0.875rem;
     margin-top: 0.75rem;
   }
-  article:has(.topic-link) > .row {
-    padding-right: 0;
+  article h2.row {
+    color: var(--foreground);
+    font-size: 0.875rem;
+  }
+  .supplements {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-block: 0.75rem;
+    text-decoration: underline;
+    font-size: 0.875rem;
+  }
+  .part-list {
+    color: var(--secondary);
+    font-size: 0.8rem;
+    margin-top: 0.4rem;
+  }
+  .source + .source,
+  .worked-part {
+    margin-top: 1.25rem;
   }
   .topic-link {
     display: flex;
