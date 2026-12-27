@@ -1,11 +1,12 @@
 {
   "year": 2001,
-  "rows": 1428,
-  "images": 460,
+  "rows": 2477,
+  "images": 792,
   "notes": [
     "New questions only. One-based PDF pages including covers. Existing 2001 rows left untouched; Irish-language translations of the same paper are not repeated.",
     "Sources: Exam Finder archive index; SEC copies at https://exam-papers.stikleaf.com/{collection}/2001/lc/{numeric subject code}/{filename}. The ash12321/exam-papers dataset lists no 2001 files.",
     "Aural and video questions use printed tasks and marking keys, not recordings. Open responses are original examples; the scheme may give criteria rather than a model answer.",
+    "LC001ALP100IV.pdf — 27 rows. No gaps. All composition choices have short illustrative answers; the scanned scheme gives rubrics, not model prose.\nLC001ALP200IV.pdf — 63 rows. Q2 B (a) (ii): Gilbert verified, Eoin and Frainc Mac Mathúna omitted; the required second character could not be substantiated from the paper or general Q2 rubric. Q2 A (a) (i) uses Teatrarc na Gaililí as the choice. Optional course examples are illustrations, not an official prescribed list. Scheme LC001ALP1IV includes both papers.\nLC001ALPA00IV.pdf — 45 rows. Complete, keyed to transcript pp10–14 in LC001ALP1IV. B Comhrá 1 Mír 2 Q2 (ii) prompt on p3; p4 is a continuation answer line only.\nLC001GLP100IV.pdf — 19 rows. No gaps. Open composition answers abbreviated; scheme gives rubrics.\nLC001GLP200IV.pdf — 30 rows. A Q1 (a) Amuigh Liom Féin (i) and (ii) omitted: events after Máire Bhán reaches the well and Daideo’s actions could not be verified from the prompt or marking rubric. Gafa alternative covered. Spurious p7 footer and blank pp8–9. Scheme LC001GLP1IV includes both papers.\nLC001GLPA00IV.pdf — 34 rows. Complete; scheme LC001GLP1IV transcript pp9–13.\nLC001BLP100IV.pdf — 47 rows. No gaps. Q3 (c) 2 uses tying the bags, an alternative in the scheme. Q4 pictures partly obscure poster details; samples supply missing details. Q5 (b) split into form and paragraph.\nLC001BLPA00IV .pdf — 22 rows. Complete; preserve literal space before .pdf despite malformed archive language label. Q9(b) uses New Zealand explicitly as scheme choice only, not fact. LC001BLP1IV p2 contains the key; its pp10–15 are unrelated Higher/Ordinary listening material.",
     "LC010ALPO00EV.pdf: 32 rows. All numbered parts and writing alternatives covered. Q2 6 rubric spans scheme pp. 4–5; writing options p. 5, common grid p. 6.\nLC010ALPA00EV.pdf: 28 rows. All listening items covered from question paper and key (scheme pp. 7–10, repeated on pp. 11–14); no audio supplied or used.\nLC010GLPO00EV.pdf: 63 rows. All numbered parts and writing alternatives covered. A(b) 6–9 marked together on scheme pp. 14–15. C(b) uses 36 rue Pascale as on exam p. 14 and scheme p. 18; scheme appendix p. 23 inconsistently gives 26. Q4 Irish introduction p. 8 has unrelated trailing text; used English/French.\nLC010GLPA00EV.pdf: 20 rows. All listening items covered from question paper and key (scheme pp. 20–23); no audio supplied or used.\nAll four: short samples for open items, integrated bullet instructions retained within each single composition. No separate IV duplicates.",
     "LC012ALPO00EV.pdf — 55 rows, no question gaps. Scheme LC012ALP1EV.pdf pp. 7–13, 15. Section B passage is a loose insert on PDF p. 17, not PDF p. 7 (placeholder); questions on pp. 8–9. Q5 on Bibiana is asked on p. 3; p. 14 is only answer space. Both unnumbered alternatives for A Q1(b) 4 and B Q5 separated by topic; five dialogue turns individually marked. Scheme p. 8 gives only a rubric for Rogelio; sample cross-checked against https://www.clubensayos.com/Informes-de-Libros/Resumen-Libro/841471.html and https://studylib.es/doc/7080/bibiana-y-su-mundo%3B-jos%C3%A9-luis-olaizola.\nLC012ALPA00EV.pdf — 37 rows, sections 1–7 complete. LC012ALP1EV.pdf pp. 3–5; no recording supplied, answers from scheme.\nLC012GLPO00EV.pdf — 39 rows, no question gaps. LC012GLP1EV.pdf pp. 5–8. A Q4(a) follows body and key (suspected gas leak) rather than conflicting subheading. \nLC012GLPA00EV.pdf — 28 rows, sections 1–7 complete. LC012GLP1EV.pdf pp. 3–4; no recording supplied, answers from scheme.\nBoth levels: schemes are scans combining aural and written despite Paper One archive label. IV counterparts skipped as translations. Numbered answer slots split; unnumbered details within one response kept together.",
     "LC011ALPA00EV.pdf (29): Parts I–IV covered against LC011ALP1EV.pdf pp. 3–6. No audio supplied; answers checked against the scheme. Part II Q1 wording ambiguous: used the cycling-trip interpretation accepted on scheme p. 4.\nLC011GLPA00EV.pdf (29): Parts I–IV covered against LC011GLP1EV.pdf pp. 3–7. No audio supplied; answers checked against the scheme.\nLC011ALPO00EV.pdf (47): Both texts, grammar, both short-writing options and both compositions covered. Supplied examples excluded. Scheme pp. 7–14, 16–17.\nLC011GLPO00EV.pdf (86): All three texts, grammar and both choices in each writing section covered. Supplied examples excluded. Stray extracted text about Thomas on p. 15 and a multiple-choice prompt on p. 16 are not visible questions: p. 15 is lined, p. 16 the picture story. Text III Q1 uses CCP rather than CPP for the charity. No duplicate IV copies imported for any paper.",
@@ -14,8 +15,17 @@
     "Agricultural Science Higher LC024ALPO00EV.pdf: 68 verified items, Q1–9 including both Q3 alternatives. Paper PDF pp. 2–4; LC024ALP1EV.pdf scanned scheme pp. 3–12 (two covers). No gaps.\nAgricultural Science Ordinary LC024GLPO00EV.pdf: Q1–9 omitted. The sole indexed scheme LC024GLP1EV.pdf is Agricultural Economics Ordinary throughout (pp. 1–7), not Agricultural Science. No matching scheme available.\nLC024ALPO00IV.pdf and LC024GLPO00IV.pdf excluded as Irish translations of the English papers.",
     "LC020GLPO00EV.pdf / LC020GLP1EV.pdf: Q1–9 complete. No source gaps. Unnumbered prompts use descriptive references; IV translation excluded.\nLC020ALPO00EV.pdf / LC020ALP1EV.pdf: Q1–10 complete. No source gaps. Unnumbered prompts use descriptive references; IV translation excluded. Primary scheme solutions used rather than alternative methods on pp. 24–28.",
     "LC023GLPO00EV.pdf / LC023GLP1EV.pdf: 111 rows, Q1–12 complete; no missing sources. IV translation excluded. Scheme PDF includes cover before printed numbering.\nLC023ALPO00EV.pdf / LC023ALP1EV.pdf: 95 rows. Omitted Q7(i–o) because scheme p19 contains peroxide preparation reagents; paper p6 has only the question, not the preparation. Omitted Q10 and Q11 because paper p8 includes the ethyne preparation apparatus; do not render paper p8 or scheme pp19, 22–23. Q12(a) excludes the practical apparatus drawing for molten lead bromide; paper p9 and scheme p24 contain no setup diagram or operating procedure. Q6(b) paper p5 gives first to fifth fringe (four intervals); scheme p15 counts five. Answer explains both. No missing PDFs. IV translation excluded.",
+    "Art (LC014): Higher PO09 Q1–3 (abstract composition uses the imaginative composition rubric), PO10 Q1–11 and alternatives, PO12 both poses and PO13 Q1–24 including both Q21 routes; Ordinary PO13 Q1–20 including alternatives. History references point to prompts; separate illustration sheets are Higher pp. 7–8 and Ordinary pp. 7–10. Higher PO13 Q1 groups different eras; the plate dates the trumpet to the first century BC. Higher PO11 and Ordinary PO00 (M.66) Craftwork Q1–14 each omitted: neither scheme contains a craftwork rubric for the completed object. Ordinary LC014GLP1EV is history only. Ordinary PO12 poses 1–2 have an explicitly Ordinary rubric in Higher-labelled LC014ALP1EV p. 3; PO09 Q1–3 and PO10 Q1–11 appear to correspond to unlabelled rubrics on pp. 4–6 of that file. All three Ordinary practical papers omitted because the archive/test disallows that cross-level match and the last three rubric pages do not independently identify the level.",
     "LC033ALPO00EV.pdf Higher EV: 40 rows, no gaps. LC033ALP1EV.pdf pp. 2–3 gives mark allocations and criteria, not model answers. Section 2 is the ABQ. PDF page numbering includes a blank and second cover.\nLC033GLPO00EV.pdf Ordinary EV: 69 rows, no gaps. LC033GLP1EV.pdf explanatory notes used; cited first substantive page for split entries (Section 1 Q8 pp. 9–10; Section 2 Q2D pp. 11–12, Q3E pp. 12–13, Q5E pp. 14–15, Q8D pp. 16–17). Section 1 Q2(c): scheme p. 9 labels C variable cost but graph p. 2 includes £30,000 fixed costs; answer explicitly distinguishes both. Q5(1) is prefilled in the paper and excluded as a supplied example.\nBoth Irish versions omitted as translation duplicates.",
-    "Higher LC034ALPO00EV.pdf / LC034ALP1EV.pdf 48 rows. Sections A Q1–9 and B Q1–8 covered. No missing questions or source defects. Irish translations excluded. Scanned scheme: one-based PDF pages, including covers. Multi-page answers cite the main relevant scheme page.\nOrdinary LC034GLPO00EV.pdf / LC034GLP1EV.pdf 51 rows. Sections A Q1–9 and B Q1–8 covered. No missing questions or source defects. Irish translations excluded. Scanned scheme: one-based PDF pages, including covers. Multi-page answers cite the main relevant scheme page."
+    "Higher LC034ALPO00EV.pdf / LC034ALP1EV.pdf 48 rows. Sections A Q1–9 and B Q1–8 covered. No missing questions or source defects. Irish translations excluded. Scanned scheme: one-based PDF pages, including covers. Multi-page answers cite the main relevant scheme page.\nOrdinary LC034GLPO00EV.pdf / LC034GLP1EV.pdf 51 rows. Sections A Q1–9 and B Q1–8 covered. No missing questions or source defects. Irish translations excluded. Scanned scheme: one-based PDF pages, including covers. Multi-page answers cite the main relevant scheme page.",
+    "LC008ALPO00EV.pdf: 71 rows; all ten topics, all numbered questions and lettered parts. LC008ALP1EV.pdf is scanned; for split rubrics the citation points to the substantive guidance. Topic 10 (iii)(a) scheme p.18 refers to Wheeler rather than printing the key; identifications follow plan H. Paper X is embedded on pp.7–10; row page points to question text. IV translation not duplicated.\nLC008GLPO00EV.pdf: 67 rows; all ten topics, all numbered questions and lettered parts. LC008GLP1EV.pdf p.4 mislabels Topic 2 (ii) as (iii), p.7 mislabels Topic 6 (iv) as (iii); content and order establish matches. Paper X embedded pp.7–10; Topic 10 (iv)(c) image I is monochrome in this copy, answer describes original colours. IV translation not duplicated.",
+    "LC007ALPO00EV.pdf — Higher, 38 rows, no omitted options. Q4 B (iv) (b) and (c) use the pictures on PDF p7 with prompts on p6. Q2 B glosses κυνέη as “rope”; answer flags the discrepancy with the usual “helmet”. Q4 A (iii) leaves Mantinea undated; sample identifies the battle of 418 BC. LC007ALP1EV.pdf p3 is the entire marks rubric, not an answer key.\nLC007GLPO00EV.pdf — Ordinary, 27 rows, no omitted options. Q2 (ii) (d) split by verb. LC007GLP1EV.pdf p3 (printed 2) is the entire marks rubric, not an answer key. Cross-check for Q2 (ii) (f): Cambridge, Reading Greek, sections 16–17, https://www.cambridge.org/highereducation/books/reading-greek/813236FC81565945630E4E81E856AE47/sections-sixteen-to-seventeen-official-and-private-justice/1D64CBF948935DF0892C11A319E27536\nBoth EV papers have defective Greek text extraction; visually checked PDF sources. IV translation duplicates excluded.",
+    "LC006ALPO00EV.pdf Higher: 41 rows, all labelled parts covered. LC006ALP1EV.pdf scanned marks/rubrics, not always model answers. Q2 D starts scheme p4 and continues p5; Q3 A (ii)(b) starts p5 and continues p6 (sample pair on p5). First applicable pages cited.\nLC006GLPO00EV.pdf Ordinary: 44 rows, all labelled parts covered. PDF has empty p5 apart from footer; p6 and p7 carry remaining questions despite printed total of five pages. Q5 B (iii)(d) on p7 under instruction on p6. LC006GLP1EV.pdf scanned mark allocations only; Q2 A (ii) scheme pp2–3, Q5 B (ii) pp4–5 (handwritten addition); first applicable pages cited. Q3 A (ii)(c) printed chapter 19 corresponds to the older senators’ thanksgiving passage in standard Livy XXX.21 (https://www.thelatinlibrary.com/livy/liv.30.shtml#21).\nBoth levels: EV only, no IV translation duplicates. Unlettered choice lists use sample selections. No omitted labelled questions.",
+    "LC027ALPO00EV.pdf Higher: 93 rows Q1–Q8, including alternatives. LC027ALP1EV.pdf p2 gives allocations only, no model answers. Omitted Q7(c) OR (iv): the controller-specific continuation code is not identified in either source. Q2(a) curve labels assume equivalent test pieces and typical tensile strengths. Diagram answers describe what to draw.\nLC027GLPO00EV.pdf Ordinary: 60 rows Q1–Q7, including alternatives; no identified gaps. LC027GLP1EV.pdf pp2–3 gives allocations only. The scheme labels Q1(i) choices separately but the paper gives one unnumbered choice list, so a single sample is used.\nLC027ZLPO18EV.pdf Practical (both levels): no matching practical scheme in the index. The two written schemes only cover the theory questions; no practical rows or pages imported. IV duplicates omitted throughout.",
+    "Construction Studies Higher LC029ALPO00EV.pdf pp. 2–3: 28 items Q1–10 incl. both Q10 options. Q9(a) mains wiring omitted; exclude LC029ALP1EV.pdf p. 22 (wiring diagram and outdated advice); Q9(b–c) safety concepts use rubric p. 23. Paper p. 3 contains prompt only, not wiring instructions. Scheme has two covers.\nConstruction Studies Ordinary LC029GLPO00EV.pdf p. 2: 24 items Q1–9 including all seven Q9 options; no gaps. LC029GLP1EV.pdf content occupies lower left of oversized sheets: cropped PDF x=10–182, y=537–781 of 612 × 792 before scaling to retain legibility; p. 6 eaves diagram rotated clockwise from the sideways source.\nPractical LC029ZLPO18EV.pdf: bilingual instruction sheet only, referenced drawing absent and no matching practical marking scheme in either theory PDF. Omitted.\nLC029ALPO00IV.pdf, LC029GLPO00IV.pdf and LC029ZLPO18IV.pdf excluded as translation variants.",
+    "LC028ALP100EV.pdf / LC028ALP1EV.pdf: Higher I Q1–7 complete (18 rows). Marking PDF combines I, II(A) and II(B).\nLC028GLP100EV.pdf / LC028GLP1EV.pdf: Ordinary I Q1–7 complete (14 rows). Cover is PDF p6, questions pp1–3. Marking PDF combines I, II(A) and II(B).\nLC028ALPA20EV.pdf / LC028ALP2AEAEV.pdf: Higher II(A) Q1–6 including both options (37 rows). EV booklet lacks loose drawings 1, 3, 5 and 6. Adaptations use the written prompts with details checked against model sheets pp10, 13, 15–17. Original dimensioned sheets and numbered component/UI positions cannot be reconstructed from the booklet alone. Q6 A(b) paper says compression engine but model depicts spark ignition; valve and piston sequence agrees.\nLC028GLPA21EV.pdf / LC028GLP2AEAEV.pdf: Ordinary II(A) Q1–6 omitted. Only bilingual loose illustration sheets (M.82(L), figs 1, 5 and 6 series) and a blank page; no written questions. Marking rubrics and model sheets cannot establish exact original prompts.\nLC028ALPB19EV.pdf / LC028ALP1EV.pdf: Higher II(B) Q1–7 complete (12 rows); marking section pp30–44, not separate scheme. Q4(b) asks EF while scheme labels its symmetric counterpart DF. Q7 instructions p5, contour sheet p7.\nLC028GLPB19EV.pdf / LC028GLP1EV.pdf: Ordinary II(B) Q1–7 complete (14 rows); marking section pp20–27. Q7 instructions p5, contour sheet p7.\nIndex incorrectly labels II(A) illustrations/questions as aural and II(B) as Business; covers establish Engineering and Building Applications. No IV translation duplicates.",
+    "LC059ALPO00EV.pdf Higher — 28 rows, no missing items. LC059ALP1EV.pdf pp. 3–4 gives rubrics/marks, not keyed answers. Q1 gaps numbered in reading order. Q2 passage pp. 3–5, Q3A text pp. 7–8, Q3B pp. 9–10, Q4 poem p. 12; references point to the prompts. Essay answers are condensed samples, not full-length submissions.\nLC059GLPO00EV.pdf Ordinary — 26 rows, Q3A (1)–(2) omitted. LC059GLP1EV.pdf pp. 3–4 gives rubrics/marks, not keyed answers. Q3A rubric describes historical/comparison questions but the paper asks vocabulary and a short essay; question number and marks alone are insufficient to verify a match. Q1 gaps numbered in reading order. Q2 passage pp. 3–4, Q3A text p. 6, Q3B p. 8, Q4 poem pp. 9–10; references point to the prompts. Q4(3) combines identifying one sentence and classifying it. Essay answers are condensed samples.",
+    "LC009ALPO00EV.pdf — Higher: 8 rows, Sections A–D Q1 and Q2 (c), PDF pp2–5. Omitted all 16 (a)/(b) parts: Hebrew passages and terms are blank in the rendered paper. LC009ALP1EV.pdf p4 starts the Part (c) rubric (continues p5); no passage key.\nLC009GLPO00EV.pdf — Ordinary: 8 rows, Sections A–D Q1 and Q2 (c), PDF pp2–5. Omitted all 17 (a)/(b) subparts including B Q1 (a)(i) and (ii): Hebrew passages and terms are blank in the rendered paper. LC009GLP1EV.pdf p4 contains the Part (c) rubric; no passage key."
   ],
   "files": [
     {
@@ -172,10 +182,17 @@
       "subject": "Ancient Greek",
       "path": "exampapers/2001/LC007ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 38,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
     },
     {
       "subject": "Ancient Greek",
@@ -190,10 +207,14 @@
       "subject": "Ancient Greek",
       "path": "exampapers/2001/LC007GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 27,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4
+      ]
     },
     {
       "subject": "Ancient Greek",
@@ -208,19 +229,23 @@
       "subject": "Ancient Greek",
       "path": "markingschemes/2001/LC007ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 38,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3
+      ]
     },
     {
       "subject": "Ancient Greek",
       "path": "markingschemes/2001/LC007GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 27,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3
+      ]
     },
     {
       "subject": "Applied Mathematics",
@@ -323,46 +348,76 @@
       "subject": "Arabic",
       "path": "exampapers/2001/LC059ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 28,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16
+      ]
     },
     {
       "subject": "Arabic",
       "path": "exampapers/2001/LC059GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 26,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        4,
+        5,
+        8,
+        10,
+        11,
+        12
+      ],
+      "gap": "Q3 A (1–2) omitted: rubric describes different tasks."
     },
     {
       "subject": "Arabic",
       "path": "markingschemes/2001/LC059ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 28,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3,
+        4
+      ]
     },
     {
       "subject": "Arabic",
       "path": "markingschemes/2001/LC059GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 26,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3,
+        4
+      ]
     },
     {
       "subject": "Art",
       "path": "exampapers/2001/LC014ALPO09EV.pdf",
       "label": "Imaginative Composition / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 3,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        1
+      ]
     },
     {
       "subject": "Art",
@@ -377,10 +432,13 @@
       "subject": "Art",
       "path": "exampapers/2001/LC014ALPO10EV.pdf",
       "label": "Design / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 31,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        4,
+        6
+      ]
     },
     {
       "subject": "Art",
@@ -395,10 +453,11 @@
       "subject": "Art",
       "path": "exampapers/2001/LC014ALPO11EV.pdf",
       "label": "Craftwork / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
+      "status": "no verified question and scheme pair; see subject notes",
       "rows": 0,
       "baselineRows": 0,
-      "pages": []
+      "pages": [],
+      "gap": "Craftwork Q1–14: no matching rubric."
     },
     {
       "subject": "Art",
@@ -413,10 +472,13 @@
       "subject": "Art",
       "path": "exampapers/2001/LC014ALPO12EV.pdf",
       "label": "Life Sketching / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 2,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3
+      ]
     },
     {
       "subject": "Art",
@@ -431,10 +493,14 @@
       "subject": "Art",
       "path": "exampapers/2001/LC014ALPO13EV.pdf",
       "label": "History and Appreciation / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 32,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4
+      ]
     },
     {
       "subject": "Art",
@@ -449,10 +515,11 @@
       "subject": "Art",
       "path": "exampapers/2001/LC014GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
+      "status": "no verified question and scheme pair; see subject notes",
       "rows": 0,
       "baselineRows": 0,
-      "pages": []
+      "pages": [],
+      "gap": "Craftwork Q1–14: no matching rubric."
     },
     {
       "subject": "Art",
@@ -467,10 +534,11 @@
       "subject": "Art",
       "path": "exampapers/2001/LC014GLPO09EV.pdf",
       "label": "Imaginative Composition / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
+      "status": "no verified question and scheme pair; see subject notes",
       "rows": 0,
       "baselineRows": 0,
-      "pages": []
+      "pages": [],
+      "gap": "Imaginative Composition Q1–3: no confirmed Ordinary rubric."
     },
     {
       "subject": "Art",
@@ -485,10 +553,11 @@
       "subject": "Art",
       "path": "exampapers/2001/LC014GLPO10EV.pdf",
       "label": "Design / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
+      "status": "no verified question and scheme pair; see subject notes",
       "rows": 0,
       "baselineRows": 0,
-      "pages": []
+      "pages": [],
+      "gap": "Design Q1–11: no confirmed Ordinary rubric."
     },
     {
       "subject": "Art",
@@ -503,10 +572,11 @@
       "subject": "Art",
       "path": "exampapers/2001/LC014GLPO12EV.pdf",
       "label": "Life Sketching / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
+      "status": "no verified question and scheme pair; see subject notes",
       "rows": 0,
       "baselineRows": 0,
-      "pages": []
+      "pages": [],
+      "gap": "Poses 1–2: Ordinary rubric only in the Higher-labelled scheme."
     },
     {
       "subject": "Art",
@@ -521,10 +591,15 @@
       "subject": "Art",
       "path": "exampapers/2001/LC014GLPO13EV.pdf",
       "label": "History and Appreciation / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 36,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "subject": "Art",
@@ -539,19 +614,71 @@
       "subject": "Art",
       "path": "markingschemes/2001/LC014ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 68,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
     },
     {
       "subject": "Art",
       "path": "markingschemes/2001/LC014GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 36,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
     },
     {
       "subject": "Biology",
@@ -790,10 +917,15 @@
       "subject": "Classical Studies",
       "path": "exampapers/2001/LC008ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 71,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "subject": "Classical Studies",
@@ -808,10 +940,15 @@
       "subject": "Classical Studies",
       "path": "exampapers/2001/LC008GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 67,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "subject": "Classical Studies",
@@ -826,28 +963,58 @@
       "subject": "Classical Studies",
       "path": "markingschemes/2001/LC008ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 71,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
     },
     {
       "subject": "Classical Studies",
       "path": "markingschemes/2001/LC008GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 67,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
     },
     {
       "subject": "Construction Studies",
       "path": "exampapers/2001/LC029ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 28,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3
+      ],
+      "gap": "Q9(a) excluded for safety along with scheme page 22."
     },
     {
       "subject": "Construction Studies",
@@ -862,10 +1029,12 @@
       "subject": "Construction Studies",
       "path": "exampapers/2001/LC029GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 24,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2
+      ]
     },
     {
       "subject": "Construction Studies",
@@ -898,19 +1067,45 @@
       "subject": "Construction Studies",
       "path": "markingschemes/2001/LC029ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 28,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3,
+        5,
+        7,
+        9,
+        10,
+        12,
+        14,
+        15,
+        18,
+        20,
+        23,
+        24,
+        26
+      ]
     },
     {
       "subject": "Construction Studies",
       "path": "markingschemes/2001/LC029GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 24,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        6,
+        7,
+        12,
+        14,
+        15,
+        17,
+        20,
+        21,
+        23,
+        26,
+        27
+      ]
     },
     {
       "subject": "Economics",
@@ -1042,10 +1237,21 @@
       "subject": "Engineering",
       "path": "exampapers/2001/LC027ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 93,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gap": "Q7 (c) OR (iv): no controller-specific continuation code identified."
     },
     {
       "subject": "Engineering",
@@ -1060,10 +1266,15 @@
       "subject": "Engineering",
       "path": "exampapers/2001/LC027GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 60,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "subject": "Engineering",
@@ -1096,19 +1307,24 @@
       "subject": "Engineering",
       "path": "markingschemes/2001/LC027ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 93,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2
+      ]
     },
     {
       "subject": "Engineering",
       "path": "markingschemes/2001/LC027GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 60,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3
+      ]
     },
     {
       "subject": "English",
@@ -1535,37 +1751,53 @@
       "subject": "Hebrew Studies",
       "path": "exampapers/2001/LC009ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 8,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "gap": "Sections A–D, both questions (a) and (b): source passages and terms blank."
     },
     {
       "subject": "Hebrew Studies",
       "path": "exampapers/2001/LC009GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 8,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "gap": "Sections A–D, both questions (a) and (b): source passages and terms blank."
     },
     {
       "subject": "Hebrew Studies",
       "path": "markingschemes/2001/LC009ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 8,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        4
+      ]
     },
     {
       "subject": "Hebrew Studies",
       "path": "markingschemes/2001/LC009GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 8,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        4
+      ]
     },
     {
       "subject": "History",
@@ -1661,100 +1893,186 @@
       "subject": "Irish",
       "path": "exampapers/2001/LC001ALP100IV.pdf",
       "label": "Paper One / Higher Level (IV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 27,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4
+      ]
     },
     {
       "subject": "Irish",
       "path": "exampapers/2001/LC001ALP200IV.pdf",
       "label": "Paper Two / Higher Level (IV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 63,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gap": "Q2 B (a)(ii): Eoin and Frainc Mac Mathúna not verified."
     },
     {
       "subject": "Irish",
       "path": "exampapers/2001/LC001ALPA00IV.pdf",
       "label": "Aural Paper / Higher Level (IV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 45,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        5,
+        6,
+        8
+      ]
     },
     {
       "subject": "Irish",
       "path": "exampapers/2001/LC001BLP100IV.pdf",
       "label": "Paper One / Foundation Level (IV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 47,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
     },
     {
       "subject": "Irish",
       "path": "exampapers/2001/LC001BLPA00IV .pdf",
       "label": "/ Foundation Level (V )",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 22,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "subject": "Irish",
       "path": "exampapers/2001/LC001GLP100IV.pdf",
       "label": "Paper One / Ordinary Level (IV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 19,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4
+      ]
     },
     {
       "subject": "Irish",
       "path": "exampapers/2001/LC001GLP200IV.pdf",
       "label": "Paper Two / Ordinary Level (IV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 30,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gap": "A Q1 (a) (i–ii): Amuigh Liom Féin not verified."
     },
     {
       "subject": "Irish",
       "path": "exampapers/2001/LC001GLPA00IV.pdf",
       "label": "Aural Paper / Ordinary Level (IV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 34,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ]
     },
     {
       "subject": "Irish",
       "path": "markingschemes/2001/LC001ALP1IV.pdf",
       "label": "Paper One / Higher Level (IV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 135,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
     },
     {
       "subject": "Irish",
       "path": "markingschemes/2001/LC001BLP1IV.pdf",
       "label": "Paper One / Foundation Level (IV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 69,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ]
     },
     {
       "subject": "Irish",
       "path": "markingschemes/2001/LC001GLP1IV.pdf",
       "label": "Paper One / Ordinary Level (IV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 83,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
     },
     {
       "subject": "Italian",
@@ -1901,10 +2219,16 @@
       "subject": "Latin",
       "path": "exampapers/2001/LC006ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 41,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "subject": "Latin",
@@ -1919,10 +2243,16 @@
       "subject": "Latin",
       "path": "exampapers/2001/LC006GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 44,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
     },
     {
       "subject": "Latin",
@@ -1937,19 +2267,32 @@
       "subject": "Latin",
       "path": "markingschemes/2001/LC006ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 41,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
     },
     {
       "subject": "Latin",
       "path": "markingschemes/2001/LC006GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 44,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "subject": "Link Modules",
@@ -2277,7 +2620,8 @@
         6,
         7,
         9
-      ]
+      ],
+      "gap": "Q7 (i–o), Q10–11 and Q12(a) apparatus excluded for safety, including affected images."
     },
     {
       "subject": "Physics & Chemistry",
@@ -2510,28 +2854,42 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2001/LC028ALP100EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 18,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4
+      ]
     },
     {
       "subject": "Technical Drawing",
       "path": "exampapers/2001/LC028ALPA20EV.pdf",
       "label": "Aural Paper: Sight Test Vocal / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 37,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "subject": "Technical Drawing",
       "path": "exampapers/2001/LC028ALPB19EV.pdf",
       "label": "Paper 2B: Business Application / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 12,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "subject": "Technical Drawing",
@@ -2546,10 +2904,14 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2001/LC028GLP100EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 14,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "subject": "Technical Drawing",
@@ -2564,10 +2926,11 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2001/LC028GLPA21EV.pdf",
       "label": "Aural Paper: Sight Test Rhythm / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
+      "status": "no verified question and scheme pair; see subject notes",
       "rows": 0,
       "baselineRows": 0,
-      "pages": []
+      "pages": [],
+      "gap": "Illustrations only. No written prompts for Q1–6."
     },
     {
       "subject": "Technical Drawing",
@@ -2582,10 +2945,15 @@
       "subject": "Technical Drawing",
       "path": "exampapers/2001/LC028GLPB19EV.pdf",
       "label": "Paper 2B: Business Application / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 14,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
       "subject": "Technical Drawing",
@@ -2600,37 +2968,80 @@
       "subject": "Technical Drawing",
       "path": "markingschemes/2001/LC028ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 30,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3,
+        5,
+        6,
+        8,
+        10,
+        13,
+        15,
+        17,
+        18,
+        20,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44
+      ]
     },
     {
       "subject": "Technical Drawing",
       "path": "markingschemes/2001/LC028ALP2AEAEV.pdf",
       "label": "Paper 2A Engineering Application / Higher Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 37,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
     },
     {
       "subject": "Technical Drawing",
       "path": "markingschemes/2001/LC028GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
-      "rows": 0,
+      "status": "cited",
+      "rows": 28,
       "baselineRows": 0,
-      "pages": []
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
     },
     {
       "subject": "Technical Drawing",
       "path": "markingschemes/2001/LC028GLP2AEAEV.pdf",
       "label": "Paper 2A Engineering Application / Ordinary Level (EV)",
-      "status": "not yet included in this checkpoint",
+      "status": "no verified question and scheme pair; see subject notes",
       "rows": 0,
       "baselineRows": 0,
-      "pages": []
+      "pages": [],
+      "gap": "The matching paper contains only illustrations."
     }
   ]
 }
