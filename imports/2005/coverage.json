@@ -1,10 +1,13 @@
 {
   "year": 2005,
   "complete": false,
-  "rows": 40,
+  "rows": 1179,
   "scope": "Only the individual references in questions.json are indexed. No other parts or language variants are included.",
   "notes": {
-    "LC003ALP100EV.pdf": "Q1–8, including the separate roots request in Q1(c)."
+    "Mathematics": "All six English-version papers, including Section B options. The Higher Paper 2 Q2(b)(i) vector components are split to cite both scheme pages.",
+    "Applied Mathematics": "Q1–10 Higher and Q1–9 Ordinary. Higher Q10(b)(iii) distinguishes the net work in the scheme from work by the rope.",
+    "Chemistry": "Both English versions Q1–11 including options. Higher Q7(d) solution is mislabelled (c) in the scheme.",
+    "Physics": "Both English versions Q1–12 including options."
   },
   "files": [
     {
@@ -165,8 +168,8 @@
       "subject": "Applied Mathematics",
       "path": "exampapers/2005/LC020ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 31
     },
     {
       "subject": "Applied Mathematics",
@@ -179,8 +182,8 @@
       "subject": "Applied Mathematics",
       "path": "exampapers/2005/LC020GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 37
     },
     {
       "subject": "Applied Mathematics",
@@ -193,15 +196,15 @@
       "subject": "Applied Mathematics",
       "path": "markingschemes/2005/LC020ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 31
     },
     {
       "subject": "Applied Mathematics",
       "path": "markingschemes/2005/LC020GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 37
     },
     {
       "subject": "Arabic",
@@ -291,8 +294,8 @@
       "subject": "Biology",
       "path": "exampapers/2005/LC025ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 127
     },
     {
       "subject": "Biology",
@@ -305,8 +308,8 @@
       "subject": "Biology",
       "path": "exampapers/2005/LC025GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 139
     },
     {
       "subject": "Biology",
@@ -319,15 +322,15 @@
       "subject": "Biology",
       "path": "markingschemes/2005/LC025ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 127
     },
     {
       "subject": "Biology",
       "path": "markingschemes/2005/LC025GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 139
     },
     {
       "subject": "Business",
@@ -375,8 +378,8 @@
       "subject": "Chemistry",
       "path": "exampapers/2005/LC022ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 79
     },
     {
       "subject": "Chemistry",
@@ -389,8 +392,8 @@
       "subject": "Chemistry",
       "path": "exampapers/2005/LC022GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 91
     },
     {
       "subject": "Chemistry",
@@ -403,15 +406,15 @@
       "subject": "Chemistry",
       "path": "markingschemes/2005/LC022ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 79
     },
     {
       "subject": "Chemistry",
       "path": "markingschemes/2005/LC022GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 91
     },
     {
       "subject": "Classical Studies",
@@ -704,8 +707,8 @@
       "subject": "French",
       "path": "exampapers/2005/LC010ALPA00EV.pdf",
       "level": "Aural Paper / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 28
     },
     {
       "subject": "French",
@@ -718,15 +721,15 @@
       "subject": "French",
       "path": "exampapers/2005/LC010ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 31
     },
     {
       "subject": "French",
       "path": "exampapers/2005/LC010GLPA00EV.pdf",
       "level": "Aural Paper / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 20
     },
     {
       "subject": "French",
@@ -739,8 +742,8 @@
       "subject": "French",
       "path": "exampapers/2005/LC010GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 73
     },
     {
       "subject": "French",
@@ -753,15 +756,15 @@
       "subject": "French",
       "path": "markingschemes/2005/LC010ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 59
     },
     {
       "subject": "French",
       "path": "markingschemes/2005/LC010GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 93
     },
     {
       "subject": "Geography",
@@ -1208,8 +1211,8 @@
       "subject": "Mathematics",
       "path": "exampapers/2005/LC003ALP200EV.pdf",
       "level": "Paper Two / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 61
     },
     {
       "subject": "Mathematics",
@@ -1222,15 +1225,15 @@
       "subject": "Mathematics",
       "path": "exampapers/2005/LC003BLP100EV.pdf",
       "level": "Paper One / Foundation Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 44
     },
     {
       "subject": "Mathematics",
       "path": "exampapers/2005/LC003BLP200EV.pdf",
       "level": "Paper Two / Foundation Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 51
     },
     {
       "subject": "Mathematics",
@@ -1243,15 +1246,15 @@
       "subject": "Mathematics",
       "path": "exampapers/2005/LC003GLP100EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 48
     },
     {
       "subject": "Mathematics",
       "path": "exampapers/2005/LC003GLP200EV.pdf",
       "level": "Paper Two / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 74
     },
     {
       "subject": "Mathematics",
@@ -1278,29 +1281,29 @@
       "subject": "Mathematics",
       "path": "markingschemes/2005/LC003ALP2EV.pdf",
       "level": "Paper Two / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 61
     },
     {
       "subject": "Mathematics",
       "path": "markingschemes/2005/LC003BLP1EV.pdf",
       "level": "Paper One / Foundation Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 95
     },
     {
       "subject": "Mathematics",
       "path": "markingschemes/2005/LC003GLP100EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 48
     },
     {
       "subject": "Mathematics",
       "path": "markingschemes/2005/LC003GLP200EV.pdf",
       "level": "Paper Two / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 74
     },
     {
       "subject": "Modern Greek",
@@ -1411,8 +1414,8 @@
       "subject": "Physics",
       "path": "exampapers/2005/LC021ALPO00EV.pdf",
       "level": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 101
     },
     {
       "subject": "Physics",
@@ -1425,8 +1428,8 @@
       "subject": "Physics",
       "path": "exampapers/2005/LC021GLPO00EV.pdf",
       "level": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 104
     },
     {
       "subject": "Physics",
@@ -1439,15 +1442,15 @@
       "subject": "Physics",
       "path": "markingschemes/2005/LC021ALP1EV.pdf",
       "level": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 101
     },
     {
       "subject": "Physics",
       "path": "markingschemes/2005/LC021GLP1EV.pdf",
       "level": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0
+      "status": "cited",
+      "rows": 104
     },
     {
       "subject": "Physics & Chemistry",
