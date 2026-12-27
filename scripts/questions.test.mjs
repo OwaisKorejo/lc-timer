@@ -26,6 +26,15 @@ test("archive paths are unique SEC PDFs", () => {
   }
 });
 
+// Higher schemes also contain these practical rubrics and shared Irish transcripts.
+const sharedSchemes = new Map([
+  ["2005/LC029CLP029EV.pdf", ["Common", "LC029ALP1EV.pdf", 39, 40]],
+  ["2007/LC029CLP029EV.pdf", ["Common", "LC029ALPO00EV.pdf", 38, 38]],
+  ["2007/LC014GLP011EV.pdf", ["Ordinary", "LC014ALPO00EV.pdf", 15, 28]],
+  ["2010/LC029CLP029EV.pdf", ["Common", "LC029ALP000EV.pdf", 36, 38]],
+  ["2010/LC001GLPA00IV.pdf", ["Ordinary", "LC001ALP000EV.pdf", 26, 30]],
+]);
+
 test("every subject with a paper has practice and every question has cited sources", () => {
   const seen = new Set();
   for (const [subject, files] of Object.entries(archive)) {
@@ -65,25 +74,16 @@ test("every subject with a paper has practice and every question has cited sourc
     );
     const schemePath = `markingschemes/${q.year}/${q.scheme}`;
     assert.ok(schemes.has(schemePath), key);
-    // The 2001 Accounting PDF contains both levels despite its Higher label.
-    if (schemePath === "markingschemes/2001/LC032ALP1EV.pdf") {
+    const shared = sharedSchemes.get(`${q.year}/${q.paper}`);
+    if (shared) {
+      const [level, scheme, first, last] = shared;
+      assert.equal(q.level, level, key);
+      assert.equal(q.scheme, scheme, key);
+      assert.ok(q.schemePage >= first && q.schemePage <= last, key);
+    } else if (schemePath === "markingschemes/2001/LC032ALP1EV.pdf") {
+      // The Accounting PDF contains both levels despite its Higher label.
       const [first, last] = q.level === "Ordinary" ? [23, 34] : [3, 22];
       assert.ok(q.schemePage >= first && q.schemePage <= last, key);
-    } else if (q.year === 2010 && q.paper === "LC001GLPA00IV.pdf") {
-      // Ordinary Irish lists marks only; the shared transcript is in the Higher scheme.
-      assert.equal(q.level, "Ordinary", key);
-      assert.equal(q.scheme, "LC001ALP000EV.pdf", key);
-      assert.ok(q.schemePage >= 26 && q.schemePage <= 30, key);
-    } else if ([2007, 2010].includes(q.year) && q.paper === "LC029CLP029EV.pdf") {
-      // The common woodwork test rubric is included after the Higher theory scheme.
-      assert.equal(q.level, "Common", key);
-      if (q.year === 2007) {
-        assert.equal(q.scheme, "LC029ALPO00EV.pdf", key);
-        assert.equal(q.schemePage, 38, key);
-      } else {
-        assert.equal(q.scheme, "LC029ALP000EV.pdf", key);
-        assert.ok(q.schemePage >= 36 && q.schemePage <= 38, key);
-      }
     } else {
       assert.ok(schemes.get(schemePath).includes(q.level), key);
     }
