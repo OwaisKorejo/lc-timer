@@ -1,22 +1,36 @@
 {
   "year": 2002,
-  "rows": 2450,
-  "images": 789,
+  "rows": 3114,
+  "images": 1002,
   "notes": [
     "Partial import. File status indicates citations, not a completeness claim. English versions used where translations are available; Irish subject uses Irish originals.",
     "Applied Mathematics Ordinary Q6(b): the exam specifies metres; the marking scheme prints centimetres.",
     "Biology: Higher Q14(b) and Ordinary Q10(b) omitted and masked on the respective question and scheme images.",
     "Spanish Higher literature Q5 uses marking guidance. Open responses may show sample answers or assessment criteria.",
-    "Aural rows cite the printed exam and marking scheme, not audio."
+    "Aural rows cite the printed exam and marking scheme, not audio.",
+    "German Ordinary Text I matching and Text I grammar prepositions follow the Irish column / scheme numbering Q4 and Q2 respectively (English column Q5 and Q3).",
+    "English Ordinary: references follow the exam where the scheme has different labels. Essay responses are outlines or examples.",
+    "Mathematics Higher and Ordinary schemes contain both papers despite Paper One labels; the Foundation papers have separate schemes. Ordinary Paper 2 Q11(b)(i) cites the graph on p.87; the constraints are also on p.86.",
+    "Accounting Higher scheme p.7 displayed upright.",
+    "Business Ordinary Q6(1) is a supplied example, not an assessed prompt. Higher short Q10 uses the directors/private company requested by the paper rather than the shareholder/PLC example in the scheme."
   ],
   "files": [
     {
       "subject": "Accounting",
       "path": "exampapers/2002/LC032ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 43,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
     },
     {
       "subject": "Accounting",
@@ -30,9 +44,17 @@
       "subject": "Accounting",
       "path": "exampapers/2002/LC032GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 40,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
     },
     {
       "subject": "Accounting",
@@ -46,17 +68,45 @@
       "subject": "Accounting",
       "path": "markingschemes/2002/LC032ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 43,
+      "pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ]
     },
     {
       "subject": "Accounting",
       "path": "markingschemes/2002/LC032GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 40,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14
+      ]
     },
     {
       "subject": "Agricultural Economics",
@@ -683,9 +733,18 @@
       "subject": "Business",
       "path": "exampapers/2002/LC033ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 46,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
     },
     {
       "subject": "Business",
@@ -699,9 +758,18 @@
       "subject": "Business",
       "path": "exampapers/2002/LC033GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 66,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
     },
     {
       "subject": "Business",
@@ -715,17 +783,47 @@
       "subject": "Business",
       "path": "markingschemes/2002/LC033ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 46,
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26
+      ]
     },
     {
       "subject": "Business",
       "path": "markingschemes/2002/LC033GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 66,
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "subject": "Chemistry",
@@ -930,9 +1028,16 @@
       "subject": "Economics",
       "path": "exampapers/2002/LC034ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 72,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
     },
     {
       "subject": "Economics",
@@ -946,9 +1051,17 @@
       "subject": "Economics",
       "path": "exampapers/2002/LC034GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 98,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
     },
     {
       "subject": "Economics",
@@ -962,17 +1075,76 @@
       "subject": "Economics",
       "path": "markingschemes/2002/LC034ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 72,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
     },
     {
       "subject": "Economics",
       "path": "markingschemes/2002/LC034GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 98,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
     },
     {
       "subject": "Engineering",
@@ -1538,9 +1710,13 @@
       "subject": "History",
       "path": "exampapers/2002/LC004ALPO00EV.pdf",
       "label": "Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 18,
+      "pages": [
+        3,
+        5,
+        9
+      ]
     },
     {
       "subject": "History",
@@ -1554,9 +1730,12 @@
       "subject": "History",
       "path": "exampapers/2002/LC004GLPO00EV.pdf",
       "label": "Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 77,
+      "pages": [
+        2,
+        3
+      ]
     },
     {
       "subject": "History",
@@ -1570,17 +1749,25 @@
       "subject": "History",
       "path": "markingschemes/2002/LC004GLP1EV.pdf",
       "label": "Paper One / Ordinary Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 77,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
     },
     {
       "subject": "History",
       "path": "markingschemes/2002/LC004ALP1EV.pdf",
       "label": "Paper One / Higher Level (EV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 18,
+      "pages": [
+        13
+      ]
     },
     {
       "subject": "Home Economics S & S",
@@ -1618,17 +1805,25 @@
       "subject": "Irish",
       "path": "exampapers/2002/LC001ALP100IV.pdf",
       "label": "Paper One / Higher Level (IV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 24,
+      "pages": [
+        3,
+        5,
+        7
+      ]
     },
     {
       "subject": "Irish",
       "path": "exampapers/2002/LC001ALP200IV.pdf",
       "label": "Paper Two / Higher Level (IV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 31,
+      "pages": [
+        3,
+        4,
+        5
+      ]
     },
     {
       "subject": "Irish",
@@ -1642,33 +1837,63 @@
       "subject": "Irish",
       "path": "exampapers/2002/LC001BLPA00IV.pdf",
       "label": "Aural Paper / Foundation Level (IV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 22,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "subject": "Irish",
       "path": "exampapers/2002/LC001BLPO00IV.pdf",
       "label": "Foundation Level (IV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 76,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
     },
     {
       "subject": "Irish",
       "path": "exampapers/2002/LC001GLP100IV.pdf",
       "label": "Paper One / Ordinary Level (IV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 19,
+      "pages": [
+        2,
+        3,
+        4
+      ]
     },
     {
       "subject": "Irish",
       "path": "exampapers/2002/LC001GLP200IV.pdf",
       "label": "Paper Two / Ordinary Level (IV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 32,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "subject": "Irish",
@@ -1682,25 +1907,43 @@
       "subject": "Irish",
       "path": "markingschemes/2002/LC001ALP1IV.PDF",
       "label": "Paper One / Higher Level (IV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 55,
+      "pages": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "subject": "Irish",
       "path": "markingschemes/2002/LC001BLP1IV.pdf",
       "label": "Paper One / Foundation Level (IV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 98,
+      "pages": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ]
     },
     {
       "subject": "Irish",
       "path": "markingschemes/2002/LC001GLP1IV.pdf",
       "label": "Paper One / Ordinary Level (IV)",
-      "status": "not indexed",
-      "rows": 0,
-      "pages": []
+      "status": "cited",
+      "rows": 51,
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "subject": "Italian",
