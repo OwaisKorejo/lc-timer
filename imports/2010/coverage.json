@@ -1,7 +1,7 @@
 {
   "year": 2010,
-  "entries": 3322,
-  "images": 1192,
+  "entries": 3931,
+  "images": 1397,
   "notes": [
     "English-version papers plus Irish where cited; an uncited file is not a claim that no questions exist. No PDFs are included.",
     "Mathematics: all numbered parts for the nine EV papers, including Project Maths options. Ordinary Paper 2 Q11(b)(i) cites the inequalities on scheme page 89; its graph continues on page 90.",
@@ -18,7 +18,8 @@
     "Common Construction practical uses Higher scheme pages 36–38 once. Link Modules EV marking scheme cover identifies Common Level despite missing archive label. No matching 2010 archive paper for Religious Education or Office Admin And Customer; no Danish scheme, no Ordinary Hebrew Studies or Ancient Greek scheme listed.",
     "Economics: repeated Ordinary Q6(b)(i) labels disambiguated. Engineering: written questions only.",
     "Home Economics: written questions only, not coursework assignments unique to the schemes.",
-    "Language composition questions use sample passages and reasoning, not full-length essays."
+    "Language composition questions use sample passages and reasoning, not full-length essays.",
+    "Geography: no separate Carrick-on-Suir OS sheet or aerial photograph. Omitted Higher Part 2 Q1A and Q9A; Ordinary Part 1 Q5(i), Q7(i) and the grid reference for Q7(ii); Ordinary Part 2 Q2A, Q8A, Q9B(i–ii), Q10C(i–ii) and Q12A. Long answers are outlines."
   ],
   "files": {
     "exampapers/2010/LC032ALP000EV.pdf": {
@@ -1123,8 +1124,8 @@
     "exampapers/2010/LC005ALP000EV.pdf": {
       "subject": "Geography",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 134,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC005ALP000IV.pdf": {
@@ -1137,8 +1138,8 @@
     "exampapers/2010/LC005GLP000EV.pdf": {
       "subject": "Geography",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 139,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC005GLP000IV.pdf": {
@@ -1151,8 +1152,8 @@
     "markingschemes/2010/LC005ALP000EV.pdf": {
       "subject": "Geography",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 134,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC005ALP000IV.pdf": {
@@ -1165,8 +1166,8 @@
     "markingschemes/2010/LC005GLP000EV.pdf": {
       "subject": "Geography",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 139,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC005GLP000IV.pdf": {
@@ -1515,8 +1516,8 @@
     "exampapers/2010/LC013ALP000EV.pdf": {
       "subject": "Italian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 42,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC013ALP000IV.pdf": {
@@ -1543,8 +1544,8 @@
     "exampapers/2010/LC013GLP000EV.pdf": {
       "subject": "Italian",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 62,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC013GLP000IV.pdf": {
@@ -1571,8 +1572,8 @@
     "markingschemes/2010/LC013ALP000EV.pdf": {
       "subject": "Italian",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 42,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC013ALP000IV.pdf": {
@@ -1585,8 +1586,8 @@
     "markingschemes/2010/LC013GLP000EV.pdf": {
       "subject": "Italian",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 62,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC013GLP000IV.pdf": {
@@ -2516,8 +2517,8 @@
     "exampapers/2010/LC065ALP014EV.pdf": {
       "subject": "Technology",
       "label": "Section A / Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 38,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC065ALP014IV.pdf": {
@@ -2530,8 +2531,8 @@
     "exampapers/2010/LC065ALP015EV.pdf": {
       "subject": "Technology",
       "label": "Section B / Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 87,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC065ALP015IV.pdf": {
@@ -2544,8 +2545,8 @@
     "exampapers/2010/LC065GLP014EV.pdf": {
       "subject": "Technology",
       "label": "Section A / Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 24,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC065GLP014IV.pdf": {
@@ -2558,8 +2559,8 @@
     "exampapers/2010/LC065GLP015EV.pdf": {
       "subject": "Technology",
       "label": "Section B / Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 83,
+      "status": "cited",
       "cached": true
     },
     "exampapers/2010/LC065GLP015IV.pdf": {
@@ -2572,8 +2573,8 @@
     "markingschemes/2010/LC065ALP000EV.pdf": {
       "subject": "Technology",
       "label": "Higher Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 125,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC065ALP000IV.pdf": {
@@ -2586,8 +2587,8 @@
     "markingschemes/2010/LC065GLP000EV.pdf": {
       "subject": "Technology",
       "label": "Ordinary Level (EV)",
-      "entries": 0,
-      "status": "not indexed",
+      "entries": 107,
+      "status": "cited",
       "cached": true
     },
     "markingschemes/2010/LC065GLP000IV.pdf": {
