@@ -93,9 +93,11 @@ body {
   );
   .drift {
     position: absolute;
-    inset: -24px;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
   }
-  img,
   video {
     position: absolute;
     inset: 0;
@@ -103,9 +105,16 @@ body {
     height: 100%;
   }
   img {
-    object-fit: cover;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
     filter: blur(3px);
     opacity: 0.55;
+    mask-image:
+      linear-gradient(black 40%, transparent),
+      linear-gradient(to right, transparent, black 10% 90%, transparent);
+    mask-composite: intersect;
   }
   video {
     object-fit: cover;
@@ -117,6 +126,9 @@ body {
     mix-blend-mode: screen;
   }
 }
+main:has(.study-home) .backdrop {
+  opacity: 0.52;
+}
 main:has(.question-browser) .backdrop {
   opacity: 0.48;
 }
@@ -127,13 +139,13 @@ main:has(.question-browser) .backdrop {
 }
 @keyframes backdrop-drift {
   0% {
-    transform: translate3d(-10px, 5px, 0);
+    transform: translate3d(-3px, 0, 0);
   }
   48% {
-    transform: translate3d(3px, -7px, 0);
+    transform: translate3d(1px, -3px, 0);
   }
   100% {
-    transform: translate3d(12px, 4px, 0);
+    transform: translate3d(3px, 0, 0);
   }
 }
 .corners {
@@ -180,10 +192,6 @@ main:has(.question-browser) .backdrop {
     text-underline-offset: 4px;
   }
 }
-main:has(.question-browser) .corners {
-  background: color-mix(in srgb, var(--background) 87%, transparent);
-  backdrop-filter: blur(12px);
-}
 @media (max-width: 420px) {
   .corners {
     font-size: 0.8rem;
@@ -219,20 +227,23 @@ main:has(.question-browser) .corners {
   }
 }
 .appearance {
-  width: min(100%, 25rem);
-  h1 {
-    font:
-      300 clamp(2rem, 7vw, 3.5rem) var(--font-geist-mono),
-      monospace;
-    letter-spacing: -0.06em;
-    margin-bottom: 2.5rem;
-  }
+  position: fixed;
+  inset: 3.75rem auto auto clamp(0.5rem, 2vw, 2rem);
+  margin: 0;
+  width: min(21rem, calc(100vw - 1rem));
+  max-height: calc(100dvh - 4.25rem);
+  padding: 0.5rem 1rem;
+  background: var(--background);
+  color: var(--foreground);
+  border: none;
+  border-radius: 0.75rem;
+  box-shadow: 0 6px 28px #0002;
+  font-size: 0.875rem;
   .appearance-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 0.75rem;
-    margin-top: 0.75rem;
   }
   .appearance-row div {
     display: flex;
@@ -256,7 +267,7 @@ main:has(.question-browser) .corners {
   }
   p {
     font-size: 0.8rem;
-    margin-top: 2rem;
+    margin-block: 0.5rem;
   }
 }
 .session-controls {

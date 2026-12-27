@@ -2,20 +2,13 @@
 
 import Appearance from "./Appearance";
 import dynamic from "next/dynamic";
-import { memo, useEffect, useState } from "react";
+import { memo, useEffect, useRef, useState } from "react";
 
 // English Paper 1, Wednesday 9 June 2027, 9:30am Irish time
 const TARGET = Date.parse("2027-06-09T09:30:00+01:00");
 const DAY = 86_400_000;
 
-const PAGES = [
-  "home",
-  "countdown",
-  "study",
-  "questions",
-  "papers",
-  "settings",
-] as const;
+const PAGES = ["home", "countdown", "study", "questions", "papers"] as const;
 const Questions = memo(
   dynamic(() => import("./questions/Questions"), {
     loading: () => <p role="status">Loading…</p>,
@@ -173,6 +166,7 @@ function Eye({ hidden }: { hidden: boolean }) {
 }
 
 export default function Home() {
+  const main = useRef<HTMLElement>(null);
   const [route, setRoute] = useState("");
   const tab = PAGES.find((t) => t === route.split("/")[0]) ?? "home";
   const browsing = tab === "questions" || tab === "papers";
@@ -185,16 +179,13 @@ export default function Home() {
       document.title =
         tab === "home"
           ? "studyfree"
-          : (tab === "settings"
-              ? "Appearance"
-              : tab === "study"
-                ? "Study session"
-                : "Countdown") + " · studyfree";
+          : (tab === "study" ? "Study session" : "Countdown") + " · studyfree";
   }, [tab, browsing]);
 
   useEffect(() => {
     const sync = () => {
       setRoute(window.location.hash.slice(1));
+      main.current?.scrollTo(0, 0);
       window.scrollTo(0, 0);
     };
     sync();
@@ -204,15 +195,17 @@ export default function Home() {
 
   return (
     <main
-      className={`relative flex flex-1 flex-col items-center gap-10 ${browsing ? "px-4 pt-20 pb-10" : "justify-center px-5 py-24 select-none"}`}
+      ref={main}
+      className={`flex flex-1 flex-col items-center gap-10 ${browsing ? "fixed inset-x-0 bottom-0 top-[calc(44px+1.4rem)] overflow-y-auto px-4 pt-3 pb-10" : "relative justify-center px-5 py-24 select-none"}`}
     >
-      <Appearance settings={tab === "settings"} />
+      <Appearance />
       <header className="corners">
         <div>
-          <a
+          <button
+            type="button"
             className="icon-link"
-            href={tab === "settings" ? "#home" : "#settings"}
-            aria-label={tab === "settings" ? "Close settings" : "Settings"}
+            popoverTarget="appearance"
+            aria-label="Settings"
           >
             <svg
               width="20"
@@ -224,17 +217,11 @@ export default function Home() {
               strokeLinecap="round"
               aria-hidden
             >
-              {tab === "settings" ? (
-                <path d="M5 5l14 14M5 19 19 5" />
-              ) : (
-                <>
-                  <path d="M3 7h3m5 0h10M3 17h10m5 0h3" />
-                  <circle cx="8.5" cy="7" r="2.5" />
-                  <circle cx="15.5" cy="17" r="2.5" />
-                </>
-              )}
+              <path d="M3 7h3m5 0h10M3 17h10m5 0h3" />
+              <circle cx="8.5" cy="7" r="2.5" />
+              <circle cx="15.5" cy="17" r="2.5" />
             </svg>
-          </a>
+          </button>
           {tab !== "home" && (
             <a href="#home" className="home-link">
               studyfree

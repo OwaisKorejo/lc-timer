@@ -28,7 +28,7 @@ async function resizePhoto(file: File) {
   }
 }
 
-export default function Appearance({ settings }: { settings: boolean }) {
+export default function Appearance() {
   const [theme, setTheme] = useState("");
   const [background, setBackground] = useState("");
   const [message, setMessage] = useState("");
@@ -80,56 +80,52 @@ export default function Appearance({ settings }: { settings: boolean }) {
   return (
     <>
       <Dither photo={background} dark={theme === "dark"} />
-      {settings && (
-        <section className="appearance">
-          <h1>appearance</h1>
-          <div className="appearance-row">
-            <span>theme</span>
-            <div>
-              {["light", "dark"].map((mode) => (
-                <button
-                  key={mode}
-                  aria-pressed={theme === mode}
-                  onClick={() => chooseTheme(mode)}
-                >
-                  {mode}
-                </button>
-              ))}
-            </div>
+      <section
+        id="appearance"
+        className="appearance"
+        popover="auto"
+        aria-label="Appearance"
+      >
+        <div className="appearance-row">
+          <span>theme</span>
+          <div>
+            {["light", "dark"].map((mode) => (
+              <button
+                key={mode}
+                aria-pressed={theme === mode}
+                onClick={() => chooseTheme(mode)}
+              >
+                {mode}
+              </button>
+            ))}
           </div>
-          <div className="appearance-row">
-            <span>background</span>
-            <div>
-              {background && (
-                <button disabled={busy} onClick={() => changePhoto()}>
-                  remove
-                </button>
-              )}
-              <label className="photo-picker">
-                {busy
-                  ? "saving…"
-                  : background
-                    ? "replace image"
-                    : "upload image"}
-                <input
-                  type="file"
-                  accept="image/*"
-                  disabled={busy}
-                  aria-label="Upload background image"
-                  onChange={(e) => {
-                    const file = e.currentTarget.files?.[0];
-                    e.currentTarget.value = "";
-                    if (file) void changePhoto(file);
-                  }}
-                />
-              </label>
-            </div>
+        </div>
+        <div className="appearance-row">
+          <span>background</span>
+          <div>
+            {background && (
+              <button disabled={busy} onClick={() => changePhoto()}>
+                remove
+              </button>
+            )}
+            <label className="photo-picker">
+              {busy ? "saving…" : background ? "replace image" : "upload image"}
+              <input
+                type="file"
+                accept="image/*"
+                disabled={busy}
+                aria-label="Upload background image"
+                onChange={(e) => {
+                  const file = e.currentTarget.files?.[0];
+                  e.currentTarget.value = "";
+                  if (file) void changePhoto(file);
+                }}
+              />
+            </label>
           </div>
-          <p role="status">
-            {message || "Your background stays in this browser."}
-          </p>
-        </section>
-      )}
+        </div>
+        {message && <p role="status">{message}</p>}
+      </section>
     </>
   );
 }
