@@ -69,6 +69,11 @@ test("every subject with a paper has practice and every question has cited sourc
     if (schemePath === "markingschemes/2001/LC032ALP1EV.pdf") {
       const [first, last] = q.level === "Ordinary" ? [23, 34] : [3, 22];
       assert.ok(q.schemePage >= first && q.schemePage <= last, key);
+    } else if (q.year === 2010 && q.paper === "LC001GLPA00IV.pdf") {
+      // Ordinary Irish lists marks only; the shared transcript is in the Higher scheme.
+      assert.equal(q.level, "Ordinary", key);
+      assert.equal(q.scheme, "LC001ALP000EV.pdf", key);
+      assert.ok(q.schemePage >= 26 && q.schemePage <= 30, key);
     } else if ([2007, 2010].includes(q.year) && q.paper === "LC029CLP029EV.pdf") {
       // The common woodwork test rubric is included after the Higher theory scheme.
       assert.equal(q.level, "Common", key);
