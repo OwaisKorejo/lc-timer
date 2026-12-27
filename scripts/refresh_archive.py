@@ -64,6 +64,15 @@ for name, years in sorted(subjects.items()):
             files.append([path, details])
     if files:
         archive[name] = files
+# The indexed Latin filename is an Irish-language Higher Music listening paper.
+misfiled = 'deferredexams/2023/LC0067GLP008EV.pdf'
+for entry in archive.get('Latin', []):
+    if entry[0] == misfiled:
+        archive['Latin'].remove(entry)
+        music = archive['Music']
+        index = next(i for i, row in enumerate(music) if row[0].startswith('deferredexams/2023/'))
+        music.insert(index, [misfiled, 'Listening (alternate file) / Higher Level (IV)'])
+        break
 if len(seen) < 9649:
     raise ValueError('Unexpected archive shrinkage; check source before publishing.')
 (Path(__file__).resolve().parents[1] / 'app/questions/archive.json').write_text(

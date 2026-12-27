@@ -1,0 +1,670 @@
+{
+  "Arabic": {
+    "Grammar": [
+      "A broken plural changes the pattern inside an Arabic noun rather than simply adding an ending.",
+      "Learn the singular and plural as a pair. A non-human plural normally takes a feminine singular adjective in standard Arabic.",
+      "كتاب جديد means a new book, but كتب جديدة means new books. The adjective changes too."
+    ],
+    "Reading Comprehension": [
+      "Connectors tell you whether a sentence gives a reason, a result or an unexpected contrast.",
+      "Read both sides of the connector before supplying a missing word. لأن introduces a reason, while لذلك introduces the consequence.",
+      "بقيت في البيت لأنني مريض means I stayed at home because I am ill. The illness explains the decision."
+    ],
+    "Literature & Prescribed Texts": [
+      "A comparison can make an abstract moral idea easier to picture in poetry or religious prose.",
+      "Identify what is being described, what it resembles and which quality links the two. Look for مثل or the attached كـ, meaning like.",
+      "In العلم كالنور, knowledge is like light. Light reveals a path, suggesting that learning guides decisions."
+    ],
+    "Written Composition": [
+      "A story needs a turning point, while a discussion needs a claim supported by reasons.",
+      "For a narrative, use كان followed by a present verb for an ongoing background action. Introduce the interruption with فجأة, meaning suddenly.",
+      "كان يقرأ عندما رن الهاتف means he was reading when the phone rang. The ringing interrupts the reading."
+    ]
+  },
+  "Bulgarian": {
+    "Reading Comprehension": [
+      "A writer may report a view about technology without agreeing with it. The source of each claim matters.",
+      "Look for според, meaning according to, and identify the person or group that follows. Watch for но, which introduces a contrast.",
+      "Според родителите телефоните пречат means parents think phones are a distraction. It tells us nothing about the pupils’ view."
+    ],
+    "Commentary": [
+      "A commentary explains why a particular detail in the text matters and gives your own response.",
+      "Separate preference from judgement. Compare предпочитам, meaning I prefer, with по-добре е, meaning it is better, before assessing a claim about reading.",
+      "Предпочитам хартиени книги means I prefer printed books. One reader’s choice does not prove that everyone learns better on paper."
+    ],
+    "Essay Writing": [
+      "A discussion of cultural change can distinguish the purpose of a tradition from the way people practise it.",
+      "Use от една страна and от друга страна, on the one hand and on the other, to weigh competing effects of change.",
+      "Традициите се променят, но ни свързват means traditions change but connect us. A family gathering online illustrates both ideas."
+    ]
+  },
+  "Croatian": {
+    "Reading Comprehension": [
+      "A verb can reveal whether the writer describes a repeated habit or a single completed event.",
+      "Check the verb alongside time expressions. Kupovati describes buying as an activity or habit, while kupiti presents a purchase as a whole.",
+      "Svaki tjedan kupuje časopis means she or he buys a magazine every week. Jučer je kupila časopis means she bought a magazine yesterday."
+    ],
+    "Commentary": [
+      "A media commentary can question the image an advert presents by identifying what it leaves out.",
+      "Distinguish the stated promise from a possible effect on the audience. Može, meaning can, leaves room for different reactions.",
+      "Oglas prikazuje samo uspjeh means the advert shows only success. Leaving out the effort involved may make ordinary progress seem disappointing."
+    ],
+    "Essay Writing": [
+      "An argument about journalism turns on a clear distinction between the public interest and public curiosity.",
+      "Use iako, meaning although, to acknowledge the attraction of a story before explaining why privacy might matter more.",
+      "Iako je priča zanimljiva, nije važna za javnost means although the story is interesting, it is not important to the public."
+    ]
+  },
+  "Czech": {
+    "Reading Comprehension": [
+      "The wording of a news report can signal uncertainty even when the headline sounds confident.",
+      "Look for prý, meaning reportedly, or údajně, meaning allegedly. Identify who supplied the information before treating it as established fact.",
+      "Ceny prý porostou means prices will reportedly rise. The writer is passing on a prediction, not describing a rise that has already happened."
+    ],
+    "Commentary": [
+      "A commentary on independence can test whether the author’s example really supports the conclusion.",
+      "Name the choice the person made and explain its consequence. Use podle mě, in my view, to distinguish your interpretation from the source.",
+      "Podle mě mu chyba pomohla means in my view the mistake helped him. Explain which skill he gained by correcting it."
+    ],
+    "Essay Writing": [
+      "A balanced argument about parenting distinguishes protection from solving every problem for a child.",
+      "Use a conditional to show what might happen under a different arrangement. Kdyby introduces the imagined situation and by marks the possible result.",
+      "Kdyby děti měly více volnosti, učily by se rozhodovat means if children had more freedom, they would learn to make decisions."
+    ]
+  },
+  "Danish": {
+    "Reading Comprehension": [
+      "A description of someone’s appearance may express a first impression rather than a confirmed fact.",
+      "Compare ser … ud, meaning looks, with er, meaning is. Check whose eyes the reader sees the person through.",
+      "Hun ser træt ud means she looks tired. Hun er træt means she is tired. Only the second states her condition directly."
+    ],
+    "Commentary": [
+      "A commentary can challenge a broad claim about young people by examining how much evidence supports it.",
+      "Notice words of quantity such as alle, everyone, and nogle, some. Match the strength of your response to the size of the group described.",
+      "Nogle unge føler sig pressede means some young people feel under pressure. One interview can illustrate that pressure without proving it is universal."
+    ],
+    "Essay Writing": [
+      "An essay about talent can weigh natural ability against opportunities to practise a skill.",
+      "Use fordi to introduce a reason. In a standard subordinate clause, place ikke before the finite verb, unlike its usual position in a main clause.",
+      "Hun øver sig ikke means she does not practise. Fordi hun ikke har tid means because she has no time."
+    ]
+  },
+  "Dutch": {
+    "Reading Comprehension": [
+      "Small linking words reveal whether one event causes another or simply happens later.",
+      "Omdat introduces a reason and sends the finite verb towards the end of its clause. Daarom introduces a consequence and can come immediately before the verb.",
+      "Omdat het regent, blijf ik thuis means because it is raining, I am staying home. Rain is the cause, not the result."
+    ],
+    "Commentary": [
+      "A commentary on aid can separate the donor’s intentions from the effects experienced by the recipient.",
+      "Identify who makes the decisions and who benefits. Use volgens de schrijver, according to the writer, before distinguishing your own judgement.",
+      "De bewoners beslissen zelf means the residents decide for themselves. This detail supports a claim about local control, but says little about cost."
+    ],
+    "Essay Writing": [
+      "A persuasive essay explains why a proposed change would work under particular conditions.",
+      "Use als, meaning if, for the condition. When that clause comes first, the main verb normally comes before the subject in the following clause.",
+      "Als de bus goedkoper wordt, nemen meer mensen de bus means if the bus becomes cheaper, more people will take it."
+    ]
+  },
+  "Estonian": {
+    "Reading Comprehension": [
+      "Estonian case endings often carry information that English expresses with separate words such as to, in and from.",
+      "Compare the endings in a sentence with the action described. A journey, a location and a departure call for different forms.",
+      "Kooli means to school in lähen kooli, I go to school. Koolis means at school and koolist means from school."
+    ],
+    "Commentary": [
+      "A commentary on vocabulary can explore how a word changes the reader’s impression of a person.",
+      "Compare the author’s choice with a near synonym. Ask whether the replacement keeps the basic meaning but removes praise or criticism.",
+      "Kokkuhoidlik means thrifty, while kitsi means stingy. Both suggest spending little, but the second presents the habit as a fault."
+    ],
+    "Essay Writing": [
+      "An essay can concede a genuine advantage before showing why a drawback still matters.",
+      "Use kuigi, meaning although, to introduce the point you accept. Give the stronger argument in the main clause and illustrate it with a specific situation.",
+      "Kuigi internet on kasulik, vajame ka puhkust means although the internet is useful, we also need rest."
+    ]
+  },
+  "Finnish": {
+    "Vocabulary in Context": [
+      "A Finnish word can have a literal meaning in one sentence and a figurative one in another.",
+      "Identify the basic word beneath its endings, then try a paraphrase that fits the surrounding actions. Body parts often appear in everyday figures of speech.",
+      "Hänellä on lämmin sydän means she or he has a warm heart. Lämmin describes kindness here, not temperature."
+    ],
+    "Reading Comprehension": [
+      "The ending of a Finnish verb often identifies the speaker even when there is no separate pronoun.",
+      "In a passage about friends, compare the singular ending in puhun with the plural ending in puhumme. Track whose experience each sentence describes.",
+      "Puhun ystävälleni means I speak to my friend. Puhumme ystävästäni means we speak about my friend."
+    ],
+    "Commentary": [
+      "A commentary distinguishes the author’s interpretation of an event from your own reaction to it.",
+      "Use kirjoittajan mielestä for in the writer’s opinion and mielestäni for in my opinion. Support disagreement by returning to a detail in the passage.",
+      "Mielestäni hiljaisuus voi kertoa luottamuksesta means in my view silence can signal trust. Comfortable silence between friends need not suggest boredom."
+    ],
+    "Essay Writing": [
+      "A discussion gains precision when it explains both the benefit of a choice and its cost.",
+      "Use toisaalta, on the other hand, to introduce a competing consideration. Weigh both sides against the same goal, such as access to education.",
+      "Etäopetus säästää aikaa means distance learning saves time. Toisaalta kaikilla ei ole työrauhaa means on the other hand, not everyone has a quiet place to work."
+    ]
+  },
+  "Hungarian": {
+    "Reading Comprehension": [
+      "Hungarian endings can identify both the owner of an object and its role in the sentence.",
+      "Start with the noun stem and work outwards. In könyvemet, könyv means book, the possessive ending marks my and the final t marks the object.",
+      "Kölcsönadtam a könyvemet means I lent my book. The speaker gave someone temporary use of it, rather than borrowing it."
+    ],
+    "Commentary": [
+      "A commentary on sharing can explore the difference between access to something and ownership of it.",
+      "Use a szerző szerint, according to the author, to introduce the claim. Then test it against a case where sharing creates a practical difficulty.",
+      "Nem kell mindent megvennünk means we do not have to buy everything. Sharing a bicycle saves money unless both users need it together."
+    ],
+    "Essay Writing": [
+      "A persuasive argument can show how a change in circumstances might alter people’s behaviour.",
+      "Pair ha, meaning if, with conditional verbs for an imagined situation. The ending tells you who would act, even without a separate pronoun.",
+      "Ha több időm lenne, többet olvasnék means if I had more time, I would read more. It describes a possibility, not a current habit."
+    ]
+  },
+  "Italian": {
+    "Reading Comprehension – Journalistic": [
+      "Italian headlines often compress the main event into a noun phrase, leaving out the verb.",
+      "Use the opening paragraph to recover who did what, where and when. Distinguish a proposed measure from one already in force by checking the tense.",
+      "Aumento dei prezzi means price rise. I prezzi aumenteranno means prices will rise, so the change is still ahead."
+    ],
+    "Reading Comprehension – Literary (Unseen)": [
+      "The tense of a verb can distinguish the background of a scene from an event that changes it.",
+      "Look for the imperfect in descriptions and ongoing actions, then a completed past form for the interruption. A character’s reaction can reveal an unstated feeling.",
+      "Mentre aspettava, sentì un rumore means while waiting, she or he heard a noise. The sound interrupts the wait."
+    ],
+    "Reading Comprehension – Prescribed Literature": [
+      "In Sciascia’s A ciascuno il suo, the anonymous letter sets up a mystery about the intended victim.",
+      "Separate what the letter appears to threaten from what Laurana later suspects. Track how the printed fragments give him a clue about their source.",
+      "Il farmacista means the pharmacist. Manno receives the threat, but his companion Roscio also dies. That second death changes how we read the first."
+    ],
+    "Aural – News Items/Statements": [
+      "News announcements pack the event, its location and its effect into a few phrases.",
+      "Listen for a causa di, because of, before a reason and fino a, until, before an end point. Distinguish delays from cancellations.",
+      "Treni in ritardo per nebbia means trains delayed by fog. Treni soppressi means cancelled trains, not trains that will arrive late."
+    ],
+    "Aural – Conversations": [
+      "A conversation often moves from an initial suggestion to a different plan that both speakers accept.",
+      "Listen for potremmo, we could, when someone suggests an option. Follow objections introduced by ma and the agreement signalled by va bene.",
+      "Facciamo alle otto invece delle sette? means shall we make it eight instead of seven? Eight is the new suggestion, not yet a confirmed arrangement."
+    ],
+    "Reading Comprehension": [
+      "Short Italian notices often describe what is available, who can use it and under what conditions.",
+      "Read small words alongside the main noun. Solo limits an offer, anche extends it and tranne introduces an exception.",
+      "Aperto tutti i giorni tranne il lunedì means open every day except Monday. The article before lunedì indicates a regular weekly closure."
+    ],
+    "Ads – Job Advertisements": [
+      "A job advert separates what the employer requires from the conditions offered to the successful applicant.",
+      "Cercasi means wanted. Look for richiesta, required, or preferibile, preferable, beside qualifications. Check whether the work is full time or part time.",
+      "Esperienza preferibile ma non necessaria means experience preferred but not necessary. A first-time applicant is still eligible."
+    ],
+    "Ads – General Advertisements": [
+      "Accommodation adverts use compact phrases to describe the property, its location and the cost of renting it.",
+      "Compare affittasi, for rent, with vendesi, for sale. Check whether spese, additional charges, are included in the stated price.",
+      "Camera singola a 400 euro al mese, spese escluse means a single room for €400 a month, excluding bills. The total will be higher."
+    ],
+    "Writing – Informal Letter": [
+      "An informal letter to a friend uses the familiar tu forms and a personal opening and closing.",
+      "Start with Caro or Cara and the name. Move from news to a question with e tu, and close with a friendly phrase such as un abbraccio.",
+      "Come stai? Ti va di venire a Cork? means how are you? Would you like to come to Cork?"
+    ],
+    "Writing – Dialogue": [
+      "Each line of a dialogue responds to the previous speaker and gives the other person a reason to reply.",
+      "For a phone call, establish who is speaking, ask for the person you need and be ready to leave a message. Keep the level of formality consistent.",
+      "Pronto, sono Anna. Posso parlare con Luca? means hello, it’s Anna. Can I speak to Luca?"
+    ],
+    "Writing – Fill in a Form": [
+      "Forms use short labels rather than full questions. Similar labels may ask for quite different personal details.",
+      "Distinguish nome, given name, from cognome, surname. Luogo di nascita asks for birthplace, while residenza asks where you currently live.",
+      "Someone born in Galway but living in Dublin writes Galway under luogo di nascita and Dublin under residenza."
+    ],
+    "Writing – Correct Order": [
+      "The correct order of a message depends on how each sentence connects to information already given.",
+      "Find the first mention of an object before a pronoun referring to it. Use prima, poi and infine to check what comes first, next and last.",
+      "Apri il modulo means open the form. Compilalo means fill it in. The attached lo refers back to il modulo."
+    ],
+    "Essay Writing – Prescribed Literature": [
+      "A literary argument links a recurring feature of a text to a larger theme rather than retelling the plot.",
+      "In Calvino’s Marcovaldo, compare the character’s delight in nature with the reality of city life. Explain how the ending changes the reader’s expectations.",
+      "In Funghi in città, mushrooms promise a free meal but lead to hospital. The reversal turns delight into irony."
+    ],
+    "Written Composition – Opinion Piece": [
+      "An opinion piece states a position, gives a reason and considers a credible objection.",
+      "Secondo me introduces a personal opinion directly. With penso che, standard written Italian generally uses the subjunctive for the opinion that follows.",
+      "Secondo me è utile and penso che sia utile both mean I think it is useful. Notice how è becomes sia after penso che."
+    ],
+    "Written Composition – Guided": [
+      "A guided narrative connects the events in the prompts into a clear sequence with a consistent narrator.",
+      "Use the imperfect for circumstances and the present perfect for completed events in a conversational account. With essere, match the participle to the subject.",
+      "Pioveva quando siamo arrivate means it was raining when we arrived. Arrivate shows that the group speaking is entirely female."
+    ],
+    "Written Composition – Formal": [
+      "Formal correspondence uses Lei and third-person singular verb forms even when addressing the reader directly.",
+      "Open with Gentile and the recipient’s title. Use the conditional vorrei to soften a request and close with cordiali saluti, kind regards.",
+      "Le scrivo per chiedere informazioni sul corso means I am writing to ask you for information about the course. Le replaces informal ti."
+    ],
+    "Ads – Special Offers/Occasions": [
+      "The headline price of an offer may apply only to certain dates, customers or group sizes.",
+      "A partire da gives the lowest possible price. A persona means per person, while a coppia means per couple. Check the period of validity separately.",
+      "Due notti a partire da 80 euro a persona means two nights from €80 per person, not €80 for two people."
+    ],
+    "Ads – Rules/Safety Instructions": [
+      "Public signs distinguish compulsory actions, prohibited behaviour and simple recommendations.",
+      "Look for è obbligatorio, it is compulsory, and è vietato, it is forbidden, followed by an infinitive. Si consiglia marks advice rather than a binding rule.",
+      "È vietato entrare senza biglietto means entry without a ticket is forbidden. Senza tells you exactly when the restriction applies."
+    ],
+    "Ads – Competitions": [
+      "A competition notice normally distinguishes eligibility, the entry requirement, the deadline and the prize.",
+      "Look for riservato a, restricted to, and inviare, to send. Entro introduces the last acceptable date, not the date when winners are announced.",
+      "Inviare una foto entro il 5 maggio means send a photo by 5 May. The fifth itself is included."
+    ]
+  },
+  "Japanese": {
+    "Reading Comprehension": [
+      "Japanese frequently omits the subject when the reader can recover it from context.",
+      "Track the topic marked by は across sentences, but watch for a new person or a change of speaker. Read the final verb for tense and negation.",
+      "田中さんは学生です。毎日勉強します。 means Tanaka is a student and studies every day. The second sentence needs no repeated name."
+    ],
+    "Translation": [
+      "An entire descriptive clause can come before the noun it describes in Japanese.",
+      "Locate the main verb at the end, then group each noun with the words that describe it. In English a longer description often moves after the noun.",
+      "昨日買った本を読みました means I read the book I bought yesterday. Yesterday describes the purchase, not necessarily the reading."
+    ],
+    "Kanji": [
+      "A kanji can have several readings. The surrounding characters and any following hiragana help identify the correct one.",
+      "Learn readings in complete words rather than assuming that one pronunciation works everywhere. Compare a single character with the same character in a compound.",
+      "山 alone is やま, mountain. In 火山, かざん, volcano, the same 山 is pronounced ざん."
+    ],
+    "Grammar": [
+      "Polite Japanese verbs mark past time and negation through their endings. The form stays the same for singular and plural subjects.",
+      "Compare the polite endings ます and ません for non-past statements with ました and ませんでした for past statements.",
+      "食べました means ate. 食べませんでした means did not eat. A time word such as 昨日, yesterday, calls for a past form here."
+    ],
+    "Culture and Society": [
+      "The genkan is the entrance area in many Japanese homes where outdoor shoes are removed.",
+      "The change in floor level often marks the boundary between the entrance and the living space. Compare the purpose of the custom with a familiar practice in Ireland.",
+      "玄関で靴を脱ぎます means I take off my shoes at the entrance. Indoor slippers are a separate matter and customs vary by household."
+    ],
+    "Particles": [
+      "Japanese particles follow words and show how those words relate to the verb.",
+      "Use で for the place where an activity happens and に for a destination or the location of something that exists. Let the verb guide the choice.",
+      "学校で勉強します means I study at school. 学校に行きます means I go to school. The place is the same but its role changes."
+    ],
+    "Written Expression": [
+      "An email invitation should make the activity and time clear while leaving the recipient free to respond.",
+      "Use the polite negative question ending ませんか to invite someone. Suggest a meeting point with ましょう, meaning let’s, once the plan is clear.",
+      "土曜日に映画を見ませんか means would you like to see a film on Saturday? It is an invitation, not a refusal."
+    ],
+    "Listening Comprehension": [
+      "Spoken numbers become meaningful when you hear the counter or time expression that follows them.",
+      "Listen for 時 for an hour on the clock, 時間 for a duration in hours and 半 for half. Keep the start time separate from the length of an activity.",
+      "二時半 means half past two. 二時間半 means two and a half hours."
+    ],
+    "Cloze Test": [
+      "A missing word in a Japanese passage must fit both the sentence structure and the meaning of the surrounding text.",
+      "Check the ending before the gap and the verb after it. For a purpose followed by a movement verb, use the verb stem plus に.",
+      "パンを買いに行きます means I go to buy bread. 買い comes from 買います by removing ます."
+    ]
+  },
+  "Latvian": {
+    "Reading Comprehension": [
+      "Latvian noun endings help identify who performs an action and who receives it, even when word order changes.",
+      "Compare the nominative form of a name with its dative form. A verb of giving often has a recipient in the dative.",
+      "Keita iedeva Naurim grāmatu means Keita gave Nauris a book. Naurim is the recipient, not the person handing over the book."
+    ],
+    "Commentary": [
+      "A writer’s choice of a collective term can affect how readers view the individuals being described.",
+      "Compare cilvēkresursi, human resources, with cilvēki, people. Consider whether the text emphasises economic usefulness or individual needs and experiences.",
+      "Cilvēki nav tikai darbaspēks means people are not just a workforce. The word tikai challenges a narrow view of their value."
+    ],
+    "Essay Writing": [
+      "A discursive essay can explore why a choice that suits one group may inconvenience another.",
+      "Use no vienas puses and no otras puses, on the one hand and on the other, to compare effects of the same decision.",
+      "Darbs mājās ietaupa laiku means working at home saves time. A parent sharing a small room with children may still prefer the office."
+    ]
+  },
+  "Lithuanian": {
+    "Reading Comprehension": [
+      "Lithuanian case endings distinguish residence, destination and origin.",
+      "In a passage about migration, pair the place name with its preposition and verb. Movement towards and away from a country use different cases.",
+      "Gyvenu Airijoje means I live in Ireland. Vykstu į Airiją means I am travelling to Ireland. Grįžtu iš Airijos means I am returning from Ireland."
+    ],
+    "Commentary": [
+      "A commentary on simplicity can distinguish a conscious choice from a lack of alternatives.",
+      "Look for words expressing desire or obligation. Noriu means I want, while privalau means I must. The contrast changes how we judge the same behaviour.",
+      "Renkuosi gyventi paprastai means I choose to live simply. The speaker presents simplicity as a decision rather than a hardship."
+    ],
+    "Essay Writing": [
+      "A discussion of language and identity can explore how different settings shape a speaker’s choices.",
+      "Use nors, although, to acknowledge a fact that might seem to weaken your argument. Then show why the two ideas can coexist.",
+      "Nors gyvenu Airijoje, namie kalbu lietuviškai means although I live in Ireland, I speak Lithuanian at home. Residence and home language need not coincide."
+    ],
+    "Written Production": [
+      "A personal reflection connects one experience to a wider change in attitude or behaviour.",
+      "Contrast an earlier habit with a present choice using anksčiau, previously, and dabar, now. Add the event or realisation that explains the change.",
+      "Anksčiau pirkdavau naujus drabužius, dabar juos taisau means I used to buy new clothes, now I mend them. Pirkdavau suggests a repeated habit."
+    ],
+    "Aural – Section A": [
+      "When friends make plans, the place they discuss visiting may differ from the place they agree to meet.",
+      "Listen for susitinkame, we meet, and the location immediately following it. Prie means by or near, whereas į often marks the destination.",
+      "Susitinkame prie kavinės ir einame į parodą means we meet by the café and go to the exhibition. The café is the meeting point."
+    ],
+    "Aural – Section B": [
+      "An account of a legendary figure can include both historical information and stories passed down through generations.",
+      "Listen for pasakojama, it is said, or pasak legendos, according to legend. These expressions tell you how the speaker presents the claim.",
+      "Pasak legendos, jis padėjo vargšams means according to legend, he helped the poor. The source is part of the meaning."
+    ],
+    "Aural – Section C": [
+      "A leisure interview may distinguish how often someone practises a hobby from how long they have done it.",
+      "Listen for kas, every, with a repeated time unit, and jau, already, with a duration. Match each time phrase to the right activity.",
+      "Žvejoju kas savaitę jau penkerius metus means I have been fishing every week for five years. Weekly is the frequency, not the duration."
+    ],
+    "Aural – Section D": [
+      "Childhood memories often describe repeated activities rather than one event on a particular day.",
+      "Listen for the sound of the habitual past in forms such as skaitydavau, I used to read. Compare childhood markers with dabar, now.",
+      "Vaikystėje man skaitydavo tėtis means Dad used to read to me in childhood. Man identifies the listener, not the reader."
+    ],
+    "Aural – Section E": [
+      "A news report can announce a future change long before it comes into effect.",
+      "Listen for nuo, from, and iki, until, beside dates. A word like paskelbė, announced, can be in the past even if the change is still ahead.",
+      "Nuo pirmadienio autobusai važiuos dažniau means buses will run more often from Monday. Važiuos places the service change in the future."
+    ]
+  },
+  "Maltese": {
+    "Reading Comprehension": [
+      "Maltese negation often wraps around the verb in two parts.",
+      "Look for ma or its shortened form m’ together with the final x. Read the whole verb before deciding whether an event happened.",
+      "Rajt l-aħbar means I saw the news. Ma rajtx l-aħbar means I did not see the news. The final x is part of the negative."
+    ],
+    "Commentary": [
+      "A commentary on a public campaign can examine how the writer encourages readers to feel personally involved.",
+      "Look for a direct command or a first-person plural form. Compare its effect with a neutral description of the same problem.",
+      "Nieħdu ħsieb l-ambjent means we take care of the environment. In a campaign, the shared we can suggest that everyone has a role."
+    ],
+    "Essay Writing": [
+      "A discussion about career choices can distinguish enjoyment from financial security.",
+      "Use minn naħa and min-naħa l-oħra, on one hand and on the other, to weigh the benefits of each priority against a concrete example.",
+      "Il-flus huma importanti, iżda mhux kollox means money is important, but it is not everything. Someone might accept lower pay for more fulfilling work closer to home."
+    ]
+  },
+  "Mandarin Chinese": {
+    "Section A: Reading": [
+      "In a Chinese brochure, descriptions of colour, location and facilities generally appear before the noun they describe.",
+      "Find the main noun first. Look to its left for a phrase linked by 的, then check whether a nearby price applies to a person, room or night.",
+      "有阳台的房间 means a room with a balcony. 每晚三百元 means 300 yuan per night, not for the whole stay."
+    ],
+    "Section B: Writing": [
+      "A short message can state the reason for writing, the relevant time and the action you are requesting.",
+      "Place a time expression before the main verb. Use 因为 for because and 想 for would like to when explaining an absence to a teacher.",
+      "老师您好，我今天不舒服，想请一天假。 means hello, teacher. I feel unwell today and would like to take one day off."
+    ],
+    "Aural – Section A": [
+      "A number and its measure word tell you what is being counted in a family or shopping conversation.",
+      "Listen for 口 when counting family members, 个 for many individual items and 公斤 for kilograms. Separate quantity from the price marked by 元.",
+      "我家有四口人 means there are four people in my family. 四口 includes the speaker; it does not mean four brothers or sisters."
+    ],
+    "Aural – Section B": [
+      "A booking may contain a date, departure time and flight number in quick succession.",
+      "Identify 月 for month, 号 for day of the month in a date and 点 for time on the clock. Chinese dates put the month first.",
+      "五月三号下午两点 means 3 May at 2 pm. 两点 is two o’clock, while 二号 is the second day of a month."
+    ],
+    "Aural – Section C": [
+      "When an outing depends on the weather, a speaker may describe several possibilities rather than a fixed plan.",
+      "Listen for 如果, if, and 就, then. Keep each condition paired with its consequence and distinguish forecasts from descriptions of the present weather.",
+      "如果明天下雨，我们就去看电影。 means if it rains tomorrow, we will go to the cinema. The film is the wet-weather option."
+    ],
+    "Aural – Section D": [
+      "A public transport itinerary can include a route number, a number of stops and a change of bus.",
+      "Listen for 路 after a bus number and 站 after a count of stops. 换车 means to change vehicles, while 下车 means to get off.",
+      "坐八路车，坐三站。 means take bus number eight for three stops. Eight identifies the route, not the distance."
+    ],
+    "Aural – Section E": [
+      "A conversation about a visit can distinguish something the speaker has experienced from something they would like to try.",
+      "Listen for 过 after a verb to indicate past experience. 没有 or 没 before the verb can negate that experience, while 想 introduces a wish.",
+      "我没去过都柏林，但是我很想去。 means I have never been to Dublin, but I really want to go."
+    ],
+    "Aural – Section F": [
+      "A speaker discussing travel or work may explain a plan, a preference and the reason behind it.",
+      "Listen for 打算, to plan, and 因为, because. Compare 口译, spoken interpreting, with 笔译, written translation, when identifying the type of work.",
+      "我打算去北京当口译员。 means I plan to go to Beijing to work as an interpreter. It does not say the speaker already works there."
+    ]
+  },
+  "Modern Greek": {
+    "Reading Comprehension": [
+      "Greek word endings and articles help identify the subject and object when the normal word order changes.",
+      "Compare nominative ο with accusative τον for masculine singular nouns. Check which noun agrees with the verb before deciding who influenced whom.",
+      "Τον αθλητή ενθάρρυνε ο προπονητής means the coach encouraged the athlete. The athlete comes first for emphasis but receives the encouragement."
+    ],
+    "Commentary": [
+      "A commentary can explore how the writer moves from describing a social problem to asking readers to act.",
+      "Compare πρέπει, must, with μπορούμε, we can. One stresses obligation, while the other suggests a shared ability to make a difference.",
+      "Μπορούμε να μειώσουμε τα απόβλητα means we can reduce waste. The plural includes the audience and makes change sound achievable."
+    ],
+    "Essay Writing": [
+      "A persuasive essay about education should connect a proposed measure with the specific improvement it could bring.",
+      "Use για να, in order to, to introduce a purpose. Distinguish an intended benefit from evidence that a measure has actually worked.",
+      "Χρειαζόμαστε βιβλιοθήκες για να έχουν όλοι πρόσβαση στα βιβλία means we need libraries so that everyone has access to books."
+    ]
+  },
+  "Polish": {
+    "Reading Comprehension": [
+      "Polish verbs can show whether a speaker focuses on an activity or on reaching its intended result.",
+      "Compare imperfective oszczędzać, to save regularly, with perfective zaoszczędzić, to save up a sum. Check whether the text says a financial goal was reached.",
+      "Oszczędzała na rower means she was saving for a bicycle. Zaoszczędziła wystarczająco means she saved enough. Only the latter confirms the result."
+    ],
+    "Commentary": [
+      "A commentary on tourism can distinguish money spent in a place from money that actually benefits residents.",
+      "Identify the writer’s concern and trace who receives the payment. Use zdaniem autora, in the author’s view, to attribute the original argument.",
+      "Nie każdy turysta wspiera lokalne firmy means not every tourist supports local businesses. A prepaid package can illustrate why the distinction matters."
+    ],
+    "Essay Writing": [
+      "An essay about home and travel can contrast a physical place with a feeling of belonging.",
+      "Use zarówno … jak i …, both … and …, to connect two equally important ideas. Keep the two parts grammatically parallel.",
+      "Dom to dla mnie zarówno miejsce, jak i ludzie means for me home is both a place and people. A move abroad can test that definition."
+    ],
+    "Written Production": [
+      "A written argument about a gap year is stronger when it specifies what would make the break worthwhile.",
+      "Use pod warunkiem że, provided that, to set a condition. Explain how a particular activity would build a skill or clarify a decision.",
+      "Rok przerwy ma sens, pod warunkiem że mamy plan means a year out makes sense provided we have a plan."
+    ],
+    "Aural – Section A": [
+      "In a career interview, an early interest, a first job and the founding of a business may be separate events.",
+      "Listen for zaczęłam or zacząłem, I started, and dopiero, only then or not until. Note what happened at each stage.",
+      "Dopiero po studiach założyłam firmę means I did not set up a company until after my studies. Earlier work may have been for someone else."
+    ],
+    "Aural – Section B": [
+      "A description of a tourist attraction often distinguishes the experience itself from the whole visit.",
+      "Listen for trwa, lasts, and obejmuje, includes. Match each duration or price to the activity it actually covers, including any preparation time.",
+      "Lot trwa dwie minuty, a cała wizyta godzinę means the flight lasts two minutes and the whole visit an hour."
+    ],
+    "Aural – Section C": [
+      "A regional travel report can contrast permanent geographical features with seasonal events and visitor numbers.",
+      "Listen for nad jeziorem, by a lake, and w pobliżu, nearby. Words such as latem, in summer, limit a claim to a season.",
+      "Latem nad jeziorem odbywają się koncerty means concerts take place by the lake in summer. The lake is the setting, not the event."
+    ],
+    "Aural – Section D": [
+      "An interview about architecture or design often links a feature to the purpose it serves.",
+      "Listen for żeby, so that, before an intended result. Distinguish the designer’s aim from the materials, colours or shapes chosen to achieve it.",
+      "Dodaliśmy okna, żeby wpuścić więcej światła means we added windows to let in more light. The windows are the change; more light is the aim."
+    ],
+    "Aural – Section E": [
+      "A local news item may give one deadline for registration and another date for the event itself.",
+      "Pair zapisy, registration, with do, until, and listen for rozpocznie się, will begin, before the start date. Month names change form in dates.",
+      "Zapisy do piątku, zajęcia od poniedziałku means registration until Friday, classes from Monday. Friday is not the first lesson."
+    ]
+  },
+  "Portuguese": {
+    "Reading Comprehension": [
+      "A travel narrative often uses different past tenses to separate the background from a particular event.",
+      "Compare the imperfect for habits or ongoing actions with the simple past for a completed event. Check the time phrase before choosing a paraphrase.",
+      "Ia de bicicleta para a escola means I used to cycle to school. Ontem fui de autocarro means yesterday I went by bus."
+    ],
+    "Commentary": [
+      "A critical commentary can question whether a personal story justifies a claim about an entire community.",
+      "Use segundo a autora, according to the female author, to attribute the claim. Then identify one circumstance that might lead to a different outcome.",
+      "Nem todos vivem perto da escola means not everyone lives near school. Distance complicates a suggestion that every pupil should cycle."
+    ],
+    "Composition": [
+      "A discussion can recognise a genuine difficulty without abandoning its main recommendation.",
+      "Use embora, although, with the subjunctive to introduce a concession. The main clause then explains which consideration carries greater weight and why.",
+      "Embora seja caro, o projeto vai beneficiar o bairro means although it is expensive, the project will benefit the neighbourhood. Notice seja rather than é."
+    ],
+    "Written Production": [
+      "An informal chat about a book, series or match needs a reaction that invites a reply.",
+      "Use gostar de for liking something. Combine de with o to form do and with a to form da before a definite noun.",
+      "Gostei da série, mas achei o final triste. E tu? means I liked the series, but I found the ending sad. What about you?"
+    ],
+    "Listening Comprehension – Part A": [
+      "A news report may begin with the outcome before explaining the events that led up to it.",
+      "Listen for depois de, after, and antes de, before. Separate the time of an incident from the time when normal activity resumed.",
+      "A padaria reabriu dois dias depois do incidente means the bakery reopened two days after the incident. The two days describe the interval between events."
+    ],
+    "Listening Comprehension – Part B": [
+      "An informal conversation can reveal whether a meeting was planned or happened by chance.",
+      "Listen for por acaso, by chance, and combinar, to arrange. A chance encounter now may lead to a deliberate plan to meet later.",
+      "Encontrámo-nos por acaso nas lojas means we bumped into each other at the shops. Combinámos almoçar means we arranged to have lunch."
+    ],
+    "Listening Comprehension – Part C": [
+      "A tourism description often combines a place’s historical importance with things visitors can do there today.",
+      "Listen for foi fundada, was founded, before a historical date. Hoje em dia, nowadays, signals a return to the present rather than another past event.",
+      "Além das praias, há um centro histórico means besides the beaches, there is a historic centre. Além de adds a second attraction."
+    ],
+    "Listening Comprehension – Part D": [
+      "Family introductions rely on knowing whose relative is being introduced and who is celebrating.",
+      "Listen for the possessive beside the family word. Meu and minha agree with the relative being described, not with the gender of the speaker.",
+      "Esta é a minha tia. O meu primo faz anos hoje means this is my aunt. It is my cousin’s birthday today. The cousin is male."
+    ],
+    "Listening Comprehension – Part E": [
+      "A film discussion may distinguish the director’s intentions, the presenter’s opinion and the public response.",
+      "Listen for o público, the audience, and a crítica, the critics. A contrast introduced by mas can signal that the two groups reacted differently.",
+      "O filme recebeu boas críticas, mas teve poucos espectadores means the film received good reviews but had few viewers. Critical praise does not guarantee popularity."
+    ]
+  },
+  "Romanian": {
+    "Reading Comprehension": [
+      "A Romanian news article may use a conditional verb to distance the writer from an unconfirmed report.",
+      "Look for ar fi followed by a past participle. In reported news, check the named source before presenting this information as a confirmed event.",
+      "Ministrul ar fi plecat means the minister has reportedly left. Ministrul a plecat states that the minister left without that qualification."
+    ],
+    "Commentary": [
+      "Persuasive language can encourage readers to accept a view by making disagreement sound unusual.",
+      "Notice expressions such as toată lumea, everyone, and evident, obviously. Compare the confidence of the wording with the evidence the writer actually supplies.",
+      "Toată lumea știe means everyone knows. It appeals to an assumed consensus but does not establish how many people have checked the claim."
+    ],
+    "Essay Writing": [
+      "An essay about culture can distinguish preserving a tradition from keeping every detail exactly the same.",
+      "Use pe de o parte and pe de altă parte, on the one hand and on the other, to weigh continuity against adaptation.",
+      "Tradițiile se schimbă, dar ne apropie means traditions change but bring us closer. A festival abroad might change its date while still bringing families together."
+    ]
+  },
+  "Russian": {
+    "Language and Grammar": [
+      "Russian past-tense verbs show gender in the singular but not the plural.",
+      "Start with the usual masculine form ending in л. Add а for feminine, о for neuter or и for plural. Check the noun rather than the English translation.",
+      "Брат читал means the brother was reading. Сестра читала means the sister was reading. Дети читали means the children were reading."
+    ],
+    "Listening Comprehension": [
+      "Russian announcements often give a start time, a duration and a price.",
+      "Listen for в before a clock time, с … до … for an interval and рублей after a price. The word following a number often identifies its purpose.",
+      "Встреча в пять часов means the meeting is at five o’clock. Встреча длилась пять часов means the meeting lasted five hours."
+    ],
+    "Reading Comprehension": [
+      "A summary preserves the main event, its cause and its outcome without repeating every descriptive detail.",
+      "Identify the subject of each verb, especially when a pronoun replaces a name. Потому что introduces a reason and поэтому points forward to a consequence.",
+      "Поезд опоздал, поэтому мы взяли такси means the train was late, so we took a taxi. The delay explains the decision."
+    ],
+    "Cultural Awareness": [
+      "A Russian patronymic is a name generally formed from a parent’s given name, traditionally the father’s.",
+      "In a formal setting, a given name and patronymic can show respect. This is different from using a given name with a family surname.",
+      "Анна Сергеевна is Anna with a patronymic derived from Сергей, Sergei. Сергеевна is not her surname. Friends might simply call her Аня."
+    ],
+    "Matching and Sequencing": [
+      "Time markers and pronouns help establish sentence order.",
+      "Find the sentence that introduces a person or place before one that refers back with он, he, она, she, or там, there. Check the order against потом, then.",
+      "Мы пошли в школу means we went to school. Там нас ждал учитель means a teacher was waiting for us there. Там refers back to school."
+    ],
+    "Guided Writing": [
+      "A personal letter uses familiar forms when speaking to a friend and links news to a direct question.",
+      "Open with Привет and the friend’s name. Keep ты for the subject, тебя for the object and тебе for the recipient rather than switching to formal Вы.",
+      "Я пришлю тебе фотографии means I will send you photos. А как у тебя дела? means and how are you?"
+    ],
+    "Extended Writing": [
+      "An extended narrative can build tension by placing a sudden event against an ongoing action.",
+      "Use an imperfective verb for the background and a perfective verb for the event that changes it. Вдруг, suddenly, draws attention to the turning point.",
+      "Я шёл домой, когда вдруг зазвонил телефон means I was walking home when suddenly the phone rang. A female narrator would use шла."
+    ],
+    "Cyrillic Handwriting": [
+      "Several handwritten Cyrillic letters look more like Latin letters than their printed Cyrillic equivalents.",
+      "Compare cursive forms with a printed model. Count the strokes and notice whether a line drops below the baseline before deciding which letter you see.",
+      "A common handwritten т resembles a Latin m, while и resembles a u. In мир, world or peace, the middle letter represents the sound i."
+    ]
+  },
+  "Slovakian": {
+    "Reading Comprehension": [
+      "A change in screen time is different from the new total.",
+      "Look for o before the amount of a change and na before the final level. Keep the starting figure in mind if both amounts appear.",
+      "Čas sa skrátil o hodinu means the time fell by an hour. Skrátil sa na hodinu means it fell to one hour."
+    ],
+    "Commentary": [
+      "A commentary can test whether the writer treats an imperfection as a weakness or as part of someone’s individuality.",
+      "Compare a loaded description with a neutral alternative and explain what changes. Podľa mňa, in my view, signals your own interpretation.",
+      "Je tvrdohlavá means she is stubborn. Je vytrvalá means she is persistent. The same refusal to give up can attract criticism or admiration."
+    ],
+    "Essay Writing": [
+      "A discussion of rewards can distinguish doing something for its own sake from doing it for recognition.",
+      "Use aj keby, even if, to imagine the reward disappearing. Consider whether the person would still act in the same way and why.",
+      "Pomohol by som, aj keby ma nikto nepochválil means I would help even if nobody praised me. A female speaker would say pomohla by som."
+    ]
+  },
+  "Slovenian": {
+    "Reading Comprehension": [
+      "Slovene has a dual number for two people or things as well as singular and plural forms.",
+      "Compare the verb endings in a passage about meeting friends. The dual can reveal that just two people took part even when their names are omitted.",
+      "Pijeva kavo means the two of us are drinking coffee. Pijemo kavo means we are drinking coffee as a larger group."
+    ],
+    "Commentary": [
+      "A commentary on a morning routine can explore how an everyday action takes on a social meaning.",
+      "Look for a contrast between the activity itself and the reason the person values it. Po mojem mnenju introduces your own view of the detail.",
+      "Ne gre le za kavo, ampak tudi za druženje means it is not just about coffee, but also about spending time together."
+    ],
+    "Essay Writing": [
+      "An argument about individuality can examine whether belonging to a group always requires giving up personal preferences.",
+      "Use čeprav, although, to connect two facts that might initially seem incompatible. Develop the distinction with an example of a shared activity.",
+      "Čeprav sva prijatelja, imava različne interese means although we are friends, we have different interests. The dual forms tell us there are two friends."
+    ]
+  },
+  "Swedish": {
+    "Reading Comprehension": [
+      "The quality of practice can matter as much as its frequency.",
+      "Look for inte bara … utan också …, not only … but also … . Both points matter, even if the second receives more emphasis.",
+      "Hon tränar inte bara ofta utan också målmedvetet means she practises not only frequently but also with a clear goal. Frequency alone misses half the point."
+    ],
+    "Commentary": [
+      "A commentary can question a claim by examining how certain the writer sounds and what evidence is available.",
+      "Compare kan, can or may, with måste, must. Replacing one with the other can turn a possibility into a claim of necessity.",
+      "Övning kan ge bättre resultat means practice can lead to better results. The claim allows for differences in teaching, feedback and individual circumstances."
+    ],
+    "Essay Writing": [
+      "A persuasive essay links a reason to its consequence without losing the normal Swedish main-clause word order.",
+      "When därför, therefore, opens a main clause, place the finite verb next and the subject after it. The reason should be clear from the preceding sentence.",
+      "Därför behöver elever mer tid means therefore pupils need more time. Behöver comes before elever because därför occupies the first position."
+    ]
+  },
+  "Ukrainian": {
+    "Reading Comprehension": [
+      "A passage about cultural identity may use a familiar object or image to express an abstract relationship.",
+      "Identify the literal meaning first and then ask which feature makes the comparison work. In a family history, roots suggest both origin and connection.",
+      "Пам’ятати своє коріння means to remember one’s roots. The writer is referring to ancestry or heritage, not the underground part of a plant."
+    ],
+    "Commentary": [
+      "Embroidery can carry personal memories as well as cultural meanings.",
+      "Distinguish the physical detail from the association the speaker gives it. Look for who made the object and when it was passed on.",
+      "Цю сорочку вишила моя бабуся means my grandmother embroidered this shirt. The maker explains its family significance without assigning a universal meaning to the pattern."
+    ],
+    "Essay Writing": [
+      "Preserving art abroad can mean protecting objects or teaching traditional skills.",
+      "Use не лише … а й …, not only … but also …, to connect two complementary aims. Illustrate each with an activity a community can organise.",
+      "Важливо не лише зберігати твори, а й навчати дітей means it is important not only to preserve works but also to teach children."
+    ]
+  }
+}

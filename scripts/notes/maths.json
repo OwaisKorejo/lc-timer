@@ -1,0 +1,415 @@
+{
+  "Mathematics": {
+    "Algebra": [
+      "A quadratic equation has a highest power of two. Its real solutions are where the corresponding curve meets the x-axis.",
+      "Move all terms to one side and factorise. A product is zero when at least one factor is zero.",
+      "For x² − 5x + 6 = 0, the factors are (x − 2)(x − 3), so x = 2 or 3."
+    ],
+    "Induction": [
+      "Induction proves a statement for every whole number from a chosen starting point onwards.",
+      "Prove the first case. Assume the statement holds for k, then use that assumption to prove it for k + 1.",
+      "For the sum from 1 to k, add k + 1 to k(k + 1)/2. This gives (k + 1)(k + 2)/2, the required next case."
+    ],
+    "Sequences & Series": [
+      "A sequence lists terms in order. A series adds the terms together. Arithmetic sequences have a constant difference, geometric ones a constant ratio.",
+      "Starting at a, the nth arithmetic term is a + (n − 1)d. The nth geometric term is a × rⁿ⁻¹.",
+      "In 3, 6, 12, 24 the fourth term is 24, but the sum of four terms is 45."
+    ],
+    "Functions": [
+      "A function assigns exactly one output to each input in its domain. A composite function uses one output as the next input.",
+      "In f(g(x)), work from the inside out. Check that g(x) is an allowed input for f.",
+      "If f(x) = x² and g(x) = x + 1, then f(g(3)) = 16 but g(f(3)) = 10. Order matters."
+    ],
+    "Integration": [
+      "Integration reverses differentiation. A definite integral gives signed area between a curve and the x-axis over an interval.",
+      "For x to a power other than −1, raise the power by one and divide by the new power. Add C for an indefinite integral.",
+      "An antiderivative of 3x² is x³. From 1 to 2 the integral is 8 − 1 = 7."
+    ],
+    "Differentiation": [
+      "The derivative gives the slope of a tangent or the instantaneous rate of change between quantities.",
+      "For a power of x, multiply by the power and reduce it by one. At a stationary point the derivative is zero.",
+      "For y = x² − 6x, the slope is 2x − 6. It changes from negative to positive at x = 3, giving a minimum."
+    ],
+    "Financial Maths": [
+      "Compound interest earns interest on earlier interest as well as on the original principal.",
+      "For a lump sum P and a constant rate i per period, the balance after n periods is P(1 + i)ⁿ. Write i as a decimal.",
+      "At 5% per year, €1,000 becomes €1,102.50 after two years. The extra €2.50 is interest on the first year's €50."
+    ],
+    "Arithmetic": [
+      "A ratio compares quantities in the same units. Its numbers describe relative shares, not the actual amounts.",
+      "To divide a total in a given ratio, add the parts, divide the total by that sum and multiply by each share.",
+      "Sharing €84 in the ratio 3:4 gives seven parts worth €12 each. The shares are €36 and €48."
+    ],
+    "Indices and Logs": [
+      "A logarithm tells you what power of the base produces a number. For example, log₂ 8 = 3 because 2³ = 8.",
+      "Multiplying powers of the same base adds their indices. Likewise, the log of a product of positive numbers is the sum of their logs.",
+      "Do not split a sum: log₂(4 + 4) is 3, not 2 + 2."
+    ],
+    "Geometry": [
+      "Similar triangles have matching angles and proportional corresponding sides. Congruent triangles also have exactly the same size.",
+      "Two matching angles establish similarity. Pair sides opposite equal angles before calculating the scale factor from one triangle to the other.",
+      "If a side of 4 cm corresponds to 10 cm, the factor is 2.5. A matching 6 cm side becomes 15 cm."
+    ],
+    "Complex Numbers": [
+      "A complex number a + bi has real part a and imaginary part b, where i² = −1. Plot it at (a, b) on an Argand diagram.",
+      "Its conjugate is a − bi. Multiplying by the conjugate gives a² + b², the square of the modulus.",
+      "For 3 − 4i the conjugate is 3 + 4i. Their product is 25, so the modulus is 5."
+    ],
+    "Area & Volume": [
+      "Area measures a surface in square units. Volume measures the space inside a solid in cubic units.",
+      "For a prism or cylinder, multiply the area of the base by the perpendicular height. A cone with the same base and height holds one third as much.",
+      "A cylinder of radius 2 cm and height 5 cm holds 20π cm³. Use the radius, not the diameter."
+    ],
+    "Trigonometry": [
+      "In any triangle, the sine rule links each side with the sine of its opposite angle.",
+      "Use a/sin A = b/sin B when you know an opposite pair. With two sides and their included angle, use c² = a² + b² − 2ab cos C.",
+      "For sides 3 and 5 enclosing 60°, c² = 34 − 15 = 19. The length is √19, not 19."
+    ],
+    "Geometry – Proofs & Constructions": [
+      "The perpendicular bisector of a segment is the set of points equally distant from its two endpoints.",
+      "Draw equal-radius arcs centred at both endpoints, with radius greater than half the segment. Join the two intersections.",
+      "Each intersection is the same distance from both endpoints because the radii match. This explains why the line bisects the segment at right angles."
+    ],
+    "Co-ordinate Geometry of the Line": [
+      "Slope measures the vertical change for each unit of horizontal change. A vertical line has undefined slope.",
+      "Divide the change in y by the change in x, keeping the points in the same order. Use y − y₁ = m(x − x₁).",
+      "Through (1, 3) and (4, 9), the slope is 6/3 = 2. The line is y = 2x + 1."
+    ],
+    "Statistics": [
+      "The mean shares the total equally across observations. The median is the middle value after sorting and is less sensitive to extremes.",
+      "Divide the total by the number of values for the mean. With an even count, average the middle two for the median.",
+      "For 2, 3, 4 and 31, the mean is 10 but the median is 3.5. The outlier pulls the mean upwards."
+    ],
+    "Probability": [
+      "Conditional probability means the chance of an event given that something else has already happened. The information changes the group you consider.",
+      "For P(A given B), divide the probability of both A and B by the probability of B, provided B is possible.",
+      "Of 30 pupils, 12 cycle and 9 of those wear helmets. Given that a pupil cycles, the probability is 9/12, not 9/30."
+    ],
+    "Counting": [
+      "A permutation is an ordered arrangement. A combination is a selection where rearranging the same people or objects makes no difference.",
+      "For successive choices, multiply the numbers of options. For an unordered pair of distinct items, divide the ordered count by two.",
+      "Five players give 5 × 4 = 20 choices of captain and deputy, but only 10 different pairs of teammates."
+    ],
+    "Number Systems": [
+      "The highest common factor divides both whole numbers exactly. The lowest common multiple is the smallest positive multiple they share.",
+      "Write each number as a product of primes. Take the lowest shared powers for the HCF and the highest powers present for the LCM.",
+      "For 12 and 18 the HCF is 6. Bells ringing every 12 and 18 minutes next coincide after 36 minutes."
+    ],
+    "Co-ordinate Geometry of the Circle": [
+      "A circle consists of all points a fixed distance r from its centre (h, k). A tangent meets it once.",
+      "The equation is (x − h)² + (y − k)² = r². The radius to the point of contact is perpendicular to the tangent.",
+      "For (x + 2)² + (y − 3)² = 16, the centre is (−2, 3) and the radius is 4."
+    ],
+    "Vectors": [
+      "A vector has magnitude and direction. Two arrows represent the same vector if they point the same way and have equal lengths.",
+      "Subtract the starting coordinates from the finishing coordinates to find a displacement. Use Pythagoras to calculate its magnitude.",
+      "From A(2, 5) to B(5, 1), the vector is (3, −4) and its length is 5. Reversing direction gives (−3, 4)."
+    ],
+    "Matrices": [
+      "A matrix is a rectangular array of numbers. Its dimensions give the number of rows first, then columns.",
+      "To multiply matrices, match the first matrix’s column count to the second’s row count. Multiply corresponding entries of a row and a column, then add.",
+      "The row (2, 3) times the column with entries 4 and 5 gives 2 × 4 + 3 × 5 = 23."
+    ],
+    "Group Theory": [
+      "A group is a set with an operation that stays inside the set, is associative, has an identity and gives every element an inverse.",
+      "The identity leaves each element unchanged. Combining an element with its inverse gives the identity in either order.",
+      "Under addition modulo 5, the identity is 0 and the inverse of 2 is 3, since 2 + 3 leaves remainder 0."
+    ]
+  },
+  "Applied Mathematics": {
+    "Networks & Graphs": [
+      "A graph represents objects as vertices and connections as edges. A spanning tree connects every vertex without forming a cycle.",
+      "For a minimum spanning tree in a connected undirected graph, consider edges from cheapest to dearest, skipping any that would complete a cycle.",
+      "A tree on six vertices needs five edges. The cheapest network need not give the shortest route between two particular vertices."
+    ],
+    "Circular Motion": [
+      "An object in circular motion changes velocity even at constant speed because its direction keeps changing.",
+      "Resolve forces towards the centre. Their inward resultant must equal mv²/r, where m is mass, v is speed and r is radius.",
+      "At the bottom of a vertical circle, tension acts upwards and weight downwards. Thus T − mg = mv²/r. Do not add another inward force."
+    ],
+    "Impacts & Collisions": [
+      "During a collision, total momentum is conserved if the external impulse is negligible. Kinetic energy need not be conserved.",
+      "Choose one positive direction. Along the line of impact, the coefficient of restitution e equals speed of separation divided by speed of approach.",
+      "If particles approach one another at 6 m/s and e = 0.5, they separate at a relative speed of 3 m/s."
+    ],
+    "Uniformly Accelerated Motion": [
+      "Uniform acceleration means velocity changes by equal amounts in equal times. The velocity–time graph is a straight line.",
+      "For initial velocity u, constant acceleration a and time t, final velocity v = u + at. Displacement is the signed area under the graph.",
+      "A car slowing uniformly from 20 m/s to rest in 5 s travels ½ × 5 × 20 = 50 m."
+    ],
+    "Work, Power, Energy & Momentum": [
+      "Work transfers energy, power measures energy transferred per second and momentum is mass times velocity.",
+      "The work done by the resultant force equals the change in kinetic energy, ½mv². The impulse of that force equals the change in momentum, mv − mu.",
+      "Doubling speed at fixed mass doubles momentum magnitude but quadruples kinetic energy. Stopping then takes four times the work in magnitude."
+    ],
+    "Difference Equations": [
+      "A difference equation links successive values at separate times, such as yearly populations or monthly loan balances.",
+      "If a loan balance B earns interest at rate i before a repayment R, the next balance is (1 + i)B − R.",
+      "With €500 outstanding, 1% interest and a €50 payment, the new balance is €455. Subtracting the payment before charging interest would give €454.50."
+    ],
+    "Differential Equations": [
+      "A differential equation links a quantity to its rate of change. A rate proportional to the current amount gives exponential growth or decay.",
+      "For dy/dt = ky, the solution is y = Ae^(kt). Use the initial value for A and a second measurement to find k.",
+      "If an amount halves every hour, after three hours one eighth remains. Here k is negative, not positive."
+    ],
+    "Newton’s Laws & Connected Particles": [
+      "The resultant force on each particle equals its mass times its acceleration. Forces between interacting bodies are equal and opposite but act on different bodies.",
+      "For two masses joined by a taut light inextensible string over a smooth fixed pulley, use equal acceleration magnitudes and equal tensions.",
+      "For a descending mass, mg − T = ma. For the rising mass, tension exceeds weight instead."
+    ],
+    "Optimal & Critical Paths": [
+      "A shortest path minimises total route cost. A critical path is the longest chain of dependent tasks and sets the earliest project finish.",
+      "For dependent tasks, use the latest of their finish times as its earliest start. Add its duration to find its finish.",
+      "If parallel tasks take three and five days, a two-day task needing both finishes on day seven, not day ten."
+    ],
+    "Projectiles": [
+      "Without air resistance, a projectile has constant horizontal velocity and constant downward acceleration g. Both components share the same flight time.",
+      "For launch speed u at angle θ above the horizontal, use x = ut cos θ and y = ut sin θ − ½gt², measured from launch.",
+      "At maximum height the vertical velocity is zero, but horizontal motion continues. Acceleration is still downwards."
+    ],
+    "Linear Motion": [
+      "In motion along a line, the sign of velocity gives direction. Speed is the magnitude of velocity and cannot be negative.",
+      "Differentiate position with respect to time for velocity, then differentiate velocity for acceleration. Split a journey wherever velocity changes sign to find total distance.",
+      "Moving 8 m forwards and 3 m backwards gives displacement 5 m but distance 11 m."
+    ],
+    "Relative Velocity": [
+      "Relative velocity describes how one moving object appears to travel to an observer travelling with another.",
+      "To find the velocity of A relative to B, subtract B's velocity vector from A's, component by component, using the same axes.",
+      "A car travelling east at 25 m/s passes one travelling east at 18 m/s. From the slower car it moves east at only 7 m/s."
+    ],
+    "Simple Harmonic Motion": [
+      "In simple harmonic motion, acceleration is proportional to displacement from equilibrium and points back towards equilibrium.",
+      "Compare the equation of motion with a = −ω²x. The period is 2π/ω and maximum speed is ωA, where A is the amplitude.",
+      "If a = −9x in SI units, ω is 3 rad/s, not 9. Each complete oscillation lasts 2π/3 seconds."
+    ],
+    "Statics": [
+      "A rigid body in equilibrium has no resultant force and no resultant turning effect about any point.",
+      "Balance horizontal and vertical forces separately. Take moments about a point through which an unknown force acts to eliminate that force from the moment equation.",
+      "A 30 N force acting 2 m perpendicularly from a pivot balances 60 N acting 1 m away in the opposite turning sense."
+    ],
+    "Moment of Inertia & Rotational Motion": [
+      "Moment of inertia measures resistance to angular acceleration about a particular axis. Mass farther from the axis contributes more.",
+      "For point masses, add each mass times its squared perpendicular distance from the axis. For a fixed axis, resultant torque equals Iα and rotational energy is ½Iω².",
+      "Moving a point mass twice as far from the axis quadruples its contribution to I."
+    ],
+    "Hydrostatics": [
+      "Pressure in a stationary liquid increases with depth. Upthrust is the upward force caused by greater pressure lower down.",
+      "At depth h the pressure above surface pressure is ρgh. By Archimedes’ principle, upthrust equals the weight of fluid displaced.",
+      "A freely floating block with density 600 kg/m³ in water of density 1,000 kg/m³ has 60% of its volume submerged."
+    ],
+    "Centre of Gravity": [
+      "The centre of gravity is the point through which the resultant weight acts. In a uniform gravitational field it coincides with the centre of mass.",
+      "Divide the sum of mass–coordinate products by total mass. Repeat for each axis.",
+      "Masses of 2 kg at x = 0 and 4 kg at x = 6 m balance at x = 4 m, nearer the heavier mass."
+    ],
+    "Hooke’s Law": [
+      "Within the elastic model, tension in a stretched elastic string is proportional to its extension beyond its natural length.",
+      "For modulus λ, natural length l and extension x, tension is λx/l and stored elastic energy is ½Tx. A slack string exerts no tension.",
+      "A 2 m string stretched to 2.5 m has extension 0.5 m. With λ = 40 N, tension is 10 N."
+    ],
+    "Further Integration": [
+      "Integration by parts reverses the product rule. It is useful when differentiating one factor makes the remaining integral simpler.",
+      "Use ∫u dv = uv − ∫v du. For a polynomial multiplied by an exponential, try differentiating the polynomial and integrating the exponential.",
+      "For ∫teᵗ dt, take u = t and dv = eᵗ dt. The result is teᵗ − eᵗ + C."
+    ],
+    "Dimensional Analysis": [
+      "Dimensions express quantities using mass M, length L and time T, regardless of the units chosen.",
+      "Replace each quantity by its dimensions. Every term added together and both sides of an equation must have matching powers of M, L and T.",
+      "In s = ut + ½at², both terms have dimension L. This check cannot detect a missing factor of ½."
+    ],
+    "Vectors": [
+      "Resolving a vector replaces it with components along perpendicular axes. The dot product measures alignment between vectors.",
+      "Multiply matching components and add. This scalar also equals the product of the two magnitudes and the cosine of the angle between them.",
+      "For (2, 3) and (3, −2), the dot product is 6 − 6 = 0. The two non-zero vectors are perpendicular."
+    ]
+  },
+  "Physics": {
+    "Force, Mass & Momentum": [
+      "Mass measures inertia, while weight is the gravitational force on a mass. Momentum is mass times velocity and has direction.",
+      "Resultant force equals the rate of change of momentum. For constant mass this becomes F = ma. Weight is mg, measured in newtons.",
+      "A 2 kg trolley accelerating at 3 m/s² needs 6 N net. Friction increases the required driving force."
+    ],
+    "Pressure, Gravity & Moments": [
+      "Pressure measures normal force per unit area. A moment measures the turning effect of a force about a point.",
+      "Weight is mg. Divide the force pressing on a surface by contact area for pressure. Multiply force by perpendicular distance from the pivot for moment.",
+      "A 600 N load on 0.2 m² produces 3,000 Pa. Halving the contact area doubles pressure without changing weight."
+    ],
+    "Simple Harmonic Motion": [
+      "An oscillation is simple harmonic when the restoring acceleration is proportional to displacement and directed towards equilibrium.",
+      "For mass m on an ideal spring of stiffness k, F = −kx. Combining this with F = ma gives a period of 2π√(m/k).",
+      "At either turning point the mass stops for an instant but acceleration is greatest in magnitude. At equilibrium it moves fastest."
+    ],
+    "Temperature & Thermometers": [
+      "Temperature determines the direction of net heat flow. A thermometer uses a measurable property that changes with temperature, such as electrical resistance.",
+      "Calibration links readings of that property to known temperatures. A straight-line scale assumes equal changes in the property for equal temperature changes.",
+      "Two thermometers can agree at their calibration points but disagree between them if their properties change differently."
+    ],
+    "Work, Energy & Power": [
+      "Energy is the capacity to do work. Power is the rate at which work is done or energy is transferred.",
+      "Lifting mass m through vertical height h increases gravitational potential energy by mgh near Earth’s surface. Divide energy transferred by elapsed time to find average power.",
+      "A motor raising a load’s potential energy by 600 J in 3 s delivers 200 W of useful power."
+    ],
+    "Magnets & Magnetic Fields": [
+      "A magnetic field is a region where magnetic forces act. Outside a bar magnet, field lines run from north to south.",
+      "A straight conductor of length l carrying current I perpendicular to a uniform field of flux density B experiences a force F = BIl.",
+      "Reversing the current reverses the force. Turning the conductor parallel to the field reduces the magnetic force to zero."
+    ],
+    "Resistance": [
+      "Resistance describes how much a conductor opposes current. Resistivity is a property of the material at a given temperature.",
+      "Resistance R = V/I. For a uniform wire, R = ρl/A, where ρ is resistivity, l is length and A is cross-sectional area.",
+      "Doubling the diameter of a wire quadruples its area. With material, length and temperature unchanged, resistance falls to one quarter."
+    ],
+    "The Atom, Nucleus & Radioactivity": [
+      "An atom has electrons around a small nucleus containing protons and usually neutrons. Radioactivity is the spontaneous decay of unstable nuclei.",
+      "Half-life is the time for the expected number of undecayed nuclei, or the activity of a single radioactive isotope, to halve.",
+      "After three half-lives an initial activity of 800 Bq falls to 100 Bq. Each half-life removes half of what remains."
+    ],
+    "The Electron": [
+      "An electron carries negative charge. In the photoelectric effect, light of sufficiently high frequency ejects electrons from a metal surface.",
+      "Each photon supplies energy hf. Subtract the work function, the minimum escape energy, to find the maximum kinetic energy of an emitted electron.",
+      "Below the threshold frequency, brighter light still cannot eject electrons in this model. Above it, brighter light can increase the emission rate."
+    ],
+    "Particle Physics": [
+      "Quarks and leptons are fundamental particles in the Standard Model. Protons and neutrons are each made of three valence quarks.",
+      "An up quark has charge +⅔ of the elementary charge and a down quark has −⅓. Add the charges to identify the particle.",
+      "A proton contains two up quarks and one down quark, giving +1. A neutron contains one up and two down, giving zero."
+    ],
+    "Semiconductors": [
+      "A semiconductor conducts through mobile electrons and holes. A hole behaves like a positive charge carrier when neighbouring electrons fill the vacancy.",
+      "Doping silicon with a five-valence-electron element produces n-type material. An element with three valence electrons produces p-type material.",
+      "The letters identify the majority carriers, not the overall charge. Both types of material are electrically neutral as a whole."
+    ],
+    "Electric Circuits": [
+      "Current is the same through components in series. Parallel branches share the same potential difference between their common endpoints.",
+      "Add resistances in series. In parallel, add their reciprocals to get the reciprocal of total resistance. Use V = IR for each resistor.",
+      "Two 6 Ω resistors give 12 Ω in series but 3 Ω in parallel. An extra parallel path lowers the total resistance."
+    ],
+    "Electromagnetic Induction": [
+      "A change in magnetic flux through a circuit induces an electromotive force, or emf. A closed circuit then allows a current to flow.",
+      "Faraday’s law links the magnitude of induced emf to the rate of change of flux linkage. Lenz’s law gives the direction: the induced effect opposes the change.",
+      "A stationary magnet beside a stationary coil produces no emf if the flux stays constant."
+    ],
+    "Heat & Heat Transfer": [
+      "Heat is energy transferred because of a temperature difference. Conduction, convection and radiation are the three main ways it travels.",
+      "For a temperature change without a change of state, Q = mcΔT. During a change of state at constant temperature, use Q = mL.",
+      "Melting ice absorbs energy without warming. Radiation can travel through a vacuum, whereas conduction and convection need matter."
+    ],
+    "Acceleration": [
+      "Acceleration is the rate of change of velocity. Either a change in speed or a change in direction can produce acceleration.",
+      "Average acceleration is final velocity minus initial velocity, divided by elapsed time. On a velocity–time graph, acceleration is the slope.",
+      "A cyclist slowing from 12 m/s to 4 m/s in 2 s has acceleration −4 m/s² if the direction of travel is positive."
+    ],
+    "Refraction & Lenses": [
+      "Refraction is a change in direction caused by a change in wave speed when light crosses a boundary at an angle.",
+      "Measure angles from the normal. For light passing from air into glass, the refractive index is approximately sin i divided by sin r.",
+      "A ray entering glass from air bends towards the normal. A converging lens focuses parallel rays by refraction."
+    ],
+    "Light": [
+      "Visible light is electromagnetic radiation. In a vacuum, red light has a longer wavelength and lower frequency than violet.",
+      "In a vacuum, c = fλ. White light contains many wavelengths which a prism separates because its refractive index varies with wavelength.",
+      "An ordinary glass prism bends violet light more than red. A red object under pure blue light appears dark if it reflects only red."
+    ],
+    "Potential Difference & Capacitance": [
+      "Potential difference is energy transferred per unit charge. Capacitance measures the charge stored on either plate per volt across a capacitor.",
+      "Use C = Q/V, with charge in coulombs and capacitance in farads. The energy stored is ½CV².",
+      "A 10 μF capacitor at 5 V stores a charge of magnitude 50 μC on each plate. Doubling the voltage quadruples the stored energy."
+    ],
+    "Nuclear Energy": [
+      "Fission splits a heavy nucleus into smaller nuclei. Fusion joins light nuclei. Both can release energy when the products are more tightly bound.",
+      "The decrease in total rest mass corresponds to released energy through E = Δmc². Use kilograms for mass and metres per second for light speed.",
+      "The Sun releases energy by fusion, not fission. Small mass differences matter because c is squared."
+    ],
+    "Vibration & Sound": [
+      "Sound in air is a longitudinal wave of compressions and rarefactions. Frequency largely determines pitch, while intensity affects perceived loudness.",
+      "Sound intensity is power per unit area. For a point source radiating equally in all directions without absorption, intensity equals P/(4πr²).",
+      "Standing twice as far from the source reduces intensity to one quarter. The frequency does not change just because the distance is greater."
+    ],
+    "Static Electricity": [
+      "Static electricity reflects charge imbalance. Electrons can transfer between materials, leaving one negatively charged and the other positively charged.",
+      "Like charges repel and unlike charges attract. For two point charges in a fixed medium, force magnitude is proportional to the product of charge magnitudes divided by distance squared.",
+      "Doubling their separation reduces the force to one quarter. It does not change attraction into repulsion."
+    ],
+    "Applied Electricity": [
+      "A motor converts electrical energy into mechanical energy. A generator uses changing magnetic flux to convert mechanical energy into electrical energy.",
+      "In a motor, opposite magnetic forces on a coil’s opposite sides produce a turning effect. In a generator, rotation changes the flux through the coil.",
+      "Reversing only the motor current reverses the turning effect. Reversing both current and field leaves it unchanged."
+    ],
+    "Current & Charge": [
+      "Electric current is the rate of flow of charge. One ampere means one coulomb of charge passes a point each second.",
+      "For a steady current, charge Q = It. Use seconds for time and amperes for current to obtain coulombs.",
+      "A current of 0.5 A for two minutes transfers 60 C. In a metal, electrons drift opposite to the conventional current direction."
+    ],
+    "Speed, Displacement & Velocity": [
+      "Distance measures the entire path travelled. Displacement is the straight-line change in position and includes direction.",
+      "Average speed is total distance divided by total time. Average velocity is displacement divided by the same time, including any stops.",
+      "A runner completing a 400 m lap in 80 s averages 5 m/s in speed but zero velocity because the finish is at the start."
+    ],
+    "Reflection & Mirrors": [
+      "The angle of reflection equals the angle of incidence. Both angles are measured from the normal, not from the surface.",
+      "For a concave mirror, a ray parallel to the principal axis reflects through the focus. A ray passing through the focus reflects parallel to the axis.",
+      "An object inside the focal length forms an upright, magnified virtual image. It cannot be caught on a screen."
+    ],
+    "Waves & Wave Motion": [
+      "A travelling wave carries energy without transporting matter overall. Wavelength is the distance between successive points in the same phase.",
+      "Wave speed equals frequency times wavelength. When a wave crosses into another medium, its frequency stays fixed but its speed and wavelength can change.",
+      "If speed halves, wavelength halves too. Diffraction is most noticeable when a gap is comparable in size to the wavelength."
+    ],
+    "Experiment Questions: Light": [
+      "A diffraction grating separates wavelengths by interference. Bright images appear where waves from neighbouring slits reinforce each other.",
+      "For normal incidence, use d sin θ = nλ. The slit spacing d is the reciprocal of the number of lines per metre, and n is the order.",
+      "A grating with 500 lines per millimetre has 500,000 lines per metre. Its spacing is 2 × 10⁻⁶ m."
+    ],
+    "Vectors & Scalars": [
+      "A scalar needs only a magnitude and unit. A vector also needs direction, so adding vector magnitudes alone can give the wrong result.",
+      "Resolve vectors along perpendicular axes, add components on each axis separately and use Pythagoras to find the magnitude of the resultant.",
+      "Forces of 3 N east and 4 N north give 5 N at about 53° north of east, not 7 N."
+    ],
+    "Experiment Questions: Electricity": [
+      "An ohmic conductor has current proportional to potential difference when temperature and other physical conditions stay constant.",
+      "A graph of voltage on the vertical axis against current on the horizontal axis should be a straight line through the origin. Its slope gives resistance.",
+      "A rise of 4 V for a current increase of 0.2 A gives 20 Ω. Swapping the axes makes the slope 1/R."
+    ],
+    "Experiment Questions: Mechanics": [
+      "An object dropped from rest falls with approximately constant acceleration g near Earth’s surface if air resistance is negligible.",
+      "Since distance s = ½gt², plotting fall distance vertically against time squared horizontally should give a straight line through the origin with slope g/2.",
+      "A slope of 4.9 m/s² gives g = 9.8 m/s². Plotting distance against time instead produces a curve."
+    ],
+    "Experiment Questions: Heat": [
+      "Specific heat capacity is the energy needed to raise the temperature of one kilogram of a substance by one kelvin without changing its state.",
+      "Electrical energy supplied at constant power is Pt. If all this energy heats the sample, c = Pt/(mΔT).",
+      "Heat lost to the surroundings reduces the measured temperature rise. Attributing all supplied energy to the sample then overestimates c."
+    ],
+    "Experiment Questions: Sound": [
+      "Resonance occurs when a driving frequency matches a natural frequency. An air column closed at one end has a displacement node there and an antinode near its opening.",
+      "For successive resonant lengths at the same frequency, the difference equals half a wavelength. Use v = fλ.",
+      "Resonances at 17 cm and 51 cm give λ = 68 cm. At 500 Hz this gives 340 m/s."
+    ],
+    "Circular Motion": [
+      "A satellite in a circular orbit accelerates towards the centre of Earth even though its speed remains constant. Gravity supplies the required inward force.",
+      "For orbital radius r and period T, speed is 2πr/T and centripetal acceleration is v²/r. Measure r from Earth’s centre.",
+      "For a satellite 400 km above Earth, add 400 km to Earth’s radius before converting to metres."
+    ]
+  },
+  "Physics & Chemistry": {
+    "Section B: Chemistry — Short Questions": [
+      "The atomic number counts protons. The mass number counts protons plus neutrons. In a neutral atom, the electron count equals the proton count.",
+      "Subtract atomic number from mass number to find neutrons. For a positive ion subtract the charge number from the neutral electron count.",
+      "A sodium-23 ion, Na⁺, has 11 protons, 12 neutrons and 10 electrons. Ion formation leaves the nucleus unchanged."
+    ],
+    "Section A: Physics — Short Questions": [
+      "Mass measures inertia in kilograms. Weight is gravitational force, measured in newtons.",
+      "Use W = mg, where g is the local gravitational field strength in newtons per kilogram. Weight acts towards the centre of the attracting body.",
+      "A 5 kg object weighs 49 N where g = 9.8 N/kg. On the Moon its mass is unchanged but it weighs less."
+    ],
+    "Section A: Physics — Long Questions": [
+      "Electrical power measures how quickly a device transfers energy. The electricity bill records energy used, not power alone.",
+      "For a steady supply, P = VI and energy equals power times time. Watts multiplied by seconds give joules. Kilowatts multiplied by hours give kilowatt-hours.",
+      "A 2 kW heater running for 15 minutes uses 0.5 kWh. At 30 cent per kWh, this costs 15 cent."
+    ],
+    "Section B: Chemistry — Long Questions": [
+      "First ionisation energy is the energy needed to remove one electron from each atom in one mole of isolated gaseous atoms in their ground state.",
+      "It generally increases across a period as nuclear charge rises. Extra shells increase shielding down a group.",
+      "Magnesium has two outer electrons. Its third ionisation energy jumps sharply because the third electron comes from an inner shell."
+    ]
+  }
+}

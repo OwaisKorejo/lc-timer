@@ -1,3 +1,4 @@
+import videos from "./studyclix.json" with { type: "json" };
 import { examOrder } from "../app/questions/order.mjs";
 import { accountingQuestion } from "./sections/accounting.mjs";
 import { sectionFor } from "./sections/index.mjs";
@@ -96,6 +97,9 @@ export function practiceQuestions(rows, context, inserts = {}) {
       const schemePages =
         source?.schemePages ?? pages(parts.map((q) => q.schemePage));
       cards.push({
+        sitting: "Main",
+        // An upload covers the whole numbered question, including its topic cards.
+        video: videos[`${year}/${paper}/${root}`],
         subject,
         year,
         paper,
