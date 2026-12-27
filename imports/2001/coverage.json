@@ -1,0 +1,2307 @@
+{
+  "year": 2001,
+  "rows": 489,
+  "images": 163,
+  "notes": [
+    "New questions only. One-based PDF pages including covers. Existing 2001 rows left untouched; Irish-language translations of the same paper are not repeated.",
+    "Sources: Exam Finder archive index; SEC copies at https://exam-papers.stikleaf.com/{collection}/2001/lc/{numeric subject code}/{filename}. The ash12321/exam-papers dataset lists no 2001 files.",
+    "Aural and video questions use printed tasks and marking keys, not recordings. Open responses are original examples; the scheme may give criteria rather than a model answer.",
+    "LC013ALPA00EV.pdf: 24/24. No question gaps. Listening answers verified against LC013ALP1EV.pdf pp. 2–3, not audio; no recording supplied. Cover also contains stray older date text.\nLC013GLPA00EV.pdf: 24/24. No question gaps. Listening answers verified against LC013GLP1EV.pdf pp. 2–3, not audio; no recording supplied. Cover also contains stray older date text.\nLC013ALPO00EV.pdf: 36 entries. No question gaps, includes all alternative texts and essay options. A Q3(a) starts on scheme p. 4, continues p. 5; C Q3(b) starts p. 11, continues p. 12. B Q3 essay rubric p. 9 supplemented by p. 13. C Q3(a) advertisement embedded as image, OCR checked.\nLC013GLPO00EV.pdf: 45 entries. No question gaps. A Q2 2 prompt on scheme p. 4, answer on p. 5 (cited). C Q2 split by marked fields; C Q3 one ordered message.\nAll LC013 IV papers omitted as duplicate translations of EV. Both schemes are scanned PDFs; one-based page references include covers.",
+    "Agricultural Science Higher LC024ALPO00EV.pdf: 68 verified items, Q1–9 including both Q3 alternatives. Paper PDF pp. 2–4; LC024ALP1EV.pdf scanned scheme pp. 3–12 (two covers). No gaps.\nAgricultural Science Ordinary LC024GLPO00EV.pdf: Q1–9 omitted. The sole indexed scheme LC024GLP1EV.pdf is Agricultural Economics Ordinary throughout (pp. 1–7), not Agricultural Science. No matching scheme available.\nLC024ALPO00IV.pdf and LC024GLPO00IV.pdf excluded as Irish translations of the English papers.",
+    "LC020GLPO00EV.pdf / LC020GLP1EV.pdf: Q1–9 complete. No source gaps. Unnumbered prompts use descriptive references; IV translation excluded.\nLC020ALPO00EV.pdf / LC020ALP1EV.pdf: Q1–10 complete. No source gaps. Unnumbered prompts use descriptive references; IV translation excluded. Primary scheme solutions used rather than alternative methods on pp. 24–28."
+  ],
+  "files": [
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2001/LC032ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 30,
+      "pages": []
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2001/LC032ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2001/LC032GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 35,
+      "pages": []
+    },
+    {
+      "subject": "Accounting",
+      "path": "exampapers/2001/LC032GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Accounting",
+      "path": "markingschemes/2001/LC032ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 65,
+      "pages": []
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2001/LC026ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "no scheme indexed for this subject",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2001/LC026ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2001/LC026GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "no scheme indexed for this subject; LC024GLP1EV is filed under Agricultural Science, not a valid archive pairing",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Agricultural Economics",
+      "path": "exampapers/2001/LC026GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2001/LC024ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 68,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2001/LC024ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2001/LC024GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "mismatched scheme: LC024GLP1EV contains Agricultural Economics",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "exampapers/2001/LC024GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2001/LC024ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "rows": 68,
+      "baselineRows": 0,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "subject": "Agricultural Science",
+      "path": "markingschemes/2001/LC024GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "mismatched scheme: LC024GLP1EV contains Agricultural Economics",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2001/LC007ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2001/LC007ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2001/LC007GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "exampapers/2001/LC007GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "markingschemes/2001/LC007ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Ancient Greek",
+      "path": "markingschemes/2001/LC007GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2001/LC020ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 33,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2001/LC020ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2001/LC020GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 29,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "exampapers/2001/LC020GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2001/LC020ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "rows": 33,
+      "baselineRows": 0,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "subject": "Applied Mathematics",
+      "path": "markingschemes/2001/LC020GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 29,
+      "baselineRows": 0,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "subject": "Arabic",
+      "path": "exampapers/2001/LC059ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Arabic",
+      "path": "exampapers/2001/LC059GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Arabic",
+      "path": "markingschemes/2001/LC059ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Arabic",
+      "path": "markingschemes/2001/LC059GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014ALPO09EV.pdf",
+      "label": "Imaginative Composition / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014ALPO09IV.pdf",
+      "label": "Imaginative Composition / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014ALPO10EV.pdf",
+      "label": "Design / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014ALPO10IV.pdf",
+      "label": "Design / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014ALPO11EV.pdf",
+      "label": "Craftwork / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014ALPO11IV.pdf",
+      "label": "Craftwork / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014ALPO12EV.pdf",
+      "label": "Life Sketching / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014ALPO12IV.pdf",
+      "label": "Life Sketching / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014ALPO13EV.pdf",
+      "label": "History and Appreciation / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014ALPO13IV.pdf",
+      "label": "History and Appreciation / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014GLPO09EV.pdf",
+      "label": "Imaginative Composition / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014GLPO09IV.pdf",
+      "label": "Imaginative Composition / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014GLPO10EV.pdf",
+      "label": "Design / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014GLPO10IV.pdf",
+      "label": "Design / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014GLPO12EV.pdf",
+      "label": "Life Sketching / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014GLPO12IV.pdf",
+      "label": "Life Sketching / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014GLPO13EV.pdf",
+      "label": "History and Appreciation / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "exampapers/2001/LC014GLPO13IV.pdf",
+      "label": "History and Appreciation / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2001/LC014ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Art",
+      "path": "markingschemes/2001/LC014GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2001/LC025ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2001/LC025ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2001/LC025GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Biology",
+      "path": "exampapers/2001/LC025GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2001/LC025GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Biology",
+      "path": "markingschemes/2001/LC025ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2001/LC033ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2001/LC033ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2001/LC033GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Business",
+      "path": "exampapers/2001/LC033GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2001/LC033ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Business",
+      "path": "markingschemes/2001/LC033GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2001/LC022ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 91,
+      "pages": []
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2001/LC022ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2001/LC022GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 102,
+      "pages": []
+    },
+    {
+      "subject": "Chemistry",
+      "path": "exampapers/2001/LC022GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2001/LC022ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 91,
+      "pages": []
+    },
+    {
+      "subject": "Chemistry",
+      "path": "markingschemes/2001/LC022GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 102,
+      "pages": []
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2001/LC008ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2001/LC008ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2001/LC008GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "exampapers/2001/LC008GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "markingschemes/2001/LC008ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Classical Studies",
+      "path": "markingschemes/2001/LC008GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2001/LC029ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2001/LC029ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2001/LC029GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2001/LC029GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2001/LC029ZLPO18EV.pdf",
+      "label": "Practical Paper (EV)",
+      "status": "practical paper: no matching practical level scheme indexed",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "exampapers/2001/LC029ZLPO18IV.pdf",
+      "label": "Practical Paper (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2001/LC029ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Construction Studies",
+      "path": "markingschemes/2001/LC029GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2001/LC034ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2001/LC034ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2001/LC034GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Economics",
+      "path": "exampapers/2001/LC034GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2001/LC034ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Economics",
+      "path": "markingschemes/2001/LC034GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2001/LC027ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2001/LC027ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2001/LC027GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2001/LC027GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2001/LC027ZLPO18EV.pdf",
+      "label": "Practical Paper (EV)",
+      "status": "practical paper: no matching practical level scheme indexed",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Engineering",
+      "path": "exampapers/2001/LC027ZLPO18IV.pdf",
+      "label": "Practical Paper (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2001/LC027ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Engineering",
+      "path": "markingschemes/2001/LC027GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2001/LC002ALP100EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 22,
+      "pages": []
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2001/LC002ALP200EV.pdf",
+      "label": "Paper Two / Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 25,
+      "pages": []
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2001/LC002GLP100EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 26,
+      "pages": []
+    },
+    {
+      "subject": "English",
+      "path": "exampapers/2001/LC002GLP200EV.pdf",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 107,
+      "pages": []
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2001/LC002ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 47,
+      "pages": []
+    },
+    {
+      "subject": "English",
+      "path": "markingschemes/2001/LC002GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 133,
+      "pages": []
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2001/LC010ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2001/LC010ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2001/LC010ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2001/LC010ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2001/LC010GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2001/LC010GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2001/LC010GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "French",
+      "path": "exampapers/2001/LC010GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2001/LC010ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "French",
+      "path": "markingschemes/2001/LC010GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2001/LC005ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 43,
+      "pages": []
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2001/LC005ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2001/LC005GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 95,
+      "pages": []
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2001/LC005GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Geography",
+      "path": "exampapers/2001/LC005ZLPC03EV.pdf",
+      "label": "Source Paper: Map (EV)",
+      "status": "map supplement, not a separate question paper",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2001/LC005ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 43,
+      "pages": []
+    },
+    {
+      "subject": "Geography",
+      "path": "markingschemes/2001/LC005GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 95,
+      "pages": []
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2001/LC011ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "status": "cited",
+      "rows": 29,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2001/LC011ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2001/LC011ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2001/LC011ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2001/LC011GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 29,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2001/LC011GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2001/LC011GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 86,
+      "baselineRows": 0,
+      "pages": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        16,
+        17
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "exampapers/2001/LC011GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2001/LC011ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "rows": 29,
+      "baselineRows": 0,
+      "pages": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "German",
+      "path": "markingschemes/2001/LC011GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 115,
+      "baselineRows": 0,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19
+      ]
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "exampapers/2001/LC009ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "exampapers/2001/LC009GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "markingschemes/2001/LC009ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Hebrew Studies",
+      "path": "markingschemes/2001/LC009GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2001/LC004ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 45,
+      "pages": []
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2001/LC004ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 70,
+      "pages": []
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2001/LC004GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 71,
+      "pages": []
+    },
+    {
+      "subject": "History",
+      "path": "exampapers/2001/LC004GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 111,
+      "pages": []
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2001/LC004ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 115,
+      "pages": []
+    },
+    {
+      "subject": "History",
+      "path": "markingschemes/2001/LC004GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 182,
+      "pages": []
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2001/LC098ALP000EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "no scheme indexed for this subject",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2001/LC098ALP000IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2001/LC098GLP000EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "no scheme indexed for this subject",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Home Economics S & S",
+      "path": "exampapers/2001/LC098GLP000IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2001/LC001ALP100IV.pdf",
+      "label": "Paper One / Higher Level (IV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2001/LC001ALP200IV.pdf",
+      "label": "Paper Two / Higher Level (IV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2001/LC001ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2001/LC001BLP100IV.pdf",
+      "label": "Paper One / Foundation Level (IV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2001/LC001BLPA00IV .pdf",
+      "label": "/ Foundation Level (V )",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2001/LC001GLP100IV.pdf",
+      "label": "Paper One / Ordinary Level (IV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2001/LC001GLP200IV.pdf",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Irish",
+      "path": "exampapers/2001/LC001GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2001/LC001ALP1IV.pdf",
+      "label": "Paper One / Higher Level (IV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2001/LC001BLP1IV.pdf",
+      "label": "Paper One / Foundation Level (IV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Irish",
+      "path": "markingschemes/2001/LC001GLP1IV.pdf",
+      "label": "Paper One / Ordinary Level (IV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2001/LC013ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "status": "cited",
+      "rows": 24,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2001/LC013ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2001/LC013ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "no verified question and scheme pair; see subject notes",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2001/LC013ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2001/LC013GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 24,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2001/LC013GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2001/LC013GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "no verified question and scheme pair; see subject notes",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Italian",
+      "path": "exampapers/2001/LC013GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2001/LC013ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "rows": 24,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Italian",
+      "path": "markingschemes/2001/LC013GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 24,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2001/LC006ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2001/LC006ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2001/LC006GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Latin",
+      "path": "exampapers/2001/LC006GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2001/LC006ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Latin",
+      "path": "markingschemes/2001/LC006GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2001/LC462CLPO00EV.pdf",
+      "label": "Common Level (EV)",
+      "status": "cited",
+      "rows": 36,
+      "baselineRows": 0,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "subject": "Link Modules",
+      "path": "exampapers/2001/LC462CLPO00IV.pdf",
+      "label": "Common Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Link Modules",
+      "path": "markingschemes/2001/LC462CLP1EV.pdf",
+      "label": "Paper One / Common Level (EV)",
+      "status": "cited",
+      "rows": 36,
+      "baselineRows": 0,
+      "pages": [
+        5,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003ALP100EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 43,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003ALP100IV.pdf",
+      "label": "Paper One / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003ALP200EV.pdf",
+      "label": "Paper Two / Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 64,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003ALP200IV.pdf",
+      "label": "Paper Two / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003BLP100EV.pdf",
+      "label": "Paper One / Foundation Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 42,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003BLP100IV.pdf",
+      "label": "Paper One / Foundation Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003BLP200EV.pdf",
+      "label": "Paper Two / Foundation Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 50,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003BLP200IV.pdf",
+      "label": "Paper Two / Foundation Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003GLP100EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 45,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003GLP100IV.pdf",
+      "label": "Paper One / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003GLP200EV.pdf",
+      "label": "Paper Two / Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 62,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "exampapers/2001/LC003GLP200IV.pdf",
+      "label": "Paper Two / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2001/LC003ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 107,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2001/LC003BLP1EV.pdf",
+      "label": "Paper One / Foundation Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 92,
+      "pages": []
+    },
+    {
+      "subject": "Mathematics",
+      "path": "markingschemes/2001/LC003GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 107,
+      "pages": []
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2001/LC067ALPO06EV.pdf",
+      "label": "Composing / Higher Level (EV)",
+      "status": "excluded: music material; no score-free question and scheme pair verified for the renderer",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2001/LC067ALPO07EV.pdf",
+      "label": "Elective / Higher Level (EV)",
+      "status": "excluded: music material; no score-free question and scheme pair verified for the renderer",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2001/LC067ALPO08EV.pdf",
+      "label": "Listening / Higher Level (EV)",
+      "status": "excluded: music material; no score-free question and scheme pair verified for the renderer",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2001/LC067GLPO06EV.pdf",
+      "label": "Composing / Ordinary Level (EV)",
+      "status": "excluded: music material; no score-free question and scheme pair verified for the renderer",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Music",
+      "path": "exampapers/2001/LC067GLPO08EV.pdf",
+      "label": "Listening / Ordinary Level (EV)",
+      "status": "excluded: music material; no score-free question and scheme pair verified for the renderer",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2001/LC067ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "excluded: music material; no score-free question and scheme pair verified for the renderer",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Music",
+      "path": "markingschemes/2001/LC067GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "excluded: music material; no score-free question and scheme pair verified for the renderer",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2001/LC021ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 91,
+      "pages": []
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2001/LC021ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2001/LC021GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 91,
+      "pages": []
+    },
+    {
+      "subject": "Physics",
+      "path": "exampapers/2001/LC021GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2001/LC021ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 91,
+      "pages": []
+    },
+    {
+      "subject": "Physics",
+      "path": "markingschemes/2001/LC021GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "already represented in baseline",
+      "rows": 0,
+      "baselineRows": 91,
+      "pages": []
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2001/LC023ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2001/LC023ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2001/LC023GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "exampapers/2001/LC023GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2001/LC023ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Physics & Chemistry",
+      "path": "markingschemes/2001/LC023GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2001/LC012ALPA00EV.pdf",
+      "label": "Aural Paper / Higher Level (EV)",
+      "status": "cited",
+      "rows": 37,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2001/LC012ALPA00IV.pdf",
+      "label": "Aural Paper / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2001/LC012ALPO00EV.pdf",
+      "label": "Higher Level (EV)",
+      "status": "cited",
+      "rows": 27,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2001/LC012ALPO00IV.pdf",
+      "label": "Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2001/LC012GLPA00EV.pdf",
+      "label": "Aural Paper / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 28,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2001/LC012GLPA00IV.pdf",
+      "label": "Aural Paper / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2001/LC012GLPO00EV.pdf",
+      "label": "Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 39,
+      "baselineRows": 0,
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "exampapers/2001/LC012GLPO00IV.pdf",
+      "label": "Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2001/LC012ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "cited",
+      "rows": 64,
+      "baselineRows": 0,
+      "pages": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "subject": "Spanish",
+      "path": "markingschemes/2001/LC012GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "cited",
+      "rows": 67,
+      "baselineRows": 0,
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2001/LC028ALP100EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2001/LC028ALPA20EV.pdf",
+      "label": "Aural Paper: Sight Test Vocal / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2001/LC028ALPB19EV.pdf",
+      "label": "Paper 2B: Business Application / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2001/LC028ALPB19IV.pdf",
+      "label": "Paper 2B: Business Application / Higher Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2001/LC028GLP100EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2001/LC028GLP100IV.pdf",
+      "label": "Paper One / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2001/LC028GLPA21EV.pdf",
+      "label": "Aural Paper: Sight Test Rhythm / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2001/LC028GLPA21IV.pdf",
+      "label": "Aural Paper: Sight Test Rhythm / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2001/LC028GLPB19EV.pdf",
+      "label": "Paper 2B: Business Application / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "exampapers/2001/LC028GLPB19IV.pdf",
+      "label": "Paper 2B: Business Application / Ordinary Level (IV)",
+      "status": "not repeated: alternate language",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "markingschemes/2001/LC028ALP1EV.pdf",
+      "label": "Paper One / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "markingschemes/2001/LC028ALP2AEAEV.pdf",
+      "label": "Paper 2A Engineering Application / Higher Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "markingschemes/2001/LC028GLP1EV.pdf",
+      "label": "Paper One / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    },
+    {
+      "subject": "Technical Drawing",
+      "path": "markingschemes/2001/LC028GLP2AEAEV.pdf",
+      "label": "Paper 2A Engineering Application / Ordinary Level (EV)",
+      "status": "not yet included in this checkpoint",
+      "rows": 0,
+      "baselineRows": 0,
+      "pages": []
+    }
+  ]
+}
