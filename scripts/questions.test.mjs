@@ -31,6 +31,8 @@ const sharedSchemes = new Map([
   ["2005/LC029CLP029EV.pdf", ["Common", "LC029ALP1EV.pdf", 39, 40]],
   ["2007/LC029CLP029EV.pdf", ["Common", "LC029ALPO00EV.pdf", 38, 38]],
   ["2007/LC014GLP011EV.pdf", ["Ordinary", "LC014ALPO00EV.pdf", 15, 28]],
+  ["2009/LC029CLP029EV.pdf", ["Common", "LC029ALP000EV.pdf", 32, 34]],
+  ["2009/LC001GLPA001IV.pdf", ["Ordinary", "LC001ALP000IV.pdf", 28, 31]],
   ["2010/LC029CLP029EV.pdf", ["Common", "LC029ALP000EV.pdf", 36, 38]],
   ["2010/LC001GLPA00IV.pdf", ["Ordinary", "LC001ALP000EV.pdf", 26, 30]],
 ]);
