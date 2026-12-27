@@ -69,6 +69,11 @@
   }
   select {
     cursor: pointer;
+    appearance: none;
+    padding-right: 1.2rem;
+    background: transparent
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23898989' stroke-width='1.5'/%3E%3C/svg%3E")
+      right center no-repeat;
     text-transform: lowercase;
   }
   option {
@@ -234,4 +239,65 @@
 .question-browser .topic-link {
   font-size: 0.875rem;
   color: var(--secondary);
+}
+
+.question-browser {
+  .paper-filters {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    .search {
+      grid-column: 1 / -1;
+    }
+    @media (max-width: 40rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .finder-subject {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+  .finder-subject select {
+    font-size: 1.125rem;
+    text-align: center;
+  }
+  article .row {
+    padding-right: 2.75rem;
+    min-height: 44px;
+  }
+  .source {
+    position: relative;
+  }
+  .source-image {
+    margin-top: 0;
+  }
+  .copy-image {
+    position: absolute;
+    top: -44px;
+    right: 0;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    color: var(--secondary);
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .copy-image:hover {
+    color: var(--foreground);
+  }
+  .copy-warning {
+    display: block;
+    font-size: 0.875rem;
+    margin-top: 0.75rem;
+  }
+  article:has(.topic-link) > .row {
+    padding-right: 0;
+  }
+  .topic-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding-right: 44px;
+  }
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import archive from "./archive.json";
 import bank from "./questions.json";
 import regions from "./regions.json";
@@ -150,7 +150,69 @@ function Subjects() {
   );
 }
 
+function PaperFinder({ subject }: { subject?: Subject }) {
+  useEffect(() => {
+    document.title = "Past paper finder · LC Timer";
+  }, []);
+  return (
+    <div className="question-browser">
+      <h1>past paper finder</h1>
+      <div className="finder-subject">
+        <select
+          aria-label="Subject"
+          value={subject ?? ""}
+          onChange={(event) => {
+            window.location.hash =
+              "papers/" + encodeURIComponent(event.target.value);
+          }}
+        >
+          <option value="">choose a subject</option>
+          {subjects.map((name) => (
+            <option key={name}>{name}</option>
+          ))}
+        </select>
+      </div>
+      {subject ? <Papers subject={subject} /> : <PaperSubjects />}
+      <footer>
+        Past papers and marking schemes © State Examinations Commission · Index
+        from <a href="https://examfinder.ie/">Exam Finder</a>
+      </footer>
+    </div>
+  );
+}
+
+function PaperSubjects() {
+  const [query, search] = useState("");
+  const names = subjects.filter((name) =>
+    fold(name + (name === "Mathematics" ? " maths" : "")).includes(query),
+  );
+  return (
+    <>
+      <div className="tools">
+        <Search label="Search subjects" onChange={search} />
+      </div>
+      {!names.length && empty}
+      <div className="index-list">
+        {names.map((name) => (
+          <IndexLink
+            key={name}
+            title={name}
+            url={"#papers/" + encodeURIComponent(name)}
+            description={
+              archive[name].length === 1
+                ? "1 PDF"
+                : archive[name].length + " PDFs"
+            }
+          />
+        ))}
+      </div>
+    </>
+  );
+}
+
 function Papers({ subject }: { subject: Subject }) {
+  const [level, setLevel] = useState("");
+  const [language, setLanguage] = useState("");
   const [year, setYear] = useState("");
   const [type, setType] = useState("");
   const [query, search] = useState("");
@@ -160,18 +222,33 @@ function Papers({ subject }: { subject: Subject }) {
       path,
       year,
       type: types[dir as keyof typeof types],
-      label: details.replace("(EV)", "· English").replace("(IV)", "· Irish"),
+      level:
+        details.match(/(Higher|Ordinary|Foundation|Common) Level/)?.[1] ??
+        "Other",
+      language: details.includes("(EV)")
+        ? "English"
+        : details.includes("(IV)")
+          ? "Irish"
+          : details.includes("(BV)")
+            ? "Bilingual"
+            : "Other",
+      label: details
+        .replace("(EV)", "· English")
+        .replace("(IV)", "· Irish")
+        .replace("(BV)", "· Bilingual"),
     };
   });
   const matches = docs.filter(
     (d) =>
       (!year || d.year === year) &&
       (!type || d.type === type) &&
+      (!level || d.level === level) &&
+      (!language || d.language === language) &&
       fold(d.label + " " + d.path).includes(query),
   );
   return (
     <>
-      <div className="tools">
+      <div className="tools paper-filters">
         <Filter
           label="All years"
           items={docs.map((d) => d.year)}
@@ -181,6 +258,16 @@ function Papers({ subject }: { subject: Subject }) {
           label="All documents"
           items={docs.map((d) => d.type)}
           onChange={setType}
+        />
+        <Filter
+          label="All levels"
+          items={docs.map((d) => d.level)}
+          onChange={setLevel}
+        />
+        <Filter
+          label="All languages"
+          items={docs.map((d) => d.language)}
+          onChange={setLanguage}
         />
         <Search label="Level, language or paper" onChange={search} />
       </div>
@@ -216,7 +303,39 @@ function paperLabel(q: Question) {
 
 const crops: Record<string, number[][]> = regions;
 
+async function croppedPNG(
+  image: HTMLImageElement,
+  width: number,
+  top: number,
+  bottom: number,
+) {
+  await image.decode();
+  const scale = image.naturalWidth / width;
+  const y = Math.round(top * scale);
+  const canvas = document.createElement("canvas");
+  canvas.width = image.naturalWidth;
+  canvas.height = Math.min(image.naturalHeight, Math.round(bottom * scale)) - y;
+  const context = canvas.getContext("2d");
+  if (!context) throw new Error("Canvas unavailable");
+  context.drawImage(image, 0, -y);
+  return new Promise<Blob>((resolve, reject) =>
+    canvas.toBlob(
+      (blob) => (blob ? resolve(blob) : reject(new Error("PNG unavailable"))),
+      "image/png",
+    ),
+  );
+}
+
 function SourceImage({ q, scheme = false }: { q: Question; scheme?: boolean }) {
+  const image = useRef<HTMLImageElement>(null);
+  const [status, setStatus] = useState<
+    "idle" | "copying" | "copied" | "failed"
+  >("idle");
+  useEffect(() => {
+    if (status !== "copied") return;
+    const timer = window.setTimeout(() => setStatus("idle"), 2000);
+    return () => window.clearTimeout(timer);
+  }, [status]);
   const [failed, setFailed] = useState(false);
   const [width, height, top, bottom] =
     crops[`${q.year}/${q.paper}/${q.ref}`][scheme ? 1 : 0];
@@ -225,6 +344,23 @@ function SourceImage({ q, scheme = false }: { q: Question; scheme?: boolean }) {
   const folder = scheme ? "markingschemes" : "exampapers";
   const src = `/papers/${folder}/${q.year}/${encodeURIComponent(file)}/${page}.webp`;
   const label = scheme ? "marking scheme" : "question";
+  async function copy() {
+    if (!image.current) return;
+    setStatus("copying");
+    try {
+      if (!navigator.clipboard?.write || typeof ClipboardItem === "undefined")
+        throw new Error("Clipboard unavailable");
+      // WebKit needs write() during the tap, before PNG encoding finishes.
+      await navigator.clipboard.write([
+        new ClipboardItem({
+          "image/png": croppedPNG(image.current, width, top, bottom),
+        }),
+      ]);
+      setStatus("copied");
+    } catch {
+      setStatus("failed");
+    }
+  }
   if (failed)
     return (
       <p role="status">
@@ -232,25 +368,67 @@ function SourceImage({ q, scheme = false }: { q: Question; scheme?: boolean }) {
       </p>
     );
   return (
-    <a
-      className="source-image"
-      href={src}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={`Enlarge ${label} for ${q.ref}, page ${page}`}
-      style={{ aspectRatio: `${width} / ${bottom - top}` }}
-    >
-      <img
-        loading="lazy"
-        decoding="async"
-        src={src}
-        width={width}
-        height={height}
-        style={{ top: `${(-100 * top) / (bottom - top)}%` }}
-        alt={`${q.year} ${q.subject} ${q.level} ${q.ref} — ${label} page ${page}`}
-        onError={() => setFailed(true)}
-      />
-    </a>
+    <div className="source">
+      <a
+        className="source-image"
+        href={src}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`Enlarge ${label} for ${q.ref}, page ${page}`}
+        style={{ aspectRatio: `${width} / ${bottom - top}` }}
+      >
+        <img
+          ref={image}
+          loading="lazy"
+          decoding="async"
+          src={src}
+          width={width}
+          height={height}
+          style={{ top: `${(-100 * top) / (bottom - top)}%` }}
+          alt={`${q.year} ${q.subject} ${q.level} ${q.ref} — ${label} page ${page}`}
+          onError={() => setFailed(true)}
+        />
+      </a>
+      <button
+        className="copy-image"
+        type="button"
+        onClick={copy}
+        disabled={status === "copying"}
+        title={`Copy ${label} image`}
+        aria-label={`Copy ${label} image for ${q.ref}`}
+      >
+        <svg
+          aria-hidden
+          viewBox="0 0 24 24"
+          width="19"
+          height="19"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.65"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          {status === "copied" ? (
+            <path d="M4 12l5 5L20 6" />
+          ) : (
+            <>
+              <rect x="8" y="8" width="12" height="13" rx="2" />
+              <path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1" />
+            </>
+          )}
+        </svg>
+      </button>
+      <span
+        role="status"
+        className={status === "failed" ? "copy-warning" : "sr-only"}
+      >
+        {status === "failed"
+          ? "Couldn’t copy. Open the image, then touch and hold to copy it."
+          : status === "copied"
+            ? "Image copied"
+            : ""}
+      </span>
+    </div>
   );
 }
 
@@ -378,7 +556,13 @@ function Practice({
 }
 
 export default function Questions({ route }: { route: string }) {
-  const [, name, topic] = route.split("/").map(decode);
+  const [section, name, topic] = route.split("/").map(decode);
+  if (section === "papers")
+    return <PaperFinder subject={subjects.find((s) => s === name)} />;
+  return <Topics name={name} topic={topic} />;
+}
+
+function Topics({ name, topic }: { name: string; topic: string }) {
   const subject = subjects.find((s) => s === name);
   const rows = subject ? (bySubject.get(subject) ?? []) : [];
   const topics = Map.groupBy(rows, (q) => q.topic);
@@ -429,7 +613,9 @@ export default function Questions({ route }: { route: string }) {
           <div className="tools">
             <Search label="Search topics" onChange={search} />
             <a href={href(subject, "all")}>all questions</a>
-            <a href={href(subject, "papers")}>papers &amp; marking schemes</a>
+            <a href={"#papers/" + encodeURIComponent(subject)}>
+              papers &amp; marking schemes
+            </a>
           </div>
           {!visibleTopics.length && empty}
           <div className="index-list">

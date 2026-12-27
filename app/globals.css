@@ -29,7 +29,9 @@
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
+  background-image: url("/dither.png");
+  background-size: 144px 144px;
   color: var(--foreground);
   font-family: var(--font-geist-sans), sans-serif;
 }
@@ -39,4 +41,47 @@ body {
 ::view-transition-new(root) {
   animation: none;
   mix-blend-mode: normal;
+}
+
+.study-home {
+  text-align: center;
+  h1 {
+    font:
+      300 clamp(3.5rem, 11vw, 8rem)/1.1 var(--font-geist-mono),
+      monospace;
+    letter-spacing: -0.075em;
+  }
+  div {
+    display: flex;
+    justify-content: center;
+    gap: 0.25rem clamp(2rem, 5vw, 4rem);
+    margin-top: 2.5rem;
+  }
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    min-height: 44px;
+    font-size: 1rem;
+    letter-spacing: 0.015em;
+    text-underline-offset: 5px;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  svg {
+    width: 1.25rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  @media (max-width: 31rem) {
+    div {
+      flex-direction: column;
+      align-items: center;
+      margin-top: 1.75rem;
+    }
+  }
 }

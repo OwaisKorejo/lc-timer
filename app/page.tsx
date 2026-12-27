@@ -7,9 +7,9 @@ import { useEffect, useRef, useState } from "react";
 const TARGET = Date.parse("2027-06-09T09:30:00+01:00");
 const DAY = 86_400_000;
 const UNITS = ["h", "m", "s", "ms"];
-const TABS = ["countdown", "study", "questions"] as const;
+const TABS = ["home", "countdown", "study", "questions", "papers"] as const;
 const Questions = dynamic(() => import("./questions/Questions"), {
-  loading: () => <p role="status">Loading questions…</p>,
+  loading: () => <p role="status">Loading…</p>,
 });
 // [focus, break] in minutes
 const PRESETS = [
@@ -233,7 +233,12 @@ function Study({ active }: { active: boolean }) {
 
 export default function Home() {
   const [route, setRoute] = useState("");
-  const tab = TABS.find((t) => t === route.split("/")[0]) ?? "countdown";
+  const tab = TABS.find((t) => t === route.split("/")[0]) ?? "home";
+  const browsing = tab === "questions" || tab === "papers";
+
+  useEffect(() => {
+    if (tab === "home") document.title = "lc timer";
+  }, [tab]);
 
   useEffect(() => {
     const sync = () => {
@@ -247,12 +252,12 @@ export default function Home() {
 
   return (
     <main
-      className={`relative flex flex-1 flex-col items-center gap-10 ${tab === "questions" ? "px-4 pt-20 pb-10" : "justify-center px-6 select-none"}`}
+      className={`relative flex flex-1 flex-col items-center gap-10 ${browsing ? "px-4 pt-20 pb-10" : "justify-center px-6 select-none"}`}
     >
       <button
         onClick={toggleTheme}
         aria-label="toggle dark mode"
-        className="absolute top-5 right-5 cursor-pointer p-1 text-muted transition-colors duration-300 hover:text-foreground"
+        className="absolute top-5 right-3 cursor-pointer p-1 sm:right-5 text-muted transition-colors duration-300 hover:text-foreground"
       >
         <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden>
           <circle
@@ -267,7 +272,7 @@ export default function Home() {
         </svg>
       </button>
 
-      <nav className="absolute top-5 flex gap-3 text-xs tracking-wide sm:gap-5 sm:text-sm">
+      <nav className="absolute top-5 flex min-h-6 items-center gap-3 text-xs tracking-wide max-[420px]:left-4 max-[350px]:gap-2 max-[350px]:text-[11px] sm:gap-5 sm:text-sm">
         {TABS.map((t) => (
           <a
             key={t}
@@ -282,17 +287,37 @@ export default function Home() {
         ))}
       </nav>
 
+      {tab === "home" && (
+        <section className="study-home">
+          <h1>lc timer</h1>
+          <div>
+            <a href="#questions">
+              <svg aria-hidden viewBox="0 0 24 24">
+                <path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14" />
+              </svg>
+              questions by topic
+            </a>
+            <a href="#papers">
+              <svg aria-hidden viewBox="0 0 24 24">
+                <path d="M10 21H4V3h10l5 5v3M14 3v5h5M7 9h4M7 13h3M19 19l3 3" />
+                <circle cx="16" cy="16" r="4" />
+              </svg>
+              past paper finder
+            </a>
+          </div>
+        </section>
+      )}
       {tab === "countdown" && <Countdown />}
       {/* stays mounted so a running timer survives switching tabs */}
       <Study active={tab === "study"} />
 
-      {tab === "questions" && <Questions key={route} route={route} />}
+      {browsing && <Questions key={route} route={route} />}
 
       <a
         href="https://owaiskorejo.com"
         target="_blank"
         rel="noopener noreferrer"
-        className={`group flex items-center gap-1.5 text-base tracking-wide text-foreground ${tab === "questions" ? "" : "absolute bottom-6"}`}
+        className={`group flex items-center gap-1.5 text-base tracking-wide text-foreground ${browsing ? "" : "absolute bottom-6"}`}
       >
         <span>
           made for fun by{" "}
