@@ -96,7 +96,7 @@ body {
     inset: -24px;
   }
   img,
-  canvas {
+  video {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -107,18 +107,21 @@ body {
     filter: blur(3px);
     opacity: 0.55;
   }
-  canvas {
-    opacity: 0.04;
+  video {
+    object-fit: cover;
+    opacity: 0.15;
+    mix-blend-mode: multiply;
   }
-  canvas[data-photo="yes"] {
-    opacity: 0.055;
+  video[data-dark="true"] {
+    filter: invert(1);
+    mix-blend-mode: screen;
   }
 }
 main:has(.question-browser) .backdrop {
   opacity: 0.48;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .drift:has(img) {
+  .drift {
     animation: backdrop-drift 26s ease-in-out infinite alternate;
   }
 }
@@ -249,8 +252,7 @@ main:has(.question-browser) .corners {
     cursor: pointer;
   }
   .photo-picker:focus-within {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
+    box-shadow: inset 0 -1px currentColor;
   }
   p {
     font-size: 0.8rem;
