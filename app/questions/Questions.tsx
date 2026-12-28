@@ -468,6 +468,7 @@ function SourceImage({
 function SolutionLink({ q }: { q: Question }) {
   const paper = paperLabel(q);
   const query = [
+    "Leaving Cert",
     q.year,
     q.sitting === "Deferred" && "Deferred",
     q.level,
@@ -479,7 +480,7 @@ function SolutionLink({ q }: { q: Question }) {
     .join(" ");
   const url = q.video
     ? `https://www.youtube.com/watch?v=${q.video}`
-    : `https://www.youtube.com/@studyclixireland/search?query=${encodeURIComponent(query)}`;
+    : `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`;
   return (
     <a
       className="solution-link"
@@ -499,10 +500,7 @@ function SolutionLink({ q }: { q: Question }) {
         />
         <path d="M8 5v6l5-3z" fill="currentColor" />
       </svg>
-      {q.video
-        ? "Watch Studyclix solution on YouTube"
-        : "Search Studyclix on YouTube"}{" "}
-      ↗
+      {q.video ? "Watch Studyclix solution on YouTube" : "Search YouTube"} ↗
     </a>
   );
 }
