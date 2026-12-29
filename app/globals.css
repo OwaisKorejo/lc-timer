@@ -37,6 +37,30 @@ body {
 
 .study-home {
   text-align: center;
+  .home-subtitle {
+    margin-top: 0.5rem;
+    font-size: clamp(1.35rem, 3vw, 1.8rem);
+    letter-spacing: -0.035em;
+  }
+  .levels {
+    margin-top: 0.4rem;
+    opacity: 0.7;
+    font-size: 0.9rem;
+  }
+  .subject-shortcuts {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: clamp(0.85rem, 2.5vw, 1.6rem);
+    margin-top: 1.25rem;
+    a {
+      font-size: 0.875rem;
+      opacity: 0.8;
+    }
+    a:last-child {
+      text-decoration: underline;
+    }
+  }
   h1 {
     font:
       450 clamp(3.5rem, 15vw, 7rem)/1.1 var(--font-geist-sans),
@@ -69,7 +93,7 @@ body {
     stroke-linecap: round;
     stroke-linejoin: round;
   }
-  @media (max-width: 38rem) {
+  @media (max-width: 46rem) {
     div {
       flex-direction: column;
       align-items: center;

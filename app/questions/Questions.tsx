@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { paperDocuments, paperSelection } from "./papers.mjs";
 import { slug } from "../paths";
 import Loading from "../Loading";
 import archive from "./archive.json";
@@ -26,12 +26,6 @@ type Question = Pick<
   insert?: string;
   extraScheme?: { file: string; page: number };
   parts: Pick<Part, "ref" | "topic" | "question" | "answer" | "why">[];
-};
-const types = {
-  exampapers: "Exam paper",
-  markingschemes: "Marking scheme",
-  deferredexams: "Deferred paper",
-  deferredmarkingschemes: "Deferred scheme",
 };
 const subjects = Object.keys(archive) as Subject[];
 const bySubject = new Map<string, (typeof catalogue)[keyof typeof catalogue]>(
@@ -170,30 +164,116 @@ function Subjects() {
   );
 }
 
-function PaperFinder({ subject }: { subject?: Subject }) {
-  const router = useRouter();
+function Picker({
+  label,
+  value,
+  items,
+}: {
+  label: string;
+  value: string;
+  items: { name: string; url: string; keywords?: string }[];
+}) {
+  const [query, search] = useState("");
+  const ref = useRef<HTMLDetailsElement>(null);
+  useEffect(() => {
+    const closeOutside = (event: Event) => {
+      const picker = ref.current;
+      if (
+        picker?.open &&
+        event.target instanceof Node &&
+        !picker.contains(event.target)
+      )
+        picker.open = false;
+    };
+    document.addEventListener("pointerdown", closeOutside);
+    document.addEventListener("focusin", closeOutside);
+    return () => {
+      document.removeEventListener("pointerdown", closeOutside);
+      document.removeEventListener("focusin", closeOutside);
+    };
+  }, []);
+  const matches = items.filter(
+    (item) =>
+      !query || fold(item.name + " " + (item.keywords ?? "")).includes(query),
+  );
+  return (
+    <details
+      className="picker"
+      ref={ref}
+      onKeyDown={(event) => {
+        if (event.key === "Escape") {
+          event.currentTarget.open = false;
+          event.currentTarget.querySelector("summary")?.focus();
+        }
+      }}
+      onToggle={(event) => {
+        if (event.currentTarget.open)
+          event.currentTarget.querySelector("input")?.focus();
+        else {
+          search("");
+          const input = event.currentTarget.querySelector("input");
+          if (input) input.value = "";
+        }
+      }}
+    >
+      <summary>
+        <small>{label}</small>
+        <span>{value}</span>
+      </summary>
+      <div className="picker-menu">
+        <Search
+          label={"Search " + label.toLowerCase() + "s"}
+          onChange={search}
+        />
+        <div>
+          {!matches.length && empty}
+          {matches.map((item) => (
+            <Link
+              key={item.url}
+              prefetch={false}
+              href={item.url}
+              aria-current={item.name === value ? "page" : undefined}
+              onClick={() => {
+                if (ref.current) ref.current.open = false;
+              }}
+            >
+              {item.name}
+            </Link>
+          ))}
+        </div>
+      </div>
+    </details>
+  );
+}
+
+function SubjectPicker({
+  subject,
+  notes = false,
+}: {
+  subject: string;
+  notes?: boolean;
+}) {
+  return (
+    <Picker
+      label="Subject"
+      value={subject}
+      items={subjects
+        .filter((s) => !notes || bySubject.has(s))
+        .map((name) => ({
+          name,
+          url: notes ? notesHref(name) : "/papers/" + slug(name),
+          keywords: name === "Mathematics" ? "maths" : "",
+        }))}
+    />
+  );
+}
+
+function PaperFinder({ subject = "Accounting" }: { subject?: Subject }) {
   return (
     <div className="question-browser">
+      <p className="exam-name">Leaving Cert</p>
       <h1>past paper finder</h1>
-      <div className="finder-subject">
-        <select
-          aria-label="Subject"
-          value={subject ?? ""}
-          onChange={(event) => {
-            router.push(
-              event.target.value
-                ? "/papers/" + slug(event.target.value)
-                : "/papers",
-            );
-          }}
-        >
-          <option value="">choose a subject</option>
-          {subjects.map((name) => (
-            <option key={name}>{name}</option>
-          ))}
-        </select>
-      </div>
-      {subject ? <Papers subject={subject} /> : <PaperSubjects />}
+      <Papers subject={subject} />
       <footer>
         Past papers and marking schemes © State Examinations Commission · Index
         from <a href="https://examfinder.ie/">Exam Finder</a>
@@ -202,116 +282,109 @@ function PaperFinder({ subject }: { subject?: Subject }) {
   );
 }
 
-function PaperSubjects() {
-  const [query, search] = useState("");
-  const names = subjects.filter((name) =>
-    fold(name + (name === "Mathematics" ? " maths" : "")).includes(query),
-  );
-  return (
-    <>
-      <div className="tools">
-        <Search label="Search subjects" onChange={search} />
-      </div>
-      {!names.length && empty}
-      <div className="index-list">
-        {names.map((name) => (
-          <IndexLink
-            key={name}
-            title={name}
-            url={"/papers/" + slug(name)}
-            description={
-              archive[name].length === 1
-                ? "1 PDF"
-                : archive[name].length + " PDFs"
-            }
-          />
-        ))}
-      </div>
-    </>
-  );
-}
-
 function Papers({ subject }: { subject: Subject }) {
+  const [year, setYear] = useState("");
   const [level, setLevel] = useState("");
   const [language, setLanguage] = useState("");
-  const [year, setYear] = useState("");
-  const [type, setType] = useState("");
-  const [query, search] = useState("");
-  const docs = archive[subject].map(([path, details]) => {
-    const [dir, year] = path.split("/");
-    return {
-      path,
-      year,
-      type: types[dir as keyof typeof types],
-      level:
-        details.match(/(Higher|Ordinary|Foundation|Common) Level/)?.[1] ??
-        "Other",
-      language: details.includes("(EV)")
-        ? "English"
-        : details.includes("(IV)")
-          ? "Irish"
-          : details.includes("(BV)")
-            ? "Bilingual"
-            : "Other",
-      label: details
-        .replace("(EV)", "· English")
-        .replace("(IV)", "· Irish")
-        .replace("(BV)", "· Bilingual"),
-    };
-  });
-  const matches = docs.filter(
-    (d) =>
-      (!year || d.year === year) &&
-      (!type || d.type === type) &&
-      (!level || d.level === level) &&
-      (!language || d.language === language) &&
-      fold(d.label + " " + d.path).includes(query),
+  const selection = paperSelection(
+    paperDocuments(archive[subject]),
+    year,
+    level,
+    language,
   );
   return (
     <>
-      <div className="tools paper-filters">
-        <Filter
-          label="All years"
-          items={docs.map((d) => d.year)}
-          onChange={setYear}
-        />
-        <Filter
-          label="All documents"
-          items={docs.map((d) => d.type)}
-          onChange={setType}
-        />
-        <Filter
-          label="All levels"
-          items={docs.map((d) => d.level)}
-          onChange={setLevel}
-        />
-        <Filter
-          label="All languages"
-          items={docs.map((d) => d.language)}
-          onChange={setLanguage}
-        />
-        <Search label="Level, language or paper" onChange={search} />
-      </div>
-      {!matches.length && empty}
-      {matches.map((d) => (
-        <a
-          key={d.path}
-          className="file"
-          href={pdf(d.path)}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span>{d.year}</span>
-          <div>
-            {d.type}
-            <small>{d.label}</small>
+      <div className="finder">
+        <SubjectPicker subject={subject} />
+        <label>
+          <small>Year</small>
+          <select
+            aria-label="Year"
+            value={selection.year}
+            onChange={(e) => setYear(e.target.value)}
+          >
+            {selection.years.map((y) => (
+              <option key={y}>{y}</option>
+            ))}
+          </select>
+        </label>
+        <label>
+          <small>Level</small>
+          <select
+            aria-label="Level"
+            value={selection.level}
+            onChange={(e) => setLevel(e.target.value)}
+          >
+            {selection.levels.map((l) => (
+              <option key={l}>{l}</option>
+            ))}
+          </select>
+        </label>
+        <div>
+          <small>Language</small>
+          <div className="language-options">
+            {selection.languages.map((l) => (
+              <button
+                type="button"
+                key={l}
+                aria-pressed={selection.language === l}
+                onClick={() => setLanguage(l)}
+              >
+                {l}
+              </button>
+            ))}
           </div>
-        </a>
-      ))}
+        </div>
+      </div>
+      {[false, true].map((deferred) => {
+        const sitting = selection.matches.filter(
+          (d) => d.deferred === deferred,
+        );
+        if (!sitting.length) return null;
+        return (
+          <section className="sitting" key={String(deferred)}>
+            {deferred && <h2>Deferred sitting</h2>}
+            <div className="document-pair">
+              {[false, true].map((scheme) => {
+                const files = sitting.filter((d) => d.scheme === scheme);
+                const kind = scheme ? "Marking scheme" : "Exam paper";
+                return (
+                  <div key={kind}>
+                    <h3>{kind}</h3>
+                    {!files.length && <small>Not listed</small>}
+                    {files.map((file) => {
+                      const title = file.label || subject;
+                      const duplicate = files.some(
+                        (other) =>
+                          other !== file &&
+                          other.label === file.label &&
+                          other.language === file.language,
+                      );
+                      return (
+                        <a
+                          key={file.path}
+                          href={pdf(file.path)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <span>{title} ↗</span>
+                          <small>
+                            {file.year} {file.level} · {file.language}
+                          </small>
+                          {duplicate && <small>{file.filename}</small>}
+                        </a>
+                      );
+                    })}
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        );
+      })}
     </>
   );
 }
-
 function paperLabel(q: Question) {
   const path = `${sourceFolder(q)}/${q.year}/${q.paper}`;
   const details = archive[q.subject as Subject].find(
@@ -385,19 +458,29 @@ function SourceImage({
   return (
     <div className="source">
       <div className="row">
-        <span>
-          {scheme
-            ? label
-            : filename === q.insert
-              ? "reading passage"
-              : (caption ?? paperLabel(q))}
-        </span>
         <a
+          className="source-pdf"
           target="_blank"
           rel="noopener noreferrer"
+          title={`Open ${label} PDF, page ${page}`}
           href={pdf(`${folder}/${q.year}/${filename}`) + "#page=" + page}
         >
-          p. {page} ↗
+          {!scheme && filename === q.paper && page === q.pages[0] ? (
+            <h2>
+              {q.year}
+              {q.sitting === "Deferred" && " Deferred"} {q.level}{" "}
+              {q.ref.replaceAll(" · ", " ")}
+            </h2>
+          ) : scheme ? (
+            "marking scheme"
+          ) : (
+            (caption ??
+            (filename === q.insert ? (
+              "reading passage"
+            ) : (
+              <span aria-label={`Open PDF page ${page}`}>↗</span>
+            )))
+          )}
         </a>
       </div>
       {failed ? (
@@ -660,10 +743,6 @@ function Practice({
       {!matches.length && empty}
       {matches.slice(0, limit).map((q) => (
         <article key={practiceKey(q)}>
-          <h2 className="row">
-            {q.year}
-            {q.sitting === "Deferred" && " Deferred"} · {q.level} · {q.ref}
-          </h2>
           {allTopics && (
             <Link
               prefetch={false}
@@ -672,11 +751,6 @@ function Practice({
             >
               {q.section}
             </Link>
-          )}
-          {q.parts.length > 1 && q.subject !== "Accounting" && (
-            <p className="part-list">
-              {q.parts.map((part) => part.ref).join(" · ")}
-            </p>
           )}
           {q.parts.map((part) => (
             <p key={part.ref} className="sr-only" dir="auto">
@@ -788,71 +862,52 @@ function Point({ text }: { text: string }) {
   );
 }
 
-function Notes({ name, topic }: { name: string; topic: string }) {
-  const subject = bySubject.get(name);
+function Notes({
+  name = "Accounting",
+  topic,
+}: {
+  name: string;
+  topic: string;
+}) {
+  const subject = bySubject.get(name)!;
   const { data, failed } = useBundle<Record<string, Note[]>>(
-    subject && subject.file + ".notes",
+    subject.file + ".notes",
   );
-  const [query, search] = useState("");
-  const sections = [...(subject?.sections ?? [])].sort((a, b) =>
+  const sections = [...subject.sections].sort((a, b) =>
     topicOrder(name, a.name, b.name),
   );
-  const index = sections.findIndex((t) => t.name === topic);
+  const index = Math.max(
+    0,
+    sections.findIndex((t) => t.name === topic),
+  );
   const current = sections[index];
-  const title = current?.name ?? (subject ? name : "Revision notes");
-
-  const items = subject
-    ? sections
-        .filter((t) =>
-          [
-            t.name,
-            ...t.tags,
-            ...(data?.[t.name] ?? []).flatMap((n) => [n.heading, ...n.points]),
-          ].some((text) => fold(text).includes(query)),
-        )
-        .map((t) => ({
-          title: t.name,
-          url: notesHref(name, t.name),
-          description: "→",
-        }))
-    : subjects
-        .filter(
-          (s) =>
-            bySubject.has(s) &&
-            fold(s === "Mathematics" ? "Mathematics maths" : s).includes(query),
-        )
-        .map((s) => {
-          const n = bySubject.get(s)!.sections.length;
-          return {
-            title: s,
-            url: notesHref(s),
-            description: n === 1 ? "1 topic" : n + " topics",
-          };
-        });
   return (
     <div className="question-browser">
-      {subject && (
-        <nav className="crumbs">
-          <Link prefetch={false} href="/notes">
-            all notes
-          </Link>
-          {current && (
-            <>
-              {" "}
-              /{" "}
-              <Link prefetch={false} href={notesHref(name)}>
-                {name}
-              </Link>
-            </>
-          )}
-        </nav>
-      )}
-      <h1>{title}</h1>
+      <p className="exam-name">Leaving Cert</p>
+      <h1>revision notes</h1>
+      <div className="finder notes-finder">
+        <SubjectPicker subject={name} notes />
+        <Picker
+          label="Topic"
+          value={current.name}
+          items={sections.map((t) => ({
+            name: t.name,
+            url: notesHref(name, t.name),
+            keywords: [
+              ...t.tags,
+              ...(data?.[t.name] ?? []).flatMap((n) => [
+                n.heading,
+                ...n.points,
+              ]),
+            ].join(" "),
+          }))}
+        />
+      </div>
       {failed ? (
         <Retry label="notes" />
-      ) : subject && !data ? (
+      ) : !data ? (
         <Loading>Loading notes…</Loading>
-      ) : current && data ? (
+      ) : (
         <div className="revision">
           {data[current.name].map((note) => (
             <section key={note.heading}>
@@ -890,24 +945,6 @@ function Notes({ name, topic }: { name: string; topic: string }) {
             )}
           </nav>
         </div>
-      ) : (
-        <>
-          <div className="tools">
-            <Search
-              label={subject ? "Search notes" : "Search subjects"}
-              onChange={search}
-            />
-            <Link prefetch={false} href={subject ? href(name) : "/questions"}>
-              questions by topic
-            </Link>
-          </div>
-          {!items.length && empty}
-          <div className="index-list">
-            {items.map((item) => (
-              <IndexLink key={item.url} {...item} />
-            ))}
-          </div>
-        </>
       )}
     </div>
   );
@@ -973,6 +1010,7 @@ function Topics({ name, topic }: { name: string; topic: string }) {
           )}
         </div>
       )}
+      {!subject && <p className="exam-name">Leaving Cert</p>}
       <h1>{title}</h1>
       {!subject ? (
         <Subjects />

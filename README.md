@@ -40,9 +40,9 @@ Use the top-left appearance control to select a theme or a local background. Bac
 
 ## Study by question
 
-The home screen links to topic practice and the [past paper finder](http://localhost:3000/papers). The finder filters the Leaving Cert archive by subject, year, level, language and document type. The copy icon writes the selected paper or marking-scheme page to the clipboard as PNG. Clipboard access requires HTTPS or localhost and a browser that permits image writes.
+The home screen links to topic practice and the [past paper finder](http://localhost:3000/papers). The finder filters the Leaving Cert archive by subject, year, level and language, showing exam papers beside marking schemes. The copy icon writes the selected paper or marking-scheme page to the clipboard as PNG. Clipboard access requires HTTPS or localhost and a browser that permits image writes.
 
-Open the **questions** tab or link directly to `/#questions/Mathematics/Algebra`.
+Open the **questions** tab or link directly to `/questions/mathematics/algebra`.
 The timer stays mounted while you practise. Selecting an exam section loads just that subject’s questions and page references. Search also matches the original, more detailed topic tags.
 
 The dev and build scripts run `node scripts/build-subjects.mjs` to generate the section index and per-subject JSON. Rerun it after editing data or section rules during development. Section names follow the [Studyclix Leaving Cert index](https://www.studyclix.ie/sitemap.xml) where available, with related choices grouped under their exam section. For subjects without a matching index, follow the structure of the paper.
