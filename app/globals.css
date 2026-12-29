@@ -47,20 +47,6 @@ body {
     opacity: 0.7;
     font-size: 0.9rem;
   }
-  .subject-shortcuts {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    column-gap: clamp(0.85rem, 2.5vw, 1.6rem);
-    margin-top: 1.25rem;
-    a {
-      font-size: 0.875rem;
-      opacity: 0.8;
-    }
-    a:last-child {
-      text-decoration: underline;
-    }
-  }
   h1 {
     font:
       450 clamp(3.5rem, 15vw, 7rem)/1.1 var(--font-geist-sans),

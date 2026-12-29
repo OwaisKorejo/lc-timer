@@ -20,13 +20,20 @@ test("every archive file is reachable with its own year, level and language", ()
   }
 });
 
-test("the finder defaults to the latest available exam and adapts to changed filters", () => {
-  const { year, level, language, matches } = paperSelection(
-    paperDocuments(archive["Agricultural Science"]),
-  );
-  assert.deepEqual([year, level, language], ["2026", "Higher", "English"]);
+test("the finder waits for explicit selections and never substitutes a different option", () => {
+  const docs = paperDocuments(archive["Agricultural Science"]);
+  for (const args of [[], ["2026"], ["2026", "Higher"]]) {
+    const result = paperSelection(docs, ...args);
+    assert.deepEqual(
+      [result.year, result.level, result.language],
+      [args[0] ?? "", args[1] ?? "", ""],
+    );
+    assert.deepEqual(result.matches, []);
+  }
   assert.deepEqual(
-    matches.map((d) => d.scheme),
+    paperSelection(docs, "2026", "Higher", "English").matches.map(
+      (d) => d.scheme,
+    ),
     [false, true],
   );
   const irish = paperSelection(
@@ -35,8 +42,16 @@ test("the finder defaults to the latest available exam and adapts to changed fil
     "Higher",
     "English",
   );
-  assert.equal(irish.language, "Irish");
-  assert.ok(irish.matches.some((d) => d.deferred));
+  assert.equal(irish.language, "");
+  assert.deepEqual(irish.matches, []);
+  assert.ok(
+    paperSelection(
+      paperDocuments(archive.Irish),
+      "2025",
+      "Higher",
+      "Irish",
+    ).matches.some((d) => d.deferred),
+  );
   const art = paperSelection(
     paperDocuments(archive.Art),
     "2026",

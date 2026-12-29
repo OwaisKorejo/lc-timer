@@ -241,8 +241,8 @@
 .question-browser {
   .finder {
     display: grid;
-    grid-template-columns: minmax(10rem, 1fr) auto auto auto;
-    gap: 1rem 2rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem 1.5rem;
     align-items: start;
     margin: 2.75rem auto;
     small {
@@ -258,18 +258,12 @@
       padding-block: 0;
       min-height: 44px;
     }
-    .language-options {
-      display: flex;
-      gap: 0.8rem;
-      flex-wrap: wrap;
+    select {
+      width: 100%;
     }
-    button {
-      cursor: pointer;
+    select:disabled {
       color: var(--secondary);
-    }
-    button[aria-pressed="true"] {
-      color: var(--foreground);
-      text-decoration: underline;
+      cursor: default;
     }
   }
   .notes-finder {
@@ -330,7 +324,6 @@
   }
   .sitting {
     margin: 2.5rem auto;
-    max-width: 38rem;
   }
   .sitting h2 {
     margin-bottom: 1rem;
@@ -360,7 +353,7 @@
       text-decoration: underline;
     }
   }
-  @media (max-width: 48rem) {
+  @media (max-width: 50rem) {
     .finder {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 0.5rem 1rem;
@@ -372,10 +365,7 @@
     .picker-menu {
       width: 100%;
     }
-    .language-options {
-      gap: 0.5rem;
-    }
-    .finder > div:last-child {
+    .finder > label:last-child {
       grid-column: 1 / -1;
     }
     .document-pair {

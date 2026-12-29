@@ -317,7 +317,6 @@ export default function Home({ route = "" }: { route?: string }) {
         <section className="study-home">
           <h1>studyfree</h1>
           <p className="home-subtitle">Leaving Cert revision</p>
-          <p className="levels">Higher, Ordinary &amp; Foundation Level</p>
           <div>
             <Link href="/questions">
               <svg aria-hidden viewBox="0 0 24 24">
@@ -339,13 +338,7 @@ export default function Home({ route = "" }: { route?: string }) {
               papers &amp; marking schemes
             </Link>
           </div>
-          <nav className="subject-shortcuts" aria-label="Leaving Cert subjects">
-            <Link href="/questions/mathematics">Maths</Link>
-            <Link href="/questions/english">English</Link>
-            <Link href="/questions/irish">Irish</Link>
-            <Link href="/questions/biology">Biology</Link>
-            <Link href="/questions">All subjects →</Link>
-          </nav>
+          <p className="levels">Higher, Ordinary &amp; Foundation Level</p>
           <Link href="/study" className="session-link">
             {study.session ? "manage study session" : "start study session"}
           </Link>

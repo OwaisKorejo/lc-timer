@@ -31,24 +31,24 @@ export function paperDocuments(files) {
 }
 
 /** @param {ReturnType<typeof paperDocuments>} docs */
-export function paperSelection(docs, year, level, language) {
+export function paperSelection(docs, year = "", level = "", language = "") {
   const years = [...new Set(docs.map((d) => d.year))].sort().reverse();
-  const selectedYear = years.includes(year) ? year : years[0];
+  const selectedYear = years.includes(year) ? year : "";
   const annual = docs.filter((d) => d.year === selectedYear);
   const levels = ["Higher", "Ordinary", "Foundation", "Common", "Other"].filter(
     (l) => annual.some((d) => d.level === l),
   );
-  const selectedLevel = levels.includes(level) ? level : levels[0];
+  const selectedLevel = levels.includes(level) ? level : "";
   const atLevel = annual.filter((d) => d.level === selectedLevel);
   const languages = ["English", "Irish", "Bilingual", "Other"].filter((l) =>
     atLevel.some((d) => d.language === l),
   );
-  const selectedLanguage = languages.includes(language)
-    ? language
-    : languages[0];
-  const matches = atLevel.filter(
-    (d) => d.language === selectedLanguage || d.language === "Bilingual",
-  );
+  const selectedLanguage = languages.includes(language) ? language : "";
+  const matches = selectedLanguage
+    ? atLevel.filter(
+        (d) => d.language === selectedLanguage || d.language === "Bilingual",
+      )
+    : [];
   return {
     years,
     levels,
