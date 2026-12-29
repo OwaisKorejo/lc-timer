@@ -192,6 +192,15 @@ function Picker({
       document.removeEventListener("focusin", closeOutside);
     };
   }, []);
+  if (!items.length)
+    return (
+      <label className="picker">
+        <small>{label}</small>
+        <select disabled aria-label={label}>
+          <option>Choose a {label.toLowerCase()}</option>
+        </select>
+      </label>
+    );
   const matches = items.filter(
     (item) =>
       !query || fold(item.name + " " + (item.keywords ?? "")).includes(query),
@@ -218,7 +227,7 @@ function Picker({
     >
       <summary>
         <small>{label}</small>
-        <span>{value}</span>
+        <span>{value || "Choose a " + label.toLowerCase()}</span>
       </summary>
       <div className="picker-menu">
         <Search
@@ -268,7 +277,7 @@ function SubjectPicker({
   );
 }
 
-function PaperFinder({ subject = "Accounting" }: { subject?: Subject }) {
+function PaperFinder({ subject }: { subject?: Subject }) {
   return (
     <div className="question-browser">
       <p className="exam-name">Leaving Cert</p>
@@ -282,12 +291,41 @@ function PaperFinder({ subject = "Accounting" }: { subject?: Subject }) {
   );
 }
 
-function Papers({ subject }: { subject: Subject }) {
+function PaperFilter({
+  label,
+  options,
+  value,
+  onChange,
+}: {
+  label: string;
+  options: string[];
+  value: string;
+  onChange: (value: string) => void;
+}) {
+  return (
+    <label>
+      <small>{label}</small>
+      <select
+        aria-label={label}
+        value={value}
+        disabled={!options.length}
+        onChange={(e) => onChange(e.target.value)}
+      >
+        <option value="">Choose a {label.toLowerCase()}</option>
+        {options.map((option) => (
+          <option key={option}>{option}</option>
+        ))}
+      </select>
+    </label>
+  );
+}
+
+function Papers({ subject }: { subject?: Subject }) {
   const [year, setYear] = useState("");
   const [level, setLevel] = useState("");
   const [language, setLanguage] = useState("");
   const selection = paperSelection(
-    paperDocuments(archive[subject]),
+    paperDocuments(subject ? archive[subject] : []),
     year,
     level,
     language,
@@ -295,46 +333,32 @@ function Papers({ subject }: { subject: Subject }) {
   return (
     <>
       <div className="finder">
-        <SubjectPicker subject={subject} />
-        <label>
-          <small>Year</small>
-          <select
-            aria-label="Year"
-            value={selection.year}
-            onChange={(e) => setYear(e.target.value)}
-          >
-            {selection.years.map((y) => (
-              <option key={y}>{y}</option>
-            ))}
-          </select>
-        </label>
-        <label>
-          <small>Level</small>
-          <select
-            aria-label="Level"
-            value={selection.level}
-            onChange={(e) => setLevel(e.target.value)}
-          >
-            {selection.levels.map((l) => (
-              <option key={l}>{l}</option>
-            ))}
-          </select>
-        </label>
-        <div>
-          <small>Language</small>
-          <div className="language-options">
-            {selection.languages.map((l) => (
-              <button
-                type="button"
-                key={l}
-                aria-pressed={selection.language === l}
-                onClick={() => setLanguage(l)}
-              >
-                {l}
-              </button>
-            ))}
-          </div>
-        </div>
+        <SubjectPicker subject={subject ?? ""} />
+        <PaperFilter
+          label="Year"
+          options={selection.years}
+          value={selection.year}
+          onChange={(value) => {
+            setYear(value);
+            setLevel("");
+            setLanguage("");
+          }}
+        />
+        <PaperFilter
+          label="Level"
+          options={selection.levels}
+          value={selection.level}
+          onChange={(value) => {
+            setLevel(value);
+            setLanguage("");
+          }}
+        />
+        <PaperFilter
+          label="Language"
+          options={selection.languages}
+          value={selection.language}
+          onChange={setLanguage}
+        />
       </div>
       {[false, true].map((deferred) => {
         const sitting = selection.matches.filter(
@@ -862,24 +886,15 @@ function Point({ text }: { text: string }) {
   );
 }
 
-function Notes({
-  name = "Accounting",
-  topic,
-}: {
-  name: string;
-  topic: string;
-}) {
-  const subject = bySubject.get(name)!;
+function Notes({ name = "", topic }: { name: string; topic: string }) {
+  const subject = bySubject.get(name);
   const { data, failed } = useBundle<Record<string, Note[]>>(
-    subject.file + ".notes",
+    subject && subject.file + ".notes",
   );
-  const sections = [...subject.sections].sort((a, b) =>
+  const sections = [...(subject?.sections ?? [])].sort((a, b) =>
     topicOrder(name, a.name, b.name),
   );
-  const index = Math.max(
-    0,
-    sections.findIndex((t) => t.name === topic),
-  );
+  const index = sections.findIndex((t) => t.name === topic);
   const current = sections[index];
   return (
     <div className="question-browser">
@@ -889,7 +904,7 @@ function Notes({
         <SubjectPicker subject={name} notes />
         <Picker
           label="Topic"
-          value={current.name}
+          value={current?.name ?? ""}
           items={sections.map((t) => ({
             name: t.name,
             url: notesHref(name, t.name),
@@ -903,7 +918,7 @@ function Notes({
           }))}
         />
       </div>
-      {failed ? (
+      {!current ? null : failed ? (
         <Retry label="notes" />
       ) : !data ? (
         <Loading>Loading notes…</Loading>
