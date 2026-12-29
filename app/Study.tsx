@@ -57,7 +57,7 @@ const beep = () => {
 
 const pad = (value: number) => String(value).padStart(2, "0");
 
-function ExamClock({ full }: { full: boolean }) {
+function ExamClock({ full, home = false }: { full: boolean; home?: boolean }) {
   const [remaining, setRemaining] = useState<number | null>(null);
   useEffect(() => {
     const tick = () => setRemaining(Math.max(0, TARGET - Date.now()));
@@ -73,6 +73,7 @@ function ExamClock({ full }: { full: boolean }) {
     return (
       <Link href="/countdown" title="Leaving Cert countdown">
         {remaining ? `${days} ${unit}` : "now"}
+        {home && remaining > 0 && " to LC"}
       </Link>
     );
   return (
@@ -295,7 +296,7 @@ export default function Home({ route = "" }: { route?: string }) {
                 {!study.session.deadline ? " · paused" : ""}
               </Link>
             ) : (
-              <ExamClock full={false} />
+              <ExamClock full={false} home={tab === "home"} />
             ))}
           {!study.rest && (
             <button
@@ -315,27 +316,36 @@ export default function Home({ route = "" }: { route?: string }) {
       {tab === "home" && (
         <section className="study-home">
           <h1>studyfree</h1>
+          <p className="home-subtitle">Leaving Cert revision</p>
+          <p className="levels">Higher, Ordinary &amp; Foundation Level</p>
           <div>
             <Link href="/questions">
               <svg aria-hidden viewBox="0 0 24 24">
                 <path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14" />
               </svg>
-              questions by topic
+              exam questions by topic
             </Link>
             <Link href="/notes">
               <svg aria-hidden viewBox="0 0 24 24">
                 <path d="M6 3h13a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1ZM3 7h4M3 12h4M3 17h4M10 8h6M10 12h5" />
               </svg>
-              notes
+              revision notes
             </Link>
             <Link href="/papers">
               <svg aria-hidden viewBox="0 0 24 24">
                 <path d="M10 21H4V3h10l5 5v3M14 3v5h5M7 9h4M7 13h3M19 19l3 3" />
                 <circle cx="16" cy="16" r="4" />
               </svg>
-              past paper finder
+              papers &amp; marking schemes
             </Link>
           </div>
+          <nav className="subject-shortcuts" aria-label="Leaving Cert subjects">
+            <Link href="/questions/mathematics">Maths</Link>
+            <Link href="/questions/english">English</Link>
+            <Link href="/questions/irish">Irish</Link>
+            <Link href="/questions/biology">Biology</Link>
+            <Link href="/questions">All subjects →</Link>
+          </nav>
           <Link href="/study" className="session-link">
             {study.session ? "manage study session" : "start study session"}
           </Link>
