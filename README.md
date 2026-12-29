@@ -69,7 +69,7 @@ The renderer skips existing images. Remove an affected WebP before rebuilding if
 
 ### Studyclix solutions
 
-Expanded answers link directly to public [Studyclix Ireland](https://www.youtube.com/@studyclixireland) uploads when the title or official solution playlist identifies the Leaving Cert level, year, paper and question. `scripts/studyclix.json` maps main-sitting year, SEC filename and whole question number to YouTube video ID. Check the topic against the paper before adding a match; exclude mocks, ambiguous titles and general revision videos. Related parts share the numbered solution. Deferred papers never inherit main-sitting matches. Other answers offer a labelled search of the channel, not a promise that a video exists. Videos aren't embedded or downloaded.
+Expanded answers link directly to public [Studyclix Ireland](https://www.youtube.com/@studyclixireland) uploads when the title or official solution playlist identifies the Leaving Cert level, year, paper and question. `scripts/studyclix.json` maps main-sitting year, SEC filename and whole question number to YouTube video ID. Check the topic against the paper before adding a match; exclude mocks, ambiguous titles and general revision videos. Related parts share the numbered solution. Deferred papers never inherit main-sitting matches. Other answers offer a question-specific search across all of YouTube, not a promise that a video exists. Videos aren't embedded or downloaded.
 
 ### Revision notes
 
